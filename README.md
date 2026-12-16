@@ -1,0 +1,72 @@
+Download: https://github.com/elderpbf/bioshock-remastered-ptbr/releases/latest/download/BioShock-Remastered-PTBR.zip
+
+BioShock Remastered em português do Brasil
+==========================================
+
+Tradução de fã, gratuita, sem ligação com a 2K. Traduz legendas, menus, objetivos, diários, placas e
+as legendas dos vídeos de comentário dos desenvolvedores. O áudio continua em inglês.
+
+Foi feita com o Claude (IA) a partir dos arquivos em inglês do próprio jogo. As placas e objetos que
+não têm texto em inglês nos arquivos vieram das traduções oficiais em espanhol e francês da 2K.
+Os arquivos da tradução são só texto do jogo. O único código é o INSTALAR.bat (com o instalar.ps1),
+que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloco de Notas e conferir.
+
+Feita para a versão da Steam, já com a atualização de dezembro de 2026. Na versão da Epic não foi
+testada. Não serve para o BioShock 2.
+
+
+Duas opções
+-----------
+
+  Nomes traduzidos: Paizão, Irmãzinha, Enxertado, ADÃO, EVA, Forte Folia.
+  Nomes originais:  Big Daddy, Little Sister, Splicer, ADAM, EVE, Fort Frolic.
+
+O resto do texto é igual nas duas.
+
+
+Como instalar
+-------------
+
+Jeito fácil: feche o jogo, dê dois cliques em INSTALAR.bat e escolha a opção. Ele acha o jogo na
+Steam sozinho e copia os arquivos.
+
+Jeito manual:
+
+1. Na Steam, clique com o botão direito em BioShock Remastered > Gerenciar > Ver arquivos locais.
+2. Abra a pasta da opção que você quer (dentro deste zip).
+3. Copie a pasta ContentBaked dela para a pasta do jogo que abriu no passo 1.
+   O Windows vai perguntar se quer substituir os arquivos: diga que sim.
+4. Abra o jogo.
+
+Para voltar ao inglês: na Steam, botão direito no jogo > Propriedades > Arquivos instalados >
+Verificar integridade dos arquivos do jogo.
+
+Se a Steam atualizar o jogo, ela pode trazer o inglês de volta: é só copiar de novo.
+
+
+Aviso
+-----
+
+Use por sua conta. Testei no meu PC e não me responsabilizo por nada que aconteça no seu.
+
+
+Para quem quiser melhorar
+-------------------------
+
+Tudo o que gera o pacote está aqui. A tradução fica em work/clean/pt/NN.jsonl, uma linha por frase
+({sid, pt}); o texto de origem de cada frase está em work/clean/batches/NN_*.jsonl, com o mesmo sid.
+Para corrigir uma frase, edite o pt dela.
+
+Regras e glossário: clean/brief.md e clean/terms.tsv. Os nomes da opção "nomes originais" saem de
+clean/names_en.py.
+
+Para gerar o zip de novo (Python 3.10 ou mais novo):
+
+1. Copie da pasta do jogo, antes de instalar a tradução:
+   ContentBaked/pc/Localizedint.lbf e ContentBaked/pc/ConfigINI.IBF  ->  backup/stock-2026-12-10/
+   ContentBaked/pc/BinkMovies/DC_*_INT.srt                          ->  backup/stock/BinkMovies/
+2. python -P clean/validate.py      confere marcação e regras de cada lote
+3. python -P clean/package.py       gera work/clean/dist/BioShock-Remastered-PTBR.zip
+
+Não rode source.py, batches.py nem videos.py de novo: eles renumeram as frases e desalinham as
+traduções. Eles ficam aqui para mostrar como a origem foi extraída.

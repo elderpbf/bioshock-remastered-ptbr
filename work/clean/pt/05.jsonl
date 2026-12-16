@@ -1,0 +1,891 @@
+{"sid": 891, "pt": "SALA DE\\rCONTROLE"}
+{"sid": 892, "pt": "OFICINAS SUPERIORES"}
+{"sid": 893, "pt": "OFICINAS INFERIORES"}
+{"sid": 894, "pt": "ESCRITÓRIO DE KYBURZ"}
+{"sid": 895, "pt": "MONITORAMENTO DE PERDA DE CALOR SUPERIOR"}
+{"sid": 896, "pt": "MONITORAMENTO DE PERDA DE CALOR INFERIOR"}
+{"sid": 897, "pt": "CONTROLE GEOTÉRMICO"}
+{"sid": 898, "pt": "NÚCLEO"}
+{"sid": 899, "pt": "CONTROLE CENTRAL"}
+{"sid": 900, "pt": "LOUNGE DE\\rCOQUETÉIS"}
+{"sid": 901, "pt": "CABINE DE PROJEÇÃO"}
+{"sid": 902, "pt": "TEATRO DO\\rSALÃO DA\\rFROTA"}
+{"sid": 903, "pt": "SIR\\rPRESA"}
+{"sid": 904, "pt": "POSEIDON"}
+{"sid": 905, "pt": "DISCOS\\rRAPTURE"}
+{"sid": 906, "pt": "LE MARQUIS\\rD'ÉPOQUE"}
+{"sid": 907, "pt": "TÚNEL CONGELADO"}
+{"sid": 908, "pt": "JARDIM DE EVA"}
+{"sid": 909, "pt": "FORTUNA DO\\rFARAÓ"}
+{"sid": 910, "pt": "ÁTRIO\\rSUPERIOR"}
+{"sid": 911, "pt": "ÁTRIO\\rINFERIOR"}
+{"sid": 912, "pt": "VINÍCOLA"}
+{"sid": 913, "pt": "MERCADO"}
+{"sid": 914, "pt": "PARA ARCÁDIA"}
+{"sid": 915, "pt": "ADEGA DA VINÍCOLA, ANDAR DE BAIXO"}
+{"sid": 916, "pt": "ADEGA DA VINÍCOLA, ANDAR DE CIMA"}
+{"sid": 917, "pt": "APIÁRIO"}
+{"sid": 918, "pt": "FAZENDA DE ÁRVORES"}
+{"sid": 919, "pt": "JARDIM\\rDE CHÁ"}
+{"sid": 920, "pt": "ESCRITÓRIO\\rDE LANGFORD"}
+{"sid": 921, "pt": "LABORATÓRIOS DE PESQUISA"}
+{"sid": 922, "pt": "COLINAS ONDULADAS\\rINFERIORES"}
+{"sid": 923, "pt": "COLINAS ONDULADAS SUPERIORES"}
+{"sid": 924, "pt": "GRUTA DA\\rCACHOEIRA"}
+{"sid": 925, "pt": "GALERIA INFERIOR"}
+{"sid": 926, "pt": "SALA DE\\rDEPÓSITO"}
+{"sid": 927, "pt": "ESTAÇÃO DA\\rBATISFERA"}
+{"sid": 928, "pt": "PARA O MERCADO\\rDOS FAZENDEIROS"}
+{"sid": 929, "pt": "BAÍA DOS SUBMARINOS"}
+{"sid": 930, "pt": "PARA FARTURA DE NETUNO"}
+{"sid": 931, "pt": "CAVERNA DE\\rDEPÓSITO"}
+{"sid": 932, "pt": "CAVERNA\\rALAGADA"}
+{"sid": 933, "pt": "CAMINHO DA\\rBEIRADA"}
+{"sid": 934, "pt": "SALA DE CONTROLE"}
+{"sid": 935, "pt": "TÚNEL DE\\rMANUTENÇÃO"}
+{"sid": 936, "pt": "CAIS\\rSUPERIOR"}
+{"sid": 937, "pt": "MESTRE DO CAIS"}
+{"sid": 938, "pt": "FIGHTING MCDONAGH"}
+{"sid": 939, "pt": "MCDONAGH\\rANDAR DE CIMA"}
+{"sid": 940, "pt": "JET POSTAL"}
+{"sid": 941, "pt": "CAIS\\rINFERIOR"}
+{"sid": 942, "pt": "CÂMARA FRIA, ANDAR DE BAIXO"}
+{"sid": 943, "pt": "PESQUEIRA\\rFONTAINE"}
+{"sid": 944, "pt": "TERMINAL DE TRÂNSITO"}
+{"sid": 945, "pt": "TERMINAL DE TRÂNSITO, ANDAR DE CIMA"}
+{"sid": 946, "pt": "TEATRO\\rRIBALTA"}
+{"sid": 947, "pt": "RIBALTA, ANDAR DE BAIXO"}
+{"sid": 948, "pt": "PARA O PAVILHÃO MÉDICO"}
+{"sid": 949, "pt": "RESTAURANTE KASHMIR"}
+{"sid": 950, "pt": "KASHMIR\\rANDAR DE BAIXO"}
+{"sid": 951, "pt": "ELEVADORES"}
+{"sid": 952, "pt": "LOUNGE"}
+{"sid": 953, "pt": "CAMPOS DO CREPÚSCULO"}
+{"sid": 954, "pt": "CIRURGIA"}
+{"sid": 955, "pt": "SAGUÃO CIRÚRGICO"}
+{"sid": 956, "pt": "ACESSO DE EMERGÊNCIA"}
+{"sid": 957, "pt": "DENTISTA SEM DOR"}
+{"sid": 958, "pt": "SAGUÃO"}
+{"sid": 959, "pt": "CURATUDO"}
+{"sid": 960, "pt": "DENTISTA DÂNDI"}
+{"sid": 961, "pt": "CREMATÓRIO CHAMA ETERNA"}
+{"sid": 962, "pt": "DENTISTA DENTÃO"}
+{"sid": 963, "pt": "ESTAÇÃO DE SAÚDE"}
+{"sid": 964, "pt": "MÁQUINA DE VENDA"}
+{"sid": 965, "pt": "BANCO GENÉTICO"}
+{"sid": 966, "pt": "DESLIGAMENTO DE BOTS"}
+{"sid": 967, "pt": "JARDIM DAS COLETORAS"}
+{"sid": 968, "pt": "TU INVENTA"}
+{"sid": 969, "pt": "Mover"}
+{"sid": 970, "pt": "Aproximar"}
+{"sid": 971, "pt": "Afastar"}
+{"sid": 972, "pt": "MOSTRAR DICA"}
+{"sid": 973, "pt": "OCULTAR DICA"}
+{"sid": 974, "pt": "INFO DO OBJETIVO"}
+{"sid": 975, "pt": "OCULTAR INFO"}
+{"sid": 976, "pt": "Nenhum objetivo ativo"}
+{"sid": 977, "pt": "OBJETIVO ATIVO"}
+{"sid": 978, "pt": "APROXIMAR"}
+{"sid": 979, "pt": "AFASTAR"}
+{"sid": 980, "pt": "CÂMARA FRIA\\rANDAR DE CIMA"}
+{"sid": 981, "pt": "ESTAÇÃO DE \\rSAÚDE"}
+{"sid": 982, "pt": "MÁQUINA DE \\rVENDA"}
+{"sid": 983, "pt": "DESLIGAMENTO \\rDE BOTS"}
+{"sid": 984, "pt": "JARDIM DAS \\rCOLETORAS"}
+{"sid": 985, "pt": "Afastado"}
+{"sid": 986, "pt": "Aproximado"}
+{"sid": 987, "pt": "Ajuste o contraste até ver claramente uma sequência alternada de caixas cinza e brancas"}
+{"sid": 988, "pt": "Cancelar alterações"}
+{"sid": 989, "pt": "Esquerda/Direita - Ajustar controle deslizante"}
+{"sid": 990, "pt": "Cima/Baixo - Trocar controle deslizante"}
+{"sid": 991, "pt": "Ajuste o brilho até a caixa cinza-escura\\rficar quase invisível contra o fundo preto."}
+{"sid": 992, "pt": "Ao terminar, o grafite nesta parede \\rdeve estar quase invisível"}
+{"sid": 993, "pt": "CONTRASTE"}
+{"sid": 994, "pt": "BRILHO"}
+{"sid": 995, "pt": "ACEITAR ALTERAÇÕES"}
+{"sid": 996, "pt": "CANCELAR ALTERAÇÕES"}
+{"sid": 997, "pt": "Esquerda/Direita - Ajustar controle deslizante"}
+{"sid": 998, "pt": "--/--/----"}
+{"sid": 999, "pt": "VAZIO"}
+{"sid": 1000, "pt": "Irmãzinhas nesta fase"}
+{"sid": 1001, "pt": "RETOMAR"}
+{"sid": 1002, "pt": "SALVAR"}
+{"sid": 1003, "pt": "CARREGAR"}
+{"sid": 1004, "pt": "OPÇÕES"}
+{"sid": 1005, "pt": "SAIR"}
+{"sid": 1006, "pt": "AJUSTAR BRILHO"}
+{"sid": 1007, "pt": "VER CONTROLES"}
+{"sid": 1008, "pt": "Reiniciar"}
+{"sid": 1009, "pt": "Ok"}
+{"sid": 1010, "pt": "Voltar ao menu principal?\\r\\r"}
+{"sid": 1011, "pt": "ALTERAR OPÇÕES DE ARMAZENAMENTO"}
+{"sid": 1012, "pt": "EXCLUIR JOGO SALVO"}
+{"sid": 1013, "pt": "Sobrescrever o jogo salvo?\\rO progresso salvo será perdido."}
+{"sid": 1014, "pt": "Excluir o jogo salvo?\\rO progresso salvo será perdido."}
+{"sid": 1015, "pt": "Carregar o jogo salvo?\\rO progresso não salvo será perdido.\\r"}
+{"sid": 1016, "pt": "SELECIONAR"}
+{"sid": 1017, "pt": "TROCAR DE ARMA"}
+{"sid": 1018, "pt": "Aceitar alterações"}
+{"sid": 1019, "pt": "AVISO - ALTERAR A DIFICULDADE AFETA AS CONQUISTAS"}
+{"sid": 1020, "pt": "\"LIGADO\" MAXIMIZA A TAXA DE QUADROS, MAS PODE PIORAR A QUALIDADE VISUAL"}
+{"sid": 1021, "pt": "Aceitar esta resolução?\\r(F para continuar, ESC para cancelar)"}
+{"sid": 1022, "pt": "Opções de gráficos"}
+{"sid": 1023, "pt": "Opções de controle"}
+{"sid": 1024, "pt": "Opções de áudio"}
+{"sid": 1025, "pt": "Bem-vindo a Rapture"}
+{"sid": 1026, "pt": "Dr. Steinman"}
+{"sid": 1027, "pt": "Sander Cohen"}
+{"sid": 1028, "pt": "Teaser de BioShock 2 (desbloqueado)"}
+{"sid": 1029, "pt": "EXTRAS"}
+{"sid": 1030, "pt": "NOVO JOGO MAIS"}
+{"sid": 1031, "pt": "NOVO JOGO"}
+{"sid": 1032, "pt": "(Conquistas não são concedidas neste modo)\\r"}
+{"sid": 1033, "pt": "(Conclua a fase final para ativar este recurso!)\\r"}
+{"sid": 1034, "pt": "Você pode começar um novo jogo com os dados do seu personagem (armas, inventário, pesquisa etc.) do último jogo concluído. Esses dados serão ativados ao chegar ao Pavilhão Médico. Você poderá equipar seus plasmídeos e tônicos no primeiro Banco Genético na Fartura de Netuno."}
+{"sid": 1035, "pt": "Mundos de dor"}
+{"sid": 1036, "pt": "O 'Eu' da equipe"}
+{"sid": 1037, "pt": "Uma virada chocante"}
+{"sid": 1038, "pt": "Conteúdo baixável"}
+{"sid": 1039, "pt": "Sem armas nem plasmídeos que causem dano, ache um jeito de derrotar o Paizão e salvar a Irmãzinha."}
+{"sid": 1040, "pt": "Salve uma Irmãzinha presa no alto de uma roda-gigante com defeito."}
+{"sid": 1041, "pt": "Para salvar a Irmãzinha, escolha entre diversas ferramentas, armas e estratégias em arenas de combate."}
+{"sid": 1042, "pt": "Atenção: embora seja um produto BioShock, ele NÃO pretende estender a história de BioShock nem se ligar aos eventos do jogo principal. É um produto à parte, para ser aproveitado por seus próprios méritos. Recomendamos jogar BioShock primeiro, para se familiarizar com a interface e os sistemas do jogo.\\r\\rEstes desafios exigem uma mistura de quebra-cabeças, exploração, combate e experimentação. Cada um oferece uma experiência diferente. Esperamos que goste!\\r\\r- A equipe das Salas de Desafio de BioShock\\r\\r\\r"}
+{"sid": 1043, "pt": "CONTINUAR"}
+{"sid": 1044, "pt": "Bem-vindo às Salas de Desafio de BioShock!\\r"}
+{"sid": 1045, "pt": "CARREGAR JOGO"}
+{"sid": 1046, "pt": "Extras"}
+{"sid": 1047, "pt": "CRÉDITOS"}
+{"sid": 1048, "pt": "Opções"}
+{"sid": 1049, "pt": "Mudar para controles de PC"}
+{"sid": 1050, "pt": "Sair para o Windows"}
+{"sid": 1051, "pt": "MUSEU"}
+{"sid": 1052, "pt": "Atenção: baixe o patch mais recente para ativar a opção de conteúdo baixável!"}
+{"sid": 1053, "pt": "Novo conteúdo adicional de BioShock já à venda na XBOX LIVE."}
+{"sid": 1054, "pt": "Aceitar"}
+{"sid": 1055, "pt": "Cancelar"}
+{"sid": 1056, "pt": "Sair para o Windows?\\r\\r"}
+{"sid": 1057, "pt": "Fácil - Você é novato em jogos de tiro"}
+{"sid": 1058, "pt": "Médio - Você já jogou outros jogos de tiro"}
+{"sid": 1059, "pt": "Difícil - Você jogou MUITOS jogos de tiro"}
+{"sid": 1060, "pt": "Sobrevivente - Cada bala conta"}
+{"sid": 1061, "pt": "Escolha a dificuldade"}
+{"sid": 1062, "pt": "BIOSHOCK"}
+{"sid": 1063, "pt": "Ajuste o brilho e o contraste da TV para que o texto na caixa acima fique visível."}
+{"sid": 1064, "pt": "Selecione o jogo salvo com os dados do personagem que deseja usar. Só valem jogos salvos do jogo original após o Pavilhão Médico."}
+{"sid": 1065, "pt": "OK"}
+{"sid": 1066, "pt": "CARREGAR fase"}
+{"sid": 1067, "pt": "História, roteiro e direção criativa"}
+{"sid": 1068, "pt": "Diretor de desenvolvimento de produto"}
+{"sid": 1069, "pt": "Líder do projeto"}
+{"sid": 1070, "pt": "Equipe de arte"}
+{"sid": 1071, "pt": "Diretor de arte"}
+{"sid": 1072, "pt": "Animador-chefe"}
+{"sid": 1073, "pt": "Líderes de ambiente interino"}
+{"sid": 1074, "pt": "Líder de performance"}
+{"sid": 1075, "pt": "Animação"}
+{"sid": 1076, "pt": "Arte conceitual"}
+{"sid": 1077, "pt": "Artista de efeitos"}
+{"sid": 1078, "pt": "Construtores de fases"}
+{"sid": 1079, "pt": "Modeladores"}
+{"sid": 1080, "pt": "Arte de interface"}
+{"sid": 1081, "pt": "Arte conceitual adicional"}
+{"sid": 1082, "pt": "Efeitos adicionais"}
+{"sid": 1083, "pt": "Animação adicional"}
+{"sid": 1084, "pt": "Suporte adicional de interface"}
+{"sid": 1085, "pt": "Arte adicional"}
+{"sid": 1086, "pt": "Equipe de design"}
+{"sid": 1087, "pt": "Designer-chefe"}
+{"sid": 1088, "pt": "Designer de fases-chefe"}
+{"sid": 1089, "pt": "Designers"}
+{"sid": 1090, "pt": "Design adicional"}
+{"sid": 1091, "pt": "História/roteiro adicional"}
+{"sid": 1092, "pt": "Roteiro adicional dentro do jogo"}
+{"sid": 1093, "pt": "Equipe de programação"}
+{"sid": 1094, "pt": "Programador-chefe"}
+{"sid": 1095, "pt": "Diretor técnico"}
+{"sid": 1096, "pt": "Líder de IA"}
+{"sid": 1097, "pt": "Programação de IA/animação"}
+{"sid": 1098, "pt": "Programação de áudio/streaming"}
+{"sid": 1099, "pt": "Programação de jogabilidade"}
+{"sid": 1100, "pt": "Programação de gráficos"}
+{"sid": 1101, "pt": "Programação de interface"}
+{"sid": 1102, "pt": "Programação de física"}
+{"sid": 1103, "pt": "Equipe de desenvolvimento do motor"}
+{"sid": 1104, "pt": "Programação adicional"}
+{"sid": 1105, "pt": "Equipe de produção"}
+{"sid": 1106, "pt": "Produtor associado"}
+{"sid": 1107, "pt": "Produtores assistentes"}
+{"sid": 1108, "pt": "Assistente de produção/localização"}
+{"sid": 1109, "pt": "Suporte adicional de produção"}
+{"sid": 1110, "pt": "Equipe de som"}
+{"sid": 1111, "pt": "Designer de som"}
+{"sid": 1112, "pt": "Assistentes de som"}
+{"sid": 1113, "pt": "Consultor de áudio"}
+{"sid": 1114, "pt": "Garantia de qualidade"}
+{"sid": 1115, "pt": "Gerente de QA"}
+{"sid": 1116, "pt": "Líderes assistentes"}
+{"sid": 1117, "pt": "Testadores"}
+{"sid": 1118, "pt": "Testes adicionais"}
+{"sid": 1119, "pt": "Equipe de operações"}
+{"sid": 1120, "pt": "Diretor de operações"}
+{"sid": 1121, "pt": "Diretor de operações, Austrália"}
+{"sid": 1122, "pt": "Gerente de TI, Austrália"}
+{"sid": 1123, "pt": "Gerente de TI, Boston"}
+{"sid": 1124, "pt": "Assistentes de TI"}
+{"sid": 1125, "pt": "Suporte à equipe"}
+{"sid": 1126, "pt": "Gerente de RH, Austrália"}
+{"sid": 1127, "pt": "Suporte operacional"}
+{"sid": 1128, "pt": "Gerente de escritório, Austrália"}
+{"sid": 1129, "pt": "Equipe de marketing/RP"}
+{"sid": 1130, "pt": "Coordenador de testes de foco"}
+{"sid": 1131, "pt": "Suporte adicional"}
+{"sid": 1132, "pt": "2K Publishing"}
+{"sid": 1133, "pt": "Presidente"}
+{"sid": 1134, "pt": "Diretor de operações (COO)"}
+{"sid": 1135, "pt": "VP de desenvolvimento de produto"}
+{"sid": 1136, "pt": "Gerente de desenvolvimento"}
+{"sid": 1137, "pt": "Produtor"}
+{"sid": 1138, "pt": "Analista de jogos-chefe"}
+{"sid": 1139, "pt": "Analistas de jogos"}
+{"sid": 1140, "pt": "VP de marketing"}
+{"sid": 1141, "pt": "Diretor de marketing"}
+{"sid": 1142, "pt": "Gerente sênior de produto/promoções"}
+{"sid": 1143, "pt": "Gerente associado de produto/promoções"}
+{"sid": 1144, "pt": "Coordenador de marketing"}
+{"sid": 1145, "pt": "Diretor de relações públicas"}
+{"sid": 1146, "pt": "Especialista em mídia"}
+{"sid": 1147, "pt": "Diretor de arte, serviços criativos"}
+{"sid": 1148, "pt": "Gerente de web"}
+{"sid": 1149, "pt": "Web designer"}
+{"sid": 1150, "pt": "Gerente de comunidade"}
+{"sid": 1151, "pt": "Gerente sênior de produção"}
+{"sid": 1152, "pt": "Gerente de produção"}
+{"sid": 1153, "pt": "VP de vendas e licenciamento"}
+{"sid": 1154, "pt": "Gerente estratégico de vendas e licenciamento"}
+{"sid": 1155, "pt": "Diretor de garantia de qualidade"}
+{"sid": 1156, "pt": "Testador-chefe"}
+{"sid": 1157, "pt": "Testador sênior"}
+{"sid": 1158, "pt": "Equipe de garantia de qualidade"}
+{"sid": 1159, "pt": "Líder de padrões"}
+{"sid": 1160, "pt": "Sênior de padrões"}
+{"sid": 1161, "pt": "Equipe de padrões"}
+{"sid": 1162, "pt": "Líder noturno"}
+{"sid": 1163, "pt": "Testador sênior noturno"}
+{"sid": 1164, "pt": "2K International"}
+{"sid": 1165, "pt": "Gerente-geral"}
+{"sid": 1166, "pt": "Diretor de marketing internacional"}
+{"sid": 1167, "pt": "Diretor de RP internacional"}
+{"sid": 1168, "pt": "Gerente de produto internacional"}
+{"sid": 1169, "pt": "Diretor de licenciamento"}
+{"sid": 1170, "pt": "Assistente de marketing internacional"}
+{"sid": 1171, "pt": "Desenvolvimento de produto da 2K International"}
+{"sid": 1172, "pt": "Produtor internacional sênior"}
+{"sid": 1173, "pt": "Produtor internacional"}
+{"sid": 1174, "pt": "Gerente de localização"}
+{"sid": 1175, "pt": "Equipes externas de localização"}
+{"sid": 1176, "pt": "Garantia de qualidade da 2K International"}
+{"sid": 1177, "pt": "Supervisor de funcionalidade"}
+{"sid": 1178, "pt": "Supervisor de localização"}
+{"sid": 1179, "pt": "Engenheiro de masterização"}
+{"sid": 1180, "pt": "Técnico-chefe de QA"}
+{"sid": 1181, "pt": "Técnicos de QA - Funcionalidade"}
+{"sid": 1182, "pt": "Líder do projeto de localização"}
+{"sid": 1183, "pt": "Técnicos de QA - Localização"}
+{"sid": 1184, "pt": "Equipe de publicação da Take Two"}
+{"sid": 1185, "pt": "Agradecimentos aos nossos parceiros de marketing"}
+{"sid": 1186, "pt": "Agradecimentos especiais"}
+{"sid": 1187, "pt": "Diretor"}
+{"sid": 1188, "pt": "Animação-chefe"}
+{"sid": 1189, "pt": "Texturas-chefe"}
+{"sid": 1190, "pt": "Texturas"}
+{"sid": 1191, "pt": "P&D"}
+{"sid": 1192, "pt": "FX"}
+{"sid": 1193, "pt": "Líder de iluminação\\Renderização"}
+{"sid": 1194, "pt": "Iluminação\\Renderização"}
+{"sid": 1195, "pt": "Líder de composição"}
+{"sid": 1196, "pt": "Composição"}
+{"sid": 1197, "pt": "Editor"}
+{"sid": 1198, "pt": "Cronograma"}
+{"sid": 1199, "pt": "Gerente de TI"}
+{"sid": 1200, "pt": "Suporte de TI"}
+{"sid": 1201, "pt": "CEO"}
+{"sid": 1202, "pt": "Equipe de Xangai"}
+{"sid": 1203, "pt": "Animador"}
+{"sid": 1204, "pt": "Artista-chefe"}
+{"sid": 1205, "pt": "Artista"}
+{"sid": 1206, "pt": "Game designer"}
+{"sid": 1207, "pt": "Programador"}
+{"sid": 1208, "pt": "Equipe de apoio"}
+{"sid": 1209, "pt": "Equipe Venom"}
+{"sid": 1210, "pt": "Suporte externo"}
+{"sid": 1211, "pt": "Som adicional por dSonic"}
+{"sid": 1212, "pt": "Modelagem adicional de personagens por Lamplighter Studios"}
+{"sid": 1213, "pt": "Bearcage"}
+{"sid": 1214, "pt": "Demiurge Studios, Inc."}
+{"sid": 1215, "pt": "Epic"}
+{"sid": 1216, "pt": "Modelos e texturas adicionais de personagens por EyeCandy Studios"}
+{"sid": 1217, "pt": "Sistema de som FMOD EX, Firelight Technologies"}
+{"sid": 1218, "pt": "Havok"}
+{"sid": 1219, "pt": "Modelagem adicional por Rapan"}
+{"sid": 1220, "pt": "Artistas contratados"}
+{"sid": 1221, "pt": "Captura de movimento e animação"}
+{"sid": 1222, "pt": "Animadores"}
+{"sid": 1223, "pt": "Técnico"}
+{"sid": 1224, "pt": "AGRADECIMENTOS ESPECIAIS"}
+{"sid": 1225, "pt": "Música"}
+{"sid": 1226, "pt": "Maestro"}
+{"sid": 1227, "pt": "Assistente de Gary Schyman"}
+{"sid": 1228, "pt": "Orquestrações"}
+{"sid": 1229, "pt": "Contratante musical e copista"}
+{"sid": 1230, "pt": "Orquestra"}
+{"sid": 1231, "pt": "Violino solo"}
+{"sid": 1232, "pt": "Violinos"}
+{"sid": 1233, "pt": "Violoncelo"}
+{"sid": 1234, "pt": "Piano"}
+{"sid": 1235, "pt": "Trompa"}
+{"sid": 1236, "pt": "Produção de dublagem"}
+{"sid": 1237, "pt": "Telsey and Co"}
+{"sid": 1238, "pt": "Star-Trax"}
+{"sid": 1239, "pt": "POP Sound"}
+{"sid": 1240, "pt": "Atores"}
+{"sid": 1241, "pt": "Fox Studios"}
+{"sid": 1242, "pt": "Testadores de foco (Boston)"}
+{"sid": 1243, "pt": "Dedicatórias"}
+{"sid": 1244, "pt": "Pressione START"}
+{"sid": 1245, "pt": "Na dificuldade MÉDIA"}
+{"sid": 1246, "pt": "Na dificuldade DIFÍCIL"}
+{"sid": 1247, "pt": "Na dificuldade SOBREVIVENTE"}
+{"sid": 1248, "pt": "Na dificuldade FÁCIL"}
+{"sid": 1249, "pt": "\"O 'Eu' da equipe\""}
+{"sid": 1250, "pt": "CONCLUÍDO!"}
+{"sid": 1251, "pt": "00:00:00.000"}
+{"sid": 1252, "pt": "Tempo final:"}
+{"sid": 1253, "pt": "Melhor tempo:"}
+{"sid": 1254, "pt": "Rosas coletadas:"}
+{"sid": 1255, "pt": "Tempo do prêmio:"}
+{"sid": 1256, "pt": "FALHOU!"}
+{"sid": 1257, "pt": "SIM"}
+{"sid": 1258, "pt": "NÃO"}
+{"sid": 1259, "pt": "Voltar ao menu principal?"}
+{"sid": 1260, "pt": "Salvar o jogo atual antes de sair?"}
+{"sid": 1261, "pt": "Sair para o Windows?"}
+{"sid": 1262, "pt": "Manter estas alterações?  Revertendo em:"}
+{"sid": 1263, "pt": "Sair desta tela fará você perder as alterações.\\rContinuar?"}
+{"sid": 1264, "pt": "VOLTAR AO MENU PRINCIPAL"}
+{"sid": 1265, "pt": "SAIR PARA O Windows"}
+{"sid": 1266, "pt": "Voltar ao menu principal?\\rO progresso não salvo será perdido.\\r\\r"}
+{"sid": 1267, "pt": "Sair para o Windows?\\rO progresso não salvo será perdido.\\r"}
+{"sid": 1268, "pt": "Excluir o jogo salvo?\\r"}
+{"sid": 1269, "pt": "Sobrescrever o jogo salvo?\\r"}
+{"sid": 1270, "pt": "Carregar o jogo salvo?\\rO progresso não salvo será perdido.\\r"}
+{"sid": 1271, "pt": "ESTA ALTERAÇÃO SÓ TERÁ EFEITO QUANDO O JOGO FOR REINICIADO"}
+{"sid": 1272, "pt": "PERSONALIZAR TECLAS"}
+{"sid": 1273, "pt": "Opções de jogabilidade"}
+{"sid": 1274, "pt": "LIGADO"}
+{"sid": 1275, "pt": "DESLIGADO"}
+{"sid": 1276, "pt": "APLICAR"}
+{"sid": 1277, "pt": "DESCARTAR"}
+{"sid": 1278, "pt": "Ajustar brilho"}
+{"sid": 1279, "pt": "PERSONALIZAR CONTROLES"}
+{"sid": 1280, "pt": "SALVAR TECLAS"}
+{"sid": 1281, "pt": "TECLAS PADRÃO"}
+{"sid": 1282, "pt": "Comando"}
+{"sid": 1283, "pt": "Tecla 1"}
+{"sid": 1284, "pt": "Tecla 2"}
+{"sid": 1285, "pt": "Movimento"}
+{"sid": 1286, "pt": "Equipamento 1"}
+{"sid": 1287, "pt": "Equipamento 2"}
+{"sid": 1288, "pt": "Diversos"}
+{"sid": 1289, "pt": "Caixa de mensagem"}
+{"sid": 1290, "pt": "OPÇÕES STUB 6"}
+{"sid": 1291, "pt": "OPÇÕES STUB 7"}
+{"sid": 1292, "pt": "OPÇÕES STUB 8"}
+{"sid": 1293, "pt": "OPÇÕES STUB 9"}
+{"sid": 1294, "pt": "CONTEÚDO ADICIONAL"}
+{"sid": 1295, "pt": "SOBREVIVENTE - CADA BALA CONTA"}
+{"sid": 1296, "pt": "Produtor da versão PC"}
+{"sid": 1297, "pt": "Arte específica de PC"}
+{"sid": 1298, "pt": "Design específico de PC"}
+{"sid": 1299, "pt": "Programador-chefe de PC"}
+{"sid": 1300, "pt": "Equipe de programação de PC"}
+{"sid": 1301, "pt": "INICIAR JOGO"}
+{"sid": 1302, "pt": "(Conquistas não são concedidas neste modo.)\\r"}
+{"sid": 1303, "pt": "Conteúdo adicional"}
+{"sid": 1304, "pt": "Pressione qualquer tecla"}
+{"sid": 1305, "pt": "(Troféus não são concedidos neste modo.)\\r"}
+{"sid": 1306, "pt": "Trocar de perfil"}
+{"sid": 1307, "pt": "Abrir ajuda"}
+{"sid": 1308, "pt": "Conteúdo em instalação"}
+{"sid": 1309, "pt": "Este conteúdo estará disponível após a conclusão da instalação.\\r\\rExplore outros conteúdos disponíveis no menu principal."}
+{"sid": 1310, "pt": "Cera plástica"}
+{"sid": 1311, "pt": "Pressione"}
+{"sid": 1312, "pt": "AVISO - ALTERAR A DIFICULDADE AFETA OS TROFÉUS"}
+{"sid": 1313, "pt": "Pressione Enter"}
+{"sid": 1314, "pt": "Reiniciar a sala de desafio atual?\\rO progresso não salvo será perdido.\\r"}
+{"sid": 1315, "pt": "(Conquistas não são concedidas neste modo.)"}
+{"sid": 1316, "pt": "Sem login"}
+{"sid": 1317, "pt": "Voltar ao menu principal\\r"}
+{"sid": 1318, "pt": "Comentário do diretor"}
+{"sid": 1319, "pt": "O Farol"}
+{"sid": 1320, "pt": "Pavilhão Médico"}
+{"sid": 1321, "pt": "Fartura de Netuno"}
+{"sid": 1322, "pt": "Esconderijo dos Contrabandistas"}
+{"sid": 1323, "pt": "Arcádia"}
+{"sid": 1324, "pt": "Mercado dos Fazendeiros"}
+{"sid": 1325, "pt": "Forte Folia"}
+{"sid": 1326, "pt": "Hefesto"}
+{"sid": 1327, "pt": "Controle Central de Rapture"}
+{"sid": 1328, "pt": "Alturas do Olimpo"}
+{"sid": 1329, "pt": "Praça Apolo"}
+{"sid": 1330, "pt": "Ponta Prometeu"}
+{"sid": 1331, "pt": "Campo de Provas"}
+{"sid": 1332, "pt": "Fontaine"}
+{"sid": 1333, "pt": "Reproduzir filme"}
+{"sid": 1334, "pt": "ROLOS DE FILME DOURADOS"}
+{"sid": 1335, "pt": "Você desbloqueou um episódio do Comentário do diretor.\\n\\nAssista agora ou veja depois no MENU PRINCIPAL.\\n\\nAVISO DE SPOILER: o comentário discute a trama em detalhes, inclusive o final. Quem joga pela primeira vez talvez prefira terminar o jogo antes."}
+{"sid": 1336, "pt": "Você ainda não desbloqueou este rolo dourado. Ele está em"}
+{"sid": 1337, "pt": "Você ainda não desbloqueou nenhum rolo dourado."}
+{"sid": 1338, "pt": "Por trás da proposta"}
+{"sid": 1339, "pt": "Tornando Rapture real"}
+{"sid": 1340, "pt": "O shooter mais profundo"}
+{"sid": 1341, "pt": "O processo criativo"}
+{"sid": 1342, "pt": "Teatro comunitário"}
+{"sid": 1343, "pt": "Choque de realidade"}
+{"sid": 1344, "pt": "Um mundo de temas"}
+{"sid": 1345, "pt": "Habitantes de Rapture"}
+{"sid": 1346, "pt": "Questões de moralidade"}
+{"sid": 1347, "pt": "Excelsior"}
+{"sid": 1348, "pt": "ROLOS DE FILME DOURADOS\\nCONTEÚDO EM INSTALAÇÃO"}
+{"sid": 1349, "pt": "Você desbloqueou um episódio do Comentário do diretor.\\n\\nEste conteúdo estará disponível no MENU PRINCIPAL após a conclusão da instalação.\\n\\nAVISO DE SPOILER: o comentário discute a trama em detalhes, inclusive o final. Quem joga pela primeira vez talvez prefira terminar o jogo antes."}
+{"sid": 1350, "pt": "OFFLINE"}
+{"sid": 1351, "pt": "VINCULADA"}
+{"sid": 1352, "pt": "<img src=Button_Y>NÃO VINCULADA"}
+{"sid": 1353, "pt": "<img src=Button_Y>TENTAR DE NOVO"}
+{"sid": 1354, "pt": "CONTA 2K"}
+{"sid": 1355, "pt": "ERRO DE CONEXÃO"}
+{"sid": 1356, "pt": "Não foi possível conectar à 2K. Conecte-se à internet e tente de novo. Se você está conectado e os problemas continuam, entre em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 1357, "pt": "ERRO INESPERADO"}
+{"sid": 1358, "pt": "Ocorreu um erro inesperado. Tente de novo mais tarde. Se os problemas continuarem, entre em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 1359, "pt": "TENTAR DE NOVO"}
+{"sid": 1360, "pt": "ENTRAR"}
+{"sid": 1361, "pt": "ENVIAR"}
+{"sid": 1362, "pt": "PÁGINA ACIMA/ABAIXO"}
+{"sid": 1363, "pt": "ESQUERDA/DIREITA"}
+{"sid": 1364, "pt": "ENDEREÇO DE E-MAIL"}
+{"sid": 1365, "pt": "SENHA"}
+{"sid": 1366, "pt": "POLÍTICAS, ACORDOS E TERMOS ONLINE DA 2K GAMES"}
+{"sid": 1367, "pt": "O uso deste software está sujeito às políticas, acordos e termos a seguir, incluindo a transferência dos seus dados para países que podem ter níveis de proteção de privacidade diferentes do seu."}
+{"sid": 1368, "pt": "SELECIONE UM ITEM PARA LER"}
+{"sid": 1369, "pt": "CONCORDO COM TUDO"}
+{"sid": 1370, "pt": "SAIR PARA A ÁREA DE TRABALHO"}
+{"sid": 1371, "pt": "CRIAR OU VINCULAR UMA CONTA 2K"}
+{"sid": 1372, "pt": "Libere recompensas exclusivas e ofertas especiais vinculando sua Conta 2K abaixo. Não tem uma Conta 2K? Escolha 'CRIAR UMA CONTA' e crie uma hoje mesmo!"}
+{"sid": 1373, "pt": "ENTRE NA SUA CONTA 2K EXISTENTE"}
+{"sid": 1374, "pt": "CRIAR UMA CONTA"}
+{"sid": 1375, "pt": "ERRO DE LOGIN"}
+{"sid": 1376, "pt": "As informações digitadas estão incorretas. Tente de novo. Se continuar com dificuldade para entrar, você pode redefinir sua senha em accounts.2k.com ou entrar em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 1377, "pt": "ERRO DE VÍNCULO"}
+{"sid": 1378, "pt": "A Conta 2K que você está tentando vincular já está vinculada a outra conta Nintendo. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 1379, "pt": "A Conta 2K que você está tentando vincular já está vinculada a outra conta da PlayStation™Network. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 1380, "pt": "A Conta 2K que você está tentando vincular já está vinculada a outro perfil do Xbox Live. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 1381, "pt": "A Conta 2K que você está tentando vincular já está vinculada a outra conta Steam. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 1382, "pt": "A Conta 2K que você está tentando vincular já está vinculada a outra conta Epic. Acesse accounts.2k.com, desvincule essa conta e tente de novo."}
+{"sid": 1383, "pt": "A Conta 2K que você está tentando vincular não foi verificada. Se perdeu o e-mail de cadastro, redefinir sua senha enviará outro. Acesse accounts.2k.com/forgot-password."}
+{"sid": 1384, "pt": "CRIAR UMA CONTA 2K"}
+{"sid": 1385, "pt": "INFORME UM E-MAIL VÁLIDO"}
+{"sid": 1386, "pt": "ERRO AO CRIAR A CONTA"}
+{"sid": 1387, "pt": "O e-mail informado já está associado a uma Conta 2K. Volte à tela anterior e entre com esse e-mail. Se não conseguir entrar, você pode redefinir sua senha em accounts.2k.com ou entrar em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 1388, "pt": "Informe um e-mail válido."}
+{"sid": 1389, "pt": "Esta conta foi bloqueada por excesso de tentativas de autenticação malsucedidas. Tente de novo em cerca de 5 minutos."}
+{"sid": 1390, "pt": "Detectamos que você não tem idade para realizar esta ação. Se acredita que recebeu esta mensagem por engano, entre em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 1391, "pt": "NOVO"}
+{"sid": 1392, "pt": "OBRIGADO!"}
+{"sid": 1393, "pt": "Obrigado por vincular sua Conta 2K. Acesse accounts.2k.com para gerenciar sua conta e revisar os acordos legais."}
+{"sid": 1394, "pt": "MAIS UM PASSO!"}
+{"sid": 1395, "pt": "Obrigado por criar uma Conta 2K. Um e-mail de verificação será enviado ao endereço informado. Siga as instruções nele para concluir o cadastro. O cadastro completo pode ser exigido para certas recompensas e ofertas especiais."}
+{"sid": 1396, "pt": "ACEITE DO ACORDO LEGAL OBRIGATÓRIO"}
+{"sid": 1397, "pt": "Para prosseguir, você deve aceitar todas as políticas, acordos e termos online da 2K Games."}
+{"sid": 1398, "pt": "DESVINCULAR CONTA"}
+{"sid": 1399, "pt": "DESVINCULAR CONTA 2K"}
+{"sid": 1400, "pt": "Tem certeza de que quer desvincular sua Conta 2K? Isso pode afetar funções do jogo e a elegibilidade para recompensas e ofertas especiais da 2K. Você pode gerenciar sua conta ou revisar as políticas legais e de privacidade online em www.2k.com."}
+{"sid": 1401, "pt": "CONFIRMAR DESVÍNCULO"}
+{"sid": 1402, "pt": "CONTA 2K DESVINCULADA"}
+{"sid": 1403, "pt": "Sua Conta 2K foi desvinculada com sucesso."}
+{"sid": 1404, "pt": "DATA DE NASCIMENTO OBRIGATÓRIA"}
+{"sid": 1405, "pt": "Para prosseguir, você deve informar sua data de nascimento."}
+{"sid": 1406, "pt": "(Segure) Nunca mais mostrar"}
+{"sid": 1407, "pt": "Pular"}
+{"sid": 1408, "pt": "Esta conta foi bloqueada por tentativas repetidas de autenticação malsucedidas. Aguarde pelo menos 5 minutos e tente de novo. Se os problemas continuarem, entre em contato com o Suporte da 2K em support.2k.com."}
+{"sid": 1409, "pt": "Abra o jogo pela Epic Store."}
+{"sid": 1410, "pt": "Do Not Translate"}
+{"sid": 1411, "pt": "Plasmídeos dão o poder de mudar o mundo\\r\\rPressione <img src=Button_A> para ver os que você tem equipados."}
+{"sid": 1412, "pt": "Plasmídeos dão o poder de mudar o mundo\\r\\rClique em <img src=Key_LeftMouse> para ver os que você tem equipados."}
+{"sid": 1413, "pt": "Tônicos físicos deixam você mais forte e poderoso.\\r\\rPressione <img src=Button_A> para ver os que você tem equipados."}
+{"sid": 1414, "pt": "Tônicos físicos deixam você mais forte e poderoso.\\r\\rClique em <img src=Key_LeftMouse> para ver os que você tem equipados."}
+{"sid": 1415, "pt": "Tônicos de engenharia melhoram seu jeito com máquinas.\\r\\rPressione <img src=Button_A> para ver os que você tem equipados."}
+{"sid": 1416, "pt": "Tônicos de engenharia melhoram seu jeito com máquinas.\\r\\rClique em <img src=Key_LeftMouse> para ver os que você tem equipados."}
+{"sid": 1417, "pt": "Tônicos de combate melhoram sua capacidade de causar e resistir a dano.\\r\\rPressione <img src=Button_A> para ver os que você tem equipados."}
+{"sid": 1418, "pt": "Tônicos de combate melhoram sua capacidade de causar e resistir a dano.\\r\\rClique em <img src=Key_LeftMouse> para ver os que você tem equipados."}
+{"sid": 1419, "pt": "Estes são seus plasmídeos instalados. \\r\\rPressione <img src=Button_A> para abrir seu Banco Genético e fazer uma troca."}
+{"sid": 1420, "pt": "Estes são seus plasmídeos instalados. \\r\\rClique em <img src=Key_LeftMouse> para abrir seu Banco Genético e fazer uma troca."}
+{"sid": 1421, "pt": "Estes são seus tônicos físicos instalados.\\r\\rPressione <img src=Button_A> para abrir seu Banco Genético e fazer uma troca."}
+{"sid": 1422, "pt": "Estes são seus tônicos físicos instalados.\\r\\rClique em <img src=Key_LeftMouse> para abrir seu Banco Genético e fazer uma troca."}
+{"sid": 1423, "pt": "Estes são seus tônicos de engenharia instalados. \\r\\rPressione <img src=Button_A> para abrir seu Banco Genético e fazer uma troca."}
+{"sid": 1424, "pt": "Estes são seus tônicos de engenharia instalados. \\r\\rClique em <img src=Key_LeftMouse> para abrir seu Banco Genético e fazer uma troca."}
+{"sid": 1425, "pt": "Estes são seus tônicos de combate instalados.\\r\\rPressione <img src=Button_A> para abrir seu Banco Genético e fazer uma troca."}
+{"sid": 1426, "pt": "Estes são seus tônicos de combate instalados.\\r\\rClique em <img src=Key_LeftMouse> para abrir seu Banco Genético e fazer uma troca."}
+{"sid": 1427, "pt": "Etapa 1 - Selecionar trilha"}
+{"sid": 1428, "pt": "Etapa 2 - Selecionar espaço"}
+{"sid": 1429, "pt": "Etapa 3 - Substituir"}
+{"sid": 1430, "pt": "Nenhum plasmídeo para usar no novo espaço"}
+{"sid": 1431, "pt": "Irritante Agressor"}
+{"sid": 1432, "pt": "COLOCAR NO ESPAÇO"}
+{"sid": 1433, "pt": "GUARDAR NO BANCO GENÉTICO"}
+{"sid": 1434, "pt": "Este espaço está vazio."}
+{"sid": 1435, "pt": "DESCRIÇÃO"}
+{"sid": 1436, "pt": "OCULTAR"}
+{"sid": 1437, "pt": "Controle de PS3 2"}
+{"sid": 1438, "pt": "BEM-VINDO A RAPTURE"}
+{"sid": 1439, "pt": "PAVILHÃO MÉDICO"}
+{"sid": 1440, "pt": "FARTURA DE NETUNO"}
+{"sid": 1441, "pt": "ESCONDERIJO DOS CONTRABANDISTAS"}
+{"sid": 1442, "pt": "ARCÁDIA"}
+{"sid": 1443, "pt": "MERCADO DOS FAZENDEIROS"}
+{"sid": 1444, "pt": "FORTE FOLIA"}
+{"sid": 1445, "pt": "HEFESTO"}
+{"sid": 1446, "pt": "CONTROLE CENTRAL DE RAPTURE"}
+{"sid": 1447, "pt": "ALTURAS DO OLIMPO"}
+{"sid": 1448, "pt": "PRAÇA APOLO"}
+{"sid": 1449, "pt": "PONTA PROMETEU"}
+{"sid": 1450, "pt": "CAMPO DE PROVAS"}
+{"sid": 1451, "pt": "FONTAINE"}
+{"sid": 1452, "pt": "O 'Eu' da equipe"}
+{"sid": 1453, "pt": "Importando dados de Novo jogo mais"}
+{"sid": 1454, "pt": "Museu"}
+{"sid": 1455, "pt": "SELEÇÃO DE MUNIÇÃO"}
+{"sid": 1456, "pt": "Desbloquear"}
+{"sid": 1457, "pt": "TROCAR"}
+{"sid": 1458, "pt": "CONCLUÍDO"}
+{"sid": 1459, "pt": "Ativar"}
+{"sid": 1460, "pt": "Criar"}
+{"sid": 1461, "pt": "AUTOHACK"}
+{"sid": 1462, "pt": "ANULAÇÃO COM ADÃO"}
+{"sid": 1463, "pt": "PLASMÍDEOS COLETADOS"}
+{"sid": 1464, "pt": "TÔNICOS FÍSICOS COLETADOS"}
+{"sid": 1465, "pt": "TÔNICOS DE ENGENHARIA COLETADOS"}
+{"sid": 1466, "pt": "TÔNICOS DE COMBATE COLETADOS"}
+{"sid": 1467, "pt": "AVISO: você atingiu o número máximo de jogos salvos de BioShock e BioShock 2.\\nExclua alguns jogos salvos antigos para não perder progresso."}
+{"sid": 1468, "pt": "NOTÍCIAS"}
+{"sid": 1469, "pt": "ABRIR"}
+{"sid": 1470, "pt": "Vínculo da conta 2K"}
+{"sid": 1471, "pt": "Precisamos de mais algumas informações para concluir sua conta.\\nEste código QR e este link só serão válidos pelos próximos 15 minutos."}
+{"sid": 1472, "pt": "ESCANEIE ESTE CÓDIGO QR:"}
+{"sid": 1473, "pt": "OU"}
+{"sid": 1474, "pt": "INSIRA O CÓDIGO DE ATIVAÇÃO:"}
+{"sid": 1475, "pt": "CONFIGURAÇÃO MANUAL"}
+{"sid": 1476, "pt": "ABRIR LINK"}
+{"sid": 1477, "pt": "É você?"}
+{"sid": 1478, "pt": "Obrigado por vincular sua conta! Você recebeu a seguinte recompensa:"}
+{"sid": 1479, "pt": "A seguinte arma já está disponível no jogo:"}
+{"sid": 1480, "pt": "RECOMPENSAS DA CONTA 2K"}
+{"sid": 1481, "pt": "RECOMPENSA RESGATADA"}
+{"sid": 1482, "pt": "RECOMPENSA"}
+{"sid": 1483, "pt": "Itens de história"}
+{"sid": 1484, "pt": "Item de história"}
+{"sid": 1485, "pt": "ITENS DE HISTÓRIA"}
+{"sid": 1486, "pt": "Você coletou um novo item de história!"}
+{"sid": 1487, "pt": "Diários e artigos de jornal podem ser lidos na seção Itens de história do seu menu."}
+{"sid": 1488, "pt": "Jornais"}
+{"sid": 1489, "pt": "Diários"}
+{"sid": 1490, "pt": "Investigar"}
+{"sid": 1491, "pt": "Ao entrar com sua Conta 2K, você desbloqueou a skin de arma corpo a corpo do Pacote de skins de armas \"Ouro Maciço\".\\n\\nPara usar as outras skins listadas abaixo, desbloqueie o Pacote de skins de armas \"Munições Atemporais\" aceitando receber, com sua Conta 2K, newsletters e mensagens promocionais sobre a franquia BioShock da 2K e de suas afiliadas."}
+{"sid": 1492, "pt": "Padrão"}
+{"sid": 1493, "pt": "Chave inglesa \"Ouro Maciço\""}
+{"sid": 1494, "pt": "Pistola \"Seis-Tiros Naufragado\""}
+{"sid": 1495, "pt": "Espingarda \"Dia da Secessão\""}
+{"sid": 1496, "pt": "Sem bordas"}
+{"sid": 1497, "pt": "Tela cheia"}
+{"sid": 1498, "pt": "Em janela"}
+{"sid": 1499, "pt": "Recompensa por vincular a conta"}
+{"sid": 1500, "pt": "Ao entrar com sua Conta 2K, você desbloqueou a seguinte skin de arma para BioShock:"}
+{"sid": 1501, "pt": "Recompensa por assinar a newsletter"}
+{"sid": 1502, "pt": "Ao aceitar receber newsletters e mensagens promocionais sobre a franquia BioShock da 2K e de suas afiliadas, você desbloqueou as seguintes skins de armas para BioShock:"}
+{"sid": 1503, "pt": "Você pode ativar ou desativar esta skin de arma durante o jogo, pelo menu de pausa."}
+{"sid": 1504, "pt": "TALVEZ DEPOIS"}
+{"sid": 1505, "pt": "IR PARA"}
+{"sid": 1506, "pt": "DISPENSAR"}
+{"sid": 1507, "pt": "updateserver"}
+{"sid": 1508, "pt": "Atende solicitações de atualização automática do Unreal Engine."}
+{"sid": 1509, "pt": "updateserver [-option...] [parm=value]"}
+{"sid": 1510, "pt": "ConfigFile"}
+{"sid": 1511, "pt": "Arquivo de configuração a usar.  Padrão: UpdateServer.ini"}
+{"sid": 1512, "pt": "masterserver"}
+{"sid": 1513, "pt": "Mantém a lista mestra de servidores."}
+{"sid": 1514, "pt": "masterserver [-option...] [parm=value]"}
+{"sid": 1515, "pt": "Arquivo de configuração a usar.  Padrão: MasterServer.ini"}
+{"sid": 1516, "pt": "compress"}
+{"sid": 1517, "pt": "Comprime um pacote Unreal para download automático.  Será criado um arquivo com extensão .uz."}
+{"sid": 1518, "pt": "compress File1 [File2 [File3 ...]]"}
+{"sid": 1519, "pt": "Files"}
+{"sid": 1520, "pt": "O curinga ou os nomes dos arquivos a comprimir."}
+{"sid": 1521, "pt": "decompress"}
+{"sid": 1522, "pt": "Descomprime um arquivo comprimido com ucc compress."}
+{"sid": 1523, "pt": "decompress CompressedFile"}
+{"sid": 1524, "pt": "CompressedFile"}
+{"sid": 1525, "pt": "O arquivo .uz a descomprimir."}
+{"sid": 1526, "pt": "\"Jogo em rede TCP/IP\""}
+{"sid": 1527, "pt": "\"Sinalizador LAN do servidor\""}
+{"sid": 1528, "pt": "\"O mundo de Rapture\""}
+{"sid": 1529, "pt": "\"ADÃO\""}
+{"sid": 1530, "pt": "(\"ADÃO é o elixir genético milagroso de Rapture.  É usado nos Jardins das Coletoras para melhorar seu personagem, com mais espaços de plasmídeo e aumentos nas barras de saúde e de EVA.\",\"\\nO ADÃO só pode ser obtido das Irmãzinhas.\")"}
+{"sid": 1531, "pt": "\"Lanches e medicamentos\""}
+{"sid": 1532, "pt": "\"Absinto\""}
+{"sid": 1533, "pt": "(\"Uma garrafa de absinto restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.  O absinto leva a cabeça para outras bandas!\")"}
+{"sid": 1534, "pt": "\"Plasmídeos\""}
+{"sid": 1535, "pt": "(\"Plasmídeos alteram seus genes e dão poderes.  Entre eles: incendiar criaturas e objetos, fazer os sistemas de segurança atacarem seus inimigos, chocar os adversários com eletricidade... e mais.\",\"\\nPara usar seus poderes de plasmídeo, entre no Modo Plasmídeo pressionando <img src=Button_LB>.  Nele, pressione <img src=Button_LT> para usar o poder ativo.\",\"\\nPara trocar o poder ativo, segure <img src=Button_LB> para abrir um menu radial e escolha um poder com <img src=Button_RS>.\",\"\\nVocê pode aumentar o número de plasmídeos disponíveis comprando espaços de plasmídeo em um Jardim das Coletoras, com ADÃO das IRMÃZINHAS.\",\"\\nTodo plasmídeo exige EVA.  Ao usá-los, sua barra azul de EVA, no alto à esquerda da tela, vai encurtando.\",\"\\nQuando a EVA acabar, você usará o próximo hipo de EVA automaticamente, mas pode 'recarregar manualmente' pressionando <img src=Button_X> no Modo Plasmídeo.\")"}
+{"sid": 1536, "pt": "(\"Plasmídeos alteram seus genes e dão poderes, como incendiar criaturas ou fazer os sistemas de segurança atacarem seus inimigos.\",\"\\nEntre no Modo Plasmídeo pressionando <Mapping=SwitchWeaponsOrPlasmids>.  Pressione <Mapping=Fire> para usar o poder ativo.\",\"\\nTroque o poder ativo pressionando <Mapping=LaunchPCWeaponSelection> e escolhendo um poder com o MOUSE.\",\"\\nVocê pode aumentar o número de plasmídeos equipáveis comprando espaços de plasmídeo em um Jardim das Coletoras.\",\"\\nTodo plasmídeo exige EVA.  Quando a EVA acabar, você usará um hipo de EVA automaticamente, mas pode 'recarregar manualmente' pressionando <Mapping=Reload>.\")"}
+{"sid": 1537, "pt": "\"Máquinas de munição\""}
+{"sid": 1538, "pt": "(\"Uma máquina de munição vende vários tipos de munição.\",\"\\nA maioria tem uma seleção limitada de munições avançadas raras.  Um hackeamento bem-sucedido reduz o preço de toda a munição disponível.\")"}
+{"sid": 1539, "pt": "\"Munição\""}
+{"sid": 1540, "pt": "\"Munição antipessoal de pistola\""}
+{"sid": 1541, "pt": "(\"A munição antipessoal calibre .38 é a munição de invenção da pistola.\",\"\\nEssas balas são feitas para neutralizar alvos sem blindagem, como os Enxertados.\")"}
+{"sid": 1542, "pt": "\"Munição perfurante de pistola\""}
+{"sid": 1543, "pt": "(\"A munição perfurante calibre .38 é a munição avançada da pistola.\",\"\\nEssas balas são especialmente eficazes contra alvos de metal ou blindados, como torretas, bots de segurança e Paizões.\")"}
+{"sid": 1544, "pt": "\"Inimigos\""}
+{"sid": 1545, "pt": "\"Enxertado Houdini\""}
+{"sid": 1546, "pt": "(\"Enxertados Houdini conseguem se teletransportar de um lugar a outro em pleno combate.  Fique atento à nuvem de névoa que se forma onde eles vão aparecer.\",\"\\n\"Enxertado\" é como se chamam os habitantes de Rapture que perderam a humanidade por usar plasmídeos demais.\")"}
+{"sid": 1547, "pt": "\"Dispositivo de autohack\""}
+{"sid": 1548, "pt": "(\"Usado em qualquer máquina ou dispositivo hackeável, o Dispositivo de autohack garante um hackeamento bem-sucedido.\")"}
+{"sid": 1549, "pt": "\"Cerveja\""}
+{"sid": 1550, "pt": "(\"Uma garrafa de cerveja restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1551, "pt": "\"Enxertado Aranha\""}
+{"sid": 1552, "pt": "(\"Enxertados Aranha conseguem se agarrar ao teto e andar nele, então cuidado com ataques vindos de cima!\",\"\\n\"Enxertado\" é como se chamam os habitantes de Rapture que perderam a humanidade por usar plasmídeos demais.\")"}
+{"sid": 1553, "pt": "\"Notas\""}
+{"sid": 1554, "pt": "\"Trocando suas habilidades de plasmídeo.\""}
+{"sid": 1555, "pt": "(\"Pressione <img src=Button_LB> para trocar sua habilidade atual.  Isso o levará ao Modo Plasmídeo, se você não estiver nele.\",\"\\nSegurar <img src=Button_LB> pausa o jogo e abre um menu radial, onde você escolhe o plasmídeo com <img src=Button_RS>.\")"}
+{"sid": 1556, "pt": "(\"Use <Mapping=NextWeaponOrPlasmid> e <Mapping=PreviousWeaponOrPlasmid> para trocar sua habilidade atual.\",\"\\nPressione <Mapping=LaunchPCWeaponSelection> para pausar o jogo e abrir um menu com todos os seus plasmídeos.\")"}
+{"sid": 1557, "pt": "\"Trocando de arma.\""}
+{"sid": 1558, "pt": "(\"Toque em <img src=Button_RB> para trocar a arma atual.  Isso o levará ao Modo Arma, se você não estiver nele.\",\"  Segurar <img src=Button_RB> pausa o jogo e abre um menu radial, onde você escolhe a arma com <img src=Button_RS>.\")"}
+{"sid": 1559, "pt": "(\"Use <Mapping=NextWeaponOrPlasmid> e <Mapping=PreviousWeaponOrPlasmid> para trocar a arma atual.\",\"\\nPressione <Mapping=LaunchPCWeaponSelection> para pausar o jogo e abrir um menu com todas as suas armas e munições.\")"}
+{"sid": 1560, "pt": "\"Armas\""}
+{"sid": 1561, "pt": "\"Lança-químicos\""}
+{"sid": 1562, "pt": "(\"Segure <img src=Button_RT> para atirar.\",\"\\nLança um jato de químicos a curta distância.\",\"\\nMunição básica: Napalm -- dano de calor moderado, com chance de incendiar o oponente.\",\"\\nMunição avançada: Nitrogênio líquido -- dano de frio moderado, com chance de congelar o oponente.\",\"\\nMunição de invenção: Gel elétrico -- dano elétrico moderado, com chance de chocar o oponente.\")"}
+{"sid": 1563, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nLança um jato de químicos a curta distância.\",\"\\nMunição básica: Napalm -- dano de calor moderado, com chance de incendiar o oponente.\",\"\\nMunição avançada: Nitrogênio líquido -- dano de frio moderado, com chance de congelar o oponente.\",\"\\nMunição de invenção: Gel elétrico -- dano elétrico moderado, com chance de chocar o oponente.\")"}
+{"sid": 1564, "pt": "\"Café\""}
+{"sid": 1565, "pt": "(\"A cafeína de uma garrafa térmica de café restaura um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1566, "pt": "\"Recipientes\""}
+{"sid": 1567, "pt": "(\"Recipientes são objetos como mesas, armários e caixotes.  Pressione <img src=Button_A> para abrir um recipiente.  Aberto, pressione <img src=Button_A> de novo para pegar o conteúdo.\",\"\\nSe você já revistou e esvaziou um recipiente, o nome dele fica cinza e não há opção de abri-lo.\")"}
+{"sid": 1568, "pt": "(\"Recipientes são objetos como mesas, armários e caixotes.  Pressione <Mapping=Use> para abrir um recipiente.  Aberto, pressione <Mapping=Use> de novo para pegar o conteúdo.\",\"\\nSe você já revistou e esvaziou um recipiente, o nome dele fica cinza e não há opção de abri-lo.\")"}
+{"sid": 1569, "pt": "\"Máquina de invenção\""}
+{"sid": 1570, "pt": "(\"A máquina Tu Inventa permite pegar a sucata de Rapture (mangueiras de borracha, parafusos de aço etc.) e transformá-la em itens úteis.  A maioria dos itens que você cria raramente -- ou nunca -- é encontrada em outro lugar de Rapture.\",\"\\nHackear uma Tu Inventa reduz a quantidade de cada componente necessária para fazer um item.\")"}
+{"sid": 1571, "pt": "\"Besta\""}
+{"sid": 1572, "pt": "(\"Pressione <img src=Button_RT> para atirar.\",\"\\nDispara virotes de besta muito precisos.  A precisão e o bônus maior de tiro na cabeça fazem dela uma excelente arma de atirador.\",\"\\nMunição básica: Virote comum -- grande dano perfurante.\",\"\\nMunição avançada: Virote incendiário -- grande dano de calor.\",\"\\nMunição de invenção: Virote-armadilha -- cria um fio elétrico que, ao ser acionado, causa grande dano elétrico.\")"}
+{"sid": 1573, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nDispara virotes de besta muito precisos.  A precisão e o bônus maior de tiro na cabeça fazem dela uma excelente arma de atirador.\",\"\\nMunição básica: Virote comum -- grande dano perfurante.\",\"\\nMunição avançada: Virote incendiário -- grande dano de calor.\",\"\\nMunição de invenção: Virote-armadilha -- cria um fio elétrico que, ao ser acionado, causa grande dano elétrico.\")"}
+{"sid": 1574, "pt": "\"Bem-vindo às Salas de Desafio de BioShock!\""}
+{"sid": 1575, "pt": "\"(Conteúdo baixado)\""}
+{"sid": 1576, "pt": "(\"\\nAtenção: embora seja um produto BioShock, ele NÃO pretende estender a história de BioShock nem se ligar aos eventos do jogo principal.  É um produto à parte, para ser aproveitado por seus próprios méritos.  Recomendamos jogar BioShock primeiro, para se familiarizar com a interface e os sistemas do jogo. \",\"\\nEstes desafios exigem uma mistura de quebra-cabeças, exploração, combate e experimentação, e cada um oferece uma experiência diferente.  Esperamos que goste!\",\"\\n- A equipe das Salas de Desafio de BioShock\")"}
+{"sid": 1577, "pt": "\"Tipos de dano\""}
+{"sid": 1578, "pt": "(\"Cada tipo de munição é eficaz contra oponentes diferentes.  Usar a munição certa contra um inimigo o mata mais rápido e deixa você com mais munição no fim da luta.\",\"\\nPor exemplo, balas perfurantes causam mais dano a oponentes de metal, como Câmeras de Segurança e Torretas.  \")"}
+{"sid": 1579, "pt": "\"Tônicos genéticos de engenharia\""}
+{"sid": 1580, "pt": "(\"Tônicos de engenharia alteram seus genes para melhorar sua afinidade com sistemas eletrônicos.  Como todo tônico genético, são PASSIVOS: fazem efeito automaticamente quando instalados.\",\"\\nVocê pode aumentar o número de tônicos de engenharia disponíveis comprando espaços de tônico de engenharia em um Jardim das Coletoras, com ADÃO das IRMÃZINHAS.\",\"\\nSe instalar várias versões de um tônico de engenharia, os efeitos se acumulam.\")"}
+{"sid": 1581, "pt": "\"Hipo de EVA\""}
+{"sid": 1582, "pt": "(\"Um hipo de EVA enche por completo sua barra de EVA (seja qual for o nível atual), para você usar seus plasmídeos ativos.  \",\"\\nO número de hipos de EVA restantes aparece junto da barra azul no alto da tela.  Pressione <img src=Button_X> no Modo Plasmídeo para usar um hipo de EVA.\")"}
+{"sid": 1583, "pt": "(\"Um hipo de EVA enche por completo sua barra de EVA (seja qual for o nível atual), para você usar seus plasmídeos ativos.  \",\"\\nO número de hipos de EVA restantes aparece junto da barra azul no alto da tela.\\nPressione <Mapping=Reload> no Modo Plasmídeo para usar um hipo de EVA.\")"}
+{"sid": 1584, "pt": "\"Filme\""}
+{"sid": 1585, "pt": "(\"O filme é a munição da sua Câmera de Pesquisa.  Cada unidade de filme permite uma foto de pesquisa.\")"}
+{"sid": 1586, "pt": "\"Disparando sua arma.\""}
+{"sid": 1587, "pt": "(\"Pressione <img src=Button_RT> para disparar a arma atual.  Isso também recarrega a arma automaticamente se ela estiver vazia e você tiver mais munição desse tipo.\")"}
+{"sid": 1588, "pt": "(\"Pressione <Mapping=Fire> para disparar a arma atual.  Isso também recarrega a arma automaticamente se ela estiver vazia e você tiver mais munição desse tipo.\")"}
+{"sid": 1589, "pt": "\"Napalm\""}
+{"sid": 1590, "pt": "(\"Napalm é a munição básica do lança-químicos.\",\"\\nÉ especialmente eficaz contra alvos vulneráveis ao fogo e incendeia o que for atingido continuamente.\")"}
+{"sid": 1591, "pt": "\"Granada de fragmentação\""}
+{"sid": 1592, "pt": "(\"Granadas de fragmentação são a munição básica do lança-granadas.\",\"\\nEssas granadas simples causam dano enorme e têm um raio de explosão considerável.\")"}
+{"sid": 1593, "pt": "\"Nitrogênio líquido\""}
+{"sid": 1594, "pt": "(\"Nitrogênio líquido é a munição avançada do lança-químicos.\",\"\\nÉ especialmente eficaz contra alvos vulneráveis ao frio e congela criaturas atingidas continuamente.\")"}
+{"sid": 1595, "pt": "\"Irmãzinha\""}
+{"sid": 1596, "pt": "(\"As Irmãzinhas percorrem Rapture coletando ADÃO de cadáveres.  Depois da coleta, voltam para seus dutos.  \",\"\\nO ADÃO das Irmãzinhas é necessário para melhorar seu personagem, então você terá que salvá-las ou colhê-las.  Infelizmente, isso só é possível depois de eliminar o Paizão delas...\")"}
+{"sid": 1597, "pt": "\"Gim\""}
+{"sid": 1598, "pt": "(\"Uma garrafa de gim restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1599, "pt": "\"Lança-granadas\""}
+{"sid": 1600, "pt": "(\"Pressione <img src=Button_RT> para atirar.\",\"\\nLança vários tipos de granadas.\",\"\\nMunição básica: Granada de fragmentação -- grande dano perfurante em área.\",\"\\nMunição avançada: Mina de proximidade -- mina que, ao ser acionada, causa grande dano perfurante em área.\",\"\\nMunição de invenção: Foguete teleguiado por calor -- foguete guiado que causa grande dano de calor em área.\")"}
+{"sid": 1601, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nLança vários tipos de granadas.\",\"\\nMunição básica: Granada de fragmentação -- grande dano perfurante em área.\",\"\\nMunição avançada: Mina de proximidade -- mina que, ao ser acionada, causa grande dano perfurante em área.\",\"\\nMunição de invenção: Foguete teleguiado por calor -- foguete guiado que causa grande dano de calor em área.\")"}
+{"sid": 1602, "pt": "\"Enxertado Nitro\""}
+{"sid": 1603, "pt": "(\"Os Enxertados Nitro têm esse nome por causa das granadas que usam em combate.  Alguns usam granadas de fragmentação comuns, outros, granadas incendiárias.\",\"\\n\"Enxertado\" é como se chamam os habitantes de Rapture que perderam a humanidade por usar plasmídeos demais.\")"}
+{"sid": 1604, "pt": "\"Jardim das Coletoras\""}
+{"sid": 1605, "pt": "(\"Um Jardim das Coletoras é onde você gasta seu ADÃO para melhorar seu personagem.\",\"\\nCada Jardim das Coletoras oferece aumentos na sua saúde e EVA máximas, além de espaços extras para instalar plasmídeos e tônicos genéticos.\",\"\\nA maioria dos Jardins das Coletoras também oferece plasmídeos e tônicos específicos.  Alguns são novos, outros são melhorias de poderes que você já tem. \",\"\\nEm cada Jardim das Coletoras, cada item à venda só pode ser comprado uma vez.\")"}
+{"sid": 1606, "pt": "\"Sistema de segurança\""}
+{"sid": 1607, "pt": "\"Hackeando a segurança\""}
+{"sid": 1608, "pt": "(\"\\nHackear uma Câmera de Segurança ou uma Torreta faz com que ela trate outras criaturas como intrusas.  Ela deixa de se importar com você.\",\"\\nHackear um Bot de Segurança o torna um aliado, que passa a segui-lo e atacar seus inimigos.\")"}
+{"sid": 1609, "pt": "\"Estações de saúde\""}
+{"sid": 1610, "pt": "(\"Estações de saúde custam caro, mas reenchem por completo sua barra de saúde.\",\"\\nHackear uma estação de saúde com sucesso baixa o preço da cura e faz aquela estação ferir os Enxertados que tentarem usá-la.\",\"\\nDestruir uma Estação de Saúde pode derrubar alguns Kits de primeiros socorros, mas a estação fica inutilizável.\")"}
+{"sid": 1611, "pt": "\"Chumbo explosivo\""}
+{"sid": 1612, "pt": "(\"Chumbo explosivo é a munição de invenção da espingarda.\",\"\\nEsse cartucho poderoso explode ao atingir o alvo, causando dano extra a todos os alvos e às vezes incendiando-os.\")"}
+{"sid": 1613, "pt": "\"Chumbo elétrico\""}
+{"sid": 1614, "pt": "(\"Chumbo elétrico é a munição avançada da espingarda.\",\"\\nÉ especialmente eficaz contra alvos vulneráveis à eletricidade.\")"}
+{"sid": 1615, "pt": "\"Gel elétrico\""}
+{"sid": 1616, "pt": "(\"Gel elétrico é a munição de invenção do lança-químicos.\",\"\\nCausa dano elétrico aos alvos e pode levá-los a convulsões de choque.  Também serve para desativar máquinas temporariamente.\")"}
+{"sid": 1617, "pt": "\"Diários\""}
+{"sid": 1618, "pt": "(\"Diários são mensagens gravadas pelo povo de Rapture, como notas para si mesmos ou recados para outros moradores.\",\"\\nSegure <img src=Button_A> para tocar o último diário que você pegou.  A lista completa fica no menu AJUDA, onde você pode ouvir de novo os diários que já obteve.\")"}
+{"sid": 1619, "pt": "(\"Diários são mensagens gravadas pelo povo de Rapture, como notas para si mesmos ou recados para outros moradores.\",\"\\nPressione <Mapping=PlayOldestUnreadLog> para tocar o último diário que você pegou.  A lista completa fica na aba MENSAGENS, onde você pode ouvir de novo os diários que já obteve.\")"}
+{"sid": 1620, "pt": "\"Metralhadora\""}
+{"sid": 1621, "pt": "(\"Segure <img src=Button_RT> para atirar.\",\"\\nDispara uma rajada rápida de balas. Muito eficaz contra grupos ou de perto.\",\"\\nMunição básica: Munição de metralhadora -- dano perfurante pequeno.\",\"\\nMunição avançada: Munição antipessoal automática -- dano antipessoal pequeno.\",\"\\nMunição de invenção: Munição perfurante automática -- dano perfurante de blindagem pequeno.\")"}
+{"sid": 1622, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nDispara uma rajada rápida de balas. Muito eficaz contra grupos ou de perto.\",\"\\nMunição básica: Munição de metralhadora -- dano perfurante pequeno.\",\"\\nMunição avançada: Munição antipessoal automática -- dano antipessoal pequeno.\",\"\\nMunição de invenção: Munição perfurante automática -- dano perfurante de blindagem pequeno.\")"}
+{"sid": 1623, "pt": "\"Munição perfurante automática\""}
+{"sid": 1624, "pt": "(\"A munição perfurante calibre .45 é a munição de invenção da metralhadora.\",\"\\nEssas balas são especialmente eficazes contra alvos de metal ou blindados, como torretas, bots de segurança e Paizões.\")"}
+{"sid": 1625, "pt": "\"Munição de metralhadora\""}
+{"sid": 1626, "pt": "(\"A munição calibre .45 é a munição básica da metralhadora.\",\"\\nEssas balas fazem o serviço que você quer, se o serviço é espalhar morte entre os inimigos.\")"}
+{"sid": 1627, "pt": "\"Munição antipessoal automática\""}
+{"sid": 1628, "pt": "(\"A munição antipessoal calibre .45 é a munição avançada da metralhadora.\",\"\\nEssas balas são feitas para neutralizar alvos sem blindagem, como os Enxertados.\")"}
+{"sid": 1629, "pt": "\"Máquinas\""}
+{"sid": 1630, "pt": "(\"As máquinas de BioShock fazem várias coisas.\")"}
+{"sid": 1631, "pt": "\"Kit de primeiros socorros\""}
+{"sid": 1632, "pt": "(\"Um Kit de primeiros socorros restaura na hora parte da sua saúde, enchendo parte ou toda a barra vermelha, conforme o seu estado.\",\"\\nO número de Kits restantes aparece junto da barra vermelha no alto da tela.  Pressione <img src=Button_B> para usar um Kit a qualquer momento.\")"}
+{"sid": 1633, "pt": "(\"Um Kit de primeiros socorros restaura na hora parte da sua saúde, enchendo parte ou toda a barra vermelha, conforme o seu estado.\",\"\\nO número de Kits restantes aparece junto da barra vermelha no alto da tela.\\nPressione <Mapping=MedHypo> para usar um Kit a qualquer momento.\")"}
+{"sid": 1634, "pt": "\"Enxertado Brutamontes\""}
+{"sid": 1635, "pt": "(\"Enxertados Brutamontes confiam na força bruta e batem nos inimigos com canos de metal pesados.  Mantenha distância!\",\"\\n\"Enxertado\" é como se chamam os habitantes de Rapture que perderam a humanidade por usar plasmídeos demais.\")"}
+{"sid": 1636, "pt": "\"Dinheiro\""}
+{"sid": 1637, "pt": "(\"O dinheiro serve principalmente para comprar itens em Máquinas de venda, mas também para vencer hackeamentos automaticamente, recuperar saúde em Estações de saúde e desligar Alarmes de segurança em Painéis de desligamento de segurança.  Pode haver outros usos.\")"}
+{"sid": 1638, "pt": "\"Tônicos genéticos físicos\""}
+{"sid": 1639, "pt": "(\"Tônicos físicos alteram seus genes para melhorar suas capacidades físicas.  Como todo tônico genético, são PASSIVOS: fazem efeito automaticamente quando instalados.\",\"\\nVocê pode aumentar o número de tônicos físicos disponíveis comprando espaços de tônico físico em um Jardim das Coletoras, com ADÃO das IRMÃZINHAS.\",\"\\nSe instalar várias versões de um tônico físico, os efeitos se acumulam.\")"}
+{"sid": 1640, "pt": "\"Pistola\""}
+{"sid": 1641, "pt": "(\"Pressione <img src=Button_RT> para atirar.\",\"\\nMunição básica: calibre .38 -- dano perfurante moderado.\",\"\\nMunição avançada: calibre .38 perfurante -- dano perfurante de blindagem moderado.\",\"\\nMunição de invenção: calibre .38 antipessoal -- dano antipessoal moderado.\")"}
+{"sid": 1642, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nMunição básica: calibre .38 -- dano perfurante moderado.\",\"\\nMunição avançada: calibre .38 perfurante -- dano perfurante de blindagem moderado.\",\"\\nMunição de invenção: calibre .38 antipessoal -- dano antipessoal moderado.\")"}
+{"sid": 1643, "pt": "\"Banco Genético\""}
+{"sid": 1644, "pt": "(\"O Banco Genético serve para trocar PLASMÍDEOS e TÔNICOS GENÉTICOS por outros.  Todo PLASMÍDEO ou TÔNICO GENÉTICO coletado até agora estará disponível para troca.  Você também pode usar o Banco Genético só para revisar sua coleção de PLASMÍDEOS e TÔNICOS GENÉTICOS.\",\"\\nHá quatro trilhas: Plasmídeos, Tônicos físicos, Tônicos de engenharia e Tônicos de combate.  Para revisar ou trocar, primeiro escolha a trilha desejada.\",\"\\nDepois, escolha o plasmídeo ou tônico que quer tirar.  Por fim, veja a lista de plasmídeos ou tônicos coletados daquela trilha e escolha o que quer instalar.  Você sempre pode reinstalar o que acabou de tirar, se ainda for o seu favorito.\")"}
+{"sid": 1645, "pt": "\"Tônicos genéticos desbloqueados!\""}
+{"sid": 1646, "pt": "(\"\\nNOVIDADE DAS INDÚSTRIAS RYAN! \",\"\\nApós concluir os testes clínicos de quatro novas Melhorias Genéticas, as Indústrias Ryan têm o orgulho de anunciar o lançamento geral de seus mais novos produtos: \",\"\\nDestruidor de Máquinas\",\"Especialista em Máquinas de Venda\",\"Estrondo Sônico\",\"Economizador de EVA\",\"\\nProcure nos Jardins das Coletoras perto de você!\")"}
+{"sid": 1647, "pt": "\"Pep Bar\""}
+{"sid": 1648, "pt": "(\"Uma saborosa Pep Bar restaura pequenas quantidades de saúde e EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1649, "pt": "\"Recompensa de Tenenbaum\""}
+{"sid": 1650, "pt": "(\"Estes ursinhos de pelúcia rosa guardam presentes por salvar Irmãzinhas, deixados em nome de Tenenbaum.\")"}
+{"sid": 1651, "pt": "\"Paizão\""}
+{"sid": 1652, "pt": "(\"Os Paizões são os poderosos guarda-costas das Irmãzinhas.  Quando uma Irmãzinha é ameaçada, o Paizão a defende com toda a sua formidável força.\",\"\\nHá dois tipos de Paizão: o Gorila, de soco poderoso, e a Rosinha, que dispara pedaços de metal quente com uma rebitadora.\")"}
+{"sid": 1653, "pt": "\"Mina de proximidade\""}
+{"sid": 1654, "pt": "(\"Minas de proximidade são a munição avançada do lança-granadas.\",\"\\nFuncionam como minas terrestres, armadas e prontas até uma vítima desavisada chegar perto demais.\")"}
+{"sid": 1655, "pt": "\"Foguete teleguiado por calor\""}
+{"sid": 1656, "pt": "(\"Foguetes teleguiados por calor são a munição de invenção do lança-granadas.\",\"\\nEsses mísseis teleguiados são a solução perfeita para alvos em movimento e causam estrago devastador até em quinas!\")"}
+{"sid": 1657, "pt": "(\"O Rádio é como seu amigo Atlas fala com você dentro de Rapture.\")"}
+{"sid": 1658, "pt": "\"Enxertado Cabeça de Chumbo\""}
+{"sid": 1659, "pt": "(\"Enxertados Cabeça de Chumbo usam pistolas ou submetralhadoras como armas preferidas.  Você os reconhece pelo chumbo voando.\",\"\\n\"Enxertado\" é como se chamam os habitantes de Rapture que perderam a humanidade por usar plasmídeos demais.\")"}
+{"sid": 1660, "pt": "\"Pesquisa\""}
+{"sid": 1661, "pt": "(\"Você pode pesquisar inimigos e ganhar vários bônus usando a Câmera de Pesquisa.\",\"A Câmera é equipada e usada como uma arma, e usa Filme como \"munição\".\",\"Fotos de melhor qualidade avançam mais a pesquisa -- mantenha o alvo bem centralizado e a uma boa distância.\",\"A qualidade também aumenta em fotos de ação e com vários alvos.\",\"As fotos valem menos se o alvo estiver morto ou se você fotografar a mesma criatura várias vezes.\",\"Cada tipo de inimigo tem um conjunto único de bônus. Pesquise o máximo que puder!\")"}
+{"sid": 1662, "pt": "\"Câmera de Pesquisa\""}
+{"sid": 1663, "pt": "(\"Pressione <img src=Button_RT> para tirar fotos.\",\"\\nUsada para fotografar as várias criaturas de Rapture.\",\"\\nTirar fotos suficientes dá vários bônus contra o tipo de criatura fotografada.\",\"\\nA Câmera de Pesquisa precisa de filme, assim como as armas precisam de munição.\")"}
+{"sid": 1664, "pt": "(\"Pressione <Mapping=Fire> para tirar fotos.\",\"\\nUsada para fotografar as várias criaturas de Rapture.\",\"\\nTirar fotos suficientes dá vários bônus contra o tipo de criatura fotografada.\",\"\\nA Câmera de Pesquisa precisa de filme, assim como as armas precisam de munição.\")"}
+{"sid": 1665, "pt": "\"Câmara Vital\""}
+{"sid": 1666, "pt": "(\"Se você for morto pelos hostis habitantes de Rapture, será revivido vivo e inteiro na última Câmara Vital por que passou.  Parte da sua saúde será restaurada, e você sempre terá ao menos um pouco de EVA.\",\"\\nAs Câmaras Vitais funcionam automaticamente -- não é preciso usá-las nem ativá-las.\")"}
+{"sid": 1667, "pt": "\"Virote incendiário\""}
+{"sid": 1668, "pt": "(\"Virotes incendiários são a munição avançada da besta.\",\"\\nEsses virotes são especialmente eficazes contra alvos vulneráveis ao fogo.\")"}
+{"sid": 1669, "pt": "\"Painel de desligamento de bots\""}
+{"sid": 1670, "pt": "(\"Painéis de desligamento de bots cancelam Alarmes de segurança ativos e desligam os Bots de Segurança chamados pelo alarme.  Usar um custa 20 dólares.\")"}
+{"sid": 1671, "pt": "\"Bots de Segurança\""}
+{"sid": 1672, "pt": "(\"Os Bots de Segurança são a força bruta do sistema de segurança.  Quando um alarme soa, eles vão ao local onde a câmera viu você por último.  Você pode se esconder, mas as câmeras avisam onde você está se for visto de novo durante um alarme ativo.\",\"\\nSe você cancelar um alarme antes da hora em um Painel de desligamento de segurança, o bot é desligado na hora e fica inativo.\",\"\\nInativos, os bots podem ser hackeados.  Se hackear um Bot de Segurança inativo, ele será reativado e o seguirá, ajudando a combater seus inimigos.\",\"\\nBots de Segurança hackeados não atacam seus inimigos sem provocação, mas se juntam ao ataque a qualquer alvo que você mesmo tenha atacado.\")"}
+{"sid": 1673, "pt": "\"Câmera de Segurança\""}
+{"sid": 1674, "pt": "(\"As Câmeras de Segurança são os olhos do sistema de segurança.  Se uma Câmera de Segurança vir você e você ficar no campo de visão dela por alguns segundos, ela soará um alarme e chamará Bots de Segurança para atacar.\",\"\\nSe você hackear uma Câmera de Segurança com sucesso, ela vai ignorá-lo e procurar inimigos.  Se um inimigo ficar tempo suficiente no campo de visão, o alarme soará e os Bots de Segurança virão atacá-lo!\")"}
+{"sid": 1675, "pt": "\"Visão geral do sistema de segurança\""}
+{"sid": 1676, "pt": "(\"Quando uma Câmera de Segurança emite um cone de luz branca forte, ela viu você de relance e tenta focar em você.  Se ficar no campo de visão por alguns segundos, ela o verá claramente e soará um alarme.  Se você sair de vista antes de a luz ficar vermelha, a câmera logo volta ao estado de calma.\",\"\\nCom o alarme ligado, os Bots de Segurança vão procurá-lo e tentar matá-lo.  Alarmes costumam durar um tempo, mas podem ser desligados manualmente em um Painel de desligamento de segurança.  Se desligar o sistema em um Painel de desligamento, os bots ficam inativos e podem ser hackeados.  Quando o alarme acaba, os Bots de Segurança ativos vão embora voando.\",\"\\nAs câmeras podem ser destruídas com suas armas. Ataques perfurantes ou elétricos são os mais eficazes.  O plasmídeo Alvo de Segurança pode virar as Câmeras de Segurança a seu favor, então pense bem antes de destruí-las!\",\"\\nOs sistemas de segurança ficam em regiões relativamente pequenas.\")"}
+{"sid": 1677, "pt": "\"Espingarda\""}
+{"sid": 1678, "pt": "(\"Pressione <img src=Button_RT> para atirar.\",\"\\nDispara uma rajada ampla de projéteis, mais eficaz a curta distância.\",\"\\nMunição básica: Chumbo 00 -- dano perfurante moderado.\",\"\\nMunição avançada: Chumbo elétrico -- dano elétrico moderado.\",\"\\nMunição de invenção: Chumbo explosivo -- grande dano combinado perfurante e de calor.\")"}
+{"sid": 1679, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nDispara uma rajada ampla de projéteis, mais eficaz a curta distância.\",\"\\nMunição básica: Chumbo 00 -- dano perfurante moderado.\",\"\\nMunição avançada: Chumbo elétrico -- dano elétrico moderado.\",\"\\nMunição de invenção: Chumbo explosivo -- grande dano combinado perfurante e de calor.\")"}
+{"sid": 1680, "pt": "\"Virote de ponta de aço\""}
+{"sid": 1681, "pt": "(\"Virotes de ponta de aço são a munição básica da besta.\",\"\\nEsses virotes voam certeiros mesmo a longa distância.\")"}
+{"sid": 1682, "pt": "\"Chumbo 00\""}
+{"sid": 1683, "pt": "(\"O Chumbo 00 é a munição básica da espingarda.\",\"\\nEsse cartucho simples dá uma explosão devastadora a curta distância.\")"}
+{"sid": 1684, "pt": "\"Munição de pistola\""}
+{"sid": 1685, "pt": "(\"A munição calibre .38 é a munição básica da pistola.\",\"\\nEssas balas são um jeito confiável de causar dano moderado a quase tudo.\")"}
+{"sid": 1686, "pt": "\"Virote-armadilha\""}
+{"sid": 1687, "pt": "(\"Virotes-armadilha são a munição de invenção da besta.\",\"\\nEsses virotes engenhosos lançam um fio eletrificado quando disparados contra uma parede.\")"}
+{"sid": 1688, "pt": "\"Torretas\""}
+{"sid": 1689, "pt": "(\"Torretas de segurança são canhões fixos que protegem áreas de Rapture.  Elas atacam você assim que o veem, haja alarme de segurança ou não.\",\"\\nTorretas podem ser hackeadas quando não notam você ou quando estão Chocadas ou Congeladas.  Ao hackear uma torreta com sucesso, ela passa a ignorá-lo e atacar seus inimigos.\")"}
+{"sid": 1690, "pt": "\"Bolo recheado de creme\""}
+{"sid": 1691, "pt": "(\"Este delicioso bolo recheado de creme dá um pouco de saúde.  Como toda comida e bebida, é consumido na hora ao ser pego.\")"}
+{"sid": 1692, "pt": "\"Usando seu plasmídeo ativo.\""}
+{"sid": 1693, "pt": "(\"No Modo Plasmídeo, pressione <img src=Button_LT> para usar sua habilidade atual.\")"}
+{"sid": 1694, "pt": "(\"No Modo Plasmídeo, pressione <Mapping=Fire> para usar sua habilidade atual.\")"}
+{"sid": 1695, "pt": "\"Máquinas de venda\""}
+{"sid": 1696, "pt": "(\"Uma Máquina de venda oferece vários itens, em geral munição, kits de primeiros socorros e hipos de EVA.  Cada máquina tem uma seleção diferente.\",\"\\nA maioria das Máquinas de venda tem itens embaixo que só ficam disponíveis se você hackear a máquina com sucesso.  Um hackeamento bem-sucedido também reduz o preço de tudo.\")"}
+{"sid": 1697, "pt": "\"Vodca\""}
+{"sid": 1698, "pt": "(\"Uma garrafa de vodca restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1699, "pt": "\"Máquinas de aprimoramento de armas\""}
+{"sid": 1700, "pt": "(\"As máquinas Poder para o Povo permitem aprimorar suas armas.  Cada uma só pode ser usada UMA vez, para obter UM dos aprimoramentos listados.  Há dois aprimoramentos por arma.\")"}
+{"sid": 1701, "pt": "\"Tônicos genéticos de combate\""}
+{"sid": 1702, "pt": "(\"Tônicos de combate alteram seus genes para melhorar suas habilidades em combate.  Como todo tônico genético, são PASSIVOS: fazem efeito automaticamente quando instalados.\",\"\\nVocê pode aumentar o número de tônicos de combate disponíveis comprando espaços de tônico de combate em um Jardim das Coletoras, com ADÃO das IRMÃZINHAS.\",\"\\nSe instalar várias versões de um tônico de combate, os efeitos se acumulam.\")"}
+{"sid": 1703, "pt": "\"Uísque\""}
+{"sid": 1704, "pt": "(\"Uma garrafa de Uísque Old Tom restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1705, "pt": "\"Vinho\""}
+{"sid": 1706, "pt": "(\"Uma garrafa de Merlot restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1707, "pt": "\"Chave inglesa\""}
+{"sid": 1708, "pt": "(\"Pressione <img src=Button_RT> para golpear.\",\"\\nCausa pouco dano de impacto.\",\"\\nCausa dano extra se o alvo estiver Atordoado por eletricidade.\")"}
+{"sid": 1709, "pt": "(\"Pressione <Mapping=Fire> para golpear.\",\"\\nCausa pouco dano de impacto.\",\"\\nCausa dano extra se o alvo estiver Atordoado por eletricidade.\")"}
+{"sid": 1710, "pt": "\"Bandagens\""}
+{"sid": 1711, "pt": "(\"Aplicar um rolo de bandagens nos ferimentos dá um modesto reforço de saúde.  São usadas na hora ao serem pegas.\")"}
+{"sid": 1712, "pt": "\"Conhaque\""}
+{"sid": 1713, "pt": "(\"Uma garrafa de conhaque restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1714, "pt": "\"Batatinhas\""}
+{"sid": 1715, "pt": "(\"Um saco de deliciosas batatinhas dá um pouco de saúde.  Como toda comida e bebida, é consumido na hora ao ser pego.\")"}
+{"sid": 1716, "pt": "\"Cigarros\""}
+{"sid": 1717, "pt": "(\"Um maço de cigarros dá um reforço bem pequeno de EVA.  AVISO:  pode causar complicações de saúde. \",\"\\nSão consumidos na hora ao serem pegos.\")"}
+{"sid": 1718, "pt": "\"Cofres\""}
+{"sid": 1719, "pt": "(\"Cofres são recipientes trancados com segurança.  A única forma de abri-los é hackeando, mas sempre guardam itens valiosos.\",\"\\nOs cofres costumam ter os hackeamentos mais difíceis do mundo de Rapture.\")"}
+{"sid": 1720, "pt": "\"Uísque escocês\""}
+{"sid": 1721, "pt": "(\"Uma garrafa de uísque escocês restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
+{"sid": 1722, "pt": "\"Estrondo Sônico 2\""}
+{"sid": 1723, "pt": "\"Um hipo de EVA restaura imediatamente sua EVA até a capacidade máxima atual.\""}
+{"sid": 1724, "pt": "\"Sua velha Descarga Estática não os atrasa o bastante? Passe hoje para a nova Descarga Estática Dois! (Um tônico genético das Indústrias Ryan.)\""}
+{"sid": 1725, "pt": "\"Você emite uma enorme descarga de ELETRICIDADE ao ser atingido, ferindo todos ao redor.\""}
+{"sid": 1726, "pt": "\"Descarga Estática 2\""}
+{"sid": 1727, "pt": "\"Raio Elétrico 3\""}
+{"sid": 1728, "pt": "\"Raio Elétrico 2\""}
+{"sid": 1729, "pt": "\"Raio Elétrico temporário\""}
+{"sid": 1730, "pt": "\"Todo mundo tem uma fraqueza escondida -- mas com o Olho de Fotógrafo Dois, ela não fica escondida por muito tempo!\""}
+{"sid": 1731, "pt": "\"Aumenta muito a pontuação de PESQUISA ao tirar fotos.\""}
+{"sid": 1732, "pt": "\"Olho de Fotógrafo 2\""}
+{"sid": 1733, "pt": "\"\\n\\nVelocidade atual: {GroundSpeed_Bonus,0} unidades/s\""}
+{"sid": 1734, "pt": "\"Cansado de ser ultrapassado pelo vizinho com SportBoost instalado? Pegue o novo SportBoost Dois e ultrapasse ELE!\""}
+{"sid": 1735, "pt": "\"Você se move e GIRA a chave inglesa MUITO MAIS RÁPIDO.\""}
+{"sid": 1736, "pt": "\"SportBoost 2\""}
+{"sid": 1737, "pt": "\"O mais novo da linha Nutrição Extra deixa a comida duas vezes mais gostosa que antes. Experimente hoje!\""}
+{"sid": 1738, "pt": "\"Você ganha MUITA SAÚDE de LANCHES e BANDAGENS.\""}
+{"sid": 1739, "pt": "\"Nutrição Extra 3\""}
+{"sid": 1740, "pt": "\"Rajada Invernal 3\""}
+{"sid": 1741, "pt": "\"Rajada Invernal 2\""}
+{"sid": 1742, "pt": "\"Incinerar! 3\""}
+{"sid": 1743, "pt": "\"Incinerar! 2\""}
+{"sid": 1744, "pt": "\"Incinerar! temporário\""}
+{"sid": 1745, "pt": "\"Enxame de Insetos 3\""}
+{"sid": 1746, "pt": "\"Enxame de Insetos 2\""}
+{"sid": 1747, "pt": "\"Caixa-forte\""}
+{"sid": 1748, "pt": "\"Um kit de primeiros socorros contém vários agentes de cura feitos para regenerar tecidos no nível genético.  \""}
+{"sid": 1749, "pt": "\"Quando seu oponente tem Mestre da Chave Inglesa, como esperar vencê-lo numa luta? Instalando o novo Mestre da Chave Inglesa Dois, claro! Não fique com o modelo do ano passado, atualize hoje!\""}
+{"sid": 1750, "pt": "\"Aumenta muito o dano da CHAVE INGLESA.\""}
+{"sid": 1751, "pt": "\"Mestre da Chave Inglesa 2\""}
+{"sid": 1752, "pt": "\"Seus inimigos andam melhorando a segurança -- então VOCÊ precisa melhorar seu hackeamento! Pegue o Especialista em Segurança Dois, a novidade da HackSmart.\""}
+{"sid": 1753, "pt": "\"Reduz muito a DIFICULDADE ao HACKEAR torretas, bots e câmeras.\""}
+{"sid": 1754, "pt": "\"Especialista em Segurança 2\""}
+{"sid": 1755, "pt": "\"Armadilha Ciclone 2\""}
+{"sid": 1756, "pt": "\"Hipnotizar Paizão 2\""}
+{"sid": 1757, "pt": "\"Chave da 13ª Musa\""}
+{"sid": 1758, "pt": "\"Uma garrafa de absinto restaura um pouco de saúde, mas drena um pouco de EVA.\""}
+{"sid": 1759, "pt": "\"Absinto Moonbeam\""}
+{"sid": 1760, "pt": "\"Beber\""}
+{"sid": 1761, "pt": "\"Ácido lisérgico\""}
+{"sid": 1762, "pt": "\"Solução de ácido lisérgico\""}
+{"sid": 1763, "pt": "\"O Estrondo Sônico não empurra mais ninguém com força? Experimente a nova versão, com ainda mais ESTRONDO! Estrondo Sônico 2 -- quando você precisa de um empurrãozinho extra.\""}
+{"sid": 1764, "pt": "\"Arremessa criaturas e objetos PARA TRÁS com uma EXPLOSÃO PODEROSA de força.\""}
+{"sid": 1765, "pt": "\"Seus hackeamentos ainda são interrompidos por Alarmes? Então você precisa já do Especialista em Alarmes Dois! (Um tônico genético da HackSmart.)\""}
+{"sid": 1766, "pt": "\"4 casas de ALARME a menos ao HACKEAR.\""}
+{"sid": 1767, "pt": "\"Especialista em Alarmes 2\""}
+{"sid": 1768, "pt": "\"Álcool\""}
+{"sid": 1769, "pt": "(\"Tudo bem aí, rapaz? Parece que o mundo inteiro está desabando!\")"}
+{"sid": 1770, "pt": "\"Rapture\""}
+{"sid": 1771, "pt": "\"Atlas\""}
+{"sid": 1772, "pt": "\"O mundo desabando?\""}
+{"sid": 1773, "pt": "(\"Essa porta só precisa de energia pra abrir. Acerte ela com o raio elétrico.\")"}
+{"sid": 1774, "pt": "\"Acerte a porta com o Raio Elétrico\""}
+{"sid": 1775, "pt": "(\"Vai, filho. Acerte a porta com o raio elétrico... quer viver aqui embaixo?\")"}
+{"sid": 1776, "pt": "\"Vamos, acerte a porta\""}
+{"sid": 1777, "pt": "(\"Parece que coisa feia está se agitando. Fique de olho, viu?\")"}
+{"sid": 1778, "pt": "\"Coisa feia se agita\""}
+{"sid": 1779, "pt": "(\"Eis o acordo. Você vai pôr a chave genética que acabou de pescar da bola de golfe humana naquela máquina. Quando isso acontecer, vou comandar este lugar, das tetas aos dedões. Depois vou mandar te apagar. Agora, faria a gentileza de enfiar essa chave? Você foi um camarada, mas sabe o que dizem sobre misturar negócios e amizade. Sempre deixa um gosto ruim.\")"}
+{"sid": 1780, "pt": "\"A chave genética\""}
+{"sid": 1781, "pt": "(\"Estão todas morrendo. Por meses, ficam bem, e então... puf. E de quê? Gripe. A maldita gripe. As pequenas são quase indestrutíveis. Uma bala, elas curam. Fogo, curam. Mas se pegam o vírus, bum, mortas em dias. Algo no processo de implantação. Só uma resta, e ela deve ser resistente a esta cepa. Esta menininha. Um conjunto de genes. Mesmo que todas as outras morram, será o bastante para salvar o programa da extinção.\")"}

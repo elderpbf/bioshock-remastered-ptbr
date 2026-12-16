@@ -1,0 +1,891 @@
+{"sid": 0, "en": "\"The Crash Site\"", "where": "0-lighthouse [levelinfo0] title"}
+{"sid": 1, "en": "()", "where": "0-lighthouse [levelinfo0] mapuiregions"}
+{"sid": 2, "en": "\"        Get Message Value\"", "where": "1-medical [actiondisplaymaphudregion1] maphudregiondescription"}
+{"sid": 3, "en": "\"Door Control\"", "where": "1-medical [doorswitch3] friendlyname"}
+{"sid": 4, "en": "\"Medical Pavilion\"", "where": "1-medical [levelinfo0] title"}
+{"sid": 5, "en": "(,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,)", "where": "1-medical [levelinfo0] mapuiregions"}
+{"sid": 6, "en": "Description=\"Medical Pavilion Foyer\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 7, "en": "Description=\"Surgical Foyer\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 8, "en": "Description=\"Emergency Access\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 9, "en": "Description=\"Dandy Dental\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 10, "en": "Description=\"Painless Dental\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 11, "en": "Description=\"Chompers Dental\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 12, "en": "Description=\"Surgical Savings\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 13, "en": "Description=\"Aesthetic Ideals\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 14, "en": "Description=\"Twilight Fields\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 15, "en": "Description=\"Kure All\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 16, "en": "Description=\"Eternal Flame\"", "where": "1-medical [levelinfo0] maphudregions"}
+{"sid": 17, "en": "\"Emergency Access Control\"", "where": "1-medical [med_medicalgateswitch1] friendlyname"}
+{"sid": 18, "en": "\"USE\"", "where": "1-medical [med_medicalgateswitch1] useverbtext"}
+{"sid": 19, "en": "\"Ball Launcher Switch\"", "where": "1-medical [switch0] friendlyname"}
+{"sid": 20, "en": "\"Gift\"", "where": "1-medical [tenenbaumpresent0] friendlyname"}
+{"sid": 21, "en": "\"SEARCH\"", "where": "1-medical [tenenbaumpresent0] useverbtext"}
+{"sid": 22, "en": "\"Dr. Steinman\"", "where": "1-medical [doctorsteinman] friendlyname"}
+{"sid": 23, "en": "\"Unknown Item\"", "where": "1-welcome [balloons1] friendlyname"}
+{"sid": 24, "en": "\"Welcome to Rapture\"", "where": "1-welcome [levelinfo0] title"}
+{"sid": 25, "en": "(,,,,,,,,,,,,,,,,,)", "where": "1-welcome [levelinfo0] mapuiregions"}
+{"sid": 26, "en": "Description=\"Kashmir Restaurant\"", "where": "1-welcome [levelinfo0] maphudregions"}
+{"sid": 27, "en": "Description=\"Footlight Theater\"", "where": "1-welcome [levelinfo0] maphudregions"}
+{"sid": 28, "en": "\"To Medical Pavilion\"", "where": "1-welcome [loadroomdoor1] friendlyname"}
+{"sid": 29, "en": "\"Radio\"", "where": "1-welcome [wel_radiopickup0] friendlyname"}
+{"sid": 30, "en": "\"Pick Up\"", "where": "1-welcome [wel_radiopickup0] useverbtext"}
+{"sid": 31, "en": "\"Neptune's Bounty\"", "where": "2-fisheries [levelinfo0] title"}
+{"sid": 32, "en": "(,,,,,,,,,,,,,,,,,,,,,,,,)", "where": "2-fisheries [levelinfo0] mapuiregions"}
+{"sid": 33, "en": "Description=\"Lower Wharf\"", "where": "2-fisheries [levelinfo0] maphudregions"}
+{"sid": 34, "en": "Description=\"Upper Wharf\"", "where": "2-fisheries [levelinfo0] maphudregions"}
+{"sid": 35, "en": "Description=\"The Fighting Mcdonagh's Tavern\"", "where": "2-fisheries [levelinfo0] maphudregions"}
+{"sid": 36, "en": "Description=\"Jet Postal\"", "where": "2-fisheries [levelinfo0] maphudregions"}
+{"sid": 37, "en": "Description=\"WharfMaster's Office\"", "where": "2-fisheries [levelinfo0] maphudregions"}
+{"sid": 38, "en": "Description=\"Fontaine Fisheries\"", "where": "2-fisheries [levelinfo0] maphudregions"}
+{"sid": 39, "en": "Description=\"Rapture Metro, Neptune's Bounty\"", "where": "2-fisheries [levelinfo0] maphudregions"}
+{"sid": 40, "en": "\"A Bathroom Stall\"", "where": "2-fisheries [turnstilecoinslot1] friendlyname"}
+{"sid": 41, "en": "\"Insert 5 Credits\"", "where": "2-fisheries [turnstilecoinslot1] useverbtext"}
+{"sid": 42, "en": "\"Smuggler's Crate\"", "where": "2-fisheries [dyn_beer_crate11] friendlyname"}
+{"sid": 43, "en": "\"Smugglers' Hideout\"", "where": "2-subbay [levelinfo0] title"}
+{"sid": 44, "en": "(,,,,,,)", "where": "2-subbay [levelinfo0] mapuiregions"}
+{"sid": 45, "en": "Description=\"Submarine Bay\"", "where": "2-subbay [levelinfo0] maphudregions"}
+{"sid": 46, "en": "\"Arcadia\"", "where": "3-arcadia [levelinfo0] title"}
+{"sid": 47, "en": "(,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,)", "where": "3-arcadia [levelinfo0] mapuiregions"}
+{"sid": 48, "en": "Description=\"Langford Labs\"", "where": "3-arcadia [levelinfo0] maphudregions"}
+{"sid": 49, "en": "Description=\"Tea Garden\"", "where": "3-arcadia [levelinfo0] maphudregions"}
+{"sid": 50, "en": "Description=\"Arcadia Glens\"", "where": "3-arcadia [levelinfo0] maphudregions"}
+{"sid": 51, "en": "Description=\"Tree Farm\"", "where": "3-arcadia [levelinfo0] maphudregions"}
+{"sid": 52, "en": "Description=\"Waterfall Grottos\"", "where": "3-arcadia [levelinfo0] maphudregions"}
+{"sid": 53, "en": "Description=\"Rolling Hills\"", "where": "3-arcadia [levelinfo0] maphudregions"}
+{"sid": 54, "en": "Description=\"Rapture Metro, Arcadia\"", "where": "3-arcadia [levelinfo0] maphudregions"}
+{"sid": 55, "en": "\"Cohen's Collection\"", "where": "3-arcadia [cohens_collection_ad_unlit_shader] subtitle"}
+{"sid": 56, "en": "\"Farmer's Market\"", "where": "3-market [levelinfo0] title"}
+{"sid": 57, "en": "Description=\"Farmer's Market\"", "where": "3-market [levelinfo0] maphudregions"}
+{"sid": 58, "en": "Description=\"Silverwing Apiary\"", "where": "3-market [levelinfo0] maphudregions"}
+{"sid": 59, "en": "Description=\"Worley Winery\"", "where": "3-market [levelinfo0] maphudregions"}
+{"sid": 60, "en": "Get Message Value", "where": "4-recreation [actiondisplaymaphudregion0] maphudregiondescription"}
+{"sid": 61, "en": "\"You have no ADAM.\"", "where": "4-recreation [actionprintclientmessage0] messagetext"}
+{"sid": 62, "en": "\"Container\"", "where": "4-recreation [desk0] friendlyname"}
+{"sid": 63, "en": "\"Fort Frolic\"", "where": "4-recreation [levelinfo0] title"}
+{"sid": 64, "en": "(,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,)", "where": "4-recreation [levelinfo0] mapuiregions"}
+{"sid": 65, "en": "Description=\"Rapture Metro, Fort Frolic\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 66, "en": "Description=\"The Atrium\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 67, "en": "Description=\"Cohen's Collection\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 68, "en": "Description=\"Southern Mall\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 69, "en": "Description=\"Sophia Salon\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 70, "en": "Description=\"Cocktail Lounge\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 71, "en": "Description=\"Le Marquis D'Epoque Tobacco\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 72, "en": "Description=\"Fleet Hall Theater\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 73, "en": "Description=\"Frozen Tunnel\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 74, "en": "Description=\"Poseidon Plaza\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 75, "en": "Description=\"Sinclair Spirits\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 76, "en": "Description=\"Robertson's Tobaccoria\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 77, "en": "Description=\"Eve's Garden\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 78, "en": "Description=\"Pharaoh's Fortune Casino\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 79, "en": "Description=\"Rapture Records\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 80, "en": "Description=\"Sir-Prize\"", "where": "4-recreation [levelinfo0] maphudregions"}
+{"sid": 81, "en": "\"Corpse\"", "where": "4-recreation [rec_babyjanecrawler10] friendlyname"}
+{"sid": 82, "en": "\"RESULT OF SUCCESSFUL HACK: Safe becomes unlocked.\"", "where": "4-recreation [securitycrate_safe3] hackingsuccessfeedbacktext"}
+{"sid": 83, "en": "\"Security Crate\"", "where": "4-recreation [securitycrate_safe3] friendlyname"}
+{"sid": 84, "en": "\"Running on Empy? Fill Up With EVE!\"", "where": "4-recreation [eve_hypo_lit_local_shader] subtitle"}
+{"sid": 85, "en": "\"Quick Like A Fox - Speedbooster\"", "where": "4-recreation [speedboost_plasmid_lit_shader] subtitle"}
+{"sid": 86, "en": "\"Prime Health Unit\"", "where": "4-recreation [health_station_ad_lit_shader] subtitle"}
+{"sid": 87, "en": "\"Guitar\"", "where": "4-recreation [dyn_guitar0] friendlyname"}
+{"sid": 88, "en": "\"Sander Cohen\"", "where": "4-recreation [cohen] friendlyname"}
+{"sid": 89, "en": "\"Silas Cobb\"", "where": "4-recreation [cohenfriend1] friendlyname"}
+{"sid": 90, "en": "\"Kyle Fitzpatrick\"", "where": "4-recreation [cohenfriend2] friendlyname"}
+{"sid": 91, "en": "\"Martin Finnegan\"", "where": "4-recreation [cohenfriend3] friendlyname"}
+{"sid": 92, "en": "\"Hector Rodriguez\"", "where": "4-recreation [cohenfriend4] friendlyname"}
+{"sid": 93, "en": "\"Hephaestus\"", "where": "5-hephaestus [levelinfo0] title"}
+{"sid": 94, "en": "Description=\"Rapture Metro, Hephaestus\"", "where": "5-hephaestus [levelinfo0] maphudregions"}
+{"sid": 95, "en": "Description=\"Hephaestus\"", "where": "5-hephaestus [levelinfo0] maphudregions"}
+{"sid": 96, "en": "Description=\"Hephaestus Core\"", "where": "5-hephaestus [levelinfo0] maphudregions"}
+{"sid": 97, "en": "Description=\"Heat Loss Monitoring\"", "where": "5-hephaestus [levelinfo0] maphudregions"}
+{"sid": 98, "en": "Description=\"The Workshops\"", "where": "5-hephaestus [levelinfo0] maphudregions"}
+{"sid": 99, "en": "Description=\"Geothermal Control\"", "where": "5-hephaestus [levelinfo0] maphudregions"}
+{"sid": 100, "en": "\"Rapture Central Control\"", "where": "5-ryan [levelinfo0] title"}
+{"sid": 101, "en": "(,,)", "where": "5-ryan [levelinfo0] mapuiregions"}
+{"sid": 102, "en": "Description=\"Rapture Central Control\"", "where": "5-ryan [levelinfo0] maphudregions"}
+{"sid": 103, "en": "Description=\"Office of Andrew Ryan\"", "where": "5-ryan [levelinfo0] maphudregions"}
+{"sid": 104, "en": "\"Olympus Heights\"", "where": "6-resi [levelinfo0] title"}
+{"sid": 105, "en": "(,,,,,,,,,,,,,,,,,,,,,,,)", "where": "6-resi [levelinfo0] mapuiregions"}
+{"sid": 106, "en": "Description=\"Tenenbaum's Safehouse\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 107, "en": "Description=\"Olympus Heights: Sewers\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 108, "en": "Description=\"Olympus Heights\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 109, "en": "Description=\"Mercury Suites\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 110, "en": "Description=\"Home of Dr. Yi Suchong\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 111, "en": "Description=\"Home of Sander Cohen\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 112, "en": "Description=\"Home of Anna Culpepper\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 113, "en": "Description=\"Home of Bridgette Tenenbaum\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 114, "en": "Description=\"Home of Frank Fontaine\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 115, "en": "Description=\"Abandoned Apartment\"", "where": "6-resi [levelinfo0] maphudregions"}
+{"sid": 116, "en": "\"Apollo Square\"", "where": "6-slums [levelinfo0] title"}
+{"sid": 117, "en": "(,,,,,,,,,,,,,,,,,,,,,)", "where": "6-slums [levelinfo0] mapuiregions"}
+{"sid": 118, "en": "Description=\"Apollo Square\"", "where": "6-slums [levelinfo0] maphudregions"}
+{"sid": 119, "en": "Description=\"Artemis Suites\"", "where": "6-slums [levelinfo0] maphudregions"}
+{"sid": 120, "en": "Description=\"Clinic of Dr. Yi Suchong\"", "where": "6-slums [levelinfo0] maphudregions"}
+{"sid": 121, "en": "Description=\"Fontaine's Home for the Poor\"", "where": "6-slums [levelinfo0] maphudregions"}
+{"sid": 122, "en": "Description=\"Atlas' Headquarters\"", "where": "6-slums [levelinfo0] maphudregions"}
+{"sid": 123, "en": "\"Fontaine\"", "where": "7-bossfight [levelinfo0] title"}
+{"sid": 124, "en": "(,)", "where": "7-bossfight [levelinfo0] mapuiregions"}
+{"sid": 125, "en": "\"Proving Grounds\"", "where": "7-gauntlet [levelinfo0] title"}
+{"sid": 126, "en": "(,,,,,,,,,,,,)", "where": "7-gauntlet [levelinfo0] mapuiregions"}
+{"sid": 127, "en": "Description=\"Museum Lobby\"", "where": "7-gauntlet [levelinfo0] maphudregions"}
+{"sid": 128, "en": "Description=\"Gift Shop\"", "where": "7-gauntlet [levelinfo0] maphudregions"}
+{"sid": 129, "en": "Description=\"Central Atrium\"", "where": "7-gauntlet [levelinfo0] maphudregions"}
+{"sid": 130, "en": "Description=\"South Exhibit Halls\"", "where": "7-gauntlet [levelinfo0] maphudregions"}
+{"sid": 131, "en": "Description=\"North Exhibit Halls\"", "where": "7-gauntlet [levelinfo0] maphudregions"}
+{"sid": 132, "en": "Description=\"Special Exhibit Entry\"", "where": "7-gauntlet [levelinfo0] maphudregions"}
+{"sid": 133, "en": "\"Insufficient Pheremone Samples.\"", "where": "7-science [actionprintclientmessage0] messagetext"}
+{"sid": 134, "en": "\"Equipping Boots\"", "where": "7-science [actionprintclientmessage86] messagetext"}
+{"sid": 135, "en": "\"Point Prometheus\"", "where": "7-science [levelinfo0] title"}
+{"sid": 136, "en": "(,,,,,,,,,,,,,,,,,,,)", "where": "7-science [levelinfo0] mapuiregions"}
+{"sid": 137, "en": "Description=\"Main Hall\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 138, "en": "Description=\"Rapture Metro, Point Prometheus\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 139, "en": "Description=\"Mendel Memorial Research Library\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 140, "en": "Description=\"Optimized Eugenics\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 141, "en": "Description=\"Live Subject Testing\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 142, "en": "Description=\"Failsafe Armored Escorts\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 143, "en": "Description=\"Little Wonders Educational Facility\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 144, "en": "Description=\"Plasmid Prototyping\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 145, "en": "Description=\"Eugenic Analysis\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 146, "en": "Description=\"Test Subject Storage\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 147, "en": "Description=\"Backup Generator\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 148, "en": "Description=\"Candidate Induction\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 149, "en": "Description=\"Candidate Conversion\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 150, "en": "Description=\"Autopsy\"", "where": "7-science [levelinfo0] maphudregions"}
+{"sid": 151, "en": "BioShock: Legacy Edition (Starting)", "where": "bioshock [general] start"}
+{"sid": 152, "en": "BioShock: Legacy Edition (Exiting)", "where": "bioshock [general] exit"}
+{"sid": 153, "en": "BioShock: Legacy Edition (Running)", "where": "bioshock [general] run"}
+{"sid": 154, "en": "BioShock: Legacy Edition", "where": "bioshock [general] product"}
+{"sid": 155, "en": "\"A Gift\"", "where": "challengeroomcombat [gauntlet_gatherer0] friendlyname"}
+{"sid": 156, "en": "\"Take\"", "where": "challengeroomcombat [gauntlet_gatherer0] useverbtext"}
+{"sid": 157, "en": "\"Worlds of Hurt\"", "where": "challengeroomcombat [levelinfo0] title"}
+{"sid": 158, "en": "(,,,,,,,,)", "where": "challengeroomcombat [levelinfo0] mapuiregions"}
+{"sid": 159, "en": "Description=\"Central Hub\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 160, "en": "Description=\"A Single Splicer\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 161, "en": "Description=\"A Single Big Daddy\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 162, "en": "Description=\"Security Turret Maze\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 163, "en": "Description=\"Spider Splicers\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 164, "en": "Description=\"Houdini Splicers\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 165, "en": "Description=\"Security Bots\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 166, "en": "Description=\"All Kinds of Enemies\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 167, "en": "Description=\"All Kinds of Big Daddies\"", "where": "challengeroomcombat [levelinfo0] maphudregions"}
+{"sid": 168, "en": "\"Frozen Big Daddy\"", "where": "challengeroomdecoy [deadbodycontainer1] friendlyname"}
+{"sid": 169, "en": "\"RESULT OF SUCCESSFUL HACK: Side access door will open.\"", "where": "challengeroomdecoy [decoyhackablemachine0] hackingsuccessfeedbacktext"}
+{"sid": 170, "en": "\"Right Side Door Control\"", "where": "challengeroomdecoy [decoyhackablemachine0] friendlyname"}
+{"sid": 171, "en": "\"You have already used this machine. It cannot be used again.\"", "where": "challengeroomdecoy [decoyhackablemachine0] usedfeedbacktextdormant"}
+{"sid": 172, "en": "\"Not enough money\"", "where": "challengeroomdecoy [decoyhackablemachine0] usedfeedbacktextinsufficientcredits"}
+{"sid": 173, "en": "\"Left Side Door Control\"", "where": "challengeroomdecoy [doorswitch1] friendlyname"}
+{"sid": 174, "en": "\"The 'I' in Team\"", "where": "challengeroomdecoy [levelinfo0] title"}
+{"sid": 175, "en": "\"Inventing Supplies\"", "where": "challengeroomdecoy [storagecrate0] friendlyname"}
+{"sid": 176, "en": "\"Winter Blast\"", "where": "challengeroomdecoy [switch0] friendlyname"}
+{"sid": 177, "en": "\"Power Up\"", "where": "challengeroomdecoy [switch0] useverbtext"}
+{"sid": 178, "en": "You have no ADAM.", "where": "challengeroomelectric [actionprintclientmessage0] messagetext"}
+{"sid": 179, "en": "\"Broken Bathysphere Lever\"", "where": "challengeroomelectric [bathysphereswitch0] friendlyname"}
+{"sid": 180, "en": "\"PULL\"", "where": "challengeroomelectric [bathysphereswitch0] useverbtext"}
+{"sid": 181, "en": "\"Ferris Wheel Switch\"", "where": "challengeroomelectric [delayswitch0] friendlyname"}
+{"sid": 182, "en": "\"NEEDS ELECTRICITY\"", "where": "challengeroomelectric [delayswitch0] useverbtext"}
+{"sid": 183, "en": "\"Busted Door Control\"", "where": "challengeroomelectric [doorswitch1] friendlyname"}
+{"sid": 184, "en": "\"Broken Electric Safe\"", "where": "challengeroomelectric [doorswitch2] friendlyname"}
+{"sid": 185, "en": "\"TURN LATCH\"", "where": "challengeroomelectric [doorswitch2] useverbtext"}
+{"sid": 186, "en": "\"Viewscope\"", "where": "challengeroomelectric [doorswitch3] friendlyname"}
+{"sid": 187, "en": "\"Look\"", "where": "challengeroomelectric [doorswitch3] useverbtext"}
+{"sid": 188, "en": "\"Fortune Teller\"", "where": "challengeroomelectric [fortuneteller0] friendlyname"}
+{"sid": 189, "en": "\"A Shocking Turn of Events\"", "where": "challengeroomelectric [levelinfo0] title"}
+{"sid": 190, "en": "\"Light Switch\"", "where": "challengeroomelectric [lightswitch0] friendlyname"}
+{"sid": 191, "en": "\"Elevator Control\"", "where": "challengeroomelectric [panicbutton0] friendlyname"}
+{"sid": 192, "en": "\"Elevator Button\"", "where": "challengeroomelectric [panicbutton1] friendlyname"}
+{"sid": 193, "en": "\"OPERATE ELEVATOR\"", "where": "challengeroomelectric [panicbutton1] useverbtext"}
+{"sid": 194, "en": "\"Instant Piano Prodigy\"", "where": "challengeroomelectric [physicalreactiveactor4] friendlyname"}
+{"sid": 195, "en": "\"SPLICE UP\"", "where": "challengeroomelectric [physicalreactiveactor4] useverbtext"}
+{"sid": 196, "en": "English (International)", "where": "core [language] language"}
+{"sid": 197, "en": "9", "where": "core [language] langid"}
+{"sid": 198, "en": "1", "where": "core [language] sublangid"}
+{"sid": 199, "en": "Unknown Error", "where": "core [errors] unknown"}
+{"sid": 200, "en": "Aborted", "where": "core [errors] aborted"}
+{"sid": 201, "en": "Error exporting %s: couldn't open file '%s'", "where": "core [errors] exportopen"}
+{"sid": 202, "en": "Error exporting %s: couldn't write file '%s'", "where": "core [errors] exportwrite"}
+{"sid": 203, "en": "Can't find file '%s'", "where": "core [errors] filenotfound"}
+{"sid": 204, "en": "Failed to find object '%s %s.%s'", "where": "core [errors] objectnotfound"}
+{"sid": 205, "en": "Can't find file for package '%s'", "where": "core [errors] packagenotfound"}
+{"sid": 206, "en": "Can't resolve package name", "where": "core [errors] packageresolvefailed"}
+{"sid": 207, "en": "Can't convert filename '%s' to package name", "where": "core [errors] filenametopackage"}
+{"sid": 208, "en": "Package '%s' is not accessible in this sandbox", "where": "core [errors] sandbox"}
+{"sid": 209, "en": "Package '%s' version mismatch", "where": "core [errors] packageversion"}
+{"sid": 210, "en": "Failed to load '%s': %s", "where": "core [errors] failedload"}
+{"sid": 211, "en": "Can't find '%s' in configuration file", "where": "core [errors] confignotfound"}
+{"sid": 212, "en": "%s is not a child class of %s.%s", "where": "core [errors] loadclassmismatch"}
+{"sid": 213, "en": "'%s' is not a DLL package; can't find export '%s'", "where": "core [errors] notdll"}
+{"sid": 214, "en": "Can't find '%s' in '%s.dll'", "where": "core [errors] notindll"}
+{"sid": 215, "en": "Failed loading package: %s", "where": "core [errors] failedloadpackage"}
+{"sid": 216, "en": "Failed to load '%s %s.%s': %s", "where": "core [errors] failedloadobject"}
+{"sid": 217, "en": "Transient object imported: %s", "where": "core [errors] transientimport"}
+{"sid": 218, "en": "Can't save %s: Graph is linked to external private object %s", "where": "core [errors] failedsaveprivate"}
+{"sid": 219, "en": "Can't import private object %s %s", "where": "core [errors] failedimportprivate"}
+{"sid": 220, "en": "%s %s not found for creation", "where": "core [errors] failedcreate"}
+{"sid": 221, "en": "Can't find %s in file '%s'", "where": "core [errors] failedimport"}
+{"sid": 222, "en": "Error saving file '%s': %s", "where": "core [errors] failedsavefile"}
+{"sid": 223, "en": "Error saving '%s'", "where": "core [errors] savewarning"}
+{"sid": 224, "en": "Object is not packaged: %s %s", "where": "core [errors] notpackaged"}
+{"sid": 225, "en": "Object %s %s created in %s instead of %s", "where": "core [errors] notwithin"}
+{"sid": 226, "en": "Can't create object %s: class %s is abstract", "where": "core [errors] abstract"}
+{"sid": 227, "en": "Can't replace %s with %s", "where": "core [errors] noreplace"}
+{"sid": 228, "en": "Can't find file '%s' for import", "where": "core [errors] nofindimport"}
+{"sid": 229, "en": "Failed to read file '%s' for import", "where": "core [errors] readfilefailed"}
+{"sid": 230, "en": "Error seeking file", "where": "core [errors] seekfailed"}
+{"sid": 231, "en": "Error opening file", "where": "core [errors] openfailed"}
+{"sid": 232, "en": "Error writing to file", "where": "core [errors] writefailed"}
+{"sid": 233, "en": "Read beyond end of file", "where": "core [errors] readeof"}
+{"sid": 234, "en": "The file %s is write protected; settings cannot be saved", "where": "core [errors] inireadonly"}
+{"sid": 235, "en": "Failed launching URL", "where": "core [errors] urlfailed"}
+{"sid": 236, "en": "Warning", "where": "core [errors] warning"}
+{"sid": 237, "en": "Question", "where": "core [errors] question"}
+{"sid": 238, "en": "Ran out of virtual memory. To prevent this condition, you must free up more space on your primary hard disk.", "where": "core [errors] outofmemory"}
+{"sid": 239, "en": "History", "where": "core [errors] history"}
+{"sid": 240, "en": "Assertion failed: %s [File:%s] [Line: %i]", "where": "core [errors] assert"}
+{"sid": 241, "en": "Debug assertion failed: %s [File:%s] [Line: %i]", "where": "core [errors] debug"}
+{"sid": 242, "en": "Linker for '%s' already exists", "where": "core [errors] linkerexists"}
+{"sid": 243, "en": "The file '%s' contains unrecognizable data", "where": "core [errors] binaryformat"}
+{"sid": 244, "en": "%s: Serial size mismatch: Got %i, Expected %i", "where": "core [errors] serialsize"}
+{"sid": 245, "en": "Bad export index %i/%i", "where": "core [errors] exportindex"}
+{"sid": 246, "en": "Bad import index %i/%i", "where": "core [errors] importindex"}
+{"sid": 247, "en": "Password not recognized", "where": "core [errors] password"}
+{"sid": 248, "en": "Unrecognized command", "where": "core [errors] exec"}
+{"sid": 249, "en": "'%s': Bad or missing property '%s'", "where": "core [errors] badproperty"}
+{"sid": 250, "en": "Missing .ini file: %s", "where": "core [errors] misingini"}
+{"sid": 251, "en": "The file %s was saved by a previous version which is not backwards compatible with this one.  Reading it will likely fail, and may cause a crash. Do you want to try anyway?", "where": "core [query] oldversion"}
+{"sid": 252, "en": "Name:", "where": "core [query] name"}
+{"sid": 253, "en": "Password:", "where": "core [query] password"}
+{"sid": 254, "en": "Enter your name and password:", "where": "core [query] passprompt"}
+{"sid": 255, "en": "Identity Check", "where": "core [query] passdlg"}
+{"sid": 256, "en": "The file '%s' needs to be updated.  Do you want to overwrite the existing version?", "where": "core [query] overwrite"}
+{"sid": 257, "en": "'%s' is marked read-only.  Would you like to try to force overwriting it?", "where": "core [query] overwritereadonly"}
+{"sid": 258, "en": "Saving file %s...", "where": "core [progress] saving"}
+{"sid": 259, "en": "Loading file %s...", "where": "core [progress] loading"}
+{"sid": 260, "en": "Closing", "where": "core [progress] closing"}
+{"sid": 261, "en": "Unreal", "where": "core [general] product"}
+{"sid": 262, "en": "Unreal Engine", "where": "core [general] engine"}
+{"sid": 263, "en": "Copyright 2001 Epic Games, Inc.", "where": "core [general] copyright"}
+{"sid": 264, "en": "True", "where": "core [general] true"}
+{"sid": 265, "en": "False", "where": "core [general] false"}
+{"sid": 266, "en": "None", "where": "core [general] none"}
+{"sid": 267, "en": "Yes", "where": "core [general] yes"}
+{"sid": 268, "en": "No", "where": "core [general] no"}
+{"sid": 269, "en": "\"HelloWorld\"", "where": "core [helloworldcommandlet] helpcmd"}
+{"sid": 270, "en": "\"Sample 'hello world' commandlet\"", "where": "core [helloworldcommandlet] helponeliner"}
+{"sid": 271, "en": "\"HelloWorld (no parameters)\"", "where": "core [helloworldcommandlet] helpusage"}
+{"sid": 272, "en": "\"IntParm\"", "where": "core [helloworldcommandlet] helpparm[0]"}
+{"sid": 273, "en": "\"StrParm\"", "where": "core [helloworldcommandlet] helpparm[1]"}
+{"sid": 274, "en": "\"An integer parameter\"", "where": "core [helloworldcommandlet] helpdesc[0]"}
+{"sid": 275, "en": "\"A string parameter\"", "where": "core [helloworldcommandlet] helpdesc[1]"}
+{"sid": 276, "en": "\"Simple\"", "where": "core [simplecommandlet] helpcmd"}
+{"sid": 277, "en": "\"Simple test commandlet\"", "where": "core [simplecommandlet] helponeliner"}
+{"sid": 278, "en": "\"Simple (no parameters)\"", "where": "core [simplecommandlet] helpusage"}
+{"sid": 279, "en": "\"Direct3D Support\"", "where": "d3ddrv [d3drenderdevice] classcaption"}
+{"sid": 280, "en": "Do you want to use Direct3D?", "where": "d3ddrv [d3drenderdevice] askinstalled"}
+{"sid": 281, "en": "", "where": "d3ddrv [d3drenderdevice] askuse"}
+{"sid": 282, "en": "Server refused to send '%s'", "where": "engine [errors] netrefused"}
+{"sid": 283, "en": "Error closing file", "where": "engine [errors] netclose"}
+{"sid": 284, "en": "File size mismatch", "where": "engine [errors] netsize"}
+{"sid": 285, "en": "Error moving file", "where": "engine [errors] netmove"}
+{"sid": 286, "en": "Received invalid file request", "where": "engine [errors] netinvalid"}
+{"sid": 287, "en": "Package '%s' is not downloadable", "where": "engine [errors] nodownload"}
+{"sid": 288, "en": "Downloading package '%s' failed: %s", "where": "engine [errors] downloadfailed"}
+{"sid": 289, "en": "Server requested file from pending level: Denied", "where": "engine [errors] requestdenied"}
+{"sid": 290, "en": "Connection failed", "where": "engine [errors] connectionfailed"}
+{"sid": 291, "en": "Couldn't allocate channel", "where": "engine [errors] challocate"}
+{"sid": 292, "en": "Already networking", "where": "engine [errors] netalready"}
+{"sid": 293, "en": "Listen failed: No linker context available", "where": "engine [errors] netlisten"}
+{"sid": 294, "en": "Can't load Entry: %s", "where": "engine [errors] loadentry"}
+{"sid": 295, "en": "Invalid URL: %s", "where": "engine [errors] invalidurl"}
+{"sid": 296, "en": "Invalid Link: %s", "where": "engine [errors] invalidlink"}
+{"sid": 297, "en": "Failed to enter %s: %s", "where": "engine [errors] failedbrowse"}
+{"sid": 298, "en": "Listen failed: %s", "where": "engine [errors] listen"}
+{"sid": 299, "en": "Failed; returning to Entry", "where": "engine [errors] aborttoentry"}
+{"sid": 300, "en": "Servers can't open network URLs", "where": "engine [errors] serveropen"}
+{"sid": 301, "en": "Dedicated server can't listen: %s", "where": "engine [errors] serverlisten"}
+{"sid": 302, "en": "Pending connect to '%s' failed; %s", "where": "engine [errors] pending"}
+{"sid": 303, "en": "Failed to load player class", "where": "engine [errors] loadplayerclass"}
+{"sid": 304, "en": "Server's version is outdated", "where": "engine [errors] serveroutdated"}
+{"sid": 305, "en": "There is not enough available space on the HDD. At least %i MB of free space is required to create game data. Please exit the game and create enough free space to continue.", "where": "engine [hud] harddrivehastoolittlespace"}
+{"sid": 306, "en": "There is not enough available space on the HDD. At least %i MB of free space is required to create save data. Please exit the game and create enough free space to continue.", "where": "engine [hud] harddrivehastoolittlesavedataspace"}
+{"sid": 307, "en": "There is not enough available space on the HDD. At least %i MB of free space is required to create trophy data.", "where": "engine [hud] harddrivehastoolittlespacepsn"}
+{"sid": 308, "en": "There is not enough available space on the HDD. At least %i MB of free space is required to create save data.", "where": "engine [hud] harddrivehastoolittlesavedataspacepsn"}
+{"sid": 309, "en": "LOADING", "where": "engine [hud] loadingmessage"}
+{"sid": 310, "en": "SAVING", "where": "engine [hud] savingmessage"}
+{"sid": 311, "en": "You cannot save the game because you are not the owner of this save data.", "where": "engine [hud] cannotsaveduetoowner"}
+{"sid": 312, "en": "Controller has been disconnected. Please reconnect controller.", "where": "engine [hud] controllerunplugged"}
+{"sid": 313, "en": "\"CONNECTING\"", "where": "engine [hud] connectingmessage"}
+{"sid": 314, "en": "The wireless controller has been disconnected. Please reconnect the controller.", "where": "engine [hud] controllerunpluggedorbis"}
+{"sid": 315, "en": "Full Game Required, Cannot proceed until the game is fully installed.", "where": "engine [hud] notfullversionnx"}
+{"sid": 316, "en": "Cancelled Connect Attempt", "where": "engine [progress] cancelledconnect"}
+{"sid": 317, "en": "%s: %s (%i players)", "where": "engine [progress] runningnet"}
+{"sid": 318, "en": "Receiving '%s': %i/%i", "where": "engine [progress] netreceiving"}
+{"sid": 319, "en": "Successfully received '%s'", "where": "engine [progress] netreceiveok"}
+{"sid": 320, "en": "Sending '%s'", "where": "engine [progress] netsend"}
+{"sid": 321, "en": "Sending '%s': %i/%i", "where": "engine [progress] netsending"}
+{"sid": 322, "en": "Connecting...", "where": "engine [progress] connecting"}
+{"sid": 323, "en": "Listening for clients...", "where": "engine [progress] listening"}
+{"sid": 324, "en": "Loading", "where": "engine [progress] loading"}
+{"sid": 325, "en": "Saving", "where": "engine [progress] saving"}
+{"sid": 326, "en": "Paused by %s", "where": "engine [progress] paused"}
+{"sid": 327, "en": "Receiving '%s' (F10 Cancels)", "where": "engine [progress] receivefile"}
+{"sid": 328, "en": "Receiving optional file '%s' (Press F10 to Skip)", "where": "engine [progress] receiveoptionalfile"}
+{"sid": 329, "en": "Size %iK, Complete %3.1f%%", "where": "engine [progress] receivesize"}
+{"sid": 330, "en": "Connecting (F10 Cancels):", "where": "engine [progress] connectingtext"}
+{"sid": 331, "en": "unreal://%s/%s", "where": "engine [progress] connectingurl"}
+{"sid": 332, "en": "Standard Unreal Console", "where": "engine [console] classcaption"}
+{"sid": 333, "en": "CONNECTING", "where": "engine [console] connectingmessage"}
+{"sid": 334, "en": "PAUSED", "where": "engine [console] pausedmessage"}
+{"sid": 335, "en": "PRECACHING", "where": "engine [console] precachingmessage"}
+{"sid": 336, "en": "(CHAT)", "where": "engine [console] chatchannel"}
+{"sid": 337, "en": "(TEAM)", "where": "engine [console] teamchannel"}
+{"sid": 338, "en": "mastermd5", "where": "engine [mastermd5commandlet] helpcmd"}
+{"sid": 339, "en": "Manipulate the Master MD5 database", "where": "engine [mastermd5commandlet] helponeliner"}
+{"sid": 340, "en": "mastermd5 [-option..] <params>", "where": "engine [mastermd5commandlet] helpusage"}
+{"sid": 341, "en": "http://unreal.epicgames.com/servertips.htm", "where": "engine [mastermd5commandlet] helpweblink"}
+{"sid": 342, "en": "-c", "where": "engine [mastermd5commandlet] helpparm[0]"}
+{"sid": 343, "en": "Creates a new MD5 database", "where": "engine [mastermd5commandlet] helpdesc[0]"}
+{"sid": 344, "en": "-a", "where": "engine [mastermd5commandlet] helpparm[1]"}
+{"sid": 345, "en": "Adds new packages to the database", "where": "engine [mastermd5commandlet] helpdesc[1]"}
+{"sid": 346, "en": "-s", "where": "engine [mastermd5commandlet] helpparm[2]"}
+{"sid": 347, "en": "Show the current database.", "where": "engine [mastermd5commandlet] helpdesc[2]"}
+{"sid": 348, "en": "-r", "where": "engine [mastermd5commandlet] helpparm[3]"}
+{"sid": 349, "en": "Force the revision of all entries to <param>", "where": "engine [mastermd5commandlet] helpdesc[3]"}
+{"sid": 350, "en": "To enter this server, you need the latest free update to Unreal available from Epic's Web site:", "where": "engine [general] upgrade"}
+{"sid": 351, "en": "http://www.unreal.com/upgrade", "where": "engine [general] upgradeurl"}
+{"sid": 352, "en": "Do you want to launch your web browser and go to the upgrade page now?", "where": "engine [general] upgradequestion"}
+{"sid": 353, "en": "Version %i", "where": "engine [general] version"}
+{"sid": 354, "en": "Left", "where": "engine [menu] leftstring"}
+{"sid": 355, "en": "Right", "where": "engine [menu] rightstring"}
+{"sid": 356, "en": "Center", "where": "engine [menu] centerstring"}
+{"sid": 357, "en": "Enabled", "where": "engine [menu] enabledstring"}
+{"sid": 358, "en": "Disabled", "where": "engine [menu] disabledstring"}
+{"sid": 359, "en": "\"This menu has not yet been implemented.\"", "where": "engine [menu] helpmessage[1]"}
+{"sid": 360, "en": "yes", "where": "engine [menu] yesstring"}
+{"sid": 361, "en": "no", "where": "engine [menu] nostring"}
+{"sid": 362, "en": "Snagged an item", "where": "engine [inventory] pickupmessage"}
+{"sid": 363, "en": "\" activated\"", "where": "engine [inventory] m_activated"}
+{"sid": 364, "en": "\" selected\"", "where": "engine [inventory] m_selected"}
+{"sid": 365, "en": "\" deactivated\"", "where": "engine [inventory] m_deactivated"}
+{"sid": 366, "en": "a", "where": "engine [inventory] itemarticle"}
+{"sid": 367, "en": "Switching Levels", "where": "engine [gameinfo] switchlevelmessage"}
+{"sid": 368, "en": "Player", "where": "engine [gameinfo] defaultplayername"}
+{"sid": 369, "en": "\" left the game.\"", "where": "engine [gameinfo] leftmessage"}
+{"sid": 370, "en": "Failed to spawn player actor", "where": "engine [gameinfo] failedspawnmessage"}
+{"sid": 371, "en": "Could not find starting spot (level might need a 'PlayerStart' actor)", "where": "engine [gameinfo] failedplacemessage"}
+{"sid": 372, "en": "Name changed to", "where": "engine [gameinfo] namechangedmessage"}
+{"sid": 373, "en": "\" entered the game.\"", "where": "engine [gameinfo] enteredmessage"}
+{"sid": 374, "en": "\"Game\"", "where": "engine [gameinfo] gamename"}
+{"sid": 375, "en": "Server is already at capacity.", "where": "engine [gameinfo] maxedoutmessage"}
+{"sid": 376, "en": "The password you entered is incorrect.", "where": "engine [gameinfo] wrongpassword"}
+{"sid": 377, "en": "You need to enter a password to join this game.", "where": "engine [gameinfo] needpassword"}
+{"sid": 378, "en": "Could not find team for player", "where": "engine [gameinfo] failedteammessage"}
+{"sid": 379, "en": "Untitled", "where": "engine [levelinfo] title"}
+{"sid": 380, "en": "\" has no ammo.\"", "where": "engine [weapon] messagenoammo"}
+{"sid": 381, "en": "You got a weapon", "where": "engine [weapon] pickupmessage"}
+{"sid": 382, "en": "%o was killed by %k's %w.", "where": "engine [weapon] deathmessage"}
+{"sid": 383, "en": "Weapon", "where": "engine [weapon] itemname"}
+{"sid": 384, "en": "Only %i more to go...", "where": "engine [counter] countmessage"}
+{"sid": 385, "en": "Completed!", "where": "engine [counter] completemessage"}
+{"sid": 386, "en": "You picked up some ammo.", "where": "engine [ammo] pickupmessage"}
+{"sid": 387, "en": "killed", "where": "engine [damagetype] name"}
+{"sid": 388, "en": "\"%o was killed by %k.\"", "where": "engine [damagetype] deathstring"}
+{"sid": 389, "en": "\"%o killed herself.\"", "where": "engine [damagetype] femalesuicide"}
+{"sid": 390, "en": "\"%o killed himself.\"", "where": "engine [damagetype] malesuicide"}
+{"sid": 391, "en": "Quick Saving", "where": "engine [playerpawn] quicksavestring"}
+{"sid": 392, "en": "Game is not pauseable", "where": "engine [playerpawn] nopausemessage"}
+{"sid": 393, "en": "Now viewing from", "where": "engine [playerpawn] viewingfrom"}
+{"sid": 394, "en": "own camera", "where": "engine [playerpawn] owncamera"}
+{"sid": 395, "en": "Failed to change view.", "where": "engine [playerpawn] failedview"}
+{"sid": 396, "en": "You can't change your name during a global logged game.", "where": "engine [playerpawn] cantchangenamemsg"}
+{"sid": 397, "en": "\" a \"", "where": "engine [pawn] namearticle"}
+{"sid": 398, "en": "Spectator", "where": "engine [spectator] menuname"}
+{"sid": 399, "en": "server", "where": "engine [servercommandlet] helpcmd"}
+{"sid": 400, "en": "Network game server", "where": "engine [servercommandlet] helponeliner"}
+{"sid": 401, "en": "server map.unr[?game=gametype] [-option...] [parm=value]...", "where": "engine [servercommandlet] helpusage"}
+{"sid": 402, "en": "Log", "where": "engine [servercommandlet] helpparm[0]"}
+{"sid": 403, "en": "Specify the log file to generate", "where": "engine [servercommandlet] helpdesc[0]"}
+{"sid": 404, "en": "AllAdmin", "where": "engine [servercommandlet] helpparm[1]"}
+{"sid": 405, "en": "Give all players admin privelages", "where": "engine [servercommandlet] helpdesc[1]"}
+{"sid": 406, "en": "LeftMouse", "where": "engine [keynames] leftmouse"}
+{"sid": 407, "en": "RightMouse", "where": "engine [keynames] rightmouse"}
+{"sid": 408, "en": "MiddleMouse", "where": "engine [keynames] middlemouse"}
+{"sid": 409, "en": "Tab", "where": "engine [keynames] tab"}
+{"sid": 410, "en": "Enter", "where": "engine [keynames] enter"}
+{"sid": 411, "en": "Shift", "where": "engine [keynames] shift"}
+{"sid": 412, "en": "Ctrl", "where": "engine [keynames] ctrl"}
+{"sid": 413, "en": "Alt", "where": "engine [keynames] alt"}
+{"sid": 414, "en": "Pause", "where": "engine [keynames] pause"}
+{"sid": 415, "en": "CapsLock", "where": "engine [keynames] capslock"}
+{"sid": 416, "en": "Escape", "where": "engine [keynames] escape"}
+{"sid": 417, "en": "Space", "where": "engine [keynames] space"}
+{"sid": 418, "en": "PageDown", "where": "engine [keynames] pagedown"}
+{"sid": 419, "en": "End", "where": "engine [keynames] end"}
+{"sid": 420, "en": "Up", "where": "engine [keynames] up"}
+{"sid": 421, "en": "Down", "where": "engine [keynames] down"}
+{"sid": 422, "en": "Insert", "where": "engine [keynames] insert"}
+{"sid": 423, "en": "Delete", "where": "engine [keynames] delete"}
+{"sid": 424, "en": "Equals", "where": "engine [keynames] equals"}
+{"sid": 425, "en": "Comma", "where": "engine [keynames] comma"}
+{"sid": 426, "en": "Backspace", "where": "engine [keynames] backspace"}
+{"sid": 427, "en": "PageUp", "where": "engine [keynames] pageup"}
+{"sid": 428, "en": "Home", "where": "engine [keynames] home"}
+{"sid": 429, "en": "Select", "where": "engine [keynames] select"}
+{"sid": 430, "en": "Print", "where": "engine [keynames] print"}
+{"sid": 431, "en": "Execute", "where": "engine [keynames] execute"}
+{"sid": 432, "en": "PrintScrn", "where": "engine [keynames] printscrn"}
+{"sid": 433, "en": "Help", "where": "engine [keynames] help"}
+{"sid": 434, "en": "GreyStar", "where": "engine [keynames] greystar"}
+{"sid": 435, "en": "Seperator", "where": "engine [keynames] separator"}
+{"sid": 436, "en": "NumPadPeriod", "where": "engine [keynames] numpadperiod"}
+{"sid": 437, "en": "GreySlash", "where": "engine [keynames] greyslash"}
+{"sid": 438, "en": "NumLock", "where": "engine [keynames] numlock"}
+{"sid": 439, "en": "ScrollLock", "where": "engine [keynames] scrolllock"}
+{"sid": 440, "en": "LShift", "where": "engine [keynames] lshift"}
+{"sid": 441, "en": "Right Shift", "where": "engine [keynames] rshift"}
+{"sid": 442, "en": "Left Control", "where": "engine [keynames] lcontrol"}
+{"sid": 443, "en": "Right Control", "where": "engine [keynames] rcontrol"}
+{"sid": 444, "en": "Attn", "where": "engine [keynames] attn"}
+{"sid": 445, "en": "NumPad -", "where": "engine [keynames] greyminus"}
+{"sid": 446, "en": "NumPad +", "where": "engine [keynames] greyplus"}
+{"sid": 447, "en": "NumPad0", "where": "engine [keynames] numpad0"}
+{"sid": 448, "en": "NumPad1", "where": "engine [keynames] numpad1"}
+{"sid": 449, "en": "NumPad2", "where": "engine [keynames] numpad2"}
+{"sid": 450, "en": "NumPad3", "where": "engine [keynames] numpad3"}
+{"sid": 451, "en": "NumPad4", "where": "engine [keynames] numpad4"}
+{"sid": 452, "en": "NumPad5", "where": "engine [keynames] numpad5"}
+{"sid": 453, "en": "NumPad6", "where": "engine [keynames] numpad6"}
+{"sid": 454, "en": "NumPad7", "where": "engine [keynames] numpad7"}
+{"sid": 455, "en": "NumPad8", "where": "engine [keynames] numpad8"}
+{"sid": 456, "en": "NumPad9", "where": "engine [keynames] numpad9"}
+{"sid": 457, "en": "Mouse Wheel Down", "where": "engine [keynames] mousewheeldown"}
+{"sid": 458, "en": "Mouse Wheel Up", "where": "engine [keynames] mousewheelup"}
+{"sid": 459, "en": "Joy 1", "where": "engine [keynames] joy1"}
+{"sid": 460, "en": "Joy 2", "where": "engine [keynames] joy2"}
+{"sid": 461, "en": "Joy 3", "where": "engine [keynames] joy3"}
+{"sid": 462, "en": "Joy 4", "where": "engine [keynames] joy4"}
+{"sid": 463, "en": "Joy 5", "where": "engine [keynames] joy5"}
+{"sid": 464, "en": "Joy 6", "where": "engine [keynames] joy6"}
+{"sid": 465, "en": "Joy 7", "where": "engine [keynames] joy7"}
+{"sid": 466, "en": "Joy 8", "where": "engine [keynames] joy8"}
+{"sid": 467, "en": "Joy 9", "where": "engine [keynames] joy9"}
+{"sid": 468, "en": "Joy 10", "where": "engine [keynames] joy10"}
+{"sid": 469, "en": "Joy 11", "where": "engine [keynames] joy11"}
+{"sid": 470, "en": "Joy 12", "where": "engine [keynames] joy12"}
+{"sid": 471, "en": "Joy 13", "where": "engine [keynames] joy13"}
+{"sid": 472, "en": "Joy 14", "where": "engine [keynames] joy14"}
+{"sid": 473, "en": "Joy 15", "where": "engine [keynames] joy15"}
+{"sid": 474, "en": "Joy 16", "where": "engine [keynames] joy16"}
+{"sid": 475, "en": "Joy X", "where": "engine [keynames] joyx"}
+{"sid": 476, "en": "Joy Y", "where": "engine [keynames] joyy"}
+{"sid": 477, "en": "Joy Z", "where": "engine [keynames] joyz"}
+{"sid": 478, "en": "Joy R", "where": "engine [keynames] joyr"}
+{"sid": 479, "en": "Joy U", "where": "engine [keynames] joyu"}
+{"sid": 480, "en": "Joy V", "where": "engine [keynames] joyv"}
+{"sid": 481, "en": "Joy Slider 1", "where": "engine [keynames] joyslider1"}
+{"sid": 482, "en": "Joy Slider 2", "where": "engine [keynames] joyslider2"}
+{"sid": 483, "en": "\"Your IP address has been banned on this server.\"", "where": "engine [accesscontrol] ipbanned"}
+{"sid": 484, "en": "\"The password you entered is incorrect.\"", "where": "engine [accesscontrol] wrongpassword"}
+{"sid": 485, "en": "\"You need to enter a password to join this game.\"", "where": "engine [accesscontrol] needpassword"}
+{"sid": 486, "en": "\"The options you specified are invalid\"", "where": "engine [accesscontrol] invalidoptions"}
+{"sid": 487, "en": "\"%o was crushed by %k.\"", "where": "engine [crushed] deathstring"}
+{"sid": 488, "en": "\"%o was crushed.\"", "where": "engine [crushed] femalesuicide"}
+{"sid": 489, "en": "\"%o was telefragged by %k\"", "where": "engine [damtypetelefragged] deathstring"}
+{"sid": 490, "en": "\"FAILED TO JOIN GAME.  NEED PASSWORD.\"", "where": "engine [failedconnect] failmessage[0]"}
+{"sid": 491, "en": "\"FAILED TO JOIN GAME.  WRONG PASSWORD.\"", "where": "engine [failedconnect] failmessage[1]"}
+{"sid": 492, "en": "\"FAILED TO JOIN GAME.  GAME HAS STARTED.\"", "where": "engine [failedconnect] failmessage[2]"}
+{"sid": 493, "en": "\"FAILED TO JOIN GAME.\"", "where": "engine [failedconnect] failmessage[3]"}
+{"sid": 494, "en": "\"%o crashed and burnt\"", "where": "engine [felllava] deathstring"}
+{"sid": 495, "en": "\"Could not bind to reserved key '%s' - please make another selection.\"", "where": "engine [flashguicontroller] failedtorebindformatstring"}
+{"sid": 496, "en": "\"(Unbound)\"", "where": "engine [flashguicontroller] unboundkeytext"}
+{"sid": 497, "en": "\"Version\"", "where": "engine [flashguicontroller] versiontext"}
+{"sid": 498, "en": "\"Switching Levels\"", "where": "engine [gamemessage] switchlevelmessage"}
+{"sid": 499, "en": "\"Could not find team for player\"", "where": "engine [gamemessage] failedteammessage"}
+{"sid": 500, "en": "\"Could not find a starting spot\"", "where": "engine [gamemessage] failedplacemessage"}
+{"sid": 501, "en": "\"Could not spawn player\"", "where": "engine [gamemessage] failedspawnmessage"}
+{"sid": 502, "en": "\"Server is already at capacity.\"", "where": "engine [gamemessage] maxedoutmessage"}
+{"sid": 503, "en": "\"Score tied at the end of regulation. Sudden Death Overtime!!!\"", "where": "engine [gamemessage] overtimemessage"}
+{"sid": 504, "en": "\"changed name to\"", "where": "engine [gamemessage] globalnamechange"}
+{"sid": 505, "en": "\"is now on\"", "where": "engine [gamemessage] newteammessage"}
+{"sid": 506, "en": "\"Name is already in use.\"", "where": "engine [gamemessage] nonamechange"}
+{"sid": 507, "en": "\"started a vote.\"", "where": "engine [gamemessage] votestarted"}
+{"sid": 508, "en": "\"Vote passed.\"", "where": "engine [gamemessage] votepassed"}
+{"sid": 509, "en": "\"Must have stats enabled to join this server.\"", "where": "engine [gamemessage] musthavestats"}
+{"sid": 510, "en": "\"A new player entered the game.\"", "where": "engine [gamemessage] newplayermessage"}
+{"sid": 511, "en": "\"%o exploded in a shower of body parts\"", "where": "engine [gibbed] deathstring"}
+{"sid": 512, "en": "\"Mutator\"", "where": "engine [mutator] friendlyname"}
+{"sid": 513, "en": "\"Description\"", "where": "engine [mutator] description"}
+{"sid": 514, "en": "\"Graphics Quality\"", "where": "engine [pcoptionsdata] graphicsquality"}
+{"sid": 515, "en": "\"Resolution\"", "where": "engine [pcoptionsdata] resolution"}
+{"sid": 516, "en": "\" (widescreen)\"", "where": "engine [pcoptionsdata] widescreen"}
+{"sid": 517, "en": "\"Texture Detail\"", "where": "engine [pcoptionsdata] texturedetail"}
+{"sid": 518, "en": "\"Actor Detail\"", "where": "engine [pcoptionsdata] actordetail"}
+{"sid": 519, "en": "\"Windowed Mode\"", "where": "engine [pcoptionsdata] windowedmode"}
+{"sid": 520, "en": "\"Shadow Maps\"", "where": "engine [pcoptionsdata] shadowmap"}
+{"sid": 521, "en": "\"High Detail Post Processing\"", "where": "engine [pcoptionsdata] highdetailposteffects"}
+{"sid": 522, "en": "\"High Detail Shaders\"", "where": "engine [pcoptionsdata] highdetailshaders"}
+{"sid": 523, "en": "\"Real Time Reflection\"", "where": "engine [pcoptionsdata] realtimereflection"}
+{"sid": 524, "en": "\"Distortion\"", "where": "engine [pcoptionsdata] distortion"}
+{"sid": 525, "en": "\"Vertical Sync\"", "where": "engine [pcoptionsdata] vsync"}
+{"sid": 526, "en": "\"Force Global Lighting\"", "where": "engine [pcoptionsdata] globallighting"}
+{"sid": 527, "en": "\"DirectX 10 Detail Surfaces\"", "where": "engine [pcoptionsdata] dx10enhancements"}
+{"sid": 528, "en": "\"Anisotropic Filter\"", "where": "engine [pcoptionsdata] anisotropic"}
+{"sid": 529, "en": "\"Antialiasing\"", "where": "engine [pcoptionsdata] antialiasing"}
+{"sid": 530, "en": "\"Expanded FOV\"", "where": "engine [pcoptionsdata] horizontalfovlock"}
+{"sid": 531, "en": "\"Invert Look\"", "where": "engine [pcoptionsdata] invertmouse"}
+{"sid": 532, "en": "\"Sensitivity\"", "where": "engine [pcoptionsdata] mousesensitivity"}
+{"sid": 533, "en": "\"Use Gamepad\"", "where": "engine [pcoptionsdata] usexboxcontroller"}
+{"sid": 534, "en": "(\"Mono\",\"Stereo\",\"Quad\",\"Surround\",\"5.1\",\"7.1\")", "where": "engine [pcoptionsdata] speakermodes"}
+{"sid": 535, "en": "\"Audio Mode\"", "where": "engine [pcoptionsdata] speakermode"}
+{"sid": 536, "en": "\"Sound Effect Volume\"", "where": "engine [pcoptionsdata] sfxvolume"}
+{"sid": 537, "en": "\"Music Volume\"", "where": "engine [pcoptionsdata] musicvolume"}
+{"sid": 538, "en": "\"Voice Over Volume\"", "where": "engine [pcoptionsdata] vovolume"}
+{"sid": 539, "en": "\"Master Volume\"", "where": "engine [pcoptionsdata] mastervolume"}
+{"sid": 540, "en": "\"Use Reverb\"", "where": "engine [pcoptionsdata] usereverb"}
+{"sid": 541, "en": "\"Use Creative EAX Audio\"", "where": "engine [pcoptionsdata] eaxenabled"}
+{"sid": 542, "en": "(\"Easy\",\"Medium\",\"Hard\",\"Survivor\")", "where": "engine [pcoptionsdata] difficultymodes"}
+{"sid": 543, "en": "\"Difficulty\"", "where": "engine [pcoptionsdata] difficulty"}
+{"sid": 544, "en": "\"Auto Aim\"", "where": "engine [pcoptionsdata] autoaim"}
+{"sid": 545, "en": "\"Vibration\"", "where": "engine [pcoptionsdata] userumble"}
+{"sid": 546, "en": "\"Adaptive Training\"", "where": "engine [pcoptionsdata] adaptivetraining"}
+{"sid": 547, "en": "\"Dialog Subtitles\"", "where": "engine [pcoptionsdata] subtitles"}
+{"sid": 548, "en": "\"Art Subtitles\"", "where": "engine [pcoptionsdata] artsubtitles"}
+{"sid": 549, "en": "\"Disable Vita-Chambers\"", "where": "engine [pcoptionsdata] novitachamber"}
+{"sid": 550, "en": "\"Quest Arrow\"", "where": "engine [pcoptionsdata] questarrow"}
+{"sid": 551, "en": "\"Item Shimmer\"", "where": "engine [pcoptionsdata] shimmer"}
+{"sid": 552, "en": "\"Usable Object Highlight\"", "where": "engine [pcoptionsdata] highlight"}
+{"sid": 553, "en": "\"High\"", "where": "engine [pcoptionsdata] hightext"}
+{"sid": 554, "en": "\"Medium\"", "where": "engine [pcoptionsdata] mediumtext"}
+{"sid": 555, "en": "\"Low\"", "where": "engine [pcoptionsdata] lowtext"}
+{"sid": 556, "en": "\"Custom\"", "where": "engine [pcoptionsdata] customtext"}
+{"sid": 557, "en": "\"On\"", "where": "engine [pcoptionsdata] ontext"}
+{"sid": 558, "en": "\"Off\"", "where": "engine [pcoptionsdata] offtext"}
+{"sid": 559, "en": "\"Field Of View\"", "where": "engine [pcoptionsdata] fov"}
+{"sid": 560, "en": "\"Mouse Cursor Scale\"", "where": "engine [pcoptionsdata] mousescale"}
+{"sid": 561, "en": "\"Water Ripple\"", "where": "engine [pcoptionsdata] ripplesystem"}
+{"sid": 562, "en": "\"Maintain UI Aspect Ratio\"", "where": "engine [pcoptionsdata] maintainuiscale"}
+{"sid": 563, "en": "\"Sync Mouse to Framerate\"", "where": "engine [pcoptionsdata] syncmousetoframerate"}
+{"sid": 564, "en": "\"Mouse Acceleration\"", "where": "engine [pcoptionsdata] mouseaccel"}
+{"sid": 565, "en": "\"Mouse Smoothing\"", "where": "engine [pcoptionsdata] mousesmooth"}
+{"sid": 566, "en": "\"Audio Channels\"", "where": "engine [pcoptionsdata] audiochannels"}
+{"sid": 567, "en": "\"Quick Saving\"", "where": "engine [playercontroller] quicksavestring"}
+{"sid": 568, "en": "\"Game is not pauseable\"", "where": "engine [playercontroller] nopausemessage"}
+{"sid": 569, "en": "\"Now viewing from\"", "where": "engine [playercontroller] viewingfrom"}
+{"sid": 570, "en": "\"Now viewing from own camera\"", "where": "engine [playercontroller] owncamera"}
+{"sid": 571, "en": "\"Game Plus:\"", "where": "engine [playercontroller] gameplussaveprefix"}
+{"sid": 572, "en": "\"Dead\"", "where": "engine [playerreplicationinfo] stringdead"}
+{"sid": 573, "en": "\"Spectating\"", "where": "engine [playerreplicationinfo] stringspectating"}
+{"sid": 574, "en": "\"Unknown\"", "where": "engine [playerreplicationinfo] stringunknown"}
+{"sid": 575, "en": "\"%o had an aneurysm.\"", "where": "engine [suicided] deathstring"}
+{"sid": 576, "en": "\"Team\"", "where": "engine [teaminfo] teamname"}
+{"sid": 577, "en": "\"Red\"", "where": "engine [teaminfo] colornames[0]"}
+{"sid": 578, "en": "\"Blue\"", "where": "engine [teaminfo] colornames[1]"}
+{"sid": 579, "en": "\"Green\"", "where": "engine [teaminfo] colornames[2]"}
+{"sid": 580, "en": "\"Gold\"", "where": "engine [teaminfo] colornames[3]"}
+{"sid": 581, "en": "\"unspecified\"", "where": "engine [volume] locationname"}
+{"sid": 582, "en": "\"%o left a small crater\"", "where": "engine [fell] deathstring"}
+{"sid": 583, "en": "Select a Destination", "where": "gui [bathysphere] selectdestination"}
+{"sid": 584, "en": "ACCEPT", "where": "gui [bathysphere] combolock_accept"}
+{"sid": 585, "en": "CANCEL", "where": "gui [bathysphere] combolock_cancel"}
+{"sid": 586, "en": "Sander Cohen's Chamber Of Thrills!", "where": "gui [combatcomiccontainer] combattext1"}
+{"sid": 587, "en": "You must save the \"Little Sister\"", "where": "gui [combatcomiccontainer] combattext2"}
+{"sid": 588, "en": "but first you must enter and return from", "where": "gui [combatcomiccontainer] combattext3"}
+{"sid": 589, "en": "The Eight Doors of Doom!!!", "where": "gui [combatcomiccontainer] combattext4"}
+{"sid": 590, "en": "HACK", "where": "gui [combolock] combolock_hack"}
+{"sid": 591, "en": "DONE", "where": "gui [combolockpc] combolock_accept"}
+{"sid": 592, "en": "FIRE WEAPON", "where": "gui [controlscontainer] fire"}
+{"sid": 593, "en": "SWITCH WEAPON\\r(HOLD TO ACTIVATE SELECTION RADIAL)", "where": "gui [controlscontainer] switchto"}
+{"sid": 594, "en": "FIRE PLASMID", "where": "gui [controlscontainer] useplasmid"}
+{"sid": 595, "en": "SWITCH PLASMID\\r(HOLD TO ACTIVATE SELECTION RADIAL)", "where": "gui [controlscontainer] switchtoplasmid"}
+{"sid": 596, "en": "MAP / GOALS / MESSAGES / HELP", "where": "gui [controlscontainer] player"}
+{"sid": 597, "en": "JUMP", "where": "gui [controlscontainer] jump"}
+{"sid": 598, "en": "USE FIRST AID", "where": "gui [controlscontainer] firstaid"}
+{"sid": 599, "en": "CHANGE AMMO", "where": "gui [controlscontainer] ammo"}
+{"sid": 600, "en": "INTERACT", "where": "gui [controlscontainer] interact"}
+{"sid": 601, "en": "RELOAD", "where": "gui [controlscontainer] reload"}
+{"sid": 602, "en": "Exit Screen", "where": "gui [controlscontainer] exitadjustment"}
+{"sid": 603, "en": "PAUSE", "where": "gui [controlscontainer] pause"}
+{"sid": 604, "en": "\\r", "where": "gui [craftingstation] componentname0"}
+{"sid": 605, "en": "Preview", "where": "gui [craftingstation] hacktext"}
+{"sid": 606, "en": "Back", "where": "gui [craftingstation] backlabel"}
+{"sid": 607, "en": "Tonics Active", "where": "gui [craftingstation] tonicsactive"}
+{"sid": 608, "en": "Select An Upgrade\\r(This machine will be disabled after the upgrade is applied)", "where": "gui [craftingstation] selectone"}
+{"sid": 609, "en": "100/100", "where": "gui [craftingstation] playermax"}
+{"sid": 610, "en": "YOU HAVE:", "where": "gui [craftingstation] playermaxlabel"}
+{"sid": 611, "en": "Requires", "where": "gui [craftingstation] uinventrequires"}
+{"sid": 612, "en": "Inventory", "where": "gui [craftingstation] uinventinventory"}
+{"sid": 613, "en": "Hack", "where": "gui [craftingstationpc] hacktext"}
+{"sid": 614, "en": "Close", "where": "gui [craftingstationpc] backlabel"}
+{"sid": 615, "en": "The \"Big Daddy\" has gone Berserk!", "where": "gui [decoycomiccontainer] decoytext2"}
+{"sid": 616, "en": "Can you save the \"Little Sister\"...", "where": "gui [decoycomiccontainer] decoytext3"}
+{"sid": 617, "en": "without a weapon!?!", "where": "gui [decoycomiccontainer] decoytext4"}
+{"sid": 618, "en": "The \"Little Sister\" is trapped atop the ferris wheel!!!", "where": "gui [electriccomiccontainer] electrictext2"}
+{"sid": 619, "en": "Can you save her...", "where": "gui [electriccomiccontainer] electrictext3"}
+{"sid": 620, "en": "before it's too late!?!", "where": "gui [electriccomiccontainer] electrictext4"}
+{"sid": 621, "en": "They offered you everything, yes?", "where": "gui [endingmovieharvestedgatherers] badending1"}
+{"sid": 622, "en": "And in the end you gave them what you always did... brutality.", "where": "gui [endingmovieharvestedgatherers] badending2"}
+{"sid": 623, "en": "You took what you wanted. All the ADAM, all the power.", "where": "gui [endingmovieharvestedgatherers] badending3"}
+{"sid": 624, "en": "And Rapture trembled, but in the end even Rapture was not enough for you.", "where": "gui [endingmovieharvestedgatherers] badending4"}
+{"sid": 625, "en": "Your father was terrified the world would try to steal the secrets of his city.", "where": "gui [endingmovieharvestedgatherers] badending5"}
+{"sid": 626, "en": "But not you.", "where": "gui [endingmovieharvestedgatherers] badending6"}
+{"sid": 627, "en": "For now you have stolen...", "where": "gui [endingmovieharvestedgatherers] badending7"}
+{"sid": 628, "en": "the terrible secrets of the world.", "where": "gui [endingmovieharvestedgatherers] badending8"}
+{"sid": 629, "en": "They offered you the city...", "where": "gui [endingmoviesavedgatherers] goodending1"}
+{"sid": 630, "en": "and you refused it.", "where": "gui [endingmoviesavedgatherers] goodending2"}
+{"sid": 631, "en": "And what did you do instead?", "where": "gui [endingmoviesavedgatherers] goodending3"}
+{"sid": 632, "en": "What I have come to expect of you.", "where": "gui [endingmoviesavedgatherers] goodending4"}
+{"sid": 633, "en": "You saved them.", "where": "gui [endingmoviesavedgatherers] goodending5"}
+{"sid": 634, "en": "You gave them the one thing that was stolen from them.", "where": "gui [endingmoviesavedgatherers] goodending6"}
+{"sid": 635, "en": "A chance.", "where": "gui [endingmoviesavedgatherers] goodending7"}
+{"sid": 636, "en": "A chance to learn.", "where": "gui [endingmoviesavedgatherers] goodending8"}
+{"sid": 637, "en": "To find love.", "where": "gui [endingmoviesavedgatherers] goodending9"}
+{"sid": 638, "en": "To live.", "where": "gui [endingmoviesavedgatherers] goodending10"}
+{"sid": 639, "en": "And in the end what was your reward?", "where": "gui [endingmoviesavedgatherers] goodending11"}
+{"sid": 640, "en": "You never said.", "where": "gui [endingmoviesavedgatherers] goodending12"}
+{"sid": 641, "en": "But I think I know...", "where": "gui [endingmoviesavedgatherers] goodending13"}
+{"sid": 642, "en": "A family.", "where": "gui [endingmoviesavedgatherers] goodending14"}
+{"sid": 643, "en": "900", "where": "gui [genebankpc] gupamount"}
+{"sid": 644, "en": "Organic Camouflage", "where": "gui [genebankpc] plasmidname"}
+{"sid": 645, "en": "Plasmids give you the power to change the world\\r\\rClick to review the ones you have currently equipped.", "where": "gui [genebankpc] descriptionplasmids"}
+{"sid": 646, "en": "Plasmids", "where": "gui [genebankpc] headerplasmids"}
+{"sid": 647, "en": "Selected Track:", "where": "gui [genebankpc] selectedtrack"}
+{"sid": 648, "en": "Physical\\rTonics", "where": "gui [genebankpc] headerphysical"}
+{"sid": 649, "en": "Physical Tonics make you stronger and more powerful.\\r\\rClick to review the ones you have currently equipped.", "where": "gui [genebankpc] descriptionphysical"}
+{"sid": 650, "en": "Engineering\\rTonics", "where": "gui [genebankpc] headerengineering"}
+{"sid": 651, "en": "Engineering Tonics improve your ability to interact with machines.\\r\\rClick to review the ones you have currently equipped.", "where": "gui [genebankpc] descriptionengineering"}
+{"sid": 652, "en": "Combat\\rTonics", "where": "gui [genebankpc] headercombat"}
+{"sid": 653, "en": "Combat Tonics improve your ability to deal and resist damage.\\r\\rClick to review the ones you have currently equipped.", "where": "gui [genebankpc] descriptioncombat"}
+{"sid": 654, "en": "These are your installed Plasmids. \\r\\rClick to view your Gene Bank and make a swap.", "where": "gui [genebankpc] descriptionplasmids1"}
+{"sid": 655, "en": "These are your installed Physical Tonics.\\r\\rClick to view your Gene Bank and make a swap.", "where": "gui [genebankpc] descriptionphysical2"}
+{"sid": 656, "en": "These are your installed Engineering Tonics. \\r\\rClick to view your Gene Bank and make a swap.", "where": "gui [genebankpc] descriptionengineering2"}
+{"sid": 657, "en": "These are your installed Combat Tonics.\\r\\rClick to view your Gene Bank and make a swap.", "where": "gui [genebankpc] descriptioncombat2"}
+{"sid": 658, "en": "Empty Slot", "where": "gui [genebankpc] emptytext"}
+{"sid": 659, "en": "Locked Slot", "where": "gui [genebankpc] lockedtext"}
+{"sid": 660, "en": "-STEP 1-", "where": "gui [genebankpc] step1header"}
+{"sid": 661, "en": "Select A Track", "where": "gui [genebankpc] step1"}
+{"sid": 662, "en": "-STEP 2-", "where": "gui [genebankpc] step2header"}
+{"sid": 663, "en": "Drag And Drop To Equip", "where": "gui [genebankpc] step2"}
+{"sid": 664, "en": "-STEP 3-", "where": "gui [genebankpc] step3header"}
+{"sid": 665, "en": "Select A Replacement", "where": "gui [genebankpc] step3"}
+{"sid": 666, "en": "You do not have enough GUPS to purchase", "where": "gui [genebankpc] windowmessage"}
+{"sid": 667, "en": "Swap the pieces to divert the flow to the green Goal, completing the hack.\\r\\rAvoid Alarms and Overloads. If the flow ends at any point other than the Goal or End, the machine will Short Circuit.", "where": "gui [hacking] basetext"}
+{"sid": 668, "en": "Reach Goal", "where": "gui [hacking] baseheader"}
+{"sid": 669, "en": "Objective:", "where": "gui [hacking] baseobjectivetext"}
+{"sid": 670, "en": "Alarm tiles will end the hack,  and trigger the Security System. \\rAvoid at all costs!", "where": "gui [hacking] alarmtext"}
+{"sid": 671, "en": "Alarm", "where": "gui [hacking] alarmheader"}
+{"sid": 672, "en": "SELECTED TILE", "where": "gui [hacking] currenttiletext"}
+{"sid": 673, "en": "Overloads will cause a short circuit that delivers a massive, damaging shock. Avoid at all costs!", "where": "gui [hacking] overloadtext"}
+{"sid": 674, "en": "Overload", "where": "gui [hacking] overloadheader"}
+{"sid": 675, "en": "Basic tile. Causes the flow to move straight ahead at a normal rate.", "where": "gui [hacking] straighttext"}
+{"sid": 676, "en": "Straight", "where": "gui [hacking] straightheader"}
+{"sid": 677, "en": "Elbow tiles cause the flow to turn to a new direction, at the normal flow speed.", "where": "gui [hacking] elbowtext"}
+{"sid": 678, "en": "Elbow", "where": "gui [hacking] elbowheader"}
+{"sid": 679, "en": "Resistors will cause the flow to slow down, buying you precious seconds to complete the hack.", "where": "gui [hacking] resistortext"}
+{"sid": 680, "en": "Resistor", "where": "gui [hacking] resistorheader"}
+{"sid": 681, "en": "Accelerator Tiles increase the flow speed. Avoid using if possible!", "where": "gui [hacking] acceleratortext"}
+{"sid": 682, "en": "Accelerator", "where": "gui [hacking] acceleratorheader"}
+{"sid": 683, "en": "Reveal hidden tiles by selecting them and pressing <img src=Button_A>. Once revealed, tiles can be swapped by pressing <img src=Button_A> again.", "where": "gui [hacking] hiddentext"}
+{"sid": 684, "en": "Hidden", "where": "gui [hacking] hiddenheader"}
+{"sid": 685, "en": "Hack Failure!", "where": "gui [hacking] gameovermessage"}
+{"sid": 686, "en": "Remaining", "where": "gui [hacking] remainingtext"}
+{"sid": 687, "en": "START HACK", "where": "gui [hacking] button_starthacktext"}
+{"sid": 688, "en": "DO NOT HACK", "where": "gui [hacking] button_donothacktext"}
+{"sid": 689, "en": "AUTOHACK (1 REMAINING)", "where": "gui [hacking] button_autohtext"}
+{"sid": 690, "en": "AUTOHACK (2 REMAINING)", "where": "gui [hacking] button_autohtext2"}
+{"sid": 691, "en": "AUTOHACK (3 REMAINING)", "where": "gui [hacking] button_autohtext3"}
+{"sid": 692, "en": "AUTOHACK (4 REMAINING)", "where": "gui [hacking] button_autohtext4"}
+{"sid": 693, "en": "AUTOHACK (5 REMAINING)", "where": "gui [hacking] button_autohtext5"}
+{"sid": 694, "en": "AUTOHACK (6 REMAINING)", "where": "gui [hacking] button_autohtext6"}
+{"sid": 695, "en": "AUTOHACK (7 REMAINING)", "where": "gui [hacking] button_autohtext7"}
+{"sid": 696, "en": "AUTOHACK (8 REMAINING)", "where": "gui [hacking] button_autohtext8"}
+{"sid": 697, "en": "AUTOHACK (9+ REMAINING)", "where": "gui [hacking] button_autohtext9"}
+{"sid": 698, "en": "DOLLARS", "where": "gui [hacking] buyoutdollarstext"}
+{"sid": 699, "en": "BUYOUT", "where": "gui [hacking] buyouttext"}
+{"sid": 700, "en": "Find pipe segments by revealing hidden tiles.", "where": "gui [hacking] step1_text"}
+{"sid": 701, "en": "Reveal Tiles", "where": "gui [hacking] step1_header"}
+{"sid": 702, "en": "Swap Pipes", "where": "gui [hacking] step2_header"}
+{"sid": 703, "en": "Pick up pipes and swap them with other pipes to create a connected line.", "where": "gui [hacking] step2_text"}
+{"sid": 704, "en": "Make a Chain to the Exit Pipe", "where": "gui [hacking] step3_header"}
+{"sid": 705, "en": "Guide the flow of metallic liquid to the Exit Pipe. \\rThis new circut will rewire the machine for desired effects.", "where": "gui [hacking] step3_text"}
+{"sid": 706, "en": "Swap", "where": "gui [hacking] swaptext"}
+{"sid": 707, "en": "Alarm tiles will end the hack, and trigger the Security System. Avoid at all costs!", "where": "gui [hackingpc] alarmtext"}
+{"sid": 708, "en": "Finished", "where": "gui [hackingpc] speedflowtext"}
+{"sid": 709, "en": "HELP", "where": "gui [hackingpc] helplabel"}
+{"sid": 710, "en": "Use Autohack", "where": "gui [hackingpc] autohacktext"}
+{"sid": 711, "en": "left", "where": "gui [hackingpc] autohackslefttext"}
+{"sid": 712, "en": "Reveal and swap hidden tiles with Left Mouse.", "where": "gui [hackingpc] hiddentext_pc"}
+{"sid": 713, "en": "99:99", "where": "gui [hudpc] timertime"}
+{"sid": 714, "en": "mein Textkasten", "where": "gui [hudpc] mytextbox"}
+{"sid": 715, "en": "TEST STRING", "where": "gui [hudpc] areanametext"}
+{"sid": 716, "en": "WHAT IS THIS?", "where": "gui [hudpc] helptext"}
+{"sid": 717, "en": "Container", "where": "gui [hudpc] focustext"}
+{"sid": 718, "en": "Container\\r\\r", "where": "gui [hudpc] focusnousetext"}
+{"sid": 719, "en": "<Mapping=Use> TAKE/CLOSE", "where": "gui [hudpc] hudtake"}
+{"sid": 720, "en": "TAKE/CLOSE", "where": "gui [hudpc] hudtake_console"}
+{"sid": 721, "en": "SEARCH AGAIN (Default: R)", "where": "gui [hudpc] hudsearchagain"}
+{"sid": 722, "en": "Collect", "where": "gui [hudpc] hudsave"}
+{"sid": 723, "en": "CLICK TO HARVEST", "where": "gui [hudpc] hudmurder"}
+{"sid": 724, "en": "Security Alert\\r", "where": "gui [hudpc] securityalert"}
+{"sid": 725, "en": "Enemy Triggered \\r", "where": "gui [hudpc] enemy triggered"}
+{"sid": 726, "en": "Security Shutdown\\r", "where": "gui [hudpc] securityshutdown"}
+{"sid": 727, "en": "00:00:00:000", "where": "gui [hudpc] challengetimer"}
+{"sid": 728, "en": "TENENBAUM", "where": "gui [hudpc] creatorname"}
+{"sid": 729, "en": "ADAM", "where": "gui [hudpc] hudadam"}
+{"sid": 730, "en": "New Diary", "where": "gui [hudpc] unreadlogstext"}
+{"sid": 731, "en": "Press\\r(Default)", "where": "gui [hudpc] holdtext"}
+{"sid": 732, "en": "TEST STRING\\rTEST STRING\\rTEST STRING", "where": "gui [hudpc] importantbox"}
+{"sid": 733, "en": "SELECT PLASMID", "where": "gui [hudpc] selectabilitytext"}
+{"sid": 734, "en": "SELECT WEAPON", "where": "gui [hudpc] selectweapontext"}
+{"sid": 735, "en": "Research Progress", "where": "gui [hudpc] hudresearchprogress"}
+{"sid": 736, "en": "Press Any Key To Close", "where": "gui [hudpc] aclose"}
+{"sid": 737, "en": "Atlas", "where": "gui [hudpc] atlaslocalized"}
+{"sid": 738, "en": "Fontaine's Adam", "where": "gui [hudpc] atlasadam"}
+{"sid": 739, "en": "YOU HAVE DIED", "where": "gui [hudpc] deadtext"}
+{"sid": 740, "en": "Load Last Saved Game", "where": "gui [hudpc] reloadsavetext"}
+{"sid": 741, "en": "Return To Main Menu", "where": "gui [hudpc] mainmenutext"}
+{"sid": 742, "en": "Hold", "where": "gui [hudpc] holdtext_console"}
+{"sid": 743, "en": "5", "where": "gui [hudpc] key5"}
+{"sid": 744, "en": "*", "where": "gui [hudpc] keygreystar"}
+{"sid": 745, "en": "/", "where": "gui [hudpc] keygreyslash"}
+{"sid": 746, "en": "+", "where": "gui [hudpc] keygreyplus"}
+{"sid": 747, "en": ".", "where": "gui [hudpc] keyperiod"}
+{"sid": 748, "en": "-", "where": "gui [hudpc] keygreyminus"}
+{"sid": 749, "en": "ENTER", "where": "gui [hudpc] keyenter"}
+{"sid": 750, "en": "8", "where": "gui [hudpc] key8"}
+{"sid": 751, "en": "7", "where": "gui [hudpc] key7"}
+{"sid": 752, "en": "6", "where": "gui [hudpc] key6"}
+{"sid": 753, "en": "4", "where": "gui [hudpc] key4"}
+{"sid": 754, "en": "3", "where": "gui [hudpc] key3"}
+{"sid": 755, "en": "2", "where": "gui [hudpc] key2"}
+{"sid": 756, "en": "0", "where": "gui [hudpc] key0"}
+{"sid": 757, "en": "NUM", "where": "gui [hudpc] keynum"}
+{"sid": 758, "en": "LOCK", "where": "gui [hudpc] keylock"}
+{"sid": 759, "en": "Z", "where": "gui [hudpc] keyz"}
+{"sid": 760, "en": "Y", "where": "gui [hudpc] keyy"}
+{"sid": 761, "en": "X", "where": "gui [hudpc] keyx"}
+{"sid": 762, "en": "W", "where": "gui [hudpc] keyw"}
+{"sid": 763, "en": "V", "where": "gui [hudpc] keyv"}
+{"sid": 764, "en": "U", "where": "gui [hudpc] keyu"}
+{"sid": 765, "en": "~", "where": "gui [hudpc] keytilde"}
+{"sid": 766, "en": "TAB", "where": "gui [hudpc] keytab"}
+{"sid": 767, "en": "T", "where": "gui [hudpc] keyt"}
+{"sid": 768, "en": "SPACE", "where": "gui [hudpc] keyspace"}
+{"sid": 769, "en": "'", "where": "gui [hudpc] keysinglequote"}
+{"sid": 770, "en": "SHIFT", "where": "gui [hudpc] keyshift"}
+{"sid": 771, "en": ";", "where": "gui [hudpc] keysemicolon"}
+{"sid": 772, "en": "S", "where": "gui [hudpc] keys"}
+{"sid": 773, "en": "]", "where": "gui [hudpc] keyrightbracket"}
+{"sid": 774, "en": "R", "where": "gui [hudpc] keyr"}
+{"sid": 775, "en": "Q", "where": "gui [hudpc] keyq"}
+{"sid": 776, "en": "P", "where": "gui [hudpc] keyp"}
+{"sid": 777, "en": "PAGE", "where": "gui [hudpc] keypage"}
+{"sid": 778, "en": "UP", "where": "gui [hudpc] keyup"}
+{"sid": 779, "en": "DOWN", "where": "gui [hudpc] keydown"}
+{"sid": 780, "en": "O", "where": "gui [hudpc] keyo"}
+{"sid": 781, "en": "N", "where": "gui [hudpc] keyn"}
+{"sid": 782, "en": "M", "where": "gui [hudpc] keym"}
+{"sid": 783, "en": "[", "where": "gui [hudpc] keyleftbracket"}
+{"sid": 784, "en": "L", "where": "gui [hudpc] keyl"}
+{"sid": 785, "en": "K", "where": "gui [hudpc] keyk"}
+{"sid": 786, "en": "J", "where": "gui [hudpc] keyj"}
+{"sid": 787, "en": "INS", "where": "gui [hudpc] keyinsert"}
+{"sid": 788, "en": "I", "where": "gui [hudpc] keyi"}
+{"sid": 789, "en": "HOME", "where": "gui [hudpc] keyhome"}
+{"sid": 790, "en": "H", "where": "gui [hudpc] keyh"}
+{"sid": 791, "en": "G", "where": "gui [hudpc] keyg"}
+{"sid": 792, "en": "F12", "where": "gui [hudpc] keyf12"}
+{"sid": 793, "en": "F11", "where": "gui [hudpc] keyf11"}
+{"sid": 794, "en": "F10", "where": "gui [hudpc] keyf10"}
+{"sid": 795, "en": "F9", "where": "gui [hudpc] keyf9"}
+{"sid": 796, "en": "F8", "where": "gui [hudpc] keyf8"}
+{"sid": 797, "en": "F7", "where": "gui [hudpc] keyf7"}
+{"sid": 798, "en": "F6", "where": "gui [hudpc] keyf6"}
+{"sid": 799, "en": "F5", "where": "gui [hudpc] keyf5"}
+{"sid": 800, "en": "F4", "where": "gui [hudpc] keyf4"}
+{"sid": 801, "en": "F3", "where": "gui [hudpc] keyf3"}
+{"sid": 802, "en": "F2", "where": "gui [hudpc] keyf2"}
+{"sid": 803, "en": "F1", "where": "gui [hudpc] keyf1"}
+{"sid": 804, "en": "F", "where": "gui [hudpc] keyf"}
+{"sid": 805, "en": "ESC", "where": "gui [hudpc] keyescape"}
+{"sid": 806, "en": "=", "where": "gui [hudpc] keyequals"}
+{"sid": 807, "en": "END", "where": "gui [hudpc] keyend"}
+{"sid": 808, "en": "E", "where": "gui [hudpc] keye"}
+{"sid": 809, "en": "DELETE", "where": "gui [hudpc] keydelete"}
+{"sid": 810, "en": "D", "where": "gui [hudpc] keyd"}
+{"sid": 811, "en": "CTRL", "where": "gui [hudpc] keyctrl"}
+{"sid": 812, "en": ",", "where": "gui [hudpc] keycomma"}
+{"sid": 813, "en": "CAPS", "where": "gui [hudpc] keycaps"}
+{"sid": 814, "en": "C", "where": "gui [hudpc] keyc"}
+{"sid": 815, "en": "BACKSPACE", "where": "gui [hudpc] keybackspace"}
+{"sid": 816, "en": "\\", "where": "gui [hudpc] keybackslash"}
+{"sid": 817, "en": "B", "where": "gui [hudpc] keyb"}
+{"sid": 818, "en": "ALT", "where": "gui [hudpc] keyalt"}
+{"sid": 819, "en": "A", "where": "gui [hudpc] keya"}
+{"sid": 820, "en": "SEARCH AGAIN", "where": "gui [hudradial] hudsearchagain"}
+{"sid": 821, "en": "Save", "where": "gui [hudradial] hudsave"}
+{"sid": 822, "en": "HARVEST", "where": "gui [hudradial] hudmurder"}
+{"sid": 823, "en": "Text Text Text Text", "where": "gui [hudradial] textbox"}
+{"sid": 824, "en": "NEW RESEARCH \\rLEVEL REACHED!", "where": "gui [hudradial] newresearch"}
+{"sid": 825, "en": "NEW AND IMPROVED!", "where": "gui [hudradial] plasmidreplacement"}
+{"sid": 826, "en": "NEW PLASMID -", "where": "gui [hudradial] newplasmid"}
+{"sid": 827, "en": "NEW PHYSICAL TONIC -", "where": "gui [hudradial] newphysicaltonic"}
+{"sid": 828, "en": "NEW ENGINEERING \\rTONIC -", "where": "gui [hudradial] newengineeringtonic"}
+{"sid": 829, "en": "NEW COMBAT TONIC -", "where": "gui [hudradial] newcombattonic"}
+{"sid": 830, "en": "Use your newly purchased slot to equip something you previously had to keep in storage!", "where": "gui [hudradial] textboxnewslot"}
+{"sid": 831, "en": "NEW PLASMID SLOT UNLOCKED!", "where": "gui [hudradial] newactive"}
+{"sid": 832, "en": "NEW PHYSICAL TONIC SLOT UNLOCKED!", "where": "gui [hudradial] newphysicaltonicslot"}
+{"sid": 833, "en": "NEW ENGINEERING TONIC SLOT UNLOCKED!", "where": "gui [hudradial] newengineeringslot"}
+{"sid": 834, "en": "NEW COMBAT TONIC SLOT UNLOCKED!", "where": "gui [hudradial] newcombatslot"}
+{"sid": 835, "en": "Your maximum health has been increased, allowing you to take more hits without being sent to a Resurrection Station.", "where": "gui [hudradial] healthtextbox"}
+{"sid": 836, "en": "HEALTH UPGRADED!", "where": "gui [hudradial] healthupgrade"}
+{"sid": 837, "en": "You can now carry more Eve in your body, allowing you to use more Plasmids before having to reload with an Eve Hypo.", "where": "gui [hudradial] evetextbox"}
+{"sid": 838, "en": "EVE UPGRADED!", "where": "gui [hudradial] eveupgraded"}
+{"sid": 839, "en": "HACK SUCCESSFUL!", "where": "gui [hudradial] hacksuccessful"}
+{"sid": 840, "en": "TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT", "where": "gui [ingamemanual] logname"}
+{"sid": 841, "en": "Scroll Text", "where": "gui [ingamemanual] scrolltext"}
+{"sid": 842, "en": "TEXT TEXT TEXT TEXT TEXT TEXT", "where": "gui [ingamemanual] descriptiontitle"}
+{"sid": 843, "en": "TEXT", "where": "gui [ingamemanual] manualdescription"}
+{"sid": 844, "en": "GOALS", "where": "gui [ingamemanual] manualgoalstext"}
+{"sid": 845, "en": "SELECTED TAB:", "where": "gui [ingamemanual] selectedtabtext"}
+{"sid": 846, "en": "MESSAGES", "where": "gui [ingamemanual] manualmessagestext"}
+{"sid": 847, "en": "MAP", "where": "gui [ingamemanual] manuamaptext"}
+{"sid": 848, "en": "BACK", "where": "gui [ingamemanual] back"}
+{"sid": 849, "en": "Descipription. Words words words words words blah blah text text text Desci\bription. Words words words words words blah blah text text text Desci\bription. Words words words words words blah blah text text text\\r\\r\\rDesci\bription. Words words words words words blah blah text text textDesci\bription. Words words words words words blah blah text text text", "where": "gui [ingamemanualpc] manualdescription"}
+{"sid": 850, "en": "Make Active Goal", "where": "gui [ingamemanualpc] buttonshowdirectional"}
+{"sid": 851, "en": "Hide Directional Arrow", "where": "gui [ingamemanualpc] buttonhidedirectional"}
+{"sid": 852, "en": "Up Level", "where": "gui [ingamemanualpc] buttonshowparent"}
+{"sid": 853, "en": "GOAL", "where": "gui [maps] goaltext"}
+{"sid": 854, "en": "MENDEL FAMILY LIBRARY", "where": "gui [maps] 7-science_sciencesouthlibrary"}
+{"sid": 855, "en": "FAILSAFE ARMORED ESCORTS", "where": "gui [maps] 7-science_sciencesouthhalls"}
+{"sid": 856, "en": "SUIT ASSEMBLY\\rUPPER FLOOR", "where": "gui [maps] 7-science_scienceprotectorlab"}
+{"sid": 857, "en": "LIBRARY", "where": "gui [maps] 7-science_sciencenorthlibrary"}
+{"sid": 858, "en": "OPTIMIZED EUGENICS", "where": "gui [maps] 7-science_sciencenorthhalls"}
+{"sid": 859, "en": "LITTLE\\rWONDERS", "where": "gui [maps] 7-science_ssciencegathererobservation"}
+{"sid": 860, "en": "ATRIUM BALCONY", "where": "gui [maps] 7-science_scienceatriumbalcony"}
+{"sid": 861, "en": "ATRIUM", "where": "gui [maps] 7-science_scienceatrium"}
+{"sid": 862, "en": "LIVE SUBJECT TESTING", "where": "gui [maps] 7-science_sciencecatalystlab"}
+{"sid": 863, "en": "BATHYSPHERE STATION", "where": "gui [maps] 7-science_sciencebathyspherestation"}
+{"sid": 864, "en": "SOUTH WING", "where": "gui [maps] gauntlet_southwing"}
+{"sid": 865, "en": "NORTH WING", "where": "gui [maps] gauntlet_northwing"}
+{"sid": 866, "en": "LOBBY", "where": "gui [maps] gauntlet_lobby"}
+{"sid": 867, "en": "GIFT SHOP", "where": "gui [maps] gauntlet_giftshop"}
+{"sid": 868, "en": "EXIT", "where": "gui [maps] 7-gauntlet_exit"}
+{"sid": 869, "en": "CENTRAL\\rATRIUM", "where": "gui [maps] gauntlet_atrium"}
+{"sid": 870, "en": "FONTAINE'S LAIR", "where": "gui [maps] 7-bossfight_bossfightarena"}
+{"sid": 871, "en": "HESTIA\\rFIFTH FLOOR", "where": "gui [maps] 6-slums_hestiabordelloup"}
+{"sid": 872, "en": "HESTIA\\rFOURTH FLOOR", "where": "gui [maps] 6-slums_hestiabordellodown"}
+{"sid": 873, "en": "BOILER ROOM", "where": "gui [maps] 6-slums_hestiaboilerroom"}
+{"sid": 874, "en": "HESTIA CHAMBERS", "where": "gui [maps] 6-slums_hestiaatrium"}
+{"sid": 875, "en": "HESTIA\\rTHIRD FLOOR", "where": "gui [maps] 6-slums_hestia3rdfloorapartment"}
+{"sid": 876, "en": "HESTIA\\rSECOND FLOOR", "where": "gui [maps] 6-slums_hestia2ndfloorapartment"}
+{"sid": 877, "en": "ARTEMIS\\rTHIRD FLOOR", "where": "gui [maps] 6-slums_artemislevel3"}
+{"sid": 878, "en": "ARTEMIS\\rSECOND FLOOR", "where": "gui [maps] 6-slums_artemislevel2"}
+{"sid": 879, "en": "ARTEMIS\\rFIRST FLOOR", "where": "gui [maps] 6-slums_artemislevel1"}
+{"sid": 880, "en": "ARTEMIS SUITES", "where": "gui [maps] 6-slums_artemisatrium"}
+{"sid": 881, "en": "FONTAINE'S APARTMENT", "where": "gui [maps] 6-resi_mercuryfontainedown"}
+{"sid": 882, "en": "TENENBAUM'S APARTMENT", "where": "gui [maps] 6-resi_mercurytenenbaumup"}
+{"sid": 883, "en": "SEWERS", "where": "gui [maps] 6-resi_sewers"}
+{"sid": 884, "en": "SUCHONG'S APARTMENT", "where": "gui [maps] 6-resi_mercurysuchongdown"}
+{"sid": 885, "en": "TO MERCURY SUITES", "where": "gui [maps] 6-resi_mercurysuites"}
+{"sid": 886, "en": "MERCURY SUITES", "where": "gui [maps] 6-resi_mercurylobby"}
+{"sid": 887, "en": "CULPEPPER'S APARTMENT", "where": "gui [maps] 6-resi_mercuryculpepperdown"}
+{"sid": 888, "en": "COHEN'S APARTMENT", "where": "gui [maps] 6-resi_mercurycohendown"}
+{"sid": 889, "en": "SAFEHOUSE", "where": "gui [maps] 6-resi_safehouse"}
+{"sid": 890, "en": "RYAN'S OFFICE", "where": "gui [maps] 5-ryan_ryanhq"}

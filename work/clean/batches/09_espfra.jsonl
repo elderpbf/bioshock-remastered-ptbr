@@ -1,0 +1,713 @@
+{"sid": 4977, "esp": "\"Caja de granadas\"", "fra": "\"Caisse de grenades\"", "where": "aiattachments [grenadebox] friendlyname"}
+{"sid": 4978, "esp": "\"Registrar\"", "fra": "\"Fouiller\"", "where": "aiattachments [grenadebox] useverbtext"}
+{"sid": 4979, "esp": "\"Rayo\"", "fra": "\"Rayon\"", "where": "animateddecorclasses [blockingbeam] friendlyname"}
+{"sid": 4980, "esp": "\"Mover\"", "fra": "\"Déplacer\"", "where": "animateddecorclasses [blockingbeam] useverbtext"}
+{"sid": 4981, "esp": "\"Engranaje\"", "fra": "\"Engrenage\"", "where": "animateddecorclasses [eng_gearsrotate] friendlyname"}
+{"sid": 4982, "esp": "\"Objeto desconocido\"", "fra": "\"Objet inconnu\"", "where": "animateddecorclasses [flowervasecontainer] friendlyname"}
+{"sid": 4983, "esp": "\"USAR\"", "fra": "\"UTILISER\"", "where": "animateddecorclasses [flowervasecontainer] useverbtext"}
+{"sid": 4984, "esp": "\"Herramienta para cosechar ADAM\"", "fra": "\"Outil à récolter l'Adam\"", "where": "animateddecorclasses [gauntlet_gatherer] friendlyname"}
+{"sid": 4985, "esp": "\"COGER\"", "fra": "\"Prendre\"", "where": "animateddecorclasses [gauntlet_gatherer] useverbtext"}
+{"sid": 4986, "esp": "\"Puerta del conducto\"", "fra": "\"Porte conduits\"", "where": "animateddecorclasses [hyd_woodencrawlspacedoor] friendlyname"}
+{"sid": 4987, "esp": "\"Válvula de escape de magma\"", "fra": "\"Vanne de libération du magma\"", "where": "animateddecorclasses [lavavalveclass] friendlyname"}
+{"sid": 4988, "esp": "\"GIRAR (MANTENER)\"", "fra": "\"ACTIONNER (MAINTENIR)\"", "where": "animateddecorclasses [lavavalveclass] useverbtext"}
+{"sid": 4989, "esp": "\"Puerta de taquilla\"", "fra": "\"Porte\"", "where": "animateddecorclasses [lockerdooropening] friendlyname"}
+{"sid": 4990, "esp": "\"Abrir\"", "fra": "\"Ouvrir\"", "where": "animateddecorclasses [lockerdooropening] useverbtext"}
+{"sid": 4991, "esp": "\"Puerta rota\"", "fra": "\"Porte endommagée\"", "where": "animateddecorclasses [med_dooronbot] friendlyname"}
+{"sid": 4992, "esp": "\"Control de acceso de emergencia\"", "fra": "\"Commande du Sas d'urgence\"", "where": "animateddecorclasses [med_emergencyaccess] friendlyname"}
+{"sid": 4993, "esp": "\"Interruptor de anulación eléctrica\"", "fra": "\"Levier de dérivation électrique\"", "where": "animateddecorclasses [med_medicalgateswitch] friendlyname"}
+{"sid": 4994, "esp": "\"Rosie muerto\"", "fra": "\"Rosie mort\"", "where": "animateddecorclasses [rosie_ongatherer] friendlyname"}
+{"sid": 4995, "esp": "\"Empujar\"", "fra": "\"Pousser\"", "where": "animateddecorclasses [rosie_ongatherer] useverbtext"}
+{"sid": 4996, "esp": "\"Torno de puertas de cloaca\"", "fra": "\"Treuil de la porte des égouts\"", "where": "animateddecorclasses [sewergatewinch] friendlyname"}
+{"sid": 4997, "esp": "\"Tragaperras\"", "fra": "\"Machine à sous\"", "where": "animateddecorclasses [slotmachine_skeletal] friendlyname"}
+{"sid": 4998, "esp": "\"Válvula de seguridad\"", "fra": "\"Soupape de sûreté\"", "where": "animateddecorclasses [steamvalveturnable] friendlyname"}
+{"sid": 4999, "esp": "\"GIRAR\"", "fra": "\"TOURNER\"", "where": "animateddecorclasses [steamvalveturnable] useverbtext"}
+{"sid": 5000, "esp": "\"Ventilación\"", "fra": "\"Manche à air\"", "where": "animateddecorclasses [wallventopening] friendlyname"}
+{"sid": 5001, "esp": "\"Pulsa <img src=Button_A> para abrir\"", "fra": "\"Appuyez sur <img src=Button_A> pour ouvrir\"", "where": "animateddecorclasses [wallventopening] useverbtext"}
+{"sid": 5002, "esp": "\"Obtener valor del mensaje\"", "fra": "\"Obtenir la valeur du message\"", "where": "autoplay [actiondisplaymaphudregion1] maphudregiondescription"}
+{"sid": 5003, "esp": "\"Control de puerta\"", "fra": "\"Commande Porte\"", "where": "autoplay [doorswitch3] friendlyname"}
+{"sid": 5004, "esp": "\"Nivel 1 de BioShock - Bienvenido/Pabellón médico\"", "fra": "\"BioShock Niveau 1 - Bienvenue/Médical\"", "where": "autoplay [levelinfo0] title"}
+{"sid": 5005, "esp": "(,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,)", "fra": "(,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,)", "where": "autoplay [levelinfo0] mapuiregions"}
+{"sid": 5006, "esp": "Description=\"Vestíbulo del pabellón médico\"", "fra": "Description=\"Foyer du Pavillon médical\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5007, "esp": "Description=\"Vestíbulo de cirugía\"", "fra": "Description=\"Foyer chirurgical\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5008, "esp": "Description=\"Acceso de emergencia\"", "fra": "Description=\"Sas d'urgence\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5009, "esp": "Description=\"Dandy Dental\"", "fra": "Description=\"La dent du Dandy\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5010, "esp": "Description=\"Odontología Painless Dental\"", "fra": "Description=\"Soins dentaires indolores\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5011, "esp": "Description=\"Odontología Chompers\"", "fra": "Description=\"Chicots & Ratiches\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5012, "esp": "Description=\"Surgical Savings\"", "fra": "Description=\"Chirurgie abordable\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5013, "esp": "Description=\"Aesthetic Ideals\"", "fra": "Description=\"Beauté, mon beau souci\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5014, "esp": "Description=\"Funeraria Twilight Fields\"", "fra": "Description=\"Champs du Crépuscule\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5015, "esp": "Description=\"Kure-All\"", "fra": "Description=\"Soins universels\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5016, "esp": "Description=\"Crematorio Eternal Flame\"", "fra": "Description=\"Flamme éternelle\"", "where": "autoplay [levelinfo0] maphudregions"}
+{"sid": 5017, "esp": "\"Pabellón médico\"", "fra": "\"Pavillon Médical\"", "where": "autoplay [levelinfo0] labelfictionalmapname"}
+{"sid": 5018, "esp": "\"Interruptor del lanzapelotas\"", "fra": "\"Interrupteur Lance-balles\"", "where": "autoplay [switch0] friendlyname"}
+{"sid": 5019, "esp": "\"Regalo\"", "fra": "\"Cadeau\"", "where": "autoplay [tenenbaumpresent0] friendlyname"}
+{"sid": 5020, "esp": "\"REGISTRAR\"", "fra": "\"FOUILLER\"", "where": "autoplay [tenenbaumpresent0] useverbtext"}
+{"sid": 5029, "esp": "\"Ryan Industries\"", "fra": "\"Ryan Industries\"", "where": "bat_bathysphere [introslide0a_shader] subtitle"}
+{"sid": 5030, "esp": "\"Rapture\"", "fra": "\"Rapture\"", "where": "bat_bathysphere [slide02_shader] subtitle"}
+{"sid": 5031, "esp": "\"AYÚDALOS\"", "fra": "\"AIDEZ-LES\"", "where": "bat_bathysphere [slide10_shader] subtitle"}
+{"sid": 5032, "esp": "\"NOSOTROS ASCENDEMOS - RAPTURE\"", "fra": "\"RAPTURE - L'ASCENSION\"", "where": "bat_mosaics [welcome_mosaic_diffuse_shader] subtitle"}
+{"sid": 5033, "esp": "\"Horario\"", "fra": "\"Horaires\"", "where": "bat_station [timetableglass_shader] subtitle"}
+{"sid": 5034, "esp": "\"Cancelado\"", "fra": "\"Annulé\"", "where": "bat_station [arrivals_board_cancel_diffuse_shader] subtitle"}
+{"sid": 5082, "esp": "\"RESULTADO DE PIRATEO CON ÉXITO: la puerta lateral de acceso se abrirá.\"", "fra": "\"RESULTAT DU PIRATAGE REUSSI La porte latérale s'ouvre.\"", "where": "decoydesignerclasses [decoyhackablemachine] hackingsuccessfeedbacktext"}
+{"sid": 5083, "esp": "\"Abrir puerta lateral\"", "fra": "\"Ouvrez la porte latérale\"", "where": "decoydesignerclasses [decoyhackablemachine] friendlyname"}
+{"sid": 5084, "esp": "\"Seguridad\"", "fra": "\"Sécurité\"", "where": "dlc_com_architecture [securitylight_pulse_mat] subtitle"}
+{"sid": 5085, "esp": "\"Chardonnay Zimmermann\"", "fra": "\"Chardonnay Zimmermann\"", "where": "dlc_dec_decor [dlc_com_zchardonnaysign_ad] subtitle"}
+{"sid": 5086, "esp": "\"Chardonnay Zimmermann\"", "fra": "\"Zimmermann Chardonnay\"", "where": "dlc_dec_decor [dlc_dec_zchardonnaysign] subtitle"}
+{"sid": 5087, "esp": "\"Peligro\"", "fra": "\"Danger\"", "where": "dlc_dec_decor [dlc_dec_danger_sign_shader] subtitle"}
+{"sid": 5088, "esp": "\"Zona fría\"", "fra": "\"Stand inactif\"", "where": "dlc_dec_decor [dlc_dec_range_cold_shader] subtitle"}
+{"sid": 5089, "esp": "\"Zona caliente\"", "fra": "\"Stand actif\"", "where": "dlc_dec_decor [dlc_dec_range_hot_shader] subtitle"}
+{"sid": 5090, "esp": "\"Sensor de presión activado\"", "fra": "\"Plaque de pression activée\"", "where": "dlc_dec_decor [dlc_dec_secretplate_shader] subtitle"}
+{"sid": 5091, "esp": "\"Campo de tiro de Rapture\"", "fra": "\"Stand de tir de Rapture\"", "where": "dlc_dec_decor [firingrange_sign] subtitle"}
+{"sid": 5092, "esp": "\"¡Peligro!\"", "fra": "\"Danger !\"", "where": "dlc_dec_decor [dlc_dec_danger_sign] subtitle"}
+{"sid": 5093, "esp": "\"Cámara frigorífica\"", "fra": "\"Chambre froide\"", "where": "dlc_elec_architecture [dlc_elec_coldstorage] subtitle"}
+{"sid": 5094, "esp": "\"Despacho del conservador\"", "fra": "\"Gardien\"", "where": "dlc_elec_architecture [dlc_elec_custodian] subtitle"}
+{"sid": 5095, "esp": "\"Zona reservada para empleados\"", "fra": "\"Réservé au personnel\"", "where": "dlc_elec_architecture [dlc_elec_employeesonly] subtitle"}
+{"sid": 5096, "esp": "\"Caballeros\"", "fra": "\"Messieurs\"", "where": "dlc_elec_architecture [mensroom_diffuse_shader] subtitle"}
+{"sid": 5097, "esp": "\"Damas\"", "fra": "\"Dames\"", "where": "dlc_elec_architecture [womensroom_diffuse_shader] subtitle"}
+{"sid": 5098, "esp": "\"20\"", "fra": "\"20\"", "where": "dlc_elec_decor [longpuddlecalm_reflective] subtitle"}
+{"sid": 5099, "esp": "\"Gran feria\"", "fra": "\"Grande Fête Foraine\"", "where": "dlc_elec_decor [carnivalsign] subtitle"}
+{"sid": 5100, "esp": "\"Control central de Rapture\"", "fra": "\"Contrôle central de Rapture\"", "where": "dlc_elec_decor [eng_nav_sign] subtitle"}
+{"sid": 5101, "esp": "\"Servicios\"", "fra": "\"Toilettes\"", "where": "dlc_elec_decor [restroom_signs] subtitle"}
+{"sid": 5102, "esp": "\"Pianos Champion\"", "fra": "\"Pianos Champion\"", "where": "dlc_elec_decor [dlc_pianos_sub] subtitle"}
+{"sid": 5103, "esp": "\"Despacho de Andrew Ryan\"", "fra": "\"Bureau d'Andrew Ryan\"", "where": "eng_architecture [rapturecentralcontrolsign_diffuse_shader] subtitle"}
+{"sid": 5104, "esp": "\"¡PELIGRO! VAPOR A ALTA PRESIÓN\"", "fra": "\"DANGER ! VAPEUR SOUS PRESSION\"", "where": "eng_decor [caution_steam] subtitle"}
+{"sid": 5105, "esp": "\"Despacho de Andrew Ryan\"", "fra": "\"Contrôle Central de Rapture\"", "where": "eng_decor [eng_nav_sign_centcont] subtitle"}
+{"sid": 5106, "esp": "\"Núcleo de Hephaestus\"", "fra": "\"Noyau d'Héphaïstos\"", "where": "eng_decor [eng_nav_sign_core] subtitle"}
+{"sid": 5107, "esp": "\"Control geotérmico\"", "fra": "\"Contrôle Géothermique\"", "where": "eng_decor [eng_nav_sign_geo] subtitle"}
+{"sid": 5108, "esp": "\"Control de pérdida de calor\"", "fra": "\"Centre de Contrôle de Perte thermique\"", "where": "eng_decor [eng_nav_sign_heatloss] subtitle"}
+{"sid": 5109, "esp": "\"Talleres\"", "fra": "\"Ateliers\"", "where": "eng_decor [eng_nav_sign_work] subtitle"}
+{"sid": 5110, "esp": "\"Ducha y enjuague ocular de emergencia\"", "fra": "\"Collyre et Douche d'urgence\"", "where": "eng_decor [eyewash_sign] subtitle"}
+{"sid": 5111, "esp": "\"¡La seguridad es responsabilidad de todos!\"", "fra": "\"La sécurité est l'affaire de tous !\"", "where": "eng_decor [accidentdays_diffuse_shader] subtitle"}
+{"sid": 5112, "esp": "\"Día de Australia\"", "fra": "\"Australia Day 01-26-1959\"", "where": "eng_decor [australiadayposter_diffuse_shader] subtitle"}
+{"sid": 5113, "esp": "\"Guarda tus herramientas\"", "fra": "\"Posez vos outils\"", "where": "eng_decor [clean_diffuse_shader] subtitle"}
+{"sid": 5114, "esp": "\"¡Aviso! Maquinaria peligrosa\"", "fra": "\"Attention ! Machines-outils dangereuses\"", "where": "eng_decor [dangerousmachinery_diffuse_shader] subtitle"}
+{"sid": 5115, "esp": "\"¡Atención! Maquinaria peligrosa\"", "fra": "\"Attention ! Machines-outils dangereuses\"", "where": "eng_decor [machinery_diffuse_shader] subtitle"}
+{"sid": 5116, "esp": "\"Sin título\"", "fra": "\"Sans titre\"", "where": "entry [levelinfo0] title"}
+{"sid": 5117, "esp": "()", "fra": "()", "where": "entry [levelinfo0] mapuiregions"}
+{"sid": 5118, "esp": "\"Muelle 4\"", "fra": "\"Jetée No 4\"", "where": "fis_architecture [pier_number_4_shader] subtitle"}
+{"sid": 5119, "esp": "\"Muelle 5\"", "fra": "\"Jetée No 5\"", "where": "fis_architecture [pier_number_5_shader] subtitle"}
+{"sid": 5120, "esp": "\"Muelle 6\"", "fra": "\"Jetée No 6\"", "where": "fis_architecture [pier_number_6_shader] subtitle"}
+{"sid": 5121, "esp": "\"Esto es lo que pasa\"", "fra": "\"Voilà ce qui arrive.\"", "where": "fis_decor [cardboardsign_threat_01] subtitle"}
+{"sid": 5122, "esp": "\"Prueba\"", "fra": "\"Preuve\"", "where": "fis_decor [evidencetape_01] subtitle"}
+{"sid": 5123, "esp": "\"Comida para gatos Pussy Cat\"", "fra": "\"Pâtée Minou-Minou\"", "where": "fis_decor [foodcan_catfood] subtitle"}
+{"sid": 5124, "esp": "\"Comida para perros Best Friend\"", "fra": "\"Pâtée Chien Fidèle\"", "where": "fis_decor [foodcan_dogfood] subtitle"}
+{"sid": 5125, "esp": "\"Maíz Arcadia\"", "fra": "\"Maïs d'Arcadie\"", "where": "fis_decor [foodcan_corncan] subtitle"}
+{"sid": 5126, "esp": "\"¡Aviso! Sistemas de alarma de Rapture\"", "fra": "\"Danger ! Systèmes d'alarme de Rapture\"", "where": "fis_decor [security_sign] subtitle"}
+{"sid": 5127, "esp": "\"La seguridad es responsabilidad de todos\"", "fra": "\"La sécurité est l'affaire de tous !\"", "where": "fis_decor [accidentdays_solid_shader] subtitle"}
+{"sid": 5128, "esp": "\"Splicers\"", "fra": "\"Chrosômes\"", "where": "fis_decor [bulletin_board_prodigal_shader] subtitle"}
+{"sid": 5129, "esp": "\"Taberna Fighting McDonagh\"", "fra": "\"Taverne de Fighting Mcdonagh\"", "where": "fis_decor [fightingmcdonoughs_diffuse_shader] subtitle"}
+{"sid": 5130, "esp": "\"Lotz e hijos\"", "fra": "\"Lotz & fils\"", "where": "fis_decor [fishcrate_diffuse_shader] subtitle"}
+{"sid": 5131, "esp": "\"Fontaine\"", "fra": "\"Pêcheries Fontaine\"", "where": "fis_decor [fishcrate_fontaine] subtitle"}
+{"sid": 5132, "esp": "\"Pescados Fontaine\"", "fra": "\"Pêcheries Fontaine\"", "where": "fis_decor [fontainefisheries_diffuse_shader] subtitle"}
+{"sid": 5133, "esp": "\"Pescados Lotz e hijos\"", "fra": "\"Poisson Lotz & Fils\"", "where": "fis_decor [lotzfisheries_diffuse_shader] subtitle"}
+{"sid": 5134, "esp": "\"Cangrejos McCraken\"", "fra": "\"Crabes McCracken\"", "where": "fis_decor [mccrackencrabs_diffuse_shader] subtitle"}
+{"sid": 5135, "esp": "\"Marisco\"", "fra": "\"Fruits de mer\"", "where": "fis_decor [seashineshellfish_diffuse_shader] subtitle"}
+{"sid": 5136, "esp": "\"Contrabandista\"", "fra": "\"Contrebandier\"", "where": "fis_decor [tornsheet_smuggler] subtitle"}
+{"sid": 5137, "esp": "\"Oficina del capitán del puerto\"", "fra": "\"Capitainerie\"", "where": "fis_signage [harbormaster_sign] subtitle"}
+{"sid": 5138, "esp": "\"Cerrado por orden del capitán del puerto\"", "fra": "\"Fermé ! Sur ordre du capitaine du port\"", "where": "fis_signage [closed_diffuse_shader] subtitle"}
+{"sid": 5139, "esp": "\"Capitán del puerto\"", "fra": "\"Capitaine du port\"", "where": "fis_signage [harbormasterfloorsign] subtitle"}
+{"sid": 5140, "esp": "\"Oficina de correos\"", "fra": "\"Jet Postal\"", "where": "fis_signage [jetpostalfloorsign] subtitle"}
+{"sid": 5141, "esp": "\"Muelle inferior\"", "fra": "\"Quai - bas\"", "where": "fis_signage [lower_wharf_sign] subtitle"}
+{"sid": 5142, "esp": "\"The 13th Muse\"", "fra": "\"La 13e Muse\"", "where": "fis_signage [the13thmusefloorsign] subtitle"}
+{"sid": 5143, "esp": "\"Taberna Fighting McDonagh\"", "fra": "\"Le Fighting Mcdonagh\"", "where": "fis_signage [thefightingmcdonaghsfloorsign] subtitle"}
+{"sid": 5144, "esp": "\"Muelle superior\"", "fra": "\"Quai - haut\"", "where": "fis_signage [upper_wharf_sign] subtitle"}
+{"sid": 5145, "esp": "\"Recompensa por información sobre contrabandistas\"", "fra": "\"Récompense pour toute information sur les contrebandiers\"", "where": "fis_signage [wanted01_diffuse_shader] subtitle"}
+{"sid": 5146, "esp": "\"Batisfera\"", "fra": "\"Bathysphère\"", "where": "fxclass [bathyintro] friendlyname"}
+{"sid": 5147, "esp": "\"Aaaaah... urgh... urgh.\"", "fra": "\"Ahhhhhhhhh... Argh... Yughhh.\"", "where": "fxclass [deadpro] friendlyname"}
+{"sid": 5148, "esp": "\"Pez\"", "fra": "\"Poisson\"", "where": "fxclass [fish_flopping] friendlyname"}
+{"sid": 5149, "esp": "\"COMER\"", "fra": "\"MANGER\"", "where": "fxclass [fish_flopping] useverbtext"}
+{"sid": 5150, "esp": "\"Palanca de batisfera\"", "fra": "\"Levier de la Bathysphère\"", "where": "fxclass [int_switch] friendlyname"}
+{"sid": 5151, "esp": "\"ACCIONAR\"", "fra": "\"Tirer\"", "where": "fxclass [int_switch] useverbtext"}
+{"sid": 5152, "esp": "\"Vodka\"", "fra": "\"Vodka\"", "where": "fxclass [vodkabot] friendlyname"}
+{"sid": 5153, "esp": "\"Anulación de emergencia\"", "fra": "\"Arrêt d'urgence\"", "where": "fxclass [wel_elevatorblock] friendlyname"}
+{"sid": 5154, "esp": "\"Radio\"", "fra": "\"Radio\"", "where": "fxclass [wel_intwires] friendlyname"}
+{"sid": 5155, "esp": "\"Whisky\"", "fra": "\"Whisky\"", "where": "fxclass [whiskeybot] friendlyname"}
+{"sid": 5156, "esp": "\"Vino\"", "fra": "\"Vin\"", "where": "fxclass [wine_breakable] friendlyname"}
+{"sid": 5157, "esp": "\"Estado de conducto de recolectora\"", "fra": "\"statut manche des glaneuses\"", "where": "gau_decor [ventlight_switch] subtitle"}
+{"sid": 5158, "esp": "\"Dirección de flujo de terreno de pruebas\"", "fra": "\"Direction du Terrain d'essai\"", "where": "gau_decor [proving_ground_sign] subtitle"}
+{"sid": 5159, "esp": "\"Prueba en marcha - no pasar\"", "fra": "\"Test en cours - Entrée interdite\"", "where": "gau_decor [signtesting_shader] subtitle"}
+{"sid": 5160, "esp": "\"Salida permitida - pasar\"", "fra": "\"Sortie autorisée - entrée\"", "where": "gau_decor [signtesting_shader2] subtitle"}
+{"sid": 5161, "esp": "\"Vacío\"", "fra": "\"Vide\"", "where": "gen_containers [container1] emptystring"}
+{"sid": 5162, "esp": "\"Revisado\"", "fra": "\"Fouillé\"", "where": "gen_containers [container1] searchedstring"}
+{"sid": 5163, "esp": "\"Cajón de almacenaje\"", "fra": "\"Caisse de stockage\"", "where": "gen_containers [storage_container_placeholder_fab_0] friendlyname"}
+{"sid": 5164, "esp": "\"La visión de un hombre\\nLa salvación de todos\"", "fra": "\"La vision d'un homme - Le Salut de L'Humanité\"", "where": "gen_decor [rapturehomage_shader] subtitle"}
+{"sid": 5165, "esp": "\"Traidor genético\"", "fra": "\"Génétraître\"", "where": "gen_decor [decor_genetraitor_shader] subtitle"}
+{"sid": 5166, "esp": "\"Unidad de primeros auxilios\"", "fra": "\"Unité de premiers soins\"", "where": "gen_decor [tv_wall_screen_diffuse_1_shader] subtitle"}
+{"sid": 5167, "esp": "\"La gran cadena\"", "fra": "\"La Grande Chaîne\"", "where": "gen_fine_art [great_chain] subtitle"}
+{"sid": 5168, "esp": "\"ADAM niega cualquier excusa para no ser hermosa\"", "fra": "\"Avec l'Adam, plus d'excuses pour ne pas être beau\"", "where": "gen_graffiti [adam_blood2_diffuse_shader] subtitle"}
+{"sid": 5169, "esp": "\"ADAM niega cualquier excusa\"", "fra": "\"Plus d'excuses avec l'ADAM !\"", "where": "gen_graffiti [adam_blood_diffuse_shader] subtitle"}
+{"sid": 5170, "esp": "\"Atlas te observa\"", "fra": "\"Atlas vous regarde\"", "where": "gen_graffiti [atlas_diffuse_shader] subtitle"}
+{"sid": 5171, "esp": "\"¡Puta!\"", "fra": "\"Traînée !\"", "where": "gen_graffiti [bitch_diffuse_shader] subtitle"}
+{"sid": 5172, "esp": "\"¡Puta!\"", "fra": "\"Catin !\"", "where": "gen_graffiti [bitch_red] subtitle"}
+{"sid": 5173, "esp": "\"Era F\"", "fra": "\"C'était F\"", "where": "gen_graffiti [itwasf] subtitle"}
+{"sid": 5174, "esp": "\"El espectáculo debe continuar\"", "fra": "\"Le spectacle doit continuer\"", "where": "gen_graffiti [show_must_go_on_diffuse_shader] subtitle"}
+{"sid": 5175, "esp": "\"Splicer\"", "fra": "\"Chrosôme\"", "where": "gen_graffiti [splicer_blood] subtitle"}
+{"sid": 5176, "esp": "\"No acercarse\"", "fra": "\"N'approchez pas\"", "where": "gen_graffiti [stay_away_diffuse_shader] subtitle"}
+{"sid": 5177, "esp": "\"Ladrón\"", "fra": "\"Voleur\"", "where": "gen_graffiti [thief_blood_diffuse_shader] subtitle"}
+{"sid": 5178, "esp": "\"No deberías haber venido\"", "fra": "\"Vous n'auriez pas dû venir\"", "where": "gen_graffiti [warning_diffuse_white] subtitle"}
+{"sid": 5179, "esp": "\"FELIZ AÑO NUEVO\"", "fra": "\"BONNE ANNÉE\"", "where": "gen_new_year [happynewyear_shader] subtitle"}
+{"sid": 5180, "esp": "\"FELIZ AÑO NUEVO 1961\"", "fra": "\"BONNE ANNÉE 1961\"", "where": "gen_new_year [restaurant_banner_shader] subtitle"}
+{"sid": 5181, "esp": "\"Traje de Big Daddy\"", "fra": "\"Combinaison de Protecteur\"", "where": "gen_physics [dyn_hangingrosiesuit] friendlyname"}
+{"sid": 5182, "esp": "\"Cajón\"", "fra": "\"Caisse\"", "where": "gen_physics [dyn_fishcrate] friendlyname"}
+{"sid": 5183, "esp": "\"Cerveza 123\"", "fra": "\"Bière 123\"", "where": "gen_signs [123beer_diffuse_lit_shader] subtitle"}
+{"sid": 5184, "esp": "\"Cerveza 111 Horse Ale\"", "fra": "\"Bière 111 Horse\"", "where": "gen_signs [12horse_shader] subtitle"}
+{"sid": 5185, "esp": "\"Taberna 13th Muse\"", "fra": "\"Taverne de la 13e Muse\"", "where": "gen_signs [13th_muse_diffuse_shader] subtitle"}
+{"sid": 5186, "esp": "\"13th Muse\"", "fra": "\"13e Muse\"", "where": "gen_signs [13th_muse_revised] subtitle"}
+{"sid": 5187, "esp": "\"Toast Of The Town\"", "fra": "\"Toast suprême\"", "where": "gen_signs [ad_07_toaster_unlit] subtitle"}
+{"sid": 5188, "esp": "\"Cigarrillos Anchor\"", "fra": "\"Cigarettes Anchor\"", "where": "gen_signs [ad_08_cigs_unlit] subtitle"}
+{"sid": 5189, "esp": "\"¡Plásmidos gratis en Odontología Dandy Dental!\"", "fra": "\"Plasmides gratuits à la Dent du Dandy !\"", "where": "gen_signs [dandy_dental_psa_shader] subtitle"}
+{"sid": 5190, "esp": "\"Fontaine Futuristics\"", "fra": "\"Fontaine Futuristics\"", "where": "gen_signs [dictaphone_ad] subtitle"}
+{"sid": 5191, "esp": "\"¡Evolución en una botella!\"", "fra": "\"L'évolution dans une bouteille !\"", "where": "gen_signs [evolution_wide] subtitle"}
+{"sid": 5192, "esp": "\"Acceso de emergencia\"", "fra": "\"Sas d'urgence\"", "where": "gen_signs [emergency_access] subtitle"}
+{"sid": 5193, "esp": "\"Solo personal autorizado\"", "fra": "\"Réservé au personnel\"", "where": "gen_signs [employees_only_diffuse_shader] subtitle"}
+{"sid": 5194, "esp": "\"Salida\"", "fra": "\"Sortie\"", "where": "gen_signs [exit_sign] subtitle"}
+{"sid": 5195, "esp": "\"Visita el Jardín de las Recolectoras\"", "fra": "\"Visitez le Jardin des Glaneuses\"", "where": "gen_signs [gatherergardensign] subtitle"}
+{"sid": 5196, "esp": "\"Orfanato de Fontaine\"", "fra": "\"Fontaine tend la main aux petites gens\"", "where": "gen_signs [helpinghands_unlit] subtitle"}
+{"sid": 5197, "esp": "\"¡Atención! Tengan sus identificaciones listas.\"", "fra": "\"Attention ! Préparez vos papiers d'identité !\"", "where": "gen_signs [id_cards_ready] subtitle"}
+{"sid": 5198, "esp": "\"Baile abajo\"", "fra": "\"Dancing en bas\"", "where": "gen_signs [kashmir_dancing] subtitle"}
+{"sid": 5199, "esp": "\"Orfanato Little Sisters\"", "fra": "\"Orphelinat des Petites Soeurs\"", "where": "gen_signs [littlesistersorphanage_unlit] subtitle"}
+{"sid": 5200, "esp": "\"Plásmidos\"", "fra": "\"Plasmides\"", "where": "gen_signs [neon_plasmids_emissive_shader] subtitle"}
+{"sid": 5201, "esp": "\"Tubo neumático\"", "fra": "\"Tube pneumatique\"", "where": "gen_signs [pneumo_sign_ff131_shader] subtitle"}
+{"sid": 5202, "esp": "\"Albergue Fontaine para pobres\"", "fra": "\"Foyer Fontaine pour les Pauvres\"", "where": "gen_signs [poorhouse_2_sign_unlit] subtitle"}
+{"sid": 5203, "esp": "\"Abierto de Rapture - Patrocinado por Telequinesis\"", "fra": "\"Open de Rapture - Sponsorisé par Télékinésie\"", "where": "gen_signs [raptureopen_shader] subtitle"}
+{"sid": 5204, "esp": "\"Metro de Rapture\"", "fra": "\"Métro de Rapture\"", "where": "gen_signs [rapture_metro] subtitle"}
+{"sid": 5205, "esp": "\"¡Liquidación por cierre de negocio!\"", "fra": "\"Liquidation totale !\"", "where": "gen_signs [sandwich_sale_diffuse_shader] subtitle"}
+{"sid": 5206, "esp": "\"¡Se abrillantan zapatos!\"", "fra": "\"Nous cirons vos chaussures !\"", "where": "gen_signs [sandwich_shoe_shine_diffuse_shader] subtitle"}
+{"sid": 5207, "esp": "\"¡Atención! ¡Suelo mojado!\"", "fra": "\"Attention ! Sol mouillé !\"", "where": "gen_signs [sandwich_wet_floor_diffuse_shader] subtitle"}
+{"sid": 5208, "esp": "\"¡Aviso! Protegido mediante seguridad\"", "fra": "\"Avertissement ! Protégé par un système de sécurité\"", "where": "gen_signs [security_plaque] subtitle"}
+{"sid": 5209, "esp": "\"Batisfera a Fort Frolic\"", "fra": "\"Bathysphère vers la Forteresse Folâtre\"", "where": "gen_signs [signs_eng_shader_bathtofortfrolic] subtitle"}
+{"sid": 5210, "esp": "\"Batisfera a Point Prometheus\"", "fra": "\"Bathysphère vers la Pointe Prométhée\"", "where": "gen_signs [signs_eng_shader_bathtopointprometheus] subtitle"}
+{"sid": 5211, "esp": "\"Mantenimiento de batisferas\"", "fra": "\"Maintenance Bathysphère\"", "where": "gen_signs [signs_eng_shader_bathyspheremaint] subtitle"}
+{"sid": 5212, "esp": "\"Dependencias del personal\"", "fra": "\"Quartiers de l'équipage\"", "where": "gen_signs [signs_eng_shader_crewquarters] subtitle"}
+{"sid": 5213, "esp": "\"Núcleo inferior\"", "fra": "\"Noyau - bas\"", "where": "gen_signs [signs_eng_shader_lowercore] subtitle"}
+{"sid": 5214, "esp": "\"Despacho del supervisor Kyburz\"", "fra": "\"Bureau du Superviseur Kyburz\"", "where": "gen_signs [signs_eng_shader_officeofwahl] subtitle"}
+{"sid": 5215, "esp": "\"Núcleo superior\"", "fra": "\"Noyau - haut\"", "where": "gen_signs [signs_eng_shader_uppercore] subtitle"}
+{"sid": 5216, "esp": "\"Control de ventilación\"", "fra": "\"Contrôle de ventilation\"", "where": "gen_signs [signs_eng_shader_vent] subtitle"}
+{"sid": 5217, "esp": "\"Corazón del bosque\"", "fra": "\"Coeur de la Forêt\"", "where": "gen_signs [signs_hydro_shader_heart] subtitle"}
+{"sid": 5218, "esp": "\"Colinas ondulantes\"", "fra": "\"Collines roulantes\"", "where": "gen_signs [signs_hydro_shader_hills] subtitle"}
+{"sid": 5219, "esp": "\"Jardín de té\"", "fra": "\"Closerie des Théiers\"", "where": "gen_signs [signs_hydro_shader_teagarden] subtitle"}
+{"sid": 5220, "esp": "\"Jardines acuáticos\"", "fra": "\"Jardins aquatiques\"", "where": "gen_signs [signs_hydro_shader_watergardens] subtitle"}
+{"sid": 5221, "esp": "\"Gruta de la cascada\"", "fra": "\"Grottes de la Cascade\"", "where": "gen_signs [signs_hydro_shader_waterfall] subtitle"}
+{"sid": 5222, "esp": "\"Al pabellón médico\"", "fra": "\"Vers le Centre médical\"", "where": "gen_signs [signs_shader_medical] subtitle"}
+{"sid": 5223, "esp": "\"Pabellón médico\"", "fra": "\"Pavillon médical\"", "where": "gen_signs [signs_shader_medicalpav] subtitle"}
+{"sid": 5224, "esp": "\"A Neptune\"", "fra": "\"Vers Neptune\"", "where": "gen_signs [signs_shader_neptune] subtitle"}
+{"sid": 5225, "esp": "\"A cirugía\"", "fra": "\"Vers l'Aile chirurgicale\"", "where": "gen_signs [signs_shader_surgery] subtitle"}
+{"sid": 5226, "esp": "\"Por aquí\"", "fra": "\"Par ici\"", "where": "gen_signs [signs_shader_thisway] subtitle"}
+{"sid": 5227, "esp": "\"Clínica gratuita\"", "fra": "\"Clinique gratuite\"", "where": "gen_signs [signs_slums] subtitle"}
+{"sid": 5228, "esp": "\"Autopsia\"", "fra": "\"Autopsie\"", "where": "gen_signs [wd_signage_shader_autopsy] subtitle"}
+{"sid": 5229, "esp": "\"Laboratorio\"", "fra": "\"Laboratoire\"", "where": "gen_signs [wd_signage_shader_lab] subtitle"}
+{"sid": 5230, "esp": "\"Salón\"", "fra": "\"Salon\"", "where": "gen_signs [wd_signage_shader_lounge] subtitle"}
+{"sid": 5231, "esp": "\"Suministros\"", "fra": "\"Entrepôt\"", "where": "gen_signs [wd_signage_shader_supply] subtitle"}
+{"sid": 5232, "esp": "\"Dra. B. Tenenbaum\"", "fra": "\"Docteur B. Tenenbaum\"", "where": "gen_signs [wd_signage_shader] subtitle"}
+{"sid": 5233, "esp": "\"Bienvenidos a Rapture - La oportunidad aguarda\"", "fra": "\"Bienvenue à Rapture - Le rêve à portée de main\"", "where": "gen_signs [welcome_rapture_diffuse_shader] subtitle"}
+{"sid": 5234, "esp": "\"Esclusa activa\"", "fra": "\"Sas activé\"", "where": "gen_signs [airlockactive_diffuse_shader] subtitle"}
+{"sid": 5235, "esp": "\"Un hombre construye.\\nUn parásito exige su parte.\"", "fra": "\"L'Homme bâtit, le Parasite demande ''Où est ma part ?''\"", "where": "gen_signs [banner01_diffuse_shader] subtitle"}
+{"sid": 5236, "esp": "\"Tenemos derecho al sudor\\nde nuestra propia frente.\"", "fra": "\"Le fruit de notre labeur nous revient\"", "where": "gen_signs [banner02_diffuse_shader] subtitle"}
+{"sid": 5237, "esp": "\"El altruismo es la raíz\\nde todos los males.\"", "fra": "\"L'altruisme est la base de toute vilenie\"", "where": "gen_signs [banner03_diffuse_shader] subtitle"}
+{"sid": 5238, "esp": "\"Los grandes no estarán\\nconstreñidos por los pequeños.\"", "fra": "\"Les Grands ne seront pas humiliés par les Petits\"", "where": "gen_signs [banner04_diffuse_shader] subtitle"}
+{"sid": 5239, "esp": "\"El artista no debería\\ntemer al censor.\"", "fra": "\"L'Artiste ne craindra pas la censure\"", "where": "gen_signs [banner05_diffuse_shader] subtitle"}
+{"sid": 5240, "esp": "\"Propaganda\"", "fra": "\"Propagande\"", "where": "gen_signs [banner06_diffuse_shader] subtitle"}
+{"sid": 5241, "esp": "\"La gran cadena\\nla guía nuestra mano.\"", "fra": "\"La Grande Chaîne est guidée par notre Main\"", "where": "gen_signs [banner08_diffuse_shader] subtitle"}
+{"sid": 5242, "esp": "\"La gran cadena\\nde la Industria\\nnos ata y nos une.\"", "fra": "\"La Grande Chaîne de l'Industrie nous lie et nous unit\"", "where": "gen_signs [banner09_diffuse_shader] subtitle"}
+{"sid": 5243, "esp": "\"Ni dioses ni reyes.\\nSólo el hombre.\"", "fra": "\"Ni Dieu ni Roi. Le pouvoir à l'Homme.\"", "where": "gen_signs [banner10_diffuse_shader] subtitle"}
+{"sid": 5244, "esp": "\"Cierre de seguridad\"", "fra": "\"Verrouillage de sécurité\"", "where": "gen_signs [bulletin_scrolling_sign_diffuse_b_shader] subtitle"}
+{"sid": 5245, "esp": "\"Boletín de hoy\"", "fra": "\"Bulletin du jour\"", "where": "gen_signs [bulletin_scrolling_sign_diffuse_shader] subtitle"}
+{"sid": 5246, "esp": "\"Se disparará a los ladrones en el acto\"", "fra": "\"Les pillards seront abattus\"", "where": "gen_signs [burglarsshotonsight_shader] subtitle"}
+{"sid": 5247, "esp": "\"Frutas Fontaine\"", "fra": "\"Fruits Fontaine\"", "where": "gen_signs [fontaine_shader] subtitle"}
+{"sid": 5248, "esp": "\"Teatro Footlight\"", "fra": "\"Théâtre de l'esplanade\"", "where": "gen_signs [footlight_theatre_diffuse_shader] subtitle"}
+{"sid": 5249, "esp": "\"Gardner AAA Delux Modern\"", "fra": "\"Gardner AAA Deluxe Moderne\"", "where": "gen_signs [gardner_shader] subtitle"}
+{"sid": 5250, "esp": "\"Restaurante Kashmir\"", "fra": "\"Restaurant du Kashmir\"", "where": "gen_signs [kashmir_restaurant_diffuse_shader] subtitle"}
+{"sid": 5251, "esp": "\"Feria agrícola\"", "fra": "\"Marché\"", "where": "gen_signs [market_diffuse_shader] subtitle"}
+{"sid": 5252, "esp": "\"Baile de máscaras 1959\"", "fra": "\"Bal masqué, année 1959\"", "where": "gen_signs [masqueradeball_shader] subtitle"}
+{"sid": 5253, "esp": "\"Tarifa por hora: 50 A\"", "fra": "\"Tarif horaire : 50 A\"", "where": "gen_signs [neonbox_rate_emissive_shader] subtitle"}
+{"sid": 5254, "esp": "\"Habitaciones disponibles\"", "fra": "\"Chambre à louer\"", "where": "gen_signs [neonbox_rent_emissive_shader] subtitle"}
+{"sid": 5255, "esp": "\"Atención. El negocio permanecerá cerrado hasta el fin del toque de queda.\"", "fra": "\"A l'attention de la clientèle : nous sommes fermés pendant toute la durée du couvre-feu.\"", "where": "gen_signs [note_closed_shader] subtitle"}
+{"sid": 5256, "esp": "\"Abierto\"", "fra": "\"Ouvert\"", "where": "gen_signs [open_diffuse_shader] subtitle"}
+{"sid": 5257, "esp": "\"Cerveza Poseidón Pilsner\"", "fra": "\"Pilsner Poséidon\"", "where": "gen_signs [poseidonpilsner_diffuse_shader] subtitle"}
+{"sid": 5258, "esp": "\"Cerveza Ryan Club Ale\"", "fra": "\"Bière blonde - Ryan Club\"", "where": "gen_signs [ryanclub_diffuse_shader] subtitle"}
+{"sid": 5259, "esp": "\"Seahorse\"", "fra": "\"L'Hippocampe\"", "where": "gen_signs [seahorse_diffuse_shader] subtitle"}
+{"sid": 5260, "esp": "\"Baliza de seguridad - ¡Enciéndelos!\"", "fra": "\"Balise de Sécurité - Détendez-vous !\"", "where": "gen_signs [securitybeacon_shader] subtitle"}
+{"sid": 5261, "esp": "\"Metro\"", "fra": "\"Métro\"", "where": "gen_signs [sign_metro_shader] subtitle"}
+{"sid": 5262, "esp": "\"Notificación para presentarse\"", "fra": "\"Avis aux habitants\"", "where": "gen_signs [sign_notice_shader] subtitle"}
+{"sid": 5263, "esp": "\"Crematorio\"", "fra": "\"Crématorium\"", "where": "gen_signs [signs_b_shader_crematorium] subtitle"}
+{"sid": 5264, "esp": "\"Zona de servicios de odontología\"", "fra": "\"Soins dentaires\"", "where": "gen_signs [signs_b_shader_dental] subtitle"}
+{"sid": 5265, "esp": "\"Zona de servicios funerarios\"", "fra": "\"Pompes funèbres\"", "where": "gen_signs [signs_b_shader_funeral] subtitle"}
+{"sid": 5266, "esp": "\"Zona de servicios de pacientes externos\"", "fra": "\"Consultations externes\"", "where": "gen_signs [signs_b_shader_outpatient] subtitle"}
+{"sid": 5267, "esp": "\"Salón Sophia - Alta costura\"", "fra": "\"Sophia Salon - Le fin du fin de la mode\"", "where": "gen_signs [sophia_shader] subtitle"}
+{"sid": 5268, "esp": "\"Telequinesis - ¡La mente sobre la materia!\"", "fra": "\"Télékinésie - L'Esprit plus Fort que la Matière !\"", "where": "gen_signs [telekinesis_shader] subtitle"}
+{"sid": 5269, "esp": "\"Teletransporte - ¡Desplázate al instante!\"", "fra": "\"Téléportation - Allez-y plus vite !\"", "where": "gen_signs [teleportation_shader] subtitle"}
+{"sid": 5270, "esp": "\"¡Escoge tu plásmido y evoluciona!\"", "fra": "\"Choisissez vos plasmides et évoluez !\"", "where": "gen_signs [welcomemural_shader] subtitle"}
+{"sid": 5271, "esp": "\"Bodega\"", "fra": "\"Vins fins\"", "where": "gen_signs [winery_diffuse_shader] subtitle"}
+{"sid": 5272, "esp": "\"Cerveza Wissmuller\"", "fra": "\"Bière Wissmuller\"", "where": "gen_signs [wissmuller_diffuse_lit_shader] subtitle"}
+{"sid": 5273, "esp": "\"¡Larga distancia Rapture!\"", "fra": "\"Rapture longue distance !\"", "where": "gen_signs [ad_phone] subtitle"}
+{"sid": 5274, "esp": "\"Mercado\"", "fra": "\"Marché\"", "where": "gen_signs [market_diffuse] subtitle"}
+{"sid": 5275, "esp": "\"Cierre de negocio hasta fin de toque de queda.\"", "fra": "\"Fermé pendant toute la durée du couvre-feu.\"", "where": "gen_signs [note_closed] subtitle"}
+{"sid": 5276, "esp": "\"Peras Top Card\"", "fra": "\"Poires Top Card\"", "where": "hyd_advertisements [plaster_pears] subtitle"}
+{"sid": 5277, "esp": "\"Batatas Champ\"", "fra": "\"Patates douces Champ\"", "where": "hyd_advertisements [plaster_potatoes] subtitle"}
+{"sid": 5278, "esp": "\"Manzanas Topaz\"", "fra": "\"Pommes Topaz\"", "where": "hyd_advertisements [stonewall_apples] subtitle"}
+{"sid": 5279, "esp": "\"Naranjas Belt\"", "fra": "\"Oranges Belt\"", "where": "hyd_advertisements [stonewall_oranges] subtitle"}
+{"sid": 5280, "esp": "\"Bayas Morning\"", "fra": "\"Baies du Matin\"", "where": "hyd_decor [fruit_crate_label1_shader] subtitle"}
+{"sid": 5281, "esp": "\"Manzanas First Class\"", "fra": "\"Pommes 1er choix\"", "where": "hyd_decor [fruit_crate_label2_shader] subtitle"}
+{"sid": 5282, "esp": "\"Manzanas Lady Venus\"", "fra": "\"Pommes Lady Venus\"", "where": "hyd_decor [fruit_crate_label3_shader] subtitle"}
+{"sid": 5283, "esp": "\"Fruta Good News\"", "fra": "\"Fruits Bonjus\"", "where": "hyd_decor [fruit_crate_label4_shader] subtitle"}
+{"sid": 5284, "esp": "\"Fruta Porky Brand\"", "fra": "\"Fruits Porky\"", "where": "hyd_decor [fruit_crate_label5_shader] subtitle"}
+{"sid": 5285, "esp": "\"Nebulizador\"", "fra": "\"Contrôle Central de Brumisation\"", "where": "hyd_decor [hydstation_switch] subtitle"}
+{"sid": 5286, "esp": "\"Peligro biológico\"", "fra": "\"Risque biologique\"", "where": "hyd_decor [sign_biohazard_shader] subtitle"}
+{"sid": 5287, "esp": "\"Trastero\"", "fra": "\"Réserve\"", "where": "hyd_decor [sign_dirt_rooma] subtitle"}
+{"sid": 5288, "esp": "\"Vivero: Flora modificada\"", "fra": "\"Pépinière : flore modifiée\"", "where": "hyd_decor [sign_fern_rooma_shader] subtitle"}
+{"sid": 5289, "esp": "\"Vivero: Flora natural\"", "fra": "\"Pépinière : flore naturelle\"", "where": "hyd_decor [sign_fern_roomb] subtitle"}
+{"sid": 5290, "esp": "\"¡Atención! Material genético modificado\"", "fra": "\"Avertissement : matériel génétique modifié\"", "where": "hyd_decor [sign_genetic_shader] subtitle"}
+{"sid": 5291, "esp": "\"Atalaya de Colinas ondulantes\"", "fra": "\"Poste d'observation de Collines roulantes\"", "where": "hyd_decor [sign_lookout_shader] subtitle"}
+{"sid": 5292, "esp": "\"Puesto de bombeo de noria hidráulica\"", "fra": "\"Salle de la roue hydraulique\"", "where": "hyd_decor [sign_pump_house_shader] subtitle"}
+{"sid": 5293, "esp": "\"Control de humo\"", "fra": "\"Commande Fumée\"", "where": "hyd_decor [smoker_control_diffuse_shader] subtitle"}
+{"sid": 5294, "esp": "\"Plantación de árboles\"", "fra": "\"verger\"", "where": "hyd_decor [arcadia_sign2_farm] subtitle"}
+{"sid": 5295, "esp": "\"Colinas ondulantes\"", "fra": "\"collines roulantes\"", "where": "hyd_decor [arcadia_sign2_hills] subtitle"}
+{"sid": 5296, "esp": "\"Al mercado\"", "fra": "\"vers le Marché\"", "where": "hyd_decor [arcadia_sign2_market] subtitle"}
+{"sid": 5297, "esp": "\"Mercado\"", "fra": "\"marché\"", "where": "hyd_decor [arcadia_sign_market] subtitle"}
+{"sid": 5298, "esp": "\"Cierre de acceso al laboratorio\"", "fra": "\"Accès au laboratoire\"", "where": "hyd_decor [blastdooroverride_diffuse_shader] subtitle"}
+{"sid": 5299, "esp": "\"Acceso al canal\"", "fra": "\"Accès au canal\"", "where": "hyd_decor [canalaccess_diffuse_shader] subtitle"}
+{"sid": 5300, "esp": "\"Feria agrícola\"", "fra": "\"Marché champêtre\"", "where": "hyd_decor [farmers_market_sign_diffuse_shader] subtitle"}
+{"sid": 5301, "esp": "\"Fertilizante\"", "fra": "\"Engrais\"", "where": "hyd_decor [fertilizer_shader] subtitle"}
+{"sid": 5302, "esp": "\"Arcadia - Un lugar donde evadirse\"", "fra": "\"Arcadie, le dépaysement garanti\"", "where": "hyd_decor [poster1_shader] subtitle"}
+{"sid": 5303, "esp": "\"Arcadia - El lugar de vacaciones de Rapture\"", "fra": "\"Arcadie, le club de vacances de Rapture\"", "where": "hyd_decor [poster2_shader] subtitle"}
+{"sid": 5304, "esp": "\"Arcadia - La zona de recreo de Rapture\"", "fra": "\"Arcadie. Loisirs et harmonie\"", "where": "hyd_decor [poster4_shader] subtitle"}
+{"sid": 5305, "esp": "\"Arcadia - Un lugar donde evadirse\"", "fra": "\"Arcadie, un lieu pour s'évader\"", "where": "hyd_decor [poster5_shader] subtitle"}
+{"sid": 5306, "esp": "\"Arcadia - Maravilla silvana\"", "fra": "\"Arcadie, la merveille sylvestre\"", "where": "hyd_decor [poster6_shader] subtitle"}
+{"sid": 5307, "esp": "\"¡Cuidado con las abejas!\"", "fra": "\"Ça pique !\"", "where": "hyd_decor [sign_beesafe_shader] subtitle"}
+{"sid": 5308, "esp": "\"Laboratorio de investigación de\\nla profesora Julie Langford\"", "fra": "\"Laboratoire de recherche du professeur Julie Langford\"", "where": "hyd_decor [sign_langford_shader] subtitle"}
+{"sid": 5309, "esp": "\"Laboratorio de investigación de la profesora Julie Langford\"", "fra": "\"Laboratoire de recherche du professeur Julie Langford\"", "where": "hyd_decor [sign_langford_up_shader] subtitle"}
+{"sid": 5310, "esp": "\"Estación de batisferas\"", "fra": "\"Station Bathysphère\"", "where": "hyd_decor [stonebathysphere_diffuse_shader] subtitle"}
+{"sid": 5311, "esp": "\"Arcadia Glens\"", "fra": "\"Vallons d'Arcadie\"", "where": "hyd_navigation [hyd_plaque_sign_arcadiaglens] subtitle"}
+{"sid": 5312, "esp": "\"Point Prometheus\"", "fra": "\"Pointe Promethée\"", "where": "hyd_navigation [hyd_plaque_sign_pointprometheus_diffuse_shader] subtitle"}
+{"sid": 5313, "esp": "\"Puesto de bombeo\"", "fra": "\"Salle des machines\"", "where": "hyd_navigation [hyd_plaque_sign_pumproom] subtitle"}
+{"sid": 5314, "esp": "\"Colinas ondulantes\"", "fra": "\"Collines Roulantes\"", "where": "hyd_navigation [hyd_plaque_sign_rollinghills] subtitle"}
+{"sid": 5315, "esp": "\"Arcadia\"", "fra": "\"Arcadie\"", "where": "hyd_navigation [hyd_plaque_sign_arcadia] subtitle"}
+{"sid": 5316, "esp": "\"Colmenar Silverwing\"", "fra": "\"Rucher Silerwing\"", "where": "hyd_navigation [hyd_plaque_sign_silverwingapiary] subtitle"}
+{"sid": 5317, "esp": "\"Bodega Worley\"", "fra": "\"Cave à vins Worley\"", "where": "hyd_navigation [hyd_plaque_sign_worleywinery] subtitle"}
+{"sid": 5318, "esp": "\"Rolling Hills\"", "fra": "\"Collines Roulantes\"", "where": "hyd_navigation [shader_hyd_rolling_hills] subtitle"}
+{"sid": 5319, "esp": "\"Granja de árboles\"", "fra": "\"Verger\"", "where": "hyd_navigation [tree_farm] subtitle"}
+{"sid": 5320, "esp": "\"Casino Pharaoh's Fortune\"", "fra": "\"La fortune du Pharaon - Casino\"", "where": "int_billboards [billboard_ad_a_shader] subtitle"}
+{"sid": 5321, "esp": "\"Eve's Garden\"", "fra": "\"Le Jardin d'Eve\"", "where": "int_billboards [billboard_ad_b_shader] subtitle"}
+{"sid": 5322, "esp": "\"Ryan's Raiders contra Equipo Fontaine\"", "fra": "\"Les Ryan Raiders contre la Team Fontaine\"", "where": "int_billboards [billboard_ad_c_shader] subtitle"}
+{"sid": 5323, "esp": "\"Arte\"", "fra": "\"Art\"", "where": "int_lighthouse [medallion_art_shader] subtitle"}
+{"sid": 5324, "esp": "\"Industria\"", "fra": "\"Industrie\"", "where": "int_lighthouse [medallion_business_shader] subtitle"}
+{"sid": 5325, "esp": "\"Ciencia\"", "fra": "\"Science\"", "where": "int_lighthouse [medallion_science_shader] subtitle"}
+{"sid": 5326, "esp": "\"'¿En qué país hay un sitio\\npara gente como yo?'\\nAndrew Ryan\"", "fra": "\"''Quel pays pour moi et mes semblables ?'' - Andrew Ryan\"", "where": "int_lighthouse [plaquebox_shader] subtitle"}
+{"sid": 5327, "esp": "\"Comida\"", "fra": "\"Nourriture\"", "where": "mar_decor [sign_neon_food_shader] subtitle"}
+{"sid": 5328, "esp": "\"Apiario Silverwing\"", "fra": "\"Rucher Silverwing\"", "where": "mar_decor [silverwings_apiary_diffuse_shader] subtitle"}
+{"sid": 5329, "esp": "\"Terminal U-Invent\"", "fra": "\"ManuFact\"", "where": "ma_crafting [craftingmachine] subtitle"}
+{"sid": 5330, "esp": "\"Banco genético\"", "fra": "\"Génothèque\"", "where": "ma_plasmid_equip [plasmid_texture_2_diffuse_shader] subtitle"}
+{"sid": 5331, "esp": "\"Desconexión de bots\"", "fra": "\"Panneau de Sécurité\"", "where": "ma_security [securitystation_sign] subtitle"}
+{"sid": 5332, "esp": "\"Circus of Values\"", "fra": "\"Farandole des Prix\"", "where": "ma_vending [vending_shader] subtitle"}
+{"sid": 5333, "esp": "\"Poder para el pueblo - Fontaine Futuristics\"", "fra": "\"Le Pouvoir au Peuple - Fontaine Futuristics\"", "where": "ma_weaponupgrade [gunwflagpiece_diffuse_shader] subtitle"}
+{"sid": 5334, "esp": "\"Cerrado\"", "fra": "\"Fermé\"", "where": "ma_weaponupgrade [closed_diffuse_shader] subtitle"}
+{"sid": 5335, "esp": "\"Atención médica de lujo - Grupo médico Rapture\"", "fra": "\"Service des soins de prestige - Centre médical Rapture\"", "where": "med_architecture [med_sign_premiumcareservice] subtitle"}
+{"sid": 5336, "esp": "\"Atención médica de lujo - Grupo médico Rapture - 2\"", "fra": "\"Soins de prestige - Centre médical Rapture 3\"", "where": "med_architecture [med_sign_room2_shader] subtitle"}
+{"sid": 5337, "esp": "\"Atención médica de lujo - Grupo médico Rapture - 3\"", "fra": "\"Soins de prestige - Centre médical Rapture 3\"", "where": "med_architecture [med_sign_room3_shader] subtitle"}
+{"sid": 5338, "esp": "\"Seguridad - Acceso de emergencia\"", "fra": "\"Sécurité - Sas d'urgence\"", "where": "med_furniture [medical_control_housing_diffuse_shader] subtitle"}
+{"sid": 5339, "esp": "\"Cuarentena\"", "fra": "\"Quarantaine\"", "where": "med_signs [med_quarantine_switch] subtitle"}
+{"sid": 5340, "esp": "\"Ante todo, no hacer daño\"", "fra": "\"Avant tout, ne nuisez à personne.\"", "where": "med_signs [aboveall_shader] subtitle"}
+{"sid": 5341, "esp": "\"Odontología Dandy Dental\"", "fra": "\"La dent du Dandy\"", "where": "med_signs [dandy_dental_sign_new] subtitle"}
+{"sid": 5342, "esp": "\"Grupo de vida y salud Enwell\"", "fra": "\"Groupe Enwell - Assurances Vie & Santé\"", "where": "med_signs [insurance_sign_shader] subtitle"}
+{"sid": 5343, "esp": "\"Devolución de llaves\"", "fra": "\"Retour clés\"", "where": "med_signs [key_return_sign] subtitle"}
+{"sid": 5344, "esp": "\"Servicios funerarios\"", "fra": "\"Pompes funèbres\"", "where": "med_signs [med_floor_sign_funeral] subtitle"}
+{"sid": 5345, "esp": "\"Consultas externas\"", "fra": "\"Dispensaire\"", "where": "med_signs [med_floor_sign_outpatient] subtitle"}
+{"sid": 5346, "esp": "\"Cirugía\"", "fra": "\"Chirurgie\"", "where": "med_signs [med_floor_sign_surgery] subtitle"}
+{"sid": 5347, "esp": "\"Odontología\"", "fra": "\"Soins dentaires\"", "where": "med_signs [med_floor_signs_dentistry] subtitle"}
+{"sid": 5348, "esp": "\"Sala de pacientes\"", "fra": "\"Salon des patients\"", "where": "med_signs [med_floor_signs_lounge] subtitle"}
+{"sid": 5349, "esp": "\"La Vita-Cámara\"", "fra": "\"La Vita-Chambre\"", "where": "med_signs [resurrection_station_ad_shader] subtitle"}
+{"sid": 5350, "esp": "\"Vita-Cámara\"", "fra": "\"Vita-Chambre\"", "where": "med_signs [resurrection_station_sign_diffuse_shader] subtitle"}
+{"sid": 5351, "esp": "\"Inventario de seguridad\"", "fra": "\"Inventaire de Sécurité\"", "where": "med_signs [securityinventory_shader] subtitle"}
+{"sid": 5352, "esp": "\"¡Un imperativo moral!\"", "fra": "\"Un impératif moral !\"", "where": "med_signs [stienman_graffiti1_shader] subtitle"}
+{"sid": 5353, "esp": "\"Surgical Discounters\"", "fra": "\"Chirurgie abordable\"", "where": "med_signs [surgical_discounters_shader] subtitle"}
+{"sid": 5354, "esp": "\"¡Seguro! ¡Rápido! ¡Asequible!\"", "fra": "\"Sûrs ! Rapides ! Peu onéreux !\"", "where": "med_signs [thriftycare_sign_lighted_shader] subtitle"}
+{"sid": 5355, "esp": "\"ThriftyCare\"", "fra": "\"Eco-Soins\"", "where": "med_signs [thriftycare_sign_shader] subtitle"}
+{"sid": 5356, "esp": "\"Salas de observación\"", "fra": "\"Salles d'observation\"", "where": "med_signs [viewing_rooms] subtitle"}
+{"sid": 5357, "esp": "\"Aesthetic Ideals del Dr. Steinman\"", "fra": "\"Beauté, mon beau souci. Dr Steinman\"", "where": "med_signs [aestheticideals_diffuse_shader] subtitle"}
+{"sid": 5358, "esp": "\"Cierre por cuarentena\"", "fra": "\"Zone de quarantaine\"", "where": "med_signs [bulletin_scrolling_sign_diffuse_b_shader] subtitle"}
+{"sid": 5359, "esp": "\"Servicios de odontología Chomper\"", "fra": "\"Chicots & Ratiches - Soins dentaires\"", "where": "med_signs [chompers_diffuse_shader] subtitle"}
+{"sid": 5360, "esp": "\"Cerrado hasta mañana.\"", "fra": "\"Fermé pour la nuit.\"", "where": "med_signs [closed4night_shader] subtitle"}
+{"sid": 5361, "esp": "\"Cortesía de la casa para nuestros clientes\"", "fra": "\"Gratuit pour nos clients\"", "where": "med_signs [complimentary_patrons_sign_shader] subtitle"}
+{"sid": 5362, "esp": "\"Reparación de ascensores\"", "fra": "\"Réparation de l'ascenseur\"", "where": "med_signs [elevatorrepair_diffuse_shader] subtitle"}
+{"sid": 5363, "esp": "\"Eternal Flame\"", "fra": "\"Flamme éternelle\"", "where": "med_signs [eternal_flame_crematorium_sign_diffuse_shader] subtitle"}
+{"sid": 5364, "esp": "\"Eugenesia para todos\"", "fra": "\"Eugénique pour Tous\"", "where": "med_signs [eugenics_diffuse_shader] subtitle"}
+{"sid": 5365, "esp": "\"¿Estás sin fuerzas? ¡Reponte con EVE!\"", "fra": "\"Vous êtes à sec ? Faites le plein d'EVE !\"", "where": "med_signs [eve_hypo_ad_lit_shader] subtitle"}
+{"sid": 5366, "esp": "\"Funeraria Twilight Fields\"", "fra": "\"Pompes Funèbres - Les Champs du Crépuscule.\"", "where": "med_signs [funeral_home_sign_diffuse_shader] subtitle"}
+{"sid": 5367, "esp": "\"In memoriam\"", "fra": "\"En mémoire\"", "where": "med_signs [funeral_portrait_shader] subtitle"}
+{"sid": 5368, "esp": "\"Servicios médicos Kure-All\"", "fra": "\"Soins universels\"", "where": "med_signs [kure-all_diffuse_shader] subtitle"}
+{"sid": 5369, "esp": "\"Neptune's Bounty\"", "fra": "\"Trésor de Neptune\"", "where": "med_signs [neptunesbounty_diffuse_shader] subtitle"}
+{"sid": 5370, "esp": "\"Odontología Painless Dental\"", "fra": "\"Soins dentaires indolores\"", "where": "med_signs [painless_dental_lo_end_diffuse_shader] subtitle"}
+{"sid": 5371, "esp": "\"Disculpen por el polvo\"", "fra": "\"Veuillez excuser la poussière\"", "where": "med_signs [pardondust_shader] subtitle"}
+{"sid": 5372, "esp": "\"Plasmi-Quik\"", "fra": "\"Plasmi-Quik\"", "where": "med_signs [plasmi_quick_ad_shader] subtitle"}
+{"sid": 5373, "esp": "\"Mejoras cosméticas del Dr. Steinman\"", "fra": "\"Dr Steinman - Chirurgie Cosmétique\"", "where": "med_signs [steinmanad_diff_lit_shader] subtitle"}
+{"sid": 5374, "esp": "\"Cirugía Económica\"", "fra": "\"Chirurgie abordable\"", "where": "med_signs [surgical_savings_lo_end_diffuse_shader] subtitle"}
+{"sid": 5375, "esp": "\"Vitastat - Calidad insuperable\"", "fra": "\"Vitastat : souvent copié, jamais égalé\"", "where": "med_signs [vitastat_ad_lit_shader] subtitle"}
+{"sid": 5376, "esp": "\"Perfección\"", "fra": "\"La Perfection\"", "where": "med_signs [woman01after_diffuse_shader] subtitle"}
+{"sid": 5377, "esp": "\"Sin título\"", "fra": "\"Sans nom\"", "where": "museum [levelinfo0] title"}
+{"sid": 5378, "esp": "\"Museo\"", "fra": "\"Musée\"", "where": "museum [levelinfo0] labelfictionalmapname"}
+{"sid": 5379, "esp": "\"Untitled\"", "fra": "\"Untitled\"", "where": "museum [levelsummary] title"}
+{"sid": 5380, "esp": "\"indeterminado\"", "fra": "\"non spécifié\"", "where": "mylevel [defaultphysicsvolume0] locationname"}
+{"sid": 5381, "esp": "\"Nuevo objetivo\"", "fra": "\"Nouvel objectif\"", "where": "prefabs [actioninitiatequest43] newquestmessage"}
+{"sid": 5382, "esp": "\"No tienes ADAM.\"", "fra": "\"Vous n'avez pas d'Adam.\"", "where": "prefabs [actionprintclientmessage268] messagetext"}
+{"sid": 5383, "esp": "\"Objetivo actualizado\"", "fra": "\"Objectif mis à jour\"", "where": "prefabs [actionreplacequest42] updatedmessage"}
+{"sid": 5384, "esp": "\"Cadáver\"", "fra": "\"Cadavre\"", "where": "prefabs [hanginggatherer_0] friendlyname"}
+{"sid": 5385, "esp": "\"Caja de fusibles\"", "fra": "\"Boîte à fusibles\"", "where": "prefabs [healthmachine_0] friendlyname"}
+{"sid": 5386, "esp": "\"REEMPLAZAR FUSIBLE\"", "fra": "\"CHANGER FUSIBLE\"", "where": "prefabs [healthmachine_0] useverbtext"}
+{"sid": 5387, "esp": "\"Artesano eficiente: precisa un 50% menos de componentes.\"", "fra": "\"Artisan de Métier : réduction de 50% des composants nécessaires\"", "where": "prefabs [machine_crafting_0] efficientcraftermessage"}
+{"sid": 5388, "esp": "\"Artesano prolífico: los objetos elaborados se duplican.\"", "fra": "\"Artisan prolifique : 2 fois plus d'objets manufacturés\"", "where": "prefabs [machine_crafting_0] prolificcraftermessage"}
+{"sid": 5389, "esp": "\"RESULTADO DE PIRATEO CON ÉXITO: los inventos requieren menos componentes.\"", "fra": "\"RÉSULTAT DU PIRATAGE RÉUSSI : les inventions nécessiteront moins de composants.\"", "where": "prefabs [machine_crafting_0] hackingsuccessfeedbacktext"}
+{"sid": 5390, "esp": "\"INVENTAR OBJETOS\"", "fra": "\"INVENTER OBJETS\"", "where": "prefabs [machine_crafting_0] useverbtext"}
+{"sid": 5391, "esp": "\"Ya has usado esta máquina. No se puede volver a usar.\"", "fra": "\"Vous avez déjà utilisé cette machine. Vous ne pouvez pas l'utiliser une nouvelle fois.\"", "where": "prefabs [machine_crafting_0] usedfeedbacktextdormant"}
+{"sid": 5392, "esp": "\"Dinero insuficiente\"", "fra": "\"Fonds insuffisants\"", "where": "prefabs [machine_crafting_0] usedfeedbacktextinsufficientcredits"}
+{"sid": 5393, "esp": "\"RESULTADO DE PIRATEO CON ÉXITO: los inventos requieren menos componentes.\"", "fra": "\"RÉSULTAT DU PIRATAGE\\nRÉUSSI : les inventions nécessiteront moins de composants.\"", "where": "prefabs [craftingmachine_0] hackingsuccessfeedbacktext"}
+{"sid": 5394, "esp": "\"Ahorrador: los precios se reducen un 8%.\"", "fra": "\"Vendeur Expert : ristourne de 8%\"", "where": "prefabs [plasmidgrowthmachine_0] vendingexpertmessage"}
+{"sid": 5395, "esp": "\"Ahorrador v2: los precios se reducen un 12%.\"", "fra": "\"Vendeur Expert v2 : ristourne de 12%\"", "where": "prefabs [plasmidgrowthmachine_0] vendingexperttwomessage"}
+{"sid": 5396, "esp": "\"(SOLO PIRATEO)\"", "fra": "\"(PIRATAGE) \"", "where": "prefabs [plasmidgrowthmachine_0] discountedmessage"}
+{"sid": 5397, "esp": "\"RESULTADO DE PIRATEO CON ÉXITO: más artículos disponibles y todos los precios rebajados.\"", "fra": "\"RÉSULTAT DU PIRATAGE RÉUSSI : plus d'objets seront disponibles et tous les prix seront réduits.\"", "where": "prefabs [plasmidgrowthmachine_0] hackingsuccessfeedbacktext"}
+{"sid": 5398, "esp": "\"Jardín de las recolectoras\"", "fra": "\"Jardin des Glaneuses\"", "where": "prefabs [plasmidgrowthmachine_0] friendlyname"}
+{"sid": 5399, "esp": "\"COMPRAR MEJORAS GENÉTICAS\"", "fra": "\"ACHETER AMELIORATIONS GENETIQUES\"", "where": "prefabs [plasmidgrowthmachine_0] useverbtext"}
+{"sid": 5400, "esp": "\"La salud ya está al máximo\"", "fra": "\"Santé au maximum.\"", "where": "prefabs [healthmachine_1] usedfeedbacktextfullhealth"}
+{"sid": 5401, "esp": "\"Averiado\"", "fra": "\"Hors service\"", "where": "prefabs [healthmachine_1] brokenstring"}
+{"sid": 5402, "esp": "\"RESULTADO DE PIRATEO CON ÉXITO: coste reducido y los enemigos que lo usen sufrirán daños.\"", "fra": "\"RÉSULTAT DU PIRATAGE RÉUSSI : coût réduit et vos ennemis seront blessés au lieu d'être soignés.\"", "where": "prefabs [healthmachine_1] hackingsuccessfeedbacktext"}
+{"sid": 5403, "esp": "\"Terminal de salud\"", "fra": "\"Poste de Soins\"", "where": "prefabs [healthmachine_1] friendlyname"}
+{"sid": 5404, "esp": "\"CURAR\"", "fra": "\"SOINS\"", "where": "prefabs [healthmachine_1] useverbtext"}
+{"sid": 5405, "esp": "\"RESULTADO DE PIRATEO CON ÉXITO: coste reducido y los enemigos que lo usen sufrirán daños.\"", "fra": "\"RÉSULTAT DU PIRATAGE RÉUSSI\\ncoût réduit et vos ennemis seront blessés au lieu d'être soignés.\"", "where": "prefabs [machine_health_0] hackingsuccessfeedbacktext"}
+{"sid": 5406, "esp": "\"Pirateo con éxito\"", "fra": "\"Piratage réussi\"", "where": "prefabs [machine_plasmid_0] hackingsuccessfeedbacktext"}
+{"sid": 5407, "esp": "\"INTERCAMBIAR MEJORAS GENÉTICAS\"", "fra": "\"ÉCHANGER AMÉLIORATIONS GÉNÉTIQUES\"", "where": "prefabs [machine_plasmid_0] useverbtext"}
+{"sid": 5408, "esp": "\"Máquina expendedora\"", "fra": "\"Distributeur\"", "where": "prefabs [machine_vending_0] friendlyname"}
+{"sid": 5409, "esp": "\"COMPRAR OBJETOS\"", "fra": "\"ACHETER ARTICLES\"", "where": "prefabs [machine_vending_0] useverbtext"}
+{"sid": 5410, "esp": "(\"This is a test entry for a formula.  This is only a test entry for a formula.\",\"\",\"Any other assumed use of this entry is for formula testing purposes only.\",\"Note: Plagerism of test formulae carries a penalty of $10,000,000\",\"(Please plagerise this.)\")", "fra": "(\"This is a test entry for a formula.  This is only a test entry for a formula.\",\"\",\"Any other assumed use of this entry is for formula testing purposes only.\",\"Note: Plagerism of test formulae carries a penalty of $10,000,000\",\"(Please plagerise this.)\")", "where": "programmertestclasses [testformulaa] entry"}
+{"sid": 5411, "esp": "Test Formula A", "fra": "Test Formula A", "where": "programmertestclasses [testformulaa] friendlyname"}
+{"sid": 5412, "esp": "(\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\")", "fra": "(\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\")", "where": "programmertestclasses [testformulab] entry"}
+{"sid": 5413, "esp": "Test Formula B", "fra": "Test Formula B", "where": "programmertestclasses [testformulab] friendlyname"}
+{"sid": 5795, "esp": "\"Buenaventura\"", "fra": "\"Bonne aventure\"", "where": "rec_decor [fortuneteller_shader] subtitle"}
+{"sid": 5796, "esp": "\"Epstein el Swami\"", "fra": "\"Pandit Epstein\"", "where": "rec_decor [fortuneteller_sign_diffuse_shader] subtitle"}
+{"sid": 5797, "esp": "\"Éste era mi hijo.\"", "fra": "\"C'était mon fils.\"", "where": "rec_decor [save_tommy_plaque_diffuse_shader] subtitle"}
+{"sid": 5798, "esp": "\"Apartamentos Gloria de Atenas\"", "fra": "\"La Gloire d'Athéna - Logements\"", "where": "rec_signs [athenas_glory_ad_unlit] subtitle"}
+{"sid": 5799, "esp": "\"Al atrio por aquí\"", "fra": "\"Atrium : par ici\"", "where": "rec_signs [atrium_this_way] subtitle"}
+{"sid": 5800, "esp": "\"Colección Cohen\"", "fra": "\"Collection Cohen\"", "where": "rec_signs [cohens_collection_ad_unlit] subtitle"}
+{"sid": 5801, "esp": "\"Sander Cohen: ¿Para qué preguntar?\"", "fra": "\"Sander Cohen - Qui ne connaît pas ?\"", "where": "rec_signs [cohen_album_unlit] subtitle"}
+{"sid": 5802, "esp": "\"Bicicletas Gagnant\"", "fra": "\"Cycles Gagnant\"", "where": "rec_signs [gagnant_bikes_diffuse_unlit] subtitle"}
+{"sid": 5803, "esp": "\"Jasmine Jolene\"", "fra": "\"Jasmine Jolene\"", "where": "rec_signs [jasmine_jolene] subtitle"}
+{"sid": 5804, "esp": "\"Estanco y licorería\"", "fra": "\"Tabac et Spiritueux\"", "where": "rec_signs [liquor_store_sign_diffuse_shader] subtitle"}
+{"sid": 5805, "esp": "\"Radio Rapture\"", "fra": "\"Radio Rapture\"", "where": "rec_signs [rapture_radio_poster_shader] subtitle"}
+{"sid": 5806, "esp": "\"Situado en Plaza Poseidón\"", "fra": "\"Sur la Plaza Poséidon\"", "where": "rec_signs [rec_location_sign] subtitle"}
+{"sid": 5807, "esp": "\"Atrio\"", "fra": "\"Atrium\"", "where": "rec_signs [rec_nav_sign_atrium] subtitle"}
+{"sid": 5808, "esp": "\"Plaza Poseidón\"", "fra": "\"Plaza Poséidon\"", "where": "rec_signs [rec_nav_sign_poseidon] subtitle"}
+{"sid": 5809, "esp": "\"Discos\"", "fra": "\"Disques\"", "where": "rec_signs [recordstoresignshader] subtitle"}
+{"sid": 5810, "esp": "\"Tabaquería Robertson\"", "fra": "\"Bureau de tabac Robertson\"", "where": "rec_signs [robertsons_tobaccoria_diffuse_shader] subtitle"}
+{"sid": 5811, "esp": "\"Sinclair Superior\"", "fra": "\"Sinclair Supérieur\"", "where": "rec_signs [sinclair] subtitle"}
+{"sid": 5812, "esp": "\"¡Premios en metálico!\"", "fra": "\"Gagnez du cash !\"", "where": "rec_signs [slotmachine_payout] subtitle"}
+{"sid": 5813, "esp": "\"Sistema de megafonía\"", "fra": "\"Système d'annonces publiques\"", "where": "rec_signs [sound_business_ad_wood_shader] subtitle"}
+{"sid": 5814, "esp": "\"Funeraria económica Affordable Endings\"", "fra": "\"Au Trépas sans Tracas - Pompes funèbres\"", "where": "rec_signs [affordableendings_diff_lit_shader] subtitle"}
+{"sid": 5815, "esp": "\"Alta costura Bella Mia\"", "fra": "\"Bella Mia - Haute couture\"", "where": "rec_signs [bella_mias_diffuse_shader] subtitle"}
+{"sid": 5816, "esp": "\"Lo mejor en Licores - Vinos - Cervezas\"", "fra": "\"Vins fins, Liqueurs et Spiritueux\"", "where": "rec_signs [chechnya_diff_lit_shader] subtitle"}
+{"sid": 5817, "esp": "\"¡Come en Happy Noodle!\"", "fra": "\"Mangez à la Nouille Joyeuse !\"", "where": "rec_signs [chinesefood_diff_lit_shader] subtitle"}
+{"sid": 5818, "esp": "\"Anna Culpepper presenta el ave cantora de Ryan\"", "fra": "\"Anna Culpepper interprète Ryan's Songbird\"", "where": "rec_signs [culpepper_album_shader] subtitle"}
+{"sid": 5819, "esp": "\"Prótesis dentales Dandy\"", "fra": "\"Dentiers Dandy\"", "where": "rec_signs [fontainedentures_diff_lit_shader] subtitle"}
+{"sid": 5820, "esp": "\"¡Para ese regalo especial!\"", "fra": "\"Pour un cadeau très spécial !\"", "where": "rec_signs [gift_diff_lit_shader] subtitle"}
+{"sid": 5821, "esp": "\"Coctelería\"", "fra": "\"Bar à cocktails\"", "where": "rec_signs [martinisign_shader] subtitle"}
+{"sid": 5822, "esp": "\"¡Más objetos abajo!\"", "fra": "\"Plus de choix en bas !\"", "where": "rec_signs [more_downstairs_shader] subtitle"}
+{"sid": 5823, "esp": "\"Cigarrillos Nico Time\"", "fra": "\"Cigarettes Nico Time\"", "where": "rec_signs [nicotime_diff_lit_shader] subtitle"}
+{"sid": 5824, "esp": "\"Menudo espectáculo - Todas las noches\"", "fra": "\"Un spectacle sensas' ! Tous les soirs\"", "where": "rec_signs [nightclub_diff_lit_shader] subtitle"}
+{"sid": 5825, "esp": "\"Espectáculo todas las noches\"", "fra": "\"Spectacle tous les soirs\"", "where": "rec_signs [nightclub_diff_shader] subtitle"}
+{"sid": 5826, "esp": "\"Café Old Tar\"", "fra": "\"Café Bon-papa\"", "where": "rec_signs [oldtar_diff_lit_shader] subtitle"}
+{"sid": 5827, "esp": "\"Cigarrillos Oxford Club\"", "fra": "\"Cigarettes Oxford Club\"", "where": "rec_signs [oxfordclub_diff_lit_shader] subtitle"}
+{"sid": 5828, "esp": "\"Discos Rapture\"", "fra": "\"Disques Rapture\"", "where": "rec_signs [rapture_records_diffuse_shader] subtitle"}
+{"sid": 5829, "esp": "\"Sir Prize - Juegos de azar\"", "fra": "\"Le Baccara - Jeux de hasard\"", "where": "rec_signs [sir_prize_arcade_diffuse_shader] subtitle"}
+{"sid": 5830, "esp": "\"Ave cantora\"", "fra": "\"Song Bird\"", "where": "rec_signs [song_bird_poster_shader] subtitle"}
+{"sid": 5831, "esp": "\"Puros especiales Habana\"", "fra": "\"Cigares Habana Especial\"", "where": "rec_stores [cigars] subtitle"}
+{"sid": 5832, "esp": "\"Puros Camellia\"", "fra": "\"Cigares Camellia\"", "where": "rec_stores [cigars_02] subtitle"}
+{"sid": 5833, "esp": "\"Salón Sophia Alta costura\"", "fra": "\"Sophia Salon - Le fin du fin de la mode\"", "where": "rec_stores [sophia_shader] subtitle"}
+{"sid": 5834, "esp": "\"Farmacia A.D. DePaul\"", "fra": "\"Drugstore A.D. DePaul\"", "where": "rec_stores [ss_drugs_shader01] subtitle"}
+{"sid": 5835, "esp": "\"Bien limpio\"", "fra": "\"Nettoie-Tout\"", "where": "rec_stores [ss_wellcleaned_shader] subtitle"}
+{"sid": 5836, "esp": "\"Almacenaje y transporte de carga Wells\"", "fra": "\"Wells Cargo - Fret et Stockage\"", "where": "rec_stores [wells_shader] subtitle"}
+{"sid": 5837, "esp": "\"Entrada\"", "fra": "\"Billet\"", "where": "rec_theater [ticketbooth_sigh_shader] subtitle"}
+{"sid": 5838, "esp": "\"Atlas vive\"", "fra": "\"Atlas est vivant\"", "where": "res_decor [assaultmap_diffuse_shader] subtitle"}
+{"sid": 5839, "esp": "\"Bistro Plaza Central\"", "fra": "\"Bistro de la Place centrale\"", "where": "res_signs [bistro_sign] subtitle"}
+{"sid": 5840, "esp": "\"Albergue Fontaine para pobres\"", "fra": "\"Centre Fontaine pour les Pauvres\"", "where": "res_signs [res_fontaines_center_sign] subtitle"}
+{"sid": 5841, "esp": "\"Artemis Suites\"", "fra": "\"Appartements Artémis\"", "where": "res_signs [artemis_suites_sign_diffuse_shader] subtitle"}
+{"sid": 5842, "esp": "\"Little Sisters - Los niños del futuro\"", "fra": "\"Les Petites Soeurs - Les Enfants du Futur\"", "where": "res_signs [littlesister_diffuse_shader] subtitle"}
+{"sid": 5843, "esp": "\"Good As New - Casa de empeños\"", "fra": "\"Presque comme Neuf - Mont-de-piété\"", "where": "res_signs [pawn_shop_good_diffuse_shader] subtitle"}
+{"sid": 5844, "esp": "\"Ghetto\"", "fra": "\"Le Ghetto\"", "where": "res_signs [res_street_sign_graffiti_04_shader] subtitle"}
+{"sid": 5845, "esp": "\"Plaza Apollo\"", "fra": "\"Place Apollon\"", "where": "res_signs [res_street_sign_apollosquare] subtitle"}
+{"sid": 5846, "esp": "\"Gloria de Atenas\"", "fra": "\"La Gloire d'Athéna\"", "where": "res_signs [res_street_sign_athena] subtitle"}
+{"sid": 5847, "esp": "\"Hestia Chambers\"", "fra": "\"Chambres d'Hestia\"", "where": "res_signs [res_street_sign_hestia] subtitle"}
+{"sid": 5848, "esp": "\"Mercury Suites\"", "fra": "\"Appartements Mercure\"", "where": "res_signs [res_street_sign_mercury] subtitle"}
+{"sid": 5849, "esp": "\"Olympus Heights\"", "fra": "\"Hauteurs d'Olympie\"", "where": "res_signs [res_street_sign_olympusheights] subtitle"}
+{"sid": 5850, "esp": "\"Calle Placement\"", "fra": "\"Rue des Investisseurs\"", "where": "res_signs [res_street_sign_shader] subtitle"}
+{"sid": 5851, "esp": "\"Ryan Industries\"", "fra": "\"Industries Ryan\"", "where": "ryan [ff_switch1] subtitle"}
+{"sid": 5852, "esp": "\"¿Quieres?\"", "fra": "\"'Je vous prie'\"", "where": "ryan [wouldyoukindly_diffuse_shader] subtitle"}
+{"sid": 5853, "esp": "\"Conclusiones de autopsia de recolectora\"", "fra": "\"Résultats de l'autopsie de la glaneuse\"", "where": "sci_decor [chalkboard_centre_03_shader] subtitle"}
+{"sid": 5854, "esp": "\"Terreno de pruebas de escoltas blindadas\"", "fra": "\"Terrain d'essai - Escortes blindées\"", "where": "sci_signs [armored_escort_proving] subtitle"}
+{"sid": 5855, "esp": "\"Conversión de candidatos\"", "fra": "\"Conversion des Candidats\"", "where": "sci_signs [candidate_convert] subtitle"}
+{"sid": 5856, "esp": "\"Reclutamiento de candidatos\"", "fra": "\"Induction des Candidats\"", "where": "sci_signs [candidate_induct] subtitle"}
+{"sid": 5857, "esp": "\"Escoltas blindadas Failsafe\"", "fra": "\"Escorte blindée de Sécurité\"", "where": "sci_signs [failsafe_armored_escort] subtitle"}
+{"sid": 5858, "esp": "\"Fontaine Futuristics: Investigación genética\"", "fra": "\"Fontaine Futuristics : Recherche génétique\"", "where": "sci_signs [fontainefuturisticsgrd_diffuse_shader] subtitle"}
+{"sid": 5859, "esp": "\"Todas las niñas buenas recolectan\"", "fra": "\"Les filles bien sages savent bien glaner\"", "where": "sci_signs [gatherer_training_poster_01] subtitle"}
+{"sid": 5860, "esp": "\"No te alejes nunca de tus amigos\"", "fra": "\"Restez toujours près d'un ami\"", "where": "sci_signs [gatherer_training_poster_02] subtitle"}
+{"sid": 5861, "esp": "\"Escondrijo\"", "fra": "\"Cachette\"", "where": "sci_signs [gatherer_training_poster_03] subtitle"}
+{"sid": 5862, "esp": "\"Ángel\"", "fra": "\"Ange\"", "where": "sci_signs [gatherer_training_poster_04] subtitle"}
+{"sid": 5863, "esp": "\"Biblioteca de modificación genética\"", "fra": "\"Bibliothèque de Modification génétique\"", "where": "sci_signs [genetic_modification_lib] subtitle"}
+{"sid": 5864, "esp": "\"Terreno de pruebas de guardianes\"", "fra": "\"Terrain d'essai - Gardiens\"", "where": "sci_signs [guardian_provinggrd_shader] subtitle"}
+{"sid": 5865, "esp": "\"Biblioteca\"", "fra": "\"Bibliothèque\"", "where": "sci_signs [librar] subtitle"}
+{"sid": 5866, "esp": "\"Centro de educación Little Wonders\"", "fra": "\"Centre Pédagogique des Petites Merveilles\"", "where": "sci_signs [little_wonders] subtitle"}
+{"sid": 5867, "esp": "\"Salón principal\"", "fra": "\"Hall principal\"", "where": "sci_signs [main_hall_left] subtitle"}
+{"sid": 5868, "esp": "\"Biblioteca Mendel Memorial\"", "fra": "\"Bibliothèque Mendel\"", "where": "sci_signs [mendel_memorial] subtitle"}
+{"sid": 5869, "esp": "\"Optimized Eugenics\"", "fra": "\"Eugénique optimisée\"", "where": "sci_signs [optimized_eugenic] subtitle"}
+{"sid": 5870, "esp": "\"Escoltas blindadas Failsafe\"", "fra": "\"Escortes blindées de Sécurité\"", "where": "sci_signs [science_failsafe_armored_escorts_sign] subtitle"}
+{"sid": 5871, "esp": "\"Descontaminación terminada\"", "fra": "\"Décontamination terminée\"", "where": "sci_signs [security_decontamination_green] subtitle"}
+{"sid": 5872, "esp": "\"Descontaminación en curso\"", "fra": "\"Décontamination en cours\"", "where": "sci_signs [security_decontamination_red] subtitle"}
+{"sid": 5873, "esp": "\"Sala de interrogatorios\"", "fra": "\"Salle d'interrogatoire\"", "where": "sci_signs [sign_science_interrogationroom_shader] subtitle"}
+{"sid": 5874, "esp": "\"Sujeto de pruebas 1\"", "fra": "\"Test Sujet No 1\"", "where": "sci_signs [sign_science_testsubject_01] subtitle"}
+{"sid": 5875, "esp": "\"Sujeto de pruebas 2\"", "fra": "\"Test Sujet No 2\"", "where": "sci_signs [sign_science_testsubject_02] subtitle"}
+{"sid": 5876, "esp": "\"Sujeto de pruebas 3\"", "fra": "\"Test Sujet No 3\"", "where": "sci_signs [sign_science_testsubject_03] subtitle"}
+{"sid": 5877, "esp": "\"Pruebas de armamento\"", "fra": "\"Test des Armements\"", "where": "sci_signs [sign_armaments_testing] subtitle"}
+{"sid": 5878, "esp": "\"Análisis eugenésicos\"", "fra": "\"Analyse Eugénique\"", "where": "sci_signs [sign_eugenic_analysis] subtitle"}
+{"sid": 5879, "esp": "\"Pruebas de materiales\"", "fra": "\"Test des Matériels\"", "where": "sci_signs [sign_materials_testing] subtitle"}
+{"sid": 5880, "esp": "\"Generador de reserva\"", "fra": "\"Générateur de secours\"", "where": "sci_signs [sign_science_backupgenerator_shader] subtitle"}
+{"sid": 5881, "esp": "\"Estación De Batisferas\"", "fra": "\"Station Bathysphère\"", "where": "sci_signs [sign_science_bathysphere_shader] subtitle"}
+{"sid": 5882, "esp": "\"Departamento de investigación de recolectoras\"", "fra": "\"Département de Recherche sur les Glaneuses\"", "where": "sci_signs [sign_science_gathererresearch] subtitle"}
+{"sid": 5883, "esp": "\"Departamento de investigación de guardianes\"", "fra": "\"Département de Recherche sur les Gardiens\"", "where": "sci_signs [sign_science_guardianresearch_shader] subtitle"}
+{"sid": 5884, "esp": "\"Anexo de la biblioteca\"", "fra": "\"Annexe de la Bibliothèque\"", "where": "sci_signs [sign_science_libraryannex_shader] subtitle"}
+{"sid": 5885, "esp": "\"Sala de control de sujetos vivos\"", "fra": "\"Salle de contrôle du Test des Sujets\"", "where": "sci_signs [sign_science_livesubject_shader] subtitle"}
+{"sid": 5886, "esp": "\"Biblioteca de investigación Mendel Memorial\"", "fra": "\"Bibliothèque de recherche Mendel\"", "where": "sci_signs [sign_science_mendelmemorial_shader] subtitle"}
+{"sid": 5887, "esp": "\"Departamento de investigación de plásmidos\"", "fra": "\"Département de Recherche sur les Plasmides\"", "where": "sci_signs [sign_science_plasmidresearch] subtitle"}
+{"sid": 5888, "esp": "\"Sala de control de seguridad\"", "fra": "\"Salle de surveillance\"", "where": "sci_signs [sign_science_securityroom_shader] subtitle"}
+{"sid": 5889, "esp": "\"Almacenamiento\"", "fra": "\"Réserve\"", "where": "sci_signs [sign_science_storage_shader] subtitle"}
+{"sid": 5890, "esp": "\"Montaje de trajes\"", "fra": "\"Montage des combinaisons\"", "where": "sci_signs [sign_science_suitassembly_shader] subtitle"}
+{"sid": 5891, "esp": "\"Almacenamiento temporal de residuos\"", "fra": "\"Stockage temporaire des déchets\"", "where": "sci_signs [sign_science_temporarywastestorage_shader] subtitle"}
+{"sid": 5892, "esp": "\"Almacenamiento de sujetos de pruebas\"", "fra": "\"Réserve Test des Sujets\"", "where": "sci_signs [sign_science_testsubjectstorage_shader] subtitle"}
+{"sid": 5893, "esp": "\"Almacén de armas\"", "fra": "\"Entrepôt Armement\"", "where": "sci_signs [sign_science_weaponstorage_shader] subtitle"}
+{"sid": 5894, "esp": "\"Conversión de guardianes A\"", "fra": "\"Conversion Gardiens A\"", "where": "sci_signs [sign_sub_conversiona_shader] subtitle"}
+{"sid": 5895, "esp": "\"Conversión de guardianes B\"", "fra": "\"Conversion Gardiens B\"", "where": "sci_signs [sign_sub_conversionb_shader] subtitle"}
+{"sid": 5896, "esp": "\"Análisis genético\"", "fra": "\"Analyse génétique\"", "where": "sci_signs [sign_sub_geneticanalysis_shader] subtitle"}
+{"sid": 5897, "esp": "\"Sección de pruebas con sujetos vivos\"", "fra": "\"Test des Sujets\"", "where": "sci_signs [sign_sub_livesubject_shader] subtitle"}
+{"sid": 5898, "esp": "\"Prototipos de plásmidos\"", "fra": "\"Prototypes de Plasmides\"", "where": "sci_signs [sign_sub_plasmidprototyping_shader] subtitle"}
+{"sid": 5899, "esp": "\"No te puedes marchar mientras haya una alarma de seguridad activa.\"", "fra": "\"Vous ne pouvez pas partir tant qu'une alarme de sécurité est active.\"", "where": "scripting [actionchangelevel] noleavingtext"}
+{"sid": 5900, "esp": "\"Nombre ArmaIA predeterminado\"", "fra": "\"Default AIWeapon Name\"", "where": "shockai [aiweapon] friendlyname"}
+{"sid": 5901, "esp": "\"COGER\"", "fra": "\"PRENDRE\"", "where": "shockai [aiweapon] useverbtext"}
+{"sid": 5902, "esp": "\"Club matón cuerpo a cuerpo\"", "fra": "\"Massue de Grosse Brute\"", "where": "shockai [assassinmeleeweapon] friendlyname"}
+{"sid": 5903, "esp": "\"Fontaine\"", "fra": "\"Fontaine\"", "where": "shockai [atlas] friendlyname"}
+{"sid": 5904, "esp": "\"Absorber ADAM\"", "fra": "\"Drainer ADAM\"", "where": "shockai [atlas] useverbtext"}
+{"sid": 5905, "esp": "\"Club matón cuerpo a cuerpo electrificado\"", "fra": "\"Massue électrique de Grosse Brute\"", "where": "shockai [electrifiedmeleethugclub] friendlyname"}
+{"sid": 5906, "esp": "\"Rescatar\"", "fra": "\"Sauver\"", "where": "shockai [gatherer] useverbtext"}
+{"sid": 5907, "esp": "\"INVOCAR LITTLE SISTER\"", "fra": "\"APPELER UNE PETITE SOEUR\"", "where": "shockai [gatherervent] useverbtext"}
+{"sid": 5908, "esp": "\"Granada\"", "fra": "\"Grenade\"", "where": "shockai [grenadiergrenadeweapon] friendlyname"}
+{"sid": 5909, "esp": "\"Cóctel molotov\"", "fra": "\"Cocktail Molotov\"", "where": "shockai [grenadiermolotovweapon] friendlyname"}
+{"sid": 5910, "esp": "\"Granada de humo\"", "fra": "\"Grenade fumigène\"", "where": "shockai [grenadiersmokegrenadeweapon] friendlyname"}
+{"sid": 5911, "esp": "\"Bot de seguridad (inutilizado)\"", "fra": "\"Robot de sécurité (en sommeil)\"", "where": "shockai [mediumsecuritybot] dormantstring"}
+{"sid": 5912, "esp": "\"Bot de seguridad (desactivado)\"", "fra": "\"Robot de sécurité (Désactivé)\"", "where": "shockai [mediumsecuritybot] deactivatedstring"}
+{"sid": 5913, "esp": "\"Bot de seguridad\"", "fra": "\"Robot de sécurité\"", "where": "shockai [mediumsecuritybot] friendlyname"}
+{"sid": 5914, "esp": "\"DESMONTAR\"", "fra": "\"RETIRER\"", "where": "shockai [meleethugclub] useverbtext"}
+{"sid": 5915, "esp": "\"Ametralladora\"", "fra": "\"Mitrailleuse\"", "where": "shockai [rangedaggressormachinegun] friendlyname"}
+{"sid": 5916, "esp": "\"Pistola\"", "fra": "\"Pistolet\"", "where": "shockai [rangedaggressorpistolweapon] friendlyname"}
+{"sid": 5917, "esp": "\"Pistola de remaches\"", "fra": "\"Pistolet à rivets\"", "where": "shockai [rosierangedweapon] friendlyname"}
+{"sid": 5918, "esp": "\"Establecer en AI.ini de bot de seguridad (inactivo)\"", "fra": "\"Robot de sécurité défini dans AI.ini (en sommeil)\"", "where": "shockai [securitybot] dormantstring"}
+{"sid": 5919, "esp": "\"Establecer en AI.ini de bot de seguridad (desactivado)\"", "fra": "\"Robot de sécurité défini dans AI.ini (désactivé)\"", "where": "shockai [securitybot] deactivatedstring"}
+{"sid": 5920, "esp": "\"Desactivar\"", "fra": "\"Désactiver\"", "where": "shockai [securitybot] deactivateuseverbstring"}
+{"sid": 5921, "esp": "\"Reactivar\"", "fra": "\"Réactiver\"", "where": "shockai [securitybot] activateuseverbstring"}
+{"sid": 5922, "esp": "\"Los bots de seguridad pirateados serán tus aliados y atacarán a tus enemigos.\"", "fra": "\"Les robots de sécurité piratés deviennent vos alliés et attaquent vos ennemis.\"", "where": "shockai [securitybot] hackingsuccessfeedbacktext"}
+{"sid": 5923, "esp": "\"Bot destruido\"", "fra": "\"Robot détruit\"", "where": "shockai [securitybot] corpsestring"}
+{"sid": 5924, "esp": "\"Cámara destruida\"", "fra": "\"Caméra de sécurité détruite\"", "where": "shockai [securitycameradeadbody] friendlyname"}
+{"sid": 5925, "esp": "\"NombreAmistoso no configurado en AI.ini para esta IA.\"", "fra": "\"FriendlyName not configured in AI.ini for this AI\"", "where": "shockai [shockai] friendlyname"}
+{"sid": 5926, "esp": "\"REUNIR VIROTES\"", "fra": "\"PRENDRE CARREAUX\"", "where": "shockai [shockai] collectcrossbowsverbtext"}
+{"sid": 5927, "esp": "\"Las torretas pirateadas serán tus aliadas y atacarán a tus enemigos.\"", "fra": "\"Les tourelles piratées deviennent vos alliées et attaquent vos ennemis.\"", "where": "shockai [turret] hackingsuccessfeedbacktext"}
+{"sid": 5928, "esp": "\"Torreta destruida\"", "fra": "\"Tourelle détruite\"", "where": "shockai [turret] corpsestring"}
+{"sid": 5929, "esp": "\"Granadas termodirigidas\"", "fra": "\"Grenade à infrarouge\"", "where": "shockai [turretrpgammo] friendlyname"}
+{"sid": 5930, "esp": "\"Gorila\"", "fra": "\"Videur\"", "where": "shockaiclasses [spawnedbouncer] friendlyname"}
+{"sid": 5931, "esp": "\"Gorila de élite\"", "fra": "\"Videur Élite\"", "where": "shockaiclasses [spawnedbouncerelite] friendlyname"}
+{"sid": 5932, "esp": "\"Splicer matón\"", "fra": "\"Chrosôme Grosse Brute\"", "where": "shockaiclasses [spawnedelectrifiedmeleethug] friendlyname"}
+{"sid": 5933, "esp": "\"Pequeña\"", "fra": "\"Petite Soeur\"", "where": "shockaiclasses [spawnedgatherer] friendlyname"}
+{"sid": 5934, "esp": "\"Splicer nitro\"", "fra": "\"Chrosôme Explosif\"", "where": "shockaiclasses [spawnedgrenadier] friendlyname"}
+{"sid": 5935, "esp": "\"Splicer escupeplomo\"", "fra": "\"Chrosôme armé\"", "where": "shockaiclasses [spawnedrangedaggressorpistol] friendlyname"}
+{"sid": 5936, "esp": "\"Rosie\"", "fra": "\"Rosie\"", "where": "shockaiclasses [spawnedrosie] friendlyname"}
+{"sid": 5937, "esp": "\"Rosie de élite\"", "fra": "\"Rosie Elite\"", "where": "shockaiclasses [spawnedrosieelite] friendlyname"}
+{"sid": 5938, "esp": "\"ProFUMLento\"", "fra": "\"SlowProFUM\"", "where": "shockaiclasses [spawnedspf] friendlyname"}
+{"sid": 5939, "esp": "\"Pequeñas\"", "fra": "\"Petites Soeurs\"", "where": "shockaiclasses [spawnedscriptedgatherer] friendlyname"}
+{"sid": 5940, "esp": "\"Muñeco de tiro\"", "fra": "\"Leurre\"", "where": "shockaiclasses [spawneddecoyhumanai] friendlyname"}
+{"sid": 5941, "esp": "\"Bot de seguridad modelo 2 (inutilizado)\"", "fra": "\"Robot de sécurité Mark 2 (désactivé)\"", "where": "shockaiclasses [spawnedmaximumsecuritybot] dormantstring"}
+{"sid": 5942, "esp": "\"Bot de seguridad modelo 2 (desactivado)\"", "fra": "\"Robot de sécurité Mark 2 (désactivé)\"", "where": "shockaiclasses [spawnedmaximumsecuritybot] deactivatedstring"}
+{"sid": 5943, "esp": "\"Bot de seguridad modelo 2\"", "fra": "\"Robot de sécurité Mark 2\"", "where": "shockaiclasses [spawnedmaximumsecuritybot] friendlyname"}
+{"sid": 5944, "esp": "\"Torreta\"", "fra": "\"Tourelle GAP\"", "where": "shockaiclasses [spawnedmaximumsecurityturret] friendlyname"}
+{"sid": 5945, "esp": "\"Torreta\"", "fra": "\"Tourelle à flammes\"", "where": "shockaiclasses [spawnedmediumsecurityturret] friendlyname"}
+{"sid": 5946, "esp": "\"Bot de seguridad (desactivado)\"", "fra": "\"Sécurité (désactivée)\"", "where": "shockaiclasses [spawnedminimumsecuritybot] deactivatedstring"}
+{"sid": 5947, "esp": "\"Torreta\"", "fra": "\"Tourelle mitrailleuse\"", "where": "shockaiclasses [spawnedminimumsecurityturret] friendlyname"}
+{"sid": 5948, "esp": "\"Las cámaras pirateadas trabajan para ti, descubren a enemigos y envían bots de seguridad tras ellos.\"", "fra": "\"Les caméras piratées repèrent les ennemis pour vous et leur envoient des robots de sécurité.\"", "where": "shockaiclasses [spawnedsecuritycamera] hackingsuccessfeedbacktext"}
+{"sid": 5949, "esp": "\"Cámara de seguridad\"", "fra": "\"Caméra de sécurité\"", "where": "shockaiclasses [spawnedsecuritycamera] friendlyname"}
+{"sid": 5950, "esp": "\"Cámara destruida\"", "fra": "\"Caméra détruite\"", "where": "shockaiclasses [spawnedsecuritycamera] corpsestring"}
+{"sid": 5951, "esp": "\"Lanzador químico\"", "fra": "\"Lanceur chimique\"", "where": "transient [chemicalthrower0] friendlyname"}
+{"sid": 5952, "esp": "\"Ballesta\"", "fra": "\"Arbalète\"", "where": "transient [crossbow0] friendlyname"}
+{"sid": 5953, "esp": "\"Lanzagranadas\"", "fra": "\"Lance-grenades\"", "where": "transient [grenadelauncher0] friendlyname"}
+{"sid": 5954, "esp": "\"No puedes llevar más unidades de este objeto: %s.\"", "fra": "\"Vous ne pouvez plus transporter de : %s.\"", "where": "transient [inventorymanager0] inventorystackfullmessage"}
+{"sid": 5955, "esp": "\"Ametralladora\"", "fra": "\"Mitraillette\"", "where": "transient [machinegun0] friendlyname"}
+{"sid": 5956, "esp": "\"Cámara de investigación\"", "fra": "\"Appareil photo de recherche\"", "where": "transient [researchcamera0] friendlyname"}
+{"sid": 5957, "esp": "\"Destino alcanzado.\"", "fra": "\"Destination de l'objectif atteinte.\"", "where": "transient [shockplayer0] gpsdestinationarrivedmessage"}
+{"sid": 5958, "esp": "\"No hay información disponible sobre la ubicación de este objetivo.\"", "fra": "\"Pas de localisation disponible pour cet objectif.\"", "where": "transient [shockplayer0] gpsnodestinationmessage"}
+{"sid": 5959, "esp": "\"La ubicación de este objetivo se encuentra en otro nivel.\"", "fra": "\"Cet objectif se trouve à un autre niveau.\"", "where": "transient [shockplayer0] gpsnotinlevelmessage"}
+{"sid": 5960, "esp": "\"Te has quedado sin RANURAS y tendrás que reemplazar un PLÁSMIDO.\\n\\nPuedes comprar más ranuras en un JARDÍN DE LAS RECOLECTORAS.\\n\\nTe puedes volver a equipar con los plásmidos reemplazados en un BANCO GENÉTICO.\"", "fra": "\"Vous n'avez plus d'EMPLACEMENTS et vous allez devoir remplacer un PLASMIDE.\\n\\nAchetez des emplacements dans un JARDIN DES GLANEUSES.\\n\\nLes plasmides remplacés peuvent être rééquipés dans une GÉNOTHÈQUE.\"", "where": "transient [shockplayer0] newplasmidactivetrackmessage"}
+{"sid": 5961, "esp": "\"¡Has cogido tu primer TÓNICO FÍSICO!\\n\\nLos tónicos físicos te hacen más fuerte o más poderoso. Se equipan independientemente de los plásmidos y otros tipos de tónicos.\"", "fra": "\"Vous avez récupéré votre premier FORTIFIANT PHYSIQUE !\\n\\nLes fortifiants physiques vous rendent plus fort ou plus puissant. Ils sont équipés séparément des plasmides et autres types de fortifiants.\"", "where": "transient [shockplayer0] newplasmidphysicaltrackmessage"}
+{"sid": 5962, "esp": "\"¡Has cogido tu primer TÓNICO DE INGENIERÍA!\\n\\nLos tónicos de ingeniería te permiten piratear o usar máquinas mejor. Se equipan independientemente de los plásmidos y otros tipos de tónicos.\"", "fra": "\"Vous avez récupéré votre premier FORTIFIANT DE MANUFACTURE !\\n\\nLes fortifiants de manufacture améliorent le piratage et l'utilisation des machines. Ils sont équipés séparément des plasmides et autres types de fortifiants.\"", "where": "transient [shockplayer0] newplasmidengineeringtrackmessage"}
+{"sid": 5963, "esp": "\"¡Has elegido un TÓNICO DE COMBATE!\\n\\nLos tónicos de combate te permiten hacer más daño y resistirlo mejor. Se equipan independientemente de los plásmidos y otros tipos de tónicos.\"", "fra": "\"Vous avez récupéré un FORTIFIANT DE COMBAT !\\n\\nLes fortifiants de combat améliorent votre résistance aux dégâts et ceux que vous infligez. Ils sont équipés séparément des plasmides et autres types de fortifiants.\"", "where": "transient [shockplayer0] newplasmidcombattrackmessage"}
+{"sid": 5964, "esp": "\"Elige un plásmido que colocar en tu nueva ranura.\"", "fra": "\"Choisissez le plasmide à placer dans le nouvel emplacement débloqué.\"", "where": "transient [shockplayer0] newslotactivetrackmessage"}
+{"sid": 5965, "esp": "\"Elige un tónico físico que colocar en tu nueva ranura.\"", "fra": "\"Choisissez le fortifiant physique à placer dans le nouvel emplacement débloqué.\"", "where": "transient [shockplayer0] newslotphysicaltrackmessage"}
+{"sid": 5966, "esp": "\"Elige un tónico de ingeniería que colocar en tu nueva ranura.\"", "fra": "\"Choisissez le fortifiant de manufacture à placer dans le nouvel emplacement débloqué.\"", "where": "transient [shockplayer0] newslotengineeringtrackmessage"}
+{"sid": 5967, "esp": "\"Elige un tónico de combate que colocar en tu nueva ranura.\"", "fra": "\"Choisissez le fortifiant de combat à placer dans le nouvel emplacement débloqué.\"", "where": "transient [shockplayer0] newslotcombattrackmessage"}
+{"sid": 5968, "esp": "\"REEMPLAZAR\"", "fra": "\"REMPLACER\"", "where": "transient [shockplayer0] comfirmactionnewplasmidmessage"}
+{"sid": 5969, "esp": "\"COLOCAR\"", "fra": "\"PLACER\"", "where": "transient [shockplayer0] comfirmactionemptyslotmessage"}
+{"sid": 5970, "esp": "\"ACEPTAR\"", "fra": "\"OK\"", "where": "transient [shockplayer0] comfirmactionnoplasmidsmessage"}
+{"sid": 5971, "esp": "\"ELEGIR PLÁSMIDO A REEMPLAZAR\"", "fra": "\"PLASMIDE À REMPLACER\"", "where": "transient [shockplayer0] plasminowuihighlightnewplasmidmessage"}
+{"sid": 5972, "esp": "\"ELEGIR PLÁSMIDO DE BANCO GENÉTICO\"", "fra": "\"PLASMIDE CHOISI DANS LA GÉNOTHÈQUE\"", "where": "transient [shockplayer0] plasminowuihighlightnewslotmessage"}
+{"sid": 5973, "esp": "\"ELEGIR TÓNICO A REEMPLAZAR\"", "fra": "\"FORTIFIANT À REMPLACER\"", "where": "transient [shockplayer0] plasminowuihighlightnewtonicmessage"}
+{"sid": 5974, "esp": "\"ELEGIR TÓNICO DE BANCO GENÉTICO\"", "fra": "\"FORTIFIANT CHOISI DANS LA GÉNOTHÈQUE\"", "where": "transient [shockplayer0] plasminowuihighlightnewtonicslotmessage"}
+{"sid": 5975, "esp": "\"Reemplazado %s con %s.\"", "fra": "\"Remplacement de %s par %s.\"", "where": "transient [shockplayer0] replacedactiveplasmidmessage"}
+{"sid": 5976, "esp": "\"La máquina se ha SOBRECARGADO.\"", "fra": "\"La machine est en SURCHARGE.\"", "where": "transient [shockplayer0] hackingresultoverloadedtext"}
+{"sid": 5977, "esp": "\"La máquina sufrió un corto.\"", "fra": "\"La machine est en court-circuit.\"", "where": "transient [shockplayer0] hackingresultshortcircuittext"}
+{"sid": 5978, "esp": "\"Bots activados al saltar la alarma de seguridad.\"", "fra": "\"Alarme de sécurité activée. Robots libérés.\"", "where": "transient [shockplayer0] hackingresultalarmtext"}
+{"sid": 5979, "esp": "\"No se ha intentado ningún pirateo.\"", "fra": "\"Pas de tentative de piratage.\"", "where": "transient [shockplayer0] hackingresultnohackattemptedtext"}
+{"sid": 5980, "esp": "\"Pirateo con éxito\"", "fra": "\"Piratage réussi !\"", "where": "transient [shockplayer0] hackingresultsuccesstext"}
+{"sid": 5981, "esp": "\"¡Tu velocidad es bioShocante!\"", "fra": "\"Votre vitesse est un vrai bioShock !\"", "where": "transient [shockplayer0] goldmedalinchallengeroomsuccesstext"}
+{"sid": 5982, "esp": "\"¡Una Little Sister es más rápida que tú!\"", "fra": "\"Vous êtes encore plus lent qu'une Petite Soeur !\"", "where": "transient [shockplayer0] goldmedalinchallengeroomfailuretext"}
+{"sid": 5983, "esp": "\"Ningún sujeto a la vista. No se ha sacado foto.\"", "fra": "\"Pas de sujet en vue. Pas de photo prise.\"", "where": "transient [shockplayer0] nophotosubjectonscreenmessage"}
+{"sid": 5984, "esp": "\"El sujeto estaba en su mayor parte fuera de encuadre. No se ha sacado foto.\"", "fra": "\"Sujet hors du cadre. Pas de photo prise.\"", "where": "transient [shockplayer0] nophotosubjectinframemessage"}
+{"sid": 5985, "esp": "\"El sujeto es aliado. No se ha sacado foto.\"", "fra": "\"Sujet amical. Pas de photo prise.\"", "where": "transient [shockplayer0] noenemyphotosubjectmessage"}
+{"sid": 5986, "esp": "\"Puntuación demasiado baja. No se ha sacado foto.\"", "fra": "\"Score insuffisant. Pas de photo prise.\"", "where": "transient [shockplayer0] lowscoremessage"}
+{"sid": 5987, "esp": "\"Investigación del sujeto terminada. No se ha sacado foto.\"", "fra": "\"Recherches sur ce sujet achevées. Pas de photo prise.\"", "where": "transient [shockplayer0] researchcompletemessage"}
+{"sid": 5988, "esp": "FriendlyName=\"Splicer matón\"", "fra": "FriendlyName=\"Chrosôme Grosse Brute\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5989, "esp": "FriendlyName=\"Splicer escupeplomo\"", "fra": "FriendlyName=\"Chrosôme armé\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5990, "esp": "FriendlyName=\"Splicer nitro\"", "fra": "FriendlyName=\"Chrosôme explosif\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5991, "esp": "FriendlyName=\"Splicer araña\"", "fra": "FriendlyName=\"Chrosôme Plafonnier\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5992, "esp": "FriendlyName=\"Splicer houdini\"", "fra": "FriendlyName=\"Chrosôme Houdini\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5993, "esp": "FriendlyName=\"Gorila\"", "fra": "FriendlyName=\"Videur\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5994, "esp": "FriendlyName=\"Rosie\"", "fra": "FriendlyName=\"Rosie\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5995, "esp": "FriendlyName=\"Bot de seguridad\"", "fra": "FriendlyName=\"Robot de sécurité\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5996, "esp": "FriendlyName=\"Little Sister\"", "fra": "FriendlyName=\"Petite soeur\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5997, "esp": "FriendlyName=\"Torreta\"", "fra": "FriendlyName=\"Tourelle\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5998, "esp": "FriendlyName=\"Cámara de seguridad\"", "fra": "FriendlyName=\"Caméra de sécurité\"", "where": "transient [shockplayer0] researchtrackdata"}
+{"sid": 5999, "esp": "Text=\"Bonificación de investigación de SPLICER MATÓN:\\n\\nDaño aumentado +.\\n\\nLos splicers matones son vulnerables a la munición antipersonal.\",ExtendedText=\"Texto ampliado de agresor cuerpo a cuerpo para Nivel 1\"", "fra": "Text=\"Bonus de recherche CHROSÔME GROSSE BRUTE\\n\\nDégâts +\\n\\nLe Chrosôme Grosse Brute est vulnérable aux munitions antipersonnel.\",ExtendedText=\"Melee Aggressor ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6000, "esp": "Text=\"Bonificación de investigación de SPLICER MATÓN:\\n\\nTónico de combate adquirido: Potenciador deportivo.\",ExtendedText=\"Texto ampliado de agresor cuerpo a cuerpo para Nivel 2\"", "fra": "Text=\"Bonus de recherche CHROSÔME GROSSE BRUTE\\n\\nFortifiant de combat acquis : Sportiv.\",ExtendedText=\"Melee Aggressor ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6001, "esp": "Text=\"Bonificación de investigación de SPLICER MATÓN:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de agresor cuerpo a cuerpo para Nivel 3\"", "fra": "Text=\"Bonus de recherche CHROSÔME GROSSE BRUTE\\n\\nDégâts ++\",ExtendedText=\"Melee Aggressor ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6002, "esp": "Text=\"Bonificación de investigación de SPLICER MATÓN:\\n\\nTónico de combate adquirido: Potenciador deportivo 2.\",ExtendedText=\"Texto ampliado de agresor cuerpo a cuerpo para Nivel 4\"", "fra": "Text=\"Bonus de recherche CHROSÔME GROSSE BRUTE\\n\\nFortifiant de combat acquis : Sportiv 2.\",ExtendedText=\"Melee Aggressor ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6003, "esp": "Text=\"Bonificación de investigación de SPLICER MATÓN:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de agresor cuerpo a cuerpo para Nivel 5\"", "fra": "Text=\"Bonus de recherche CHROSÔME GROSSE BRUTE\\n\\nDégâts +++\",ExtendedText=\"Melee Aggressor ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6004, "esp": "Text=\"Bonificación de investigación de SPLICER ESCUPEPLOMO:\\n\\nDaño aumentado +\\n\\Los splicers houdini son vulnerables a la munición antipersonal.\",ExtendedText=\"Texto ampliado de mutante con ametralladora para Nivel 1\"", "fra": "Text=\"Bonus de recherche CHROSÔME ARMÉ\\n\\nDégâts augmentés +\\n\\nLe Chrosôme Armé est vulnérable aux munitions antipersonnel.\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6005, "esp": "Text=\"Bonificación de investigación de SPLICER ESCUPEPLOMO:\\n\\nTónico físico adquirido: Gorrón\",ExtendedText=\"Texto ampliado de agresor cuerpo a cuerpo para Nivel 2\"", "fra": "Text=\"Bonus de recherche CHROSOME ARME :\\n\\nFortifiant physique nécessaire : Ectoparasite.\",ExtendedText=\"Melee Aggressor ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6006, "esp": "Text=\"Bonificación de investigación de SPLICER ESCUPEPLOMO:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de mutante con ametralladora para Nivel 3\"", "fra": "Text=\"Bonus de recherche CHROSÔME ARMÉ\\n\\nDégâts ++\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6007, "esp": "Text=\"Bonificación de investigación de SPLICER ESCUPEPLOMO:\\n\\nTónico de combate adquirido: Descarga eléctrica 2.\",ExtendedText=\"Texto ampliado de mutante con ametralladora para Nivel 4\"", "fra": "Text=\"Bonus de recherche CHROSÔME ARMÉ\\n\\nFortifiant de combat acquis : Salves électriques 2\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6008, "esp": "Text=\"Bonificación de investigación de SPLICER ESCUPEPLOMO:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de mutante con ametralladora para Nivel 5\"", "fra": "Text=\"Bonus de recherche CHROSÔME ARMÉ\\n\\nDégâts +++\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6009, "esp": "Text=\"Bonificación de investigación de SPLICER NITRO:\\n\\nDaño aumentado +\\n\\Los splicers houdini son vulnerables a la munición antipersonal.\",ExtendedText=\"Texto ampliado de granadero para Nivel 1\"", "fra": "Text=\"Bonus de recherche CHROSÔME EXPLOSIF\\n\\nDégâts +\\n\\nLe Chrosôme Explosif est vulnérable aux munitions antipersonnel.\",ExtendedText=\"Grenadier ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6010, "esp": "Text=\"Bonificación de investigación de SPLICER NITRO:\\n\\n15% de posibilidad permanente de que cualquier granada enemiga no explote.\",ExtendedText=\"Texto ampliado de granadero para Nivel 2\"", "fra": "Text=\"Bonus de recherche CHROSÔME EXPLOSIF\\n\\n15% de chances permanentes qu'une grenade ennemie soit fausse.\",ExtendedText=\"Grenadier ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6011, "esp": "Text=\"Bonificación de investigación de SPLICER NITRO:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de granadero para Nivel 3\"", "fra": "Text=\"Bonus de recherche CHROSÔME EXPLOSIF\\n\\nDégâts ++\",ExtendedText=\"Grenadier ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6012, "esp": "Text=\"Bonificación de investigación de SPLICER NITRO:\\n\\n35% de posibilidad permanente de que cualquier granada enemiga no explote.\",ExtendedText=\"Texto ampliado de granadero para Nivel 4\"", "fra": "Text=\"Bonus de recherche CHROSÔME EXPLOSIF\\n\\n35% de chances permanentes qu'une grenade ennemie soit fausse.\",ExtendedText=\"Grenadier ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6013, "esp": "Text=\"Bonificación de investigación de SPLICER NITRO:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de granadero para Nivel 5\"", "fra": "Text=\"Bonus de recherche CHROSÔME EXPLOSIF\\n\\nDégâts +++\",ExtendedText=\"Grenadier ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6014, "esp": "Text=\"Bonificación de investigación de SPLICER SPIDER:\\n\\nDaño aumentado +\\n\\Los splicers houdini son vulnerables a la munición antipersonal.\",ExtendedText=\"Texto ampliado de trepatechos para Nivel 1\"", "fra": "Text=\"Bonus de recherche CHROSÔME PLAFONNIER\\n\\nDégâts +\\n\\nLe Chrosôme Plafonnier est vulnérable aux munitions antipersonnel.\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6015, "esp": "Text=\"Bonificación de investigación de SPLICER ARAÑA:\\n\\nLos órganos de los splicer araña se pueden usar como botiquines de primeros auxilios.\",ExtendedText=\"Texto ampliado de trepatechos para Nivel 2\"", "fra": "Text=\"Bonus de recherche CHROSÔME PLAFONNIER\\n\\nLes organes de Chrosôme Plafonnier peuvent être utilisés comme trousses de soins.\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6016, "esp": "Text=\"Bonificación de investigación de SPLICER ARAÑA:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de trepatechos para Nivel 3\"", "fra": "Text=\"Bonus de recherche CHROSÔME PLAFONNIER\\n\\nDégâts ++\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6017, "esp": "Text=\"Bonificación de investigación de SPLICER ARAÑA:\\n\\nPlásmido adquirido: Nutrición extra 3.\",ExtendedText=\"Texto ampliado de trepatechos para Nivel 4\"", "fra": "Text=\"Bonus de recherche CHROSÔME PLAFONNIER\\n\\nPlasmide acquis : Consommateur Avisé 3.\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6018, "esp": "Text=\"Bonificación de investigación de SPLICER ARAÑA:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de trepatechos para Nivel 5\"", "fra": "Text=\"Bonus de recherche CHROSÔME PLAFONNIER\\n\\nDégâts +++\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6019, "esp": "Text=\"Bonificación de investigación de SPLICER HOUDINI:\\n\\nDaño aumentado +\\n\\Los splicers houdini son vulnerables a la munición antipersonal.\",ExtendedText=\"Texto ampliado de asesino para Nivel 1\"", "fra": "Text=\"Bonus de recherche CHROSÔME HOUDINI\\n\\nDégâts +\\n\\nLe Chrosôme Houdini est vulnérable aux munitions antipersonnel.\",ExtendedText=\"Assassin ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6020, "esp": "Text=\"Bonificación de investigación de SPLICER HOUDINI:\\n\\nTónico físico adquirido: Camuflaje natural.\",ExtendedText=\"Texto ampliado de asesino para Nivel 2\"", "fra": "Text=\"Bonus de recherche CHROSÔME HOUDINI\\n\\nFortifiant physique acquis : Camouflage Organique.\",ExtendedText=\"Assassin ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6021, "esp": "Text=\"Bonificación de investigación de SPLICER HOUDINI:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de asesino para Nivel 3\"", "fra": "Text=\"Bonus de recherche CHROSÔME HOUDINI\\n\\nDégâts ++\",ExtendedText=\"Assassin ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6022, "esp": "Text=\"Bonificación de investigación de SPLICER HOUDINI:\\n\\nEs más fácil predecir dónde va a aparecer un splicer houdini al teletransportarse.\",ExtendedText=\"Texto ampliado de asesino para Nivel 4\"", "fra": "Text=\"Bonus de recherche CHROSÔME HOUDINI\\n\\nLa détection du point de téléportation du Chrosôme sera plus facile.\",ExtendedText=\"Assassin ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6023, "esp": "Text=\"Bonificación de investigación de SPLICER HOUDINI:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de asesino para Nivel 5\"", "fra": "Text=\"Bonus de recherche CHROSÔME HOUDINI\\n\\nDégâts +++\",ExtendedText=\"Assassin ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6024, "esp": "Text=\"Bonificación de investigación de GORILA:\\n\\nDaño aumentado +.\\n\\nLos gorilas son vulnerables a la munición perforante.\",ExtendedText=\"Texto ampliado de gorila para Nivel 1\"", "fra": "Text=\"Bonus de recherche VIDEUR\\n\\nDégâts +\\n\\nLe Videur est vulnérable aux munitions perforantes.\",ExtendedText=\"Bouncer ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6025, "esp": "Text=\"Bonificación de investigación de GORILA:\\n\\nTónico de combate adquirido: Jockey de llave inglesa 2.\",ExtendedText=\"Texto ampliado de gorila para Nivel 2\"", "fra": "Text=\"Bonus de recherche VIDEUR\\n\\nFortifiant de combat acquis : Maître de Mêlée 2.\",ExtendedText=\"Bouncer ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6026, "esp": "Text=\"Bonificación de investigación de GORILA:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de gorila para Nivel 3\"", "fra": "Text=\"Bonus de recherche VIDEUR\\n\\nDégâts ++\",ExtendedText=\"Bouncer ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6027, "esp": "Text=\"Bonificación de investigación de GORILA:\\n\\nAumento permanente del 50% del daño con la llave inglesa.\",ExtendedText=\"Texto ampliado de gorila para Nivel 4\"", "fra": "Text=\"Bonus de recherche VIDEUR\\n\\nAugmentation des dégâts de 50% avec la clé anglaise\",ExtendedText=\"Bouncer ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6028, "esp": "Text=\"Bonificación de investigación de GORILA:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de gorila para Nivel 5\"", "fra": "Text=\"Bonus de recherche VIDEUR\\n\\nDégâts +++\",ExtendedText=\"Bouncer ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6029, "esp": "Text=\"Bonificación de investigación de ROSIE:\\n\\nDaño aumentado +.\\n\\nLos rosies son vulnerables a la munición perforante.\",ExtendedText=\"Texto ampliado de rosie para Nivel 1\"", "fra": "Text=\"Bonus de recherche ROSIE\\n\\nDégâts +\\n\\nLe Rosie est vulnérable aux munitions perforantes.\",ExtendedText=\"Rosie ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6030, "esp": "Text=\"Bonificación de investigación de ROSIE:\\n\\nTónico de combate adquirido: Ojo de fotógrafo 2.\",ExtendedText=\"Texto ampliado de rosie para Nivel 2\"", "fra": "Text=\"Bonus de recherche ROSIE\\n\\nFortifiant de combat acquis : Oeil de l'Expert 2.\",ExtendedText=\"Rosie ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6031, "esp": "Text=\"Bonificación de investigación de ROSIE:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de rosie para Nivel 3\"", "fra": "Text=\"Bonus de recherche ROSIE\\n\\nDégâts ++\",ExtendedText=\"Rosie ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6032, "esp": "Text=\"Bonificación de investigación de ROSIE:\\n\\nEl botín de un rosie casi siempre contiene gran cantidad de materias primas.\",ExtendedText=\"Texto ampliado de rosie para Nivel 4\"", "fra": "Text=\"Bonus de recherche ROSIE\\n\\nLe butin d'un Rosie contiendra presque toujours des composants rares pour les inventions.\",ExtendedText=\"Rosie ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6033, "esp": "Text=\"Bonificación de investigación de ROSIE:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de rosie para Nivel 5\"", "fra": "Text=\"Bonus de recherche ROSIE\\n\\nDégâts +++\",ExtendedText=\"Rosie ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6034, "esp": "Text=\"Bonificación de investigación de BOT DE SEGURIDAD:\\n\\nDaño aumentado +.\\n\\nLos bots de seguridad son vulnerables a la electricidad y a la munición perforante.\",ExtendedText=\"Texto ampliado de bot de seguridad para Nivel 1\"", "fra": "Text=\"Bonus de recherche ROBOT DE SÉCURITÉ\\n\\nDégâts +\\n\\nLe robot de sécurité est vulnérable aux munitions perforantes et à l'électricité.\",ExtendedText=\"SecurityBot ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6035, "esp": "Text=\"Bonificación de investigación de BOT DE SEGURIDAD:\\n\\nTónico de ingeniería adquirido: Segurata 2.\",ExtendedText=\"Texto ampliado de bot de seguridad para Nivel 2\"", "fra": "Text=\"Bonus de recherche ROBOT DE SÉCURITÉ\\n\\nFortifiant de manufacture acquis : Expert en Sécurité 2.\",ExtendedText=\"SecurityBot ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6036, "esp": "Text=\"Bonificación de investigación de BOT DE SEGURIDAD:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de bot de seguridad para Nivel 3\"", "fra": "Text=\"Bonus de recherche ROBOT DE SÉCURITÉ\\n\\nDégâts ++\",ExtendedText=\"SecurityBot ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6037, "esp": "Text=\"Bonificación de investigación de BOT DE SEGURIDAD:\\n\\nÉxito automático al piratear bots de seguridad.\",ExtendedText=\"Texto ampliado de bot de seguridad para Nivel 4\"", "fra": "Text=\"Bonus de recherche ROBOT DE SÉCURITÉ\\n\\nLe piratage des robots de sécurité est toujours un succès.\",ExtendedText=\"SecurityBot ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6038, "esp": "Text=\"Bonificación de investigación de BOT DE SEGURIDAD:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de bot de seguridad para Nivel 5\"", "fra": "Text=\"Bonus de recherche ROBOT DE SÉCURITÉ\\n\\nDégâts +++\",ExtendedText=\"SecurityBot ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6039, "esp": "Text=\"Bonificación de investigación de LITTLE SISTER:\\n\\nPequeño aumento de máximo de salud y de EVE.\",ExtendedText=\"Texto ampliado de recolectora para Nivel 1\"", "fra": "Text=\"Bonus de recherche PETITE SOEUR\\n\\nLégère augmentation de Santé et d'EVE maximum.\",ExtendedText=\"Gatherer ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6040, "esp": "Text=\"Bonificación de investigación de LITTLE SISTER:\\n\\nPequeño aumento de máximo de salud y de EVE.\",ExtendedText=\"Texto ampliado de recolectora para Nivel 2\"", "fra": "Text=\"Bonus de recherche PETITE SOEUR\\n\\nLégère augmentation de Santé et d'EVE maximum.\",ExtendedText=\"Gatherer ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6041, "esp": "Text=\"Bonificación de investigación de LITTLE SISTER:\\n\\nPequeño aumento de máximo de salud y de EVE.\",ExtendedText=\"Texto ampliado de recolectora para Nivel 3\"", "fra": "Text=\"Bonus de recherche PETITE SOEUR\\n\\nLégère augmentation de Santé et d'EVE maximum.\",ExtendedText=\"Gatherer ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6042, "esp": "Text=\"Bonificación de investigación de LITTLE SISTER:\\n\\nPequeño aumento de máximo de salud y de EVE.\",ExtendedText=\"Texto ampliado de recolectora para Nivel 4\"", "fra": "Text=\"Bonus de recherche PETITE SOEUR\\n\\nLégère augmentation de Santé et d'EVE maximum.\",ExtendedText=\"Gatherer ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6043, "esp": "Text=\"Bonificación de investigación de LITTLE SISTER:\\n\\nPequeño aumento de máximo de salud y de EVE.\",ExtendedText=\"Texto ampliado de recolectora para Nivel 5\"", "fra": "Text=\"Bonus de recherche PETITE SOEUR\\n\\nLégère augmentation de Santé et d'EVE maximum.\",ExtendedText=\"Gatherer ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6044, "esp": "Text=\"Bonificación de investigación de TORRETA:\\n\\nDaño aumentado +.\\n\\nLas torretas son vulnerables a la electricidad y a la munición perforante.\",ExtendedText=\"Texto ampliado de torreta para Nivel 1\"", "fra": "Text=\"Bonus de recherche TOURELLE\\n\\nDégâts augmentés +\\n\\nLa tourelle est vulnérable aux munitions perforantes et à l'électricité.\",ExtendedText=\"Turret ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6045, "esp": "Text=\"Bonificación de investigación de TORRETA:\\n\\nEncuentras el doble de munición en torretas destruidas.\",ExtendedText=\"Texto ampliado de torreta para Nivel 2\"", "fra": "Text=\"Bonus de recherche TOURELLE\\n\\nVous trouverez 2 fois plus de munitions dans les tourelles détruites.\",ExtendedText=\"Turret ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6046, "esp": "Text=\"Bonificación de investigación de TORRETA:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de torreta para Nivel 3\"", "fra": "Text=\"Bonus de recherche TOURELLE\\n\\nDégâts ++\",ExtendedText=\"Turret ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6047, "esp": "Text=\"Bonificación de investigación de TORRETA:\\n\\nÉxito automático al piratear torretas.\",ExtendedText=\"Texto ampliado de torreta para Nivel 4\"", "fra": "Text=\"Bonus de recherche TOURELLE\\n\\nLe piratage des tourelles est toujours un succès.\",ExtendedText=\"Turret ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6048, "esp": "Text=\"Bonificación de investigación de TORRETA:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de torreta para Nivel 5\"", "fra": "Text=\"Bonus de recherche TOURELLE\\n\\nDégâts +++\",ExtendedText=\"Turret ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6049, "esp": "Text=\"Bonificación de investigación de CÁMARA DE SEGURIDAD:\\n\\nDaño aumentado +.\\n\\nLas cámaras de seguridad son vulnerables a la electricidad y a la munición perforante.\",ExtendedText=\"Texto ampliado de cámara de seguridad para Nivel 1\"", "fra": "Text=\"Bonus de recherche CAMÉRA DE SÉCURITÉ\\n\\nDégâts +\\n\\nLa Caméra de Sécurité est vulnérable aux munitions perforantes et à l'électricité.\",ExtendedText=\"Security Camera ExtendedText for Level 1\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6050, "esp": "Text=\"Bonificación de investigación de CÁMARA DE SEGURIDAD:\\n\\nEncuentras el doble de película en una cámara de seguridad destruida.\",ExtendedText=\"Texto ampliado de cámara de seguridad para Nivel 2\"", "fra": "Text=\"Bonus de recherche CAMÉRA DE SÉCURITÉ\\n\\nVous trouverez 2 fois plus de pellicule dans les Caméras de Sécurité détruites.\",ExtendedText=\"Security Cameras ExtendedText for Level 2\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6051, "esp": "Text=\"Bonificación de investigación de CÁMARA DE SEGURIDAD:\\n\\nDaño aumentado ++.\",ExtendedText=\"Texto ampliado de cámara de seguridad para Nivel 3\"", "fra": "Text=\"Bonus de recherche CAMÉRA DE SÉCURITÉ\\n\\nDégâts ++\",ExtendedText=\"Security Camera ExtendedText for Level 3\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6052, "esp": "Text=\"Bonificación de investigación de CÁMARA DE SEGURIDAD:\\n\\nVelocidad de flujo reducida al piratear una cámara de seguridad.\",ExtendedText=\"Texto ampliado de cámara de seguridad para Nivel 4\"", "fra": "Text=\"Bonus de recherche CAMÉRA DE SÉCURITÉ\\n\\nVitesse du flux réduite lors du piratage des Caméras de Sécurité.\",ExtendedText=\"Security Camera ExtendedText for Level 4\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6053, "esp": "Text=\"Bonificación de investigación de CÁMARA DE SEGURIDAD:\\n\\nDaño aumentado +++.\",ExtendedText=\"Texto ampliado de cámara de seguridad para Nivel 5\"", "fra": "Text=\"Bonus de recherche CAMÉRA DE SÉCURITÉ\\n\\nDégâts +++\",ExtendedText=\"Security Camera ExtendedText for Level 5\"", "where": "transient [shockplayer0] researchlevels"}
+{"sid": 6054, "esp": "FriendlyName=\"Contundente\"", "fra": "FriendlyName=\"Contondants\"", "where": "transient [shockplayer0] researchdamagetypes"}
+{"sid": 6055, "esp": "FriendlyName=\"Calor\"", "fra": "FriendlyName=\"Thermiques\"", "where": "transient [shockplayer0] researchdamagetypes"}
+{"sid": 6056, "esp": "FriendlyName=\"Frío\"", "fra": "FriendlyName=\"Froid\"", "where": "transient [shockplayer0] researchdamagetypes"}
+{"sid": 6057, "esp": "FriendlyName=\"Eléctrico\"", "fra": "FriendlyName=\"Électriques\"", "where": "transient [shockplayer0] researchdamagetypes"}
+{"sid": 6058, "esp": "\"Resistencia a:\"", "fra": "\"Résistance à :\"", "where": "transient [shockplayer0] researchresistancetostring"}
+{"sid": 6059, "esp": "\"Obtenida información de punto débil enemigo.\\nVulnerable a:\"", "fra": "\"Informations sur les faiblesses ennemies obtenues.\\nVulnérable à :\"", "where": "transient [shockplayer0] researchvulnerabletostring"}
+{"sid": 6060, "esp": "\"Escopeta\"", "fra": "\"Fusil\"", "where": "transient [shotgun0] friendlyname"}
+{"sid": 6061, "esp": "\"Llave inglesa\"", "fra": "\"Clef anglaise\"", "where": "transient [wrench0] friendlyname"}
+{"sid": 6062, "esp": "\"Ajustes HDR\"", "fra": "\"Paramètres HDR\"", "where": "udebugmenu [udebughdrwindow] windowtitle"}
+{"sid": 6063, "esp": "\"Elige un mapa...\"", "fra": "\"Choisissez une carte...\"", "where": "udebugmenu [udebugmaplistwindow] windowtitle"}
+{"sid": 6064, "esp": "\"Abrir:\"", "fra": "\"Ouvrir :\"", "where": "udebugmenu [udebugopencw] opentext"}
+{"sid": 6065, "esp": "\"Introduce una URL normal o elige una del historial. Pulsa Intro para activar.\"", "fra": "\"Entrez une URL standard ou choisissez-en une dans l'historique des URL. Appuyez sur Entrée pour l'activer.\"", "where": "udebugmenu [udebugopencw] openhelp"}
+{"sid": 6066, "esp": "\"Abrir ubicación\"", "fra": "\"Ouvrir emplacement\"", "where": "udebugmenu [udebugopenwindow] windowtitle"}
+{"sid": 6067, "esp": "\"Resolución\"", "fra": "\"Résolution\"", "where": "udebugmenu [udebugvideoclient] resolutiontext"}
+{"sid": 6068, "esp": "\"Elige una nueva resolución de pantalla.\"", "fra": "\"Choisissez une nouvelle résolution d'écran.\"", "where": "udebugmenu [udebugvideoclient] resolutionhelp"}
+{"sid": 6069, "esp": "\"Brillo\"", "fra": "\"Luminosité\"", "where": "udebugmenu [udebugvideoclient] brightnesstext"}
+{"sid": 6070, "esp": "\"Ajustar brillo de pantalla.\"", "fra": "\"Régler la luminosité de l'affichage\"", "where": "udebugmenu [udebugvideoclient] brightnesshelp"}
+{"sid": 6071, "esp": "\"Confirmar cambio de ajustes de vídeo\"", "fra": "\"Confirmer les modifications des paramètres graphiques\"", "where": "udebugmenu [udebugvideoclient] confirmsettingstitle"}
+{"sid": 6072, "esp": "\"¿Seguro que quieres conservar estos nuevos ajustes de vídeo?\"", "fra": "\"Voulez-vous vraiment conserver ces paramètres graphiques ?\"", "where": "udebugmenu [udebugvideoclient] confirmsettingstext"}
+{"sid": 6073, "esp": "\"Cambio de ajustes de vídeo\"", "fra": "\"Modifier les paramètres graphiques\"", "where": "udebugmenu [udebugvideoclient] confirmsettingscanceltitle"}
+{"sid": 6074, "esp": "\"Se han restablecido los ajustes anteriores de vídeo.\"", "fra": "\"Vos anciens paramètres graphiques ont été restaurés.\"", "where": "udebugmenu [udebugvideoclient] confirmsettingscanceltext"}
+{"sid": 6075, "esp": "\"Confirmar detalle de texturas\"", "fra": "\"Confirmer le détail des textures\"", "where": "udebugmenu [udebugvideoclient] confirmtexturedetailtitle"}
+{"sid": 6076, "esp": "\"Aumentar el detalle de las texturas por encima de su valor predeterminado podría perjudicar al rendimiento en algunos equipos.\\n\\n¿Seguro que quieres hacer este cambio?\"", "fra": "\"L'augmentation des détails des textures au-delà de leur valeur par défaut risque d'affecter les performances du jeu sur certaines machines.\\n\\nVoulez-vous vraiment effectuer cette modification ?\"", "where": "udebugmenu [udebugvideoclient] confirmtexturedetailtext"}
+{"sid": 6077, "esp": "\"Cambiar controlador de vídeo\"", "fra": "\"Changer de pilote graphique\"", "where": "udebugmenu [udebugvideoclient] confirmdrivertitle"}
+{"sid": 6078, "esp": "\"Esta opción reiniciará el juego y te permitirá cambiar tu controlador de vídeo. ¿Quieres seguir adelante?\"", "fra": "\"Cette option relancera le jeu et vous permettra de changer de pilote graphique. Souhaitez-vous le faire ?\"", "where": "udebugmenu [udebugvideoclient] confirmdrivertext"}
+{"sid": 6079, "esp": "\"Ajustes de vídeo\"", "fra": "\"Paramètres graphiques\"", "where": "udebugmenu [udebugvideowindow] windowtitle"}
+{"sid": 6080, "esp": "\"Consola del juego\"", "fra": "\"Console de jeu\"", "where": "uwindow [uwindowconsolewindow] windowtitle"}
+{"sid": 6081, "esp": "\"Sí\"", "fra": "\"Oui\"", "where": "uwindow [uwindowmessageboxcw] yestext"}
+{"sid": 6082, "esp": "\"No\"", "fra": "\"Non\"", "where": "uwindow [uwindowmessageboxcw] notext"}
+{"sid": 6083, "esp": "\"Cancelar\"", "fra": "\"Annuler\"", "where": "uwindow [uwindowmessageboxcw] canceltext"}
+{"sid": 6084, "esp": "\"Cerrar\"", "fra": "\"Fermer\"", "where": "uwindow [uwindowsmallclosebutton] closetext"}
+{"sid": 6121, "esp": "\"Supremacía\"", "fra": "\"Ascension\"", "where": "wel_decor [hanging_banner_ascendancy] subtitle"}
+{"sid": 6122, "esp": "\"Comercio\"", "fra": "\"Commerce\"", "where": "wel_decor [hanging_banner_commerce] subtitle"}
+{"sid": 6123, "esp": "\"Creatividad\"", "fra": "\"Créativité\"", "where": "wel_decor [hanging_banner_creativity] subtitle"}
+{"sid": 6124, "esp": "\"Independencia\"", "fra": "\"Indépendance\"", "where": "wel_decor [hanging_banner_independance] subtitle"}
+{"sid": 6125, "esp": "\"Individualismo\"", "fra": "\"Individualisme\"", "where": "wel_decor [hanging_banner_individualism] subtitle"}
+{"sid": 6126, "esp": "\"Libertad\"", "fra": "\"Liberté\"", "where": "wel_decor [hanging_banner_liberty] subtitle"}
+{"sid": 6127, "esp": "\"Bedtime Surprise de Sander Cohen\"", "fra": "\"Surprise de Sander Cohen\"", "where": "wel_decor [bedtimesurprise_shader] subtitle"}
+{"sid": 6128, "esp": "\"Control\"", "fra": "\"Point de contrôle\"", "where": "wel_decor [checkpoint_banner] subtitle"}
+{"sid": 6129, "esp": "\"Happy Chappy de Sander Cohen\"", "fra": "\"Ami joyeux de Sander Cohen\"", "where": "wel_decor [happychappy_shader] subtitle"}
+{"sid": 6130, "esp": "\"¡Pongámosle fin, dejadnos subir!\"", "fra": "\"Finissons-en et Élevons-nous\"", "where": "wel_decor [picketsignascend_diffuse_shader] subtitle"}
+{"sid": 6131, "esp": "\"¡No somos tu propiedad!\"", "fra": "\"Nous ne sommes pas votre propriété !\"", "where": "wel_decor [picketsignproperty_diffuse_shader] subtitle"}
+{"sid": 6132, "esp": "\"No somos propiedad de Ryan.\"", "fra": "\"Nous ne sommes pas à Ryan.\"", "where": "wel_decor [picketsignrdoo_diffuse_shader] subtitle"}
+{"sid": 6133, "esp": "\"Rapture ha muerto.\"", "fra": "\"Rapture est morte\"", "where": "wel_decor [picketsignrrid_diffuse_shader] subtitle"}
+{"sid": 6134, "esp": "\"¡Atención! Quedan anulados todos los viajes en batisfera\"", "fra": "\"Avertissement ! Tous les trajets en Bathysphère sont désormais interdits.\"", "where": "wel_decor [traveldenied_diffuse_shader] subtitle"}
+{"sid": 6135, "esp": "\"EXHIBICIÓN - FAUNA MARINA\\n\\nEstas criaturas marinas, entendidas más como una sorpresa inesperada para visitantes del museo que como un concepto descartado, van nadando al lado del jugador durante su paseo en la batisfera por Rapture en la secuencia de introducción de BioShock.\"", "fra": "\"VIE MARINE\\n\\nCe n'est pas tant un concept oublié qu'une récompense pour les visiteurs attentifs. Le joueur peut voir ces créatures marines nager pendant son trajet de la Bathysphère jusqu'à Rapture lors de la séquence d'introduction de BioShock.\"", "where": "xxcutxx [clear_nogun] subtitle"}
+{"sid": 6136, "esp": "\"MUESTRA - FAUNA MARINA\\n\\nEstas criaturas marinas, entendidas más como una sorpresa inesperada para visitantes del museo que como un concepto descartado, van nadando al lado del jugador durante su paseo en batisfera por Rapture en la secuencia de introducción de BioShock.\"", "fra": "\"VIE MARINE\\n\\nCe n'est pas tant un concept oublié qu'une récompense pour les visiteurs attentifs. Le joueur peut voir ces créatures marines nager pendant son trajet de la Bathysphère jusqu'à Rapture lors de la séquence d'introduction de BioShock.\"", "where": "xxcutxx [giantsquid_shader] subtitle"}
+{"sid": 6137, "esp": "\"Te damos la bienvenida al Museo de las ideas huérfanas. Se trata de un recorrido guiado por las ideas que Irrational Games descartó o rehízo durante el diseño del juego original de BioShock.\"", "fra": "\"Bienvenue dans le musée des concepts orphelins, une visite guidée des idées mises de côté ou retravaillées par Irrational Games lors de la conception du tout premier BioShock.\"", "where": "xxcutxx [intro_texture_hidden] subtitle"}
+{"sid": 6138, "esp": "\"MUESTRA - PRO-LEN-JO\\n\\nEl nombre interno de Irrational para esta variante de un prototipo de Big Daddy (que atacaba a los jugadores con un inmenso gancho y disparaba piezas de hierro con un cañón) significaba \"proyectil lento/cuerpo a cuerpo jodido\". Sobrevivió lo suficiente como para convertirse en una IA totalmente funcional, pero el equipo lo eliminó al final y se centró en perfeccionar los demás tipos de Big Daddy. Este modelo apareció posteriormente en BioShock 2 como el \"Rumbler\" y lanzaba torretas en miniatura en vez de bolas de cañón.\"", "fra": "\"\"SLO-PRO-FUM\"\\n\\nLe nom de travail de ce prototype de Protecteur, armé d'un énorme crochet et d'un canon, signifie \"slow projectile/fucked-up melee\", autrement dit \"projectiles lents/corps à corps dément\". Il a tenu bon jusqu'à devenir un personnage 100% fonctionnel, mais l'équipe a finalement préféré se concentrer sur les autres types de Protecteurs. Ce modèle a fini par apparaître dans BioShock 2 sous la forme du \"Nettoyeur\", qui lançait des mini-tourelles plutôt que des boulets de canon.\"", "where": "xxcutxx [museumplaque01] subtitle"}
+{"sid": 6139, "esp": "\"MUESTRA - PROTOTIPO DE GORILA\\n\\nEste modelo original de Big Daddy tipo \"Gorila\" incluía una perforadora de cabeza plana en el extremo de cada brazo. Los Big Daddies se concibieron como constructores de Rapture, con armas modificadas a partir de las herramientas que habrían usado en dicha fase de construcción. Cuando las recolectoras pasaron a ser Little Sisters, una de las perforadoras de los Gorilas se cambió por una mano con guante para que ambos personajes pudieran interactuar.\"", "fra": "\"ÉBAUCHE DU VIDEUR\\n\\nLes deux bras de ce modèle original de Protecteur \"Videur\" étaient équipés d'une foreuse à tête plate. Les Protecteurs étaient au départ les bâtisseurs de Rapture, et leurs armes étaient des versions détournées de leurs outils. Lorsque les Glaneuses se sont transformées en Petites Soeurs, l'une des foreuses du Videur est devenue une main gantée pour permettre aux deux personnages d'interagir.\"", "where": "xxcutxx [museumplaque02] subtitle"}
+{"sid": 6140, "esp": "\"MUESTRA - DISEÑO DE BOSQUE\\n\\nLos artistas de Irrational intentaron imaginarse cómo funcionaría una ciudad bajo el mar en este diseño conceptual preliminar de Rapture. En una de las ideas se imaginaba un bosque denso para el intercambio de oxígeno, que se muestra aquí con una pasarela de observación que lo bordea. El concepto del uso de árboles para el intercambio de oxígeno apareció en el juego definitivo en el nivel de \"Arcadia\".\"", "fra": "\"ESQUISSE DE FORÊT\\n\\nAvec cette première ébauche de Rapture, les graphistes d'Irrational ont cherché à expliquer le fonctionnement d'une ville sous-marine, entre autres par le biais d'une forêt dense capable de renouveler l'oxygène, comme on peut le voir ici avec ce chemin d'observation qui fait le tour de l'image. On retrouve l'idée d'oxygénation par les arbres dans le jeu final, avec le niveau de l'Arcadie.\"", "where": "xxcutxx [museumplaque03] subtitle"}
+{"sid": 6141, "esp": "\"MUESTRA - LA RECOLECTORA\\n\\nPuede que resulte difícil imaginar que esta criatura, cuyo trabajo consistía en recoger ADAM de los cadáveres de Rapture, fuera la repetición primigenia de la idea que subyace bajo el término Little Sister. Como las Recolectoras no despertaban ninguna simpatía entre los jugadores, el equipo experimentó con conceptos para incluir una serie de animales (incluido el tristemente célebre \"perro en silla de ruedas\") y un posterior y grotesco humanoide en miniatura. Finalmente, un boceto de una niña deformada dio pie al momento de inspiración del que nacieron las Little Sisters.\"", "fra": "\"GLANEUSE\\n\\nOn a du mal à croire aujourd'hui que c'est cette créature, dont la mission première était de récupérer de l'ADAM sur les cadavres de la ville, qui se cache derrière l'idée même des Petites Soeurs. Les Glaneuses n'attirant pas la sympathie des joueurs, l'équipe a travaillé sur divers concepts, avec différents animaux (et notamment le célèbre \"chien en fauteuil roulant\"), et même un humanoïde miniature monstrueux. Et puis l'étincelle a fini par venir du dessin d'une enfant déformée, qui a donné naissance aux Petites Soeurs que nous connaissons.\"", "where": "xxcutxx [museumplaque04] subtitle"}
+{"sid": 6142, "esp": "\"MUESTRA - SPLICER GRANADERO\\n\\nEste splicer gris gigante fue un \"Granadero\" preliminar de la misma época en la que se desarrollaron \"Amorfo\" y \"Gancho\". \"Era un ser que tomaba plásmidos para lanzarte granadas gigantes\", cuenta el jefe de diseño Shawn Robertson. A este modelo se le aplicaron texturas, aunque nunca llegó a animarse.\"", "fra": "\"CHROSÔME \"GRENADIER\"\\n\\nCet imposant Chrosôme gris \"Grenadier\" remonte à la même période de développement que \"Stitchy\" et \"Hooker\". \"En voilà un qui s'était transformé pour pouvoir transporter des grenades géantes et vous les balancer,\" explique le graphiste en chef Shawn Robertson. Ce modèle a été créé et a reçu des textures, mais n'a jamais été animé.\"", "where": "xxcutxx [museumplaque05] subtitle"}
+{"sid": 6143, "esp": "\"MUESTRA - MODELO MANO DE BONIATO\\n\\nEste personaje, llamado con sorna \"Mano de boniato\" en Irrational Games, fue el gran exponente de la fase conceptual que precedió a la decisión de que los enemigos fueran humanos. \"Yo destacaría los dibujos que se esconden tras el modelo\", indica el jefe de diseño Shawn Robertson. \"Se puede ver que el de arriba se llegó a crear, pero los otros dos influyeron en el diseño también. A medida que nos acercábamos a los humanoides, los monstruos de Scooby Doo se volvieron más bobalicones y menos temibles\".\"", "fra": "\"MODÈLE \"YAM HAND\"\\n\\nCe personnage, qu'Irrational Games appelait familièrement \"Yam Hand\", (main en patate douce), est emblématique de cette phase de développement qui a précédé le passage aux ennemis humains. \"Regardez les dessins derrière le modèle, raconte le graphiste en chef Shawn Robertson. Celui du haut a vu le jour, mais les deux autres aussi. À mesure qu'on se rapprochait d'ennemis humanoïdes, les monstres sont devenus plus bizarres et moins effrayants.\"\"", "where": "xxcutxx [museumplaque06] subtitle"}
+{"sid": 6144, "esp": "\"MUESTRA - DISEÑO DE PROTECTOR\\n\\nLos Big Daddies, originalmente conocidos como Protectores, se concibieron como trabajadores de la construcción con trajes de buzo encargados de la defensa de las Recolectoras de ADAM. Usaban herramientas de construcción o armas improvisadas que parecía que habían encontrado en el fondo marino.\\n\\nDe izquierda a derecha, se muestran diseños iniciales de los Protectores que luchaban cuerpo a cuerpo, a distancia y con proyectiles lentos.\"", "fra": "\"ESQUISSES DE PROTECTEURS\\n\\n\"Les Protecteurs ont été conçus comme étant des ouvriers de construction en scaphandre auxquels on avait demandé d'assurer la défense des Glaneuses d'ADAM. Ils utilisaient des outils de construction ou des armes improvisées trouvées sur le fond marin.\\n\\nVous pouvez voir de gauche à droite des esquisses de protecteurs spécialisés dans le corps à corps, le combat à distance et les projectiles lents.\"\"", "where": "xxcutxx [museumplaque07] subtitle"}
+{"sid": 6145, "esp": "\"MUESTRA - \"AMORFO\"\\n\\nEl primer splicer que Irrational diseñó para BioShock, \"Amorfo\", se usó en muchas demos iniciales y contó con funcionalidad completa en el juego en cuanto a movimientos, reacciones ante impactos y doblaje de voz. \"Nos costó mucho tiempo darnos cuenta de que no era un buen modelo\", afirma el jefe de diseño Shawn Robertson. \"Es probablemente el peor aborto que ha creado nunca Irrational\".\"", "fra": "\"\"STITCHY\"\\n\\nTout premier Chrosôme créé par Irrational pour BioShock, \"Stitchy\" revenait dans la plupart des premières démos du jeu et était parfaitement fonctionnel, avec des mouvements propres, des réactions aux coups et des dialogues. \"Il nous a fallu tout ce temps pour nous rendre compte que le modèle n'était pas parfait, explique le graphiste en chef Shawn Robertson. C'est probablement l'abandon le plus difficile fait par Irrational.\"\"", "where": "xxcutxx [museumplaque09] subtitle"}
+{"sid": 6146, "esp": "\"MUESTRA - DISEÑO PRELIMINAR DE SPLICER\\n\\nEstos son algunos de los primeros bocetos en los que los enemigos de BioShock iban evolucionando hacia un concepto más cercano a lo humano. Los diseñadores unieron este enfoque con la idea de que el ADAM deformaba el cuerpo de algún modo relacionado con el propósito del personaje, por ejemplo, un brazo grotesco y gigante en un enemigo que lucha cuerpo a cuerpo.\"", "fra": "\"ÉBAUCHES DE CHROSÔMES\\n\\nNous pouvons voir ici les ennemis de BioShock prendre une apparence un peu plus humaine. Les graphistes ont associé cette idée à celle que l'ADAM déformait le corps pour l'adapter à une fonction précise, avec par exemple un bras gigantesque et monstrueux sur un ennemi spécialisé dans le combat rapproché.\"", "where": "xxcutxx [museumplaque10] subtitle"}
+{"sid": 6147, "esp": "\"MUESTRA - \"MANO MONSTRUOSA\"\\n\\nAntes de concretar la ficción relacionada con el ADAM, Irrational experimentó con la idea de que fuera una sustancia externa e inyectable. \"Aquí se puede ver cómo experimentamos con ADAM inyectado mecánicamente, por eso este splicer lleva frascos en el cinturón\", dice el jefe de diseño Shawn Robertson. Este modelo se diseñó, pero no llegó a aparecer en el juego de ninguna forma.\"", "fra": "\"\"PRE-YAM HAND\"\\n\\nAvant de renforcer le scénario autour de l'ADAM, Irrational a joué avec l'idée que la substance puisse être externe et injectée. \"Nous avons cherché ici à représenter un ADAM injecté de façon mécanique, explique le graphiste en chef Shawn Robertson, vous pouvez donc voir deux fioles à la ceinture de ce Chrosôme.\" Ce modèle a été créé, mais n'a jamais été intégré dans le jeu sous quelque forme que ce soit.\"", "where": "xxcutxx [museumplaque12] subtitle"}
+{"sid": 6148, "esp": "\"MUESTRA - DISEÑO PRELIMINAR DE SPLICER\\n\\nEl paso de lo grotesco a lo humano fue un proceso lento. En los conceptos preliminares, los enemigos de modo cuerpo a cuerpo desarrollaron unos brazos monstruosos y el equipo tenía problemas para representar a alguien que había tomado plásmidos para convertirse en tirador.\"", "fra": "\"ÉBAUCHE DE CHROSÔME\\n\\nPasser du monstrueux à l'humain a pris un certain temps. Les esquisses montrent des ennemis de combat rapproché avec des bras gigantesques, mais l'équipe avait du mal à représenter quelqu'un s'étant transformé en tireur d'élite.\"", "where": "xxcutxx [museumplaque13] subtitle"}
+{"sid": 6149, "esp": "\"MUESTRA - DISEÑO DEL CONCEPTO DE RAPTURE\\n\\nEste cuadro, junto con varios más, intentaba reflejar los elementos más importantes de Rapture unidos. Estas imágenes ayudarían a definir la estética submarina y ruinosa art decó que el equipo intentaba reflejar.\"", "fra": "\"ESQUISSES EMBLÉMATIQUES DE RAPTURE\\n\\nC'est l'un des nombreux tableaux qui essayaient de représenter tous les éléments clés de Rapture à la fois. Ces images nous ont aidés à définir l'esthétique Art déco sous-marine en ruine que l'équipe essayait de reproduire.\"", "where": "xxcutxx [museumplaque14] subtitle"}
+{"sid": 6150, "esp": "\"MUESTRA - DISEÑO PRELIMINAR DE BIG DADDY\\n\\nEstos son diseños preliminares del Big Daddy tipo \"Rosie\" que, igual que el \"Gorila\", se concibió como un obrero cuya misión había pasado a ser la de proteger a las Recolectoras.\"", "fra": "\"ESQUISSES DE PROTECTEURS\\n\\nCes esquisses représentent le Protecteur \"Rosie\". À l'image du Videur, il s'agissait d'un ouvrier de construction chargé d'une nouvelle mission, la protection des Glaneuses.\"", "where": "xxcutxx [museumplaque15] subtitle"}
+{"sid": 6151, "esp": "\"MUESTRA - GANCHO\\n\\nEsta splicer, creada en la misma época que \"Amorfo\" y \"Granadero\", tomó el nombre de \"Gancho\" por el arma que usa. Este diseño evolucionó hacia el splicer araña cuando se decidió que los modelos de splicer podían adaptarse a cualquier comportamiento. El modelo Gancho se convirtió más tarde en splicer bebé.\"", "fra": "\"\"HOOKER\"\\n\\nCe Chrosôme, surnommé \"Hooker\" à cause de ses armes de prédilection, a vu le jour à peu près au même moment que \"Stitchy\" et le \"Grenadier\". Cette esquisse a par la suite donné naissance au Chrosôme Plafonnier, lorsque nous avons décidé que les modèles de Chrosômes devaient présenter des comportements différents, et le modèle \"Hooker\" s'est transformé en Chrosôme \"Baby Jane\".\"", "where": "xxcutxx [museumplaque16] subtitle"}
+{"sid": 6152, "esp": "\"MUESTRA - DISEÑO DE NEPTUNE'S BOUNTY\\n\\nEsta zona aparece en el nivel de Neptune's Bounty de BioShock, pero los cuerpos que flotaban en el océano se eliminaron en una fase posterior del desarrollo al verse que sus sombras distraían demasiado con respecto a la acción de la sala.\"", "fra": "\"ESQUISSE DU TRÉSOR DE NEPTUNE\\n\\nCette zone apparaît dans le niveau du Trésor de Neptune de BioShock, mais les corps qui flottent ont disparu vers la fin du développement : les ombres qu'ils projetaient empêchaient les joueurs de se concentrer sur l'action.\"", "where": "xxcutxx [museumplaque17] subtitle"}
+{"sid": 6153, "esp": "\"MUESTRA - ESTUDIO AMBIENTAL PRELIMINAR\\n\\nLa ubicación que aquí se muestra se creó para la \"demo de visionado\" de BioShock, un pequeño nivel que mostraba varios elementos clave del juego, como los Big Daddies y las Recolectoras.\"", "fra": "\"PREMIÈRE ÉBAUCHE DE DÉCOR\\n\\nLe lieu représenté ici a été mis au point pour la \"démo vision\" de BioShock, un petit niveau qui illustrait plusieurs des points clés du jeu, comme les Protecteurs et les Glaneuses.\"", "where": "xxcutxx [museumplaque18] subtitle"}
+{"sid": 6154, "esp": "\"MUESTRA - DISEÑO DE SALÓN DE LA FLOTA\\n\\nEste diseño preliminar del Salón de la Flota de Sander Cohen se creó después de que empezara la construcción de niveles, cuando los diseñadores se dieron cuenta de que no estaba resultando fácil conceptualizar el espacio del teatro. Fue uno de los primeros espacios creados para BioShock y muchos de los elementos empleados en este museo proceden de él.\"", "fra": "\"ÉBAUCHE DU HALL DE LA MARINE\\n\\nCette première ébauche du Hall de la Marine de Sander Cohen a été créée une fois la construction des niveaux commencée, alors que les concepteurs avaient du mal à concevoir l'espace du théâtre. C'est l'un des premiers lieux construits pour BioShock, et la plupart des éléments de ce musée sont tirés de cette zone.\"", "where": "xxcutxx [museumplaque19] subtitle"}
+{"sid": 6155, "esp": "\"MUESTRA - DISEÑO DEL CONCEPTO DE RAPTURE\\n\\nEsta fue la primera imagen que capturó de forma real todos los elementos visuales constitutivos de BioShock: una amplia vista del océano, el escenario de iluminación acuática y los elegantes elementos de diseño art decó. Sin esta imagen, BioShock habría sido algo totalmente diferente.\"", "fra": "\"ESQUISSES EMBLÉMATIQUES DE RAPTURE\\n\\nC'est la première image à parfaitement représenter tous les éléments visuels qui ont fait de BioShock ce qu'il est : une immense vue de l'océan, l'éclairage aquatique et l'élégance de l'Art déco. Sans cette image, BioShock aurait été un jeu bien différent.\"", "where": "xxcutxx [museumplaque20] subtitle"}
+{"sid": 6156, "esp": "\"MUESTRA - DISEÑOS PRELIMINARES DE CRIATURAS\\n\\nAquí se muestran algunos ejemplos preliminares de elementos para BioShock, de la época en la que Irrational seguía trabajando en SWAT 4. Las únicas ideas concretas en aquel momento eran una ciudad bajo el mar y la experimentación biológica, así que los primeros diseños se centraron en dichas temáticas.\"", "fra": "\"PREMIÈRES ÉBAUCHES DE CRÉATURES\\n\\nIl s'agit des premières ébauches faites pour BioShock, à l'époque où Irrational travaillait encore sur SWAT 4. Les seules idées concrètes étaient alors une cité sous-marine et des expériences biologiques, c'est pourquoi ces ébauches sont centrées sur ces thèmes.\"", "where": "xxcutxx [museumplaque22] subtitle"}
+{"sid": 6157, "esp": "\"MUESTRA - DISEÑO PRELIMINAR DE BIG DADDY\\n\\nEste fue el cuarto diseño de Protector y se creó originalmente con la \"babosa\" orgánica pegada. Se empezó a trabajar en un modelo, pero nunca se completó porque el equipo se centró en tres y, finalmente, en dos tipos de Big Daddy.\\n\\n\"Me sigue gustando como Protector\", dice el diseñador Robb Waters. \"Empezamos con el modelado y yo hice lo posible porque este entrara, aunque fuera como modelo estático de suelo, pero no pudo ser\".\"", "fra": "\"PREMIÈRE ÉBAUCHE DE PROTECTEUR\\n\\nIl s'agit du quatrième concept de Protecteur, sur lequel est venue se greffer une \"limace\" organique. Un modèle a été commencé, mais n'a jamais été terminé ; l'équipe s'est d'abord concentrée sur trois, puis deux types de Protecteurs.\\n\\n\"Je trouvais pourtant l'idée vraiment bonne, explique le graphiste Robb Waters. On a commencé la modélisation et j'ai beaucoup insisté pour qu'on l'intègre, même en tant que modèle statique, mais il est resté sur le carreau.\"\"", "where": "xxcutxx [museumplaque23] subtitle"}
+{"sid": 6158, "esp": "\"MUESTRA - MODELO ESLABÓN PERDIDO\\n\\nEste personaje es, básicamente, el \"eslabón perdido\" entre los primeros diseños grotescos y los splicers más humanos que aparecieron en BioShock. \"Se trata del último modelo 'malo' que hicimos antes de pasar al diseño que se incluyó al final en el juego\", afirma el jefe de diseño Shawn Robertson. \"Después de experimentar con él un tiempo, pensamos: ¿por qué no usamos mejor humanos?\". Siempre pensé en ellos como en monstruos de Scooby Doo, porque eran tan inhumanos que no provocaban empatía alguna.\"", "fra": "\"MODÈLE \"CHAÎNON MANQUANT\"\\n\\nCe personnage est une sorte de \"chaînon manquant\" entre les premières ébauches monstrueuses et les Chrosômes humains qu'on retrouve dans BioShock. \"C'est la dernière \"mauvaise\" idée qu'on a eue avant d'arriver au résultat qu'on peut voir dans le jeu, explique le graphiste en chef Shawn Robertson. On a joué un peu avec lui avant de réaliser qu'il valait mieux utiliser des humains. Ils m'ont toujours fait penser à des monstres de dessin animé, ils sont trop inhumains pour provoquer l'empathie du joueur.\"\"", "where": "xxcutxx [museumplaque24] subtitle"}
+{"sid": 6159, "esp": "\"MUESTRA - DISEÑO DE BAHÍA SUBMARINA\\n\\nEste boceto muestra lo que más tarde se convertiría en una bahía submarina, una zona que albergaba un importante escenario para Atlas.\"", "fra": "\"ESQUISSE DE LA BAIE SOUS-MARINE\\n\\nVoici une esquisse de ce qui allait devenir la baie sous-marine, une zone où se déroulait une scène importante pour Atlas.\"", "where": "xxcutxx [museumplaque25] subtitle"}
+{"sid": 6160, "esp": "\"MUESTRA - DISEÑO DE BIG DADDY\\n\\nEste es un diseño preliminar que muestra a un Big Daddy destrozando una pared. Esto inspiró el registro de audio de la zona de entrenamiento de Big Daddy sobre un \"Big Daddy salvaje\". (El jugador se lo encontraba después al final del nivel).\"", "fra": "\"ESQUISSE DE PROTECTEUR\\n\\nIl s'agit d'une des premières esquisses d'un Protecteur traversant un mur. Elle a inspiré le journal audio du Terrain d'Entraînement des Protecteurs, qui parle d'un Protecteur franc-tireur. (Le joueur le rencontrait d'ailleurs à la fin du niveau.)\"", "where": "xxcutxx [museumplaque26] subtitle"}
+{"sid": 6161, "esp": "\"Point Prometheus\"", "fra": "\"Pointe Prométhée\"", "where": "zoneinfo [levelinfo0] labelfictionalmapname"}

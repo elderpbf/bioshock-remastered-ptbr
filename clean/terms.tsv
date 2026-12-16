@@ -1,0 +1,324 @@
+en	pt	category	note
+Rapture	Rapture	place	FIXED kept
+Fort Frolic	Forte Folia	place	FIXED
+Hephaestus	Hefesto	place	FIXED
+Rolling Hills	Colinas Onduladas	place	FIXED
+Medical Pavilion	Pavilhão Médico	place	
+Neptune's Bounty	Fartura de Netuno	place	Alt: Bonança de Netuno. See open_questions
+Arcadia	Arcádia	place	Accent per Portuguese spelling of the Greek name
+Arcadia Glens	Vales da Arcádia	place	
+Apollo Square	Praça Apolo	place	"Spelling typo ""Apollo Sqaure"" exists in source"
+Point Prometheus	Ponta Prometeu	place	Alt: Cabo Prometeu
+Olympus Heights	Alturas do Olimpo	place	
+Olympus Heights sewers	Esgotos das Alturas do Olimpo	place	
+Proving Grounds	Campo de Provas	place	
+Smugglers' Hideout	Esconderijo dos Contrabandistas	place	"Source also has ""Smuggler's Hideout""; same term"
+Farmer's Market	Mercado dos Fazendeiros	place	
+Market	Mercado	place	Short label for Farmer's Market bulkhead
+Mercury Suites	Suítes Mercúrio	place	
+Artemis Suites	Suítes Ártemis	place	
+Hestia Chambers	Aposentos Héstia	place	
+Poseidon Plaza	Praça Poseidon	place	
+Port Neptune	Porto Netuno	place	
+Fleet Hall	Salão da Frota	place	
+Fleet Hall Theater	Teatro do Salão da Frota	place	
+Footlight Theater	Teatro Ribalta	place	
+Kashmir Restaurant	Restaurante Kashmir	place	Kashmir kept (name of the dish and style)
+Pharaoh's Fortune Casino	Cassino Fortuna do Faraó	place	
+Sir-Prize	Sir-Presa	brand	Keeps the pun Sir/surprise
+Eve's Garden	Jardim de Eva	place	EVE=EVA rule applied; Garden of Eden pun
+Eternal Flame	Chama Eterna	place	
+Eternal Flame Crematorium	Crematório Chama Eterna	place	
+Dandy Dental	Dentista Dândi	brand	Alt: Dental Dândi
+Painless Dental	Dentista Sem Dor	brand	
+Chompers Dental	Dentista Dentão	brand	Chompers = big teeth; see open_questions
+Surgical Savings	Cirurgia Econômica	brand	Keeps the alliteration
+Kure All	Curatudo	brand	Alt: keep Kure All. See open_questions
+Pep Bar	Pep Bar	item	Kept as English snack brand; alt: Barra Pep
+Worley Winery	Vinícola Worley	brand	
+Silverwing Apiary	Apiário Asa de Prata	brand	
+Fontaine Fisheries	Pesqueira Fontaine	brand	
+Fontaine Futuristics	Futurísticos Fontaine	brand	FIXED
+Fontaine's Home for the Poor	Lar Fontaine para os Pobres	place	
+Ryan Industries	Indústrias Ryan	brand	
+Failsafe Armored Escorts	Escoltas Blindadas Failsafe	brand	Failsafe kept as company name; alt: Escoltas Blindadas à Prova de Falhas. See open_questions
+Rapture Records	Discos Rapture	brand	Alt: keep Rapture Records
+Jet Postal	Jet Postal	brand	Kept, reads natural in Portuguese
+Le Marquis d'Epoque	Le Marquis d'Époque	brand	French brand kept (tobacco shop)
+Robertson's Tobaccoria	Tabacaria Robertson	brand	
+Sinclair Spirits	Destilados Sinclair	brand	Sinclair kept per owner list
+Sophia Salon	Salão Sophia	brand	
+Little Wonders Educational Facility	Instituto Educacional Pequenas Maravilhas	place	
+Mendel Memorial Research Library	Biblioteca de Pesquisa Memorial Mendel	place	
+Langford Labs	Laboratórios Langford	place	
+Protector Labs	Laboratórios do Protetor	place	
+Kyburz's Workshops	Oficinas Kyburz	place	
+The Workshops	As Oficinas	place	
+Geothermal Control	Controle Geotérmico	place	
+Heat Loss Monitoring	Monitoramento de Perda de Calor	place	
+Rapture Central Control	Controle Central de Rapture	place	
+Central Control	Controle Central	place	
+Emergency Access	Acesso de Emergência	place	
+Submarine Bay	Baía dos Submarinos	place	
+Surgical Foyer	Saguão Cirúrgico	place	
+Medical Pavilion Foyer	Saguão do Pavilhão Médico	place	
+Surgery	Cirurgia	place	
+Twilight Fields	Campos do Crepúsculo	place	
+Waterfall Grottos	Grutas da Cachoeira	place	
+Tea Garden	Jardim de Chá	place	
+Tree Farm	Fazenda de Árvores	place	
+Central Atrium	Átrio Central	place	
+Atrium	Átrio	place	
+Cocktail Lounge	Lounge de Coquetéis	place	
+Gift Shop	Loja de Presentes	place	
+Museum	Museu	place	
+Winery Cellar	Adega da Vinícola	place	
+Frozen Tunnel	Túnel Congelado	place	
+Lower Wharf	Cais Inferior	place	
+Upper Wharf	Cais Superior	place	
+Wharfmaster's Office	Escritório do Mestre do Cais	place	
+Bathysphere Station	Estação da Batisfera	place	
+Rapture Metro	Metrô de Rapture	place	
+Metro Station	Estação de Metrô	place	
+Transit Hub	Terminal de Trânsito	place	
+Control Room	Sala de Controle	place	
+Atlas' Headquarters	Quartel-General de Atlas	place	
+Office of Andrew Ryan	Escritório de Andrew Ryan	place	
+Andrew Ryan's Office	Escritório de Andrew Ryan	place	
+Fontaine's Lair	Covil de Fontaine	place	
+Projection Booth	Cabine de Projeção	place	
+Live Subject Testing	Testes em Cobaias Vivas	place	
+Test Subject Storage	Depósito de Cobaias	place	
+Optimized Eugenics	Eugenia Otimizada	brand	
+Eugenic Analysis	Análise Eugênica	place	
+Plasmid Prototyping	Prototipagem de Plasmídeos	place	
+Candidate Induction	Admissão de Candidatos	place	
+Candidate Conversion	Conversão de Candidatos	place	
+Autopsy	Autópsia	place	
+Clinic of Dr. Yi Suchong	Clínica do Dr. Yi Suchong	place	
+Tenenbaum's Safehouse	Esconderijo de Tenenbaum	place	
+The Fighting McDonagh's Tavern	Taverna Fighting McDonagh	brand	Name kept (Irish pub name)
+13th Muse	13ª Musa	place	Cohen's shop where film is bought
+The Great Chain	A Grande Corrente	story	
+The Lighthouse	O Farol	place	
+Challenge Rooms	Salas de Desafio	ui	
+Circus of Values	Circo das Pechinchas	brand	FIXED
+Gatherer's Garden	Jardim das Coletoras	brand	FIXED
+U-Invent	Tu Inventa	brand	FIXED
+Power to the People	Poder para o Povo	brand	FIXED
+Vita-Chamber	Câmara Vital	item	FIXED
+Plasmi-Quik Station	Estação Plasmi-Rápida	item	Brand pun kept
+Plasmid Machine	Máquina de Plasmídeos	item	
+Gene Bank	Banco Genético	item	
+Health Station	Estação de Saúde	item	
+Vending Machine	Máquina de venda	item	
+Ammo Vending Machine	Máquina de munição	item	
+Weapon Upgrade Station	Estação de aprimoramento de armas	item	
+Research Station	Estação de Pesquisa	item	
+Crafting Station	Estação de criação	item	Used with U-Invent
+Invention Machine	Máquina de invenção	item	
+Bot Shutdown Panel	Painel de desligamento de bots	item	
+Security Shutdown Panel	Painel de desligamento de segurança	item	
+Larynx Modification Machine	Máquina de Modificação de Laringe	item	
+Voicebox Modification Machine	Máquina de Modificação de Caixa de Voz	item	
+Pheromone Injection Machine	Máquina de Injeção de Feromônios	item	
+Misting Machine	Máquina de nebulização	item	
+Pneumatic Tube	Tubo pneumático	item	Pneumo = Tubo pneumático (short form: Pneumo)
+Pneumo	Pneumo	item	Short form kept
+Ferris Wheel	Roda-gigante	place	
+Splicer	Enxertado	enemy	FIXED (Enxertada, Enxertados)
+Male Splicer	Enxertado	enemy	Speaker label, masculine
+Female Splicer	Enxertada	enemy	Speaker label, feminine
+Thuggish Splicer	Enxertado Brutamontes	enemy	
+Leadhead Splicer	Enxertado Cabeça de Chumbo	enemy	
+Spider Splicer	Enxertado Aranha	enemy	
+Houdini Splicer	Enxertado Houdini	enemy	Houdini kept (FIXED)
+Nitro Splicer	Enxertado Nitro	enemy	
+Grenadier	Granadeiro	enemy	
+Ceiling Crawler	Rastejador de teto	enemy	
+Machine Gun Mutant	Mutante da metralhadora	enemy	
+Big Daddy	Paizão	enemy	FIXED
+Big Daddies	Paizões	enemy	Plural of FIXED
+Bouncer	Gorila	enemy	FIXED
+Rosie	Rosinha	enemy	FIXED
+Rumbler	Rumbler	enemy	FIXED kept
+Cannoneer	Canhoneiro	enemy	Helmet variant (Cannoneer)
+Little Sister	Irmãzinha	enemy	FIXED
+Little Sisters	Irmãzinhas	enemy	
+Little One	Pequenina	enemy	Big Daddy and Tenenbaum's term. See open_questions
+Little Ones	Pequeninas	enemy	
+Gatherer	Coletora	enemy	Derived from Jardim das Coletoras
+Security Bot	Bot de Segurança	enemy	FIXED
+Security Camera	Câmera de Segurança	enemy	FIXED
+Turret	Torreta	enemy	FIXED
+Fortune Teller	Cartomante	enemy	
+Parasite	Parasita	story	Ryan's term for Fontaine's followers
+Dr.	Dr.	title	FIXED Dra. for women
+Dra.	Dra.	title	FIXED
+Mama Tenenbaum	Mama Tenenbaum	title	Kept
+Papa Suchong	Papa Suchong	title	Kept
+Mr.	Sr.	title	Mr. Bubbles = Sr. Bolhas
+Mrs.	Sra.	title	
+Miss	Srta.	title	
+Mr. Bubbles	Sr. Bolhas	enemy	FIXED
+ADAM	ADÃO	item	FIXED
+EVE	EVA	item	FIXED, feminine: a EVA
+Plasmid	Plasmídeo	item	FIXED
+Gene Tonic	Tônico	item	FIXED, Tônico genético when full form needed
+Combat Tonics	Tônicos de combate	item	
+Engineering Tonics	Tônicos de engenharia	item	
+Physical Tonics	Tônicos físicos	item	
+slot	espaço	ui	FIXED
+Plasmid Slot	Espaço de plasmídeo	ui	
+Tonic Slot	Espaço de tônico	ui	
+Bathysphere	Batisfera	item	FIXED
+Hack	Hackear	ui	FIXED (hackeamento)
+Research Camera	Câmera de Pesquisa	item	FIXED
+Research Bonus	Bônus de pesquisa	ui	
+Would you kindly	Faria a gentileza de...?	story	FIXED, always as a polite question
+EVE Hypo	Hipo de EVA	item	
+Hypo	Hipo	item	
+First Aid Kit	Kit de primeiros socorros	item	
+Bandages	Bandagens	item	
+Lazarus Vector	Vetor Lázaro	item	
+Lot 192	Lote 192	item	
+Mind Control Antidote	Antídoto de controle mental	item	
+Genetic Key	Chave genética	item	
+Adam Harvesting Tool	Ferramenta de coleta de ADÃO	item	
+Auto-Hack Device	Dispositivo de autohack	item	Menu label AUTOHACK = AUTOHACK
+Big Daddy Bodysuit	Traje de Paizão	item	
+Big Daddy Boots	Botas de Paizão	item	
+Big Daddy Helmet	Capacete de Paizão	item	
+Big Daddy Pheromone Sample	Amostra de feromônio de Paizão	item	
+EMP Bomb	Bomba EMP	item	Alt: Bomba de PEM
+Electro Bolt	Raio Elétrico	plasmid	Alt: Descarga Elétrica
+Incinerate!	Incinerar!	plasmid	
+Telekinesis	Telecinesia	plasmid	
+Cyclone Trap	Armadilha Ciclone	plasmid	
+Insect Swarm	Enxame de Insetos	plasmid	
+Sonic Boom	Estrondo Sônico	plasmid	
+Winter Blast	Rajada Invernal	plasmid	
+Enrage	Enfurecer	plasmid	
+Target Dummy	Boneco-Alvo	plasmid	
+Hypnotize Big Daddy	Hipnotizar Paizão	plasmid	
+Berserk	Frenesi	plasmid	From Berserk hypo/formula strings
+Human Inferno	Inferno Humano	tonic	Also ad title
+Static Discharge	Descarga Estática	tonic	
+Frozen Field	Campo Congelante	tonic	
+Electric Flesh	Carne Elétrica	tonic	
+Armored Shell	Carapaça Blindada	tonic	
+Bloodlust	Sede de Sangue	tonic	
+Wrench Jockey	Mestre da Chave Inglesa	tonic	
+Wrench Lurker	Espreitador da Chave Inglesa	tonic	
+Security Evasion	Evasão de Segurança	tonic	
+Natural Camouflage	Camuflagem Natural	tonic	
+Organic Camouflage	Camuflagem Orgânica	tonic	
+SportBoost	SportBoost	tonic	Brand-style name kept; alt: Impulso Esportivo
+Iron Gut	Estômago de Ferro	tonic	
+Extra Nutrition	Nutrição Extra	tonic	
+Booze Hound	Beberrão	tonic	Alt: Faro para Bebida
+Photographer's Eye	Olho de Fotógrafo	tonic	
+Damage Research	Pesquisa de Dano	tonic	
+Hacker's Delight	Delícia do Hacker	tonic	
+Speedy Hacker	Hacker Veloz	tonic	
+Focused Hacker	Hacker Focado	tonic	
+Hacking Expert	Especialista em Hackeamento	tonic	
+Alarm Expert	Especialista em Alarmes	tonic	
+Shutdown Expert	Especialista em Desligamento	tonic	
+Security Expert	Especialista em Segurança	tonic	
+Medical Expert	Especialista Médico	tonic	
+Vending Expert	Especialista em Máquinas de Venda	tonic	
+Machine Buster	Destruidor de Máquinas	tonic	
+Safecracker	Arrombador de Cofres	tonic	
+Scrounger	Catador	tonic	
+Recycling Expert	Especialista em Reciclagem	tonic	
+Efficient Crafter	Criador Eficiente	tonic	
+Prolific Inventor	Inventor Prolífico	tonic	
+Clever Inventor	Inventor Engenhoso	tonic	
+EVE Link	Elo de EVA	tonic	
+EVE Saver	Economizador de EVA	tonic	
+Heat Sink	Dissipador de Calor	tonic	
+Parasitic Healing	Cura Parasitária	tonic	
+Shorten Alarms	Alarmes Curtos	tonic	
+Organic Pockets	Bolsos Orgânicos	tonic	
+Wrench	Chave inglesa	weapon	
+Pistol	Pistola	weapon	
+Machine Gun	Metralhadora	weapon	
+Shotgun	Espingarda	weapon	
+Grenade Launcher	Lança-granadas	weapon	
+Chemical Thrower	Lança-químicos	weapon	
+Crossbow	Besta	weapon	
+Heat-seeking RPG	Foguete teleguiado por calor	weapon	
+Frag Grenade	Granada de fragmentação	weapon	
+Proximity Mine	Mina de proximidade	weapon	
+Secession Day Shotgun	Espingarda do Dia da Secessão	weapon	Weapon skin
+Sunken Six-Shooter	Seis-Tiros Naufragado	weapon	Weapon skin
+Striking Gold Wrench	Chave Inglesa Ouro Maciço	weapon	Weapon skin
+Pistol Rounds	Munição de pistola	ammo	
+Antipersonnel Pistol Rounds	Munição antipessoal de pistola	ammo	
+Armor-piercing Pistol Rounds	Munição perfurante de pistola	ammo	
+Machine Gun Rounds	Munição de metralhadora	ammo	
+Antipersonnel Auto Rounds	Munição antipessoal automática	ammo	
+Armor-piercing Auto Rounds	Munição perfurante automática	ammo	
+Buckshot	Cartucho de chumbo	ammo	
+Electric Buck	Chumbo elétrico	ammo	
+Exploding Buck	Chumbo explosivo	ammo	
+High Explosive Buckshot	Chumbo de alto explosivo	ammo	
+Standard Bolt	Virote comum	ammo	
+Trap Bolt	Virote-armadilha	ammo	
+Steel-Tip Bolt	Virote de ponta de aço	ammo	
+Incendiary Bolt	Virote incendiário	ammo	
+Napalm	Napalm	ammo	
+Kerosene	Querosene	ammo	
+Liquid Nitrogen	Nitrogênio líquido	ammo	
+Electric Gel	Gel elétrico	ammo	
+Ionic Gel	Gel iônico	component	
+Quarter-Can of Ionic Gel	Quarto de lata de gel iônico	component	
+Brass Tube	Tubo de latão	component	
+Rubber Hose	Mangueira de borracha	component	
+Steel Screw	Parafuso de aço	component	
+Shell Casing	Estojo de cartucho	component	
+Bomb Casing	Invólucro de bomba	component	
+Battery	Bateria	component	
+Glue	Cola	component	
+Resistor	Resistor	component	
+Plastic Wax	Cera plástica	component	
+Circuit Breaker	Disjuntor	component	
+R-34 Wire Cluster	Feixe de fios R-34	component	
+Nitroglycerin	Nitroglicerina	component	
+Nitroglycerin Charge	Carga de nitroglicerina	component	
+Distilled Water	Água destilada	component	
+Chlorophyll Solution	Solução de clorofila	component	
+Enzyme Sample	Amostra de enzima	component	
+Lysergic Acid	Ácido lisérgico	component	
+Pheromone Sample	Amostra de feromônio	component	
+Creme-filled Cake	Bolo recheado de creme	item	
+Potato Chips	Batatinhas	item	
+Coffee	Café	item	
+Cigarettes	Cigarros	item	
+Old Tom Whiskey	Uísque Old Tom	item	
+Moonbeam Absinthe	Absinto Moonbeam	item	
+Chechnya Vodka	Vodca Chechnya	item	
+Lacas Scotch	Uísque escocês Lacas	item	
+Red Ribbon Brandy	Conhaque Red Ribbon	item	
+Old Harbinger Beer	Cerveja Old Harbinger	item	
+Fine Gin	Gim Fine	item	
+Arcadia Merlot	Merlot Arcádia	item	
+Goal	Objetivo	ui	
+Audio Diary	Diário em áudio	ui	Source label: Diary
+Lore Item	Item de história	ui	
+Golden Film Reels	Rolos de filme dourados	ui	
+New Game Plus	Novo jogo mais	ui	
+Survivor	Sobrevivente	ui	Difficulty
+Director's Commentary	Comentário do diretor	ui	
+Alarm	Alarme	system	
+Overload	Sobrecarga	system	HACK tile
+Autohack	Autohack	system	
+Flow speed	Velocidade do fluxo	system	HACK
+Security Alert	Alerta de segurança	system	
+Security Station	Estação de segurança	system	
+Code Yellow	Código Amarelo	story	
+Rapture Reminder	Lembrete de Rapture	story	
+Quadtych	Quadríptico	story	Source typo for Quadtych
+Cohen's Muse Box	Caixa das Musas de Cohen	item	
+Eight Doors of Doom	As Oito Portas da Perdição	story	

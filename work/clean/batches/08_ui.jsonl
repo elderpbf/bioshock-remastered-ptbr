@@ -1,0 +1,887 @@
+{"sid": 4562, "en": "Text=\"You are low on EVE but wealthy.\\nBuy some EVE HYPOS at a VENDING station.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4563, "en": "Text=\"You are low on AMMO but wealthy.\\nBuy some AMMO at a VENDING station.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4564, "en": "Text=\"You are low on FILM. Buy more FILM\\nat a VENDING station.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4565, "en": "Text=\"Switch between weapons and plasmids using <img src=Button_LB> and <img src=Button_RB>.\",TextPC=\"Switch between weapons and plasmids using <Mapping=SwitchWeaponsOrPlasmids>.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4566, "en": "Text=\"The machine you just damaged\\nis HACKED and FRIENDLY to you.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4567, "en": "Text=\"Spend ADAM for new POWERS at a GATHERER'S GARDEN!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4568, "en": "Text=\"The TEDDY BEAR is not EMPTY yet! Check it again.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4569, "en": "Text=\"LITTLE SISTERS cannot be harvested while the BIG DADDY is alive.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4570, "en": "Text=\"You can only RESCUE or HARVEST the LITTLE SISTER.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4571, "en": "Text=\"\\nYou have not RESCUED or HARVESTED\\nany LITTLE SISTERS on this deck.\\n\\nYou need ADAM from them to become\\nmore powerful.\\n\\nYou should NOT leave without getting more ADAM.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4572, "en": "Text=\"\\nYou have not RESCUED or HARVESTED\\nall the LITTLE SISTERS on this deck.\\n\\nYou need ADAM from them to become\\nmore powerful.\\n\\nIt will be very DIFFICULT to survive\\nwithout getting more ADAM.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4573, "en": "Text=\"\\n\\n\\nTenenbaum wants to reward you.\\n\\nThe reward will be inside a TEDDY BEAR\\nat a GATHERER'S GARDEN.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4574, "en": "Text=\"Your reward will be inside a TEDDY BEAR at a GATHERER'S GARDEN.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4575, "en": "Text=\"\\n\\n\\nCongratulations!\\n\\nYou have found your first REWARD from Tenenbaum for SAVING LITTLE SISTERS.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4576, "en": "Text=\"\\n\\n\\n\\nYou are being REVIVED at a Vita-Chamber.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4577, "en": "Text=\"BEWARE! A splicer is trying to HEAL at a Health Station!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4578, "en": "Text=\"Don't forget to RESEARCH enemies with your CAMERA.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4579, "en": "Text=\"If you have trouble defeating an enemy, RESEARCH them to get combat bonuses.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4580, "en": "Text=\"You got a Component! Collect components\\nto make things at a U-Invent.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4581, "en": "Text=\"You have enough components to INVENT an item.\\nFind a U-Invent machine.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4582, "en": "Text=\"LAZARUS VECTOR now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4583, "en": "Text=\"ANTIPERSONNEL bullets now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4584, "en": "Text=\"HIGH EXPLOSIVE ammo now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4585, "en": "Text=\"IONIC GEL now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4586, "en": "Text=\"TRAP BOLTS now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4587, "en": "Text=\"ROCKET PROPELLED grenades now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4588, "en": "Text=\"ARMOR-PIERCING bullets now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4589, "en": "Text=\"AUTO-HACK device now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4590, "en": "Text=\"BLOODLUST gene tonic now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4591, "en": "Text=\"BOOZEHOUND gene tonic now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4592, "en": "Text=\"HACKER'S DELIGHT gene tonic now inventable.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4593, "en": "Text=\"Press <img src=Button_Start> to SAVE your game.\",TextPC=\"Press <Mapping=SecondaryAliasPauseGame> to SAVE your game.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4594, "en": "Text=\"Press <img src=Button_Back> to check your MAP and get hints for your ACTIVE GOAL.\",TextPC=\"Press <Mapping=ShowContextHelp> to check your MAP and get hints for your ACTIVE GOAL.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4595, "en": "Text=\"\\nYou got an OPTIONAL GOAL.\\n\\nYou can review your GOALS by pressing <img src=Button_Back>\\nand going to the GOALS tab.\\n\\nIf you want to pursue another GOAL,\\nyou can set it to be ACTIVE on the GOALS tab.\",TextPC=\"\\nYou got an OPTIONAL GOAL.\\n\\nYou can review your GOALS by pressing <Mapping=ShowContextHelp>.\\n\\nIf you want to pursue another GOAL,\\nyou can set it to be ACTIVE on the GOALS tab.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4596, "en": "Text=\"Change your difficulty at any time in the OPTIONS.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4597, "en": "Text=\"\\nYou have a MULTI-PART GOAL.\\n\\nPress <img src=Button_Back> and go to the GOAL tab to see all parts of the goal and switch which one is ACTIVE.\\n\\nThe ARROW and MAP will\\nguide you to your ACTIVE goal.\",TextPC=\"\\nYou have a MULTI-PART GOAL.\\n\\nPress <Mapping=ShowContextHelp> to see all parts of the goal and switch which one is ACTIVE.\\n\\nThe ARROW and MAP will\\nguide you to your ACTIVE goal.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4598, "en": "Text=\"This door is locked from the other side.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4599, "en": "Text=\"You can override a hack with money, or use an auto-hack tool.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4600, "en": "Text=\"Hold <img src=Button_Dpad_Right> to get a hint if you are stuck.\",TextPC=\"Hold <Mapping=HintButtonAlias> to get a hint if you are stuck.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4601, "en": "Text=\"Pick up the RADIO.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4602, "en": "Text=\"Pick up the RADIO from the slot on the wall.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4603, "en": "Text=\"FIND a WEAPON. Look near the broken door.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4604, "en": "Text=\"SMASH the DEBRIS blocking the door.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4605, "en": "Text=\"The BLOCKED DOOR is near where you picked up the WRENCH. Smash the DEBRIS to move on.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4606, "en": "Text=\"Use ELECTRO BOLT on the door SWITCH to OVERRIDE it.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4607, "en": "Text=\"EVE is used to power PLASMIDS. Find an Eve HYPO.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4608, "en": "Text=\"Find an EVE HYPO to power your PLASMID.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4609, "en": "Text=\"EVE is used to power PLASMIDS. Search the PNEUMO TUBE for an EVE HYPO.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4610, "en": "Text=\"This lock is too strong to break with your wrench.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4611, "en": "Text=\"Find AMMO for your pistol.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4612, "en": "Text=\"Follow the compass ARROW to your GOAL.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4613, "en": "Text=\"Find a back way through the restaurant to continue.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4614, "en": "Text=\"Gather money to unlock the toilet stall in the men's room.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4615, "en": "Text=\"Shoot the lock to proceed downstairs.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4616, "en": "Text=\"Go down the corridor marked Medical Pavilion.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4617, "en": "Text=\"Spend your money at the bathroom stall to move on.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4618, "en": "Text=\"Not enough money to open stall.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4619, "en": "Text=\"Use your Telekinesis Plasmid to catch grenades and throw them at the blocked door.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4620, "en": "Text=\"CHOOSE whether to RESCUE the Little Sister\\nor HARVEST her.\\n\\nIf you harvest her, you get MAXIMUM ADAM to spend on plasmids, but she will NOT SURVIVE the process.\\n\\nIf you rescue her, you get LESS ADAM, but Tenenbaum has promised to make it\\nWORTH YOUR WHILE.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4621, "en": "Text=\"\\n\\n\\nThere is another LITTLE SISTER ahead.\\n\\nTo get the ADAM from her,\\nyou must deal with her BIG DADDY first.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4622, "en": "Text=\"HACK this TURRET to make it your ALLY.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4623, "en": "Text=\"HACK a SHOCKED machine while it is disabled.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4624, "en": "Text=\"INCINERATE the nearby OIL SLICK.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4625, "en": "Text=\"You need the CHOMPERS DENTAL OFFICE KEY.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4626, "en": "Text=\"Seek Fontaine Fisheries to find the hidden Sub Bay.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4627, "en": "Text=\"Press <img src=Button_A> to knock on the door.\",TextPC=\"Press <Mapping=Use> to knock on the door.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4628, "en": "Text=\"Find the Camera in the Harbor Master's office.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4629, "en": "Text=\"Use the Camera to take pictures of Splicers.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4630, "en": "Text=\"Remember to take photos of splicers to complete your goal.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4631, "en": "Text=\"You can buy more film in the 13th Muse.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4632, "en": "Text=\"Return to Fontaine Fisheries with the Splicer research.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4633, "en": "Text=\"Icy blockages can be melted by heat sources.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4634, "en": "Text=\"Use Incinerate to melt icy blockages.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4635, "en": "Text=\"You need film to take pictures. Try looking for more in the desk.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4636, "en": "Text=\"Take pictures of enemies with the Camera\\nto RESEARCH them.\\n\\nEach type of enemy has a unique set\\nof research BONUSES.\\n\\nTry TAKING A PICTURE of the splicer\\non the other side of the window,\\nkeeping the subject centered and nearby.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4637, "en": "Text=\"\\n\\nTAKE A PICTURE of the splicer\\non the other side of the window.\\n\\nThe nearer the subject and the closer\\nto the centre of the frame, the better the picture.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4638, "en": "Text=\"Only the first photo of any enemy gives research benefits, so find another enemy to photograph now.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4639, "en": "Text=\"You can take photos of DEAD ENEMIES,\\nbut you'll earn fewer research points.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4640, "en": "Text=\"You now have no weapons except your wrench.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4641, "en": "Text=\"Go to a U-Invent to craft the Lazarus Vector.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4642, "en": "Text=\"You have all the components needed to craft the Lazarus Vector at a U-Invent machine.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4643, "en": "Text=\"Take the Bathysphere to Hephaestus.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4644, "en": "Text=\"Seek out Sander Cohen.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4645, "en": "Text=\"Check out Cohen's Gallery.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4646, "en": "Text=\"Find Cohen's friends.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4647, "en": "Text=\"Take a picture of the corpse of Cohen's friend.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4648, "en": "Text=\"Find one of Cohen's picture frames.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4649, "en": "Text=\"Swap your pictures for Cohen's artwork.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4650, "en": "Text=\"Go to the Projection Booth of the Theater.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4651, "en": "Text=\"Flip the switch to unlock the bathysphere to Hephaestus.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4652, "en": "Text=\"Pick up the crossbow Cohen has rewarded you with.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4653, "en": "Text=\"Make your way to Ryan in Central Control.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4654, "en": "Text=\"Search for a clue how to get through Ryan's door.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4655, "en": "Text=\"Find Pablo's workspace in Heat Loss Monitoring.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4656, "en": "Text=\"Find Pablo's EMP Bomb.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4657, "en": "Text=\"Find and install the parts needed to complete the EMP Bomb.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4658, "en": "Text=\"Pump the Magma Control Lever to clear the flood.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4659, "en": "Text=\"Bring the completed EMP Bomb to the Core.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4660, "en": "Text=\"Pick up the completed EMP Bomb.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4661, "en": "Text=\"You do not have the necessary components. The items you need are listed in your journal.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4662, "en": "Text=\"The device seems incomplete. Find a diary that explains how to complete it.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4663, "en": "Text=\"Fontaine's influence has lowered your maximum HEALTH.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4664, "en": "Text=\"Fontaine's influence has lowered your maximum EVE.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4665, "en": "Text=\"\\n\\nLot 192 has caused some SIDE EFFECTS.\\n\\nYour plasmids have become UNSTABLE\\nand you are temporarily unable to choose\\nwhich one you have EQUIPPED.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4666, "en": "Text=\"The gate control is incomplete. Find the missing component.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4667, "en": "Text=\"\\n\\n\\n\\nThis bathysphere is temporarily unavailable,\\nplease try again later.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4668, "en": "Text=\"Search the body of the Big Daddy near the door to the Proving Grounds.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4669, "en": "Text=\"You need to find Gatherer Pheromone Samples.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4670, "en": "Text=\"Use the Pheromone Injector Machine in the Autopsy Room.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4671, "en": "Text=\"Find the Voicebox Modification Machine in Live Subject Testing.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4672, "en": "Text=\"Find the pieces of a Big Daddy Suit.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4673, "en": "Text=\"Find a pair of Big Daddy Boots.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4674, "en": "Text=\"Search the libraries for a pair of Big Daddy Boots.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4675, "en": "Text=\"Search Failsafe Armored Escorts for a Bodysuit.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4676, "en": "Text=\"\\n\\n\\nThe Big Daddy bodysuit gives you\\na 25% resistance to all damage!\\n\\nSomething tells you that you'll need it.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4677, "en": "Text=\"Search Failsafe Armored Escorts for a Helmet.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4678, "en": "Text=\"Go to the Little Wonders Educational Facility to modify your smell.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4679, "en": "Text=\"Go to Optimized Eugenics to modify your voice.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4680, "en": "Text=\"Go to Failsafe Armored Escorts to get an armored suit.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4681, "en": "Text=\"Return to the Proving Grounds entrance.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4682, "en": "Text=\"Bang on the nearby vent with your Wrench to summon a Little Sister.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4683, "en": "Text=\"Go to any glowing vent and bang your Wrench on it to summon a new Little Sister.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4684, "en": "Text=\"You have already summoned a Little Sister. Protect her!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4685, "en": "Text=\"This vent has not yet been activated by a Little Sister. Go back to a glowing vent to summon a new Little Sister.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4686, "en": "Text=\"Take the ADAM Harvesting Tool. You will need it to defeat Fontaine!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4687, "en": "Text=\"Take the elevator up to confront Fontaine!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4688, "en": "Text=\"Atlas is vulnerable in his chair. Drain ADAM from him NOW!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4689, "en": "Text=\"You are now unable to Save the game and there are no Vita-Chambers nearby.  If you die, you must Continue from saved progress.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4690, "en": "Text=\"Medical Foyer\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4691, "en": "Text=\"Emergency Access\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4692, "en": "Text=\"Surgical Foyer\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4693, "en": "Text=\"Surgical Savings\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4694, "en": "Text=\"Aesthetic Ideals\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4695, "en": "Text=\"Kure All\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4696, "en": "Text=\"Dandy Dental\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4697, "en": "Text=\"Painless Dental\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4698, "en": "Text=\"Eternal Flame\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4699, "en": "Text=\"Twilight Fields\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4700, "en": "Text=\"Vita-Chambers are always active in the puzzle rooms.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4701, "en": "Text=\"\\n\\nYou've beaten your first challenge, but the next one is harder. You now have all your weapons, but you'll need to buy some ammunition.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4702, "en": "Text=\"\\n\\n\\nYou can attempt the remaining arenas in any order you like. Some are more difficult than others.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4703, "en": "Text=\"\\n\\nHacking an enemy counts as defeating it for purposes of this Challenge Room.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4704, "en": "Text=\"\\n\\nAlas, you've squandered too much electricity to get the Little Sister down safely now.\\n\\nPlease restart, load a save or press <img src=Button_A> to continue exploring.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4705, "en": "Text=\"You can only have one Target Dummy at a time.  If you make a new one, the existing one will be destroyed.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4706, "en": "Text=\"Press <img src=Button_X> to DROP an object held with Telekinesis.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4707, "en": "Text=\"\\n\\nThis Vita-Chamber will not be present in the final level.  Please load a save game to continue.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4708, "en": "Text=\"If you are having trouble hacking, try purchasing Tonics to help you at the Gatherer's Garden.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4709, "en": "Text=\"\\nThe Little Sister wants to be rescued, but this area is crawling with hostile creatures! Clear out all eight combat arenas and she will let you in.\\n\\nNo puzzles here, and no Vita-Chamber - it's kill or be killed!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4710, "en": "Text=\"\\nThe Little Sister is trapped at the top of a malfunctioning Ferris wheel!   To bring her down safely, you will need to find ways to electrify the Ferris wheel controls.\\n\\nCan you solve this shocking puzzle?\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4711, "en": "Text=\"\\nRescuing the Little Sister means eliminating her Big Daddy - but how?\\n\\nWith no weapons or damage-dealing plasmids, it'll take cunning and creativity to solve this puzzle.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4712, "en": "Text=\"You can SAVE your game at any time\\nfrom the PAUSE menu.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4713, "en": "Text=\"CM1\",TextPC=\"Use <Mapping=Fire>\\nto fire a WEAPON or use a PLASMID.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4714, "en": "Text=\"CM2\",TextPC=\"Use <Mapping=SwitchWeaponsOrPlasmids>\\nto toggle between WEAPONS and PLASMIDS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4715, "en": "Text=\"Press <img src=Button_Back> to see your GOAL and the MAP.\\nYou can also get a HINT if you're stuck.\",TextPC=\"Press <Mapping=ShowContextHelp> to see your GOAL and the MAP.\\nYou can also get a HINT if you're stuck.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4716, "en": "Text=\"Hit WATER with an ELECTRIC attack to FRY everyone in the water.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4717, "en": "Text=\"Press <img src=Button_X> to use an EVE hypo.\",TextPC=\"With a PLASMID equipped,\\npress <Mapping=Reload> to use an EVE hypo.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4718, "en": "Text=\"Aim for the head! You will do more damage.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4719, "en": "Text=\"Press <img src=Button_Y> button to JUMP.\",TextPC=\"Press <Mapping=Jump> button to JUMP.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4720, "en": "Text=\"Click <img src=Button_LS> to CROUCH.\\nCrouching makes it easier to SNEAK up on enemies.\",TextPC=\"Press <Mapping=Duck> to CROUCH.\\nCrouching makes it easier to SNEAK up on enemies.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4721, "en": "Text=\"AVOID enemies by hiding in the SHADOWS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4722, "en": "Text=\"If LOW ON AMMO, remember to use your PLASMIDS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4723, "en": "Text=\"'Splicer' is the term used to describe inhabitants of Rapture whose excessive use of Plasmids has wrecked their minds.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4724, "en": "Text=\"HOLD a trigger down\\nto equip and fire a PLASMID or WEAPON.\",TextPC=\"Press <Mapping=SwitchWeaponsOrPlasmids> to switch between PLASMIDS and WEAPONS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4725, "en": "Text=\"Press <img src=Button_Back> to view your current GOAL\\nin the Goals tab. The compass ARROW will guide you to it if possible.\",TextPC=\"Press <Mapping=ShowContextHelp> to view your current GOAL\\nin the Goals tab. The compass ARROW will guide you to it if possible.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4726, "en": "Text=\"Press <img src=Button_Back> and go to the MESSAGES tab\\nto replay radio messages and diaries.\",TextPC=\"Press <Mapping=ShowContextHelp> and go to the MESSAGES tab\\nto replay radio messages and diaries.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4727, "en": "Text=\"HACK a turret to make it shoot enemies instead of you!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4728, "en": "Text=\"HACK a VENDING machine to get better prices\\nand special items!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4729, "en": "Text=\"HACK a security CAMERA to send BOTS against enemies instead of you!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4730, "en": "Text=\"HACK a Health Station to reduce its COST and HURT splicers who try to heal from it!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4731, "en": "Text=\"Spend your MONEY at a VENDING machine to get AMMO, FIRST-AID KITS, HYPOS and other items.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4732, "en": "Text=\"Spend money to HEAL yourself at any HEALTH station.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4733, "en": "Text=\"FIRE can SPREAD to nearby objects and enemies.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4734, "en": "Text=\"ANTIPERSONNEL ammo does\\nEXTRA DAMAGE against Splicers.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4735, "en": "Text=\"ARMOR PIERCING ammo does extra damage against BIG DADDIES, TURRETS, CAMERAS and SECURITY BOTS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4736, "en": "Text=\"Wounded Splicers can HEAL at a Health Station.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4737, "en": "Text=\"Enemies who are FROZEN can be SHATTERED if you damage them before they THAW.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4738, "en": "Text=\"If you SHATTER a FROZEN enemy, they will leave behind no body for you to LOOT.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4739, "en": "Text=\"Use TELEKINESIS to throw gas cylinders\\nand other EXPLOSIVE OBJECTS at your enemies.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4740, "en": "Text=\"When LOW ON AMMO, you can always use TELEKINESIS to throw objects at your enemies.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4741, "en": "Text=\"Many GENE TONICS are scattered around Rapture\\nand can be picked up for free.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4742, "en": "Text=\"After shutting down a Security Alarm, you can hack the disabled Security Bots to be friendly to you.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4743, "en": "Text=\"Don't shoot Security CAMERAS - make them work for you with the SECURITY BULLSEYE Plasmid\\nor by HACKING them.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4744, "en": "Text=\"Take photos and RESEARCH tough enemies\\nfor COMBAT BONUSES against them.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4745, "en": "Text=\"You get more RESEARCH points for good PHOTOS.\\nA good photo has the subject CENTERED\\nand fully VISIBLE.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4746, "en": "Text=\"Upgrade your weapons\\nat a POWER TO THE PEOPLE station.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4747, "en": "Text=\"FREEZE something which can be HACKED, to slow down the fluid, making the HACK EASIER.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4748, "en": "Text=\"Destroy a HEALTH station\\nand you will get a free Health Pack!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4749, "en": "Text=\"You can walk through your own PROXIMITY MINES\\nwithout setting them off.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4750, "en": "Text=\"You can splice MULTIPLE VERSIONS of the same\\ngene tonic to get BOOSTED EFFECTS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4751, "en": "Text=\"Taking close-up pictures of enemies earns you more RESEARCH POINTS. Pictures of enemies in combat\\nearn extra points.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4752, "en": "Text=\"Taking Research Photos can give you\\npermanent damage bonuses, unique Gene Tonics,\\nand other rewards.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4753, "en": "Text=\"Some enemies are IMMUNE to some attacks. Match the right attacks to the right enemies.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4754, "en": "Text=\"You can change the game's DIFFICULTY\\nat any time in the OPTIONS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4755, "en": "Text=\"Use U-Invent Stations to make\\nSPECIAL AMMO and new TONICS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4756, "en": "Text=\"HACK a U-Invent to reduce the number\\nof components required to invent items!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4757, "en": "Text=\"Only use ENRAGE on a group of enemies.\\nA solo enemy will just attack you!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4758, "en": "Text=\"You can use TELEKINESIS to CATCH FIREBALLS\\nand throw them back.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4759, "en": "Text=\"You can equip MULTIPLES of the same GENE TONIC.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4760, "en": "Text=\"TRAP BOLTS can be disarmed using TELEKINESIS,\\nor detonated with explosives.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4761, "en": "Text=\"You can turn off TRAINING messages\\nin the OPTIONS.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4762, "en": "Text=\"If your plasmids are losing effectiveness against tougher enemies, find the improved versions of those Plasmids.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4763, "en": "Text=\"Click <img src=Button_RS> to zoom with\\nthe Pistol, Machine Gun and Crossbow.\",TextPC=\"Press <Mapping=ZoomCycle> to zoom with\\nthe Pistol, Machine Gun and Crossbow.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4764, "en": "Text=\"''A city in the ocean's deep, a promise we will\\nalways keep... so, rise! Rise! Rise!''\\n- Lyrics to Sander Cohen's Rise Rapture, Rise!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4765, "en": "Text=\"''A gun in every home, peace on every street.''\\n- Frank Fontaine at the installation of the first\\nPower to the People machine, 1/22/57\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4766, "en": "Text=\"''It was not impossible to build Rapture at the bottom of the sea. It was impossible to build it anywhere else.''\\n- Andrew Ryan \"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4767, "en": "Text=\"''This city is not built with concrete and steel...\\nit is built with ideas!''\\n- Anton Kinkaide, Founder, Rapture Metro\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4768, "en": "Text=\"''A star, mama! Mr. Ryan said\\nhe's going to make me a star!''\\n- Mary-Catherine (Jasmine) Jolene\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4769, "en": "Text=\"''Adam is the canvas of genetic modification...\\nbut plasmids are the paint.''\\n- Dr. Suchong\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4770, "en": "Text=\"''Commerce is the life blood of the City. If we are not careful, government will become the cancer.''\\n- Andrew Ryan\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4771, "en": "Text=\"''Darling, you really MUST go see Steinman...\\neveryone goes to Steinman!''\\n- Marianne Dellahunt, Resident, Mercury Suites\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4772, "en": "Text=\"''Do we gouge the suckers a little? Maybe.\\nBut where else they gonna go?''\\n- Lloyd Webster, President, Circus of Values Vending\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4773, "en": "Text=\"''In Washington you can see them everywhere:\\nthe Parasites and baby Stalins sucking the life\\nout of a once-great nation.'' - Andrew Ryan\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4774, "en": "Text=\"''It's like I don't even recognize Rapture no more. I hear they've been rounding up people in Apollo Square...''\\n- Diane McClintock\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4775, "en": "Text=\"''Leaks. Lunatics. Rebellion. And now bleeding ghosts. Ain't life in Rapture grand?''\\n- Bill McDonagh\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4776, "en": "Text=\"''Me? They brought me down to this here utopia to cook hamburgers. Even supermen gotta eat, right?''\\n- Albert Milonakis\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4777, "en": "Text=\"''My city was betrayed by the weak...''\\n- Andrew Ryan\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4778, "en": "Text=\"''Now the eggs are in the scramble. Ryan'll be taking down Fontaine, or Fontaine'll be taking down Ryan.''\\n- Security Chief Sullivan\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4779, "en": "Text=\"''Fontaine fellow... he's a crook... but he's got the ADAM, and that makes him the guv'nor.''\\n- Bill McDonagh\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4780, "en": "Text=\"''Ryan takes down smuggling operation...\\nFontaine and thugs killed in fiery shootout!''\\n- Headline, Rapture Standard, 9/12/58\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4781, "en": "Text=\"''Sander Cohen is two parts suck-up\\nand ten parts hack. And that's being charitable.''\\n- Anna Culpepper\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4782, "en": "Text=\"''Sure, the boys in Ryan's labs can make it hack-proof. But that don't mean we ain't gonna hack it.''\\n- Pablo Navarro\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4783, "en": "Text=\"''Until Adam, you could no more\\ndomesticate a child than a boa constrictor...''\\n- Dr. Suchong\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4784, "en": "Text=\"''We laid the foundations of Rapture at the end of\\nthe last war... but before the final, terrible war\\nthat is to come...'' - Andrew Ryan\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4785, "en": "Text=\"''What would the Russian Bear and the American Eagle do if they discovered our paradise? Our secrecy\\nis our shield!'' - Andrew Ryan\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4786, "en": "Text=\"''Why children take so long to grow? They eat and drink like pig and give nothing back. Must find way to accelerate process...'' - Dr. Suchong\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4787, "en": "Text=\"''Who can forget their first view of the city?  Amazing what a man can create once he gets government\\nand God off his back.'' - Bill McDonagh\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4788, "en": "Text=\"''Why not spend your holiday in Arcadia?\\nFun for the whole family!''\\n- Ad in the Rapture Standard, 9/1/53.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4789, "en": "Text=\"''Why worship a flag or a God, when we can worship\\nthat which is best in us: our will to be great.''\\n- Andrew Ryan \"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4790, "en": "Text=\"''Yeah, Rapture's full of fancy pants and lots of other stuffed shirts. But so long as they tip all right, I'm happy to rub elbows with 'em.'' - Albert Milonakis\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4791, "en": "Text=\"''You know that nine out of ten ladies\\nprefer the athletic man?''\\n- Advertisement, SportBoost Gene Tonic\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4792, "en": "Text=\"CM1\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4793, "en": "Text=\"CM2\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4794, "en": "Text=\"If you are having difficulty in one arena, consider trying another one.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4795, "en": "Text=\"If your weapons aren't getting the job done, try using plasmids.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4796, "en": "Text=\"If your plasmids aren't getting the job done, try using weapons.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4797, "en": "Text=\"Save your game often, using different slots.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4798, "en": "Text=\"If your current strategy isn't working, consider trying something else.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4799, "en": "Text=\"There are many different ways to defeat each arena.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4800, "en": "Text=\"If you're having trouble with hacking, try buying some Engineering tonics.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4801, "en": "Text=\"The Research Camera can make many fights easier.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4802, "en": "Text=\"Scouting an arena from above may suggest useful tactics.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4803, "en": "Text=\"Remember to upgrade your weapons.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4804, "en": "Text=\"Sometimes turning your enemies against each other is the best strategy.\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4805, "en": "Text=\"When you are approaching the last arena, spend all your resources. There's no more point in saving them!\"", "where": "shockgame [trainingmessagemanager] trainingtips"}
+{"sid": 4806, "en": "\"Trap Bolt (Armed)\"", "where": "shockgame [trapboltprojectile] armedfriendlyname"}
+{"sid": 4807, "en": "\"Trap Bolt (Unarmed)\"", "where": "shockgame [trapboltprojectile] unarmedfriendlyname"}
+{"sid": 4808, "en": "\"With the Vending Expert plasmid altering your EM signature, you can fool the pricing circuits at any vending machine. Known to our customers as \"Circus Maximus,\" Vending Expert will pay for itself in no time!\"", "where": "shockgame [vendingexpert] flavordescription"}
+{"sid": 4809, "en": "\"Reduces PRICES in VENDING Machines.\"", "where": "shockgame [vendingexpert] description"}
+{"sid": 4810, "en": "\"Vending Expert\"", "where": "shockgame [vendingexpert] friendlyname"}
+{"sid": 4811, "en": "\"Vending Expert: Prices reduced by 8%\"", "where": "shockgame [vendingstation] vendingexpertmessage"}
+{"sid": 4812, "en": "\"Vending Expert v2: Prices reduced by 12%\"", "where": "shockgame [vendingstation] vendingexperttwomessage"}
+{"sid": 4813, "en": "\"(HACK ONLY) \"", "where": "shockgame [vendingstation] discountedmessage"}
+{"sid": 4814, "en": "\"RESULT OF SUCCESSFUL HACK:  More items available, and all prices reduced.\"", "where": "shockgame [vendingstation] hackingsuccessfeedbacktext"}
+{"sid": 4815, "en": "\"Vending Station\"", "where": "shockgame [vendingstation] friendlyname"}
+{"sid": 4816, "en": "\"The 'FriendlyName' field needs to be configured in Weapons.ini for this Weapon\"", "where": "shockgame [weapon] friendlyname"}
+{"sid": 4817, "en": "\"Succesfully hacking this station will cause all upgrades to be cheaper.\"", "where": "shockgame [weaponupgradestation] hackingsuccessfeedbacktext"}
+{"sid": 4818, "en": "\"Weapon Upgrade Station\"", "where": "shockgame [weaponupgradestation] friendlyname"}
+{"sid": 4819, "en": "\"Closed Weapon Upgrade Station\"", "where": "shockgame [weaponupgradestation] dormantfriendlyname"}
+{"sid": 4820, "en": "\"Unlock a COMBAT TONIC SLOT.\\n\\nCombat Tonics help you deal and resist damage, and more Slots allow you to use more of them.\"", "where": "shockgame [weaponsgeneticslotupgrade] description"}
+{"sid": 4821, "en": "\"Combat Tonic Slot\"", "where": "shockgame [weaponsgeneticslotupgrade] friendlyname"}
+{"sid": 4822, "en": "\" \"", "where": "shockgame [wrenchammo] friendlyname"}
+{"sid": 4823, "en": "Run!", "where": "startup [general] run"}
+{"sid": 4824, "en": "Unreal Engine First-Time Configuration", "where": "startup [general] firsttime"}
+{"sid": 4825, "en": "Unreal Engine Safe Mode", "where": "startup [general] safemode"}
+{"sid": 4826, "en": "Unreal Engine Recovery Mode", "where": "startup [general] recoverymode"}
+{"sid": 4827, "en": "http://unreal.epicgames.com/versions.htm", "where": "startup [general] webpage"}
+{"sid": 4828, "en": "Detecting 3D video devices, please wait...", "where": "startup [general] detecting"}
+{"sid": 4829, "en": "Based on your computer's speed, memory, and video card, the Unreal Engine has selected the following detail options in order to optimize performance.", "where": "startup [iddialog_configpagedetail] idc_detailprompt"}
+{"sid": 4830, "en": "You may change these options from the game's \"Preferences\" window later, if you wish.", "where": "startup [iddialog_configpagedetail] idc_detailnote"}
+{"sid": 4831, "en": "The Unreal Engine is starting up for the first time.  If you experience any problems, please read the release notes in the \"Programs / Unreal Tournament\" section of the Windows \"Start\" menu.", "where": "startup [iddialog_configpagefirsttime] idc_prompt"}
+{"sid": 4832, "en": "The previous time the Unreal Engine was run, it was not shut down properly.  In case the shut down was caused by a problem, you may use the options below for recovery.", "where": "startup [iddialog_configpagesafemode] idc_safemodeprompt"}
+{"sid": 4833, "en": "Unreal Engine safe mode options: If you are experiencing problems, you may use the options below for recovery.", "where": "startup [iddialog_configpagesafemode] idc_safemodeprompt2"}
+{"sid": 4834, "en": "Run Unreal Engine", "where": "startup [iddialog_configpagesafemode] idc_run"}
+{"sid": 4835, "en": "Run Unreal Engine in safe mode - for troubleshooting", "where": "startup [iddialog_configpagesafemode] idc_safemode"}
+{"sid": 4836, "en": "Visit our Web site for troubleshooting tips", "where": "startup [iddialog_configpagesafemode] idc_web"}
+{"sid": 4837, "en": "Safe mode options, for diagnosing problems", "where": "startup [iddialog_configpagesafeoptions] idc_safeoptions"}
+{"sid": 4838, "en": "Disable all sound", "where": "startup [iddialog_configpagesafeoptions] idc_nosound"}
+{"sid": 4839, "en": "Run in standard 640x480 resolution", "where": "startup [iddialog_configpagesafeoptions] idc_res"}
+{"sid": 4840, "en": "Reset all configuration options to defaults", "where": "startup [iddialog_configpagesafeoptions] idc_resetconfig"}
+{"sid": 4841, "en": "Disable Pentium III/3DNow processor extensions", "where": "startup [iddialog_configpagesafeoptions] idc_noprocessor"}
+{"sid": 4842, "en": "Disable joystick support", "where": "startup [iddialog_configpagesafeoptions] idc_nojoy"}
+{"sid": 4843, "en": "\"Webserver\"", "where": "uweb [webserver] classcaption"}
+{"sid": 4844, "en": "Critical Error", "where": "window [errors] critical"}
+{"sid": 4845, "en": "%s (failed load)", "where": "window [errors] failedconfigload"}
+{"sid": 4846, "en": "File write error", "where": "window [errors] nowritepermissiontitle"}
+{"sid": 4847, "en": "Bioshock requires the permission to write to Bioshock.exe's folder. Please run Bioshock under a user account that has the appropriate permissions.", "where": "window [errors] nowritepermission"}
+{"sid": 4848, "en": "Bioshock Already Running", "where": "window [errors] anotheruseralreadyrunninggametitle"}
+{"sid": 4849, "en": "Bioshock is already running on this machine under a different Windows user.", "where": "window [errors] anotheruseralreadyrunninggame"}
+{"sid": 4850, "en": "Insufficient System Resources", "where": "window [minspecrequirements] doesnotmeetminspectitle"}
+{"sid": 4851, "en": "This machine meets or exceeds the minimum requirements for this game.", "where": "window [minspecrequirements] meetsminspec"}
+{"sid": 4852, "en": "The minimum system requirements can be found in the game packaging and manual.", "where": "window [minspecrequirements] minspecinformation"}
+{"sid": 4853, "en": "This game is not supported on the operating system that is installed on this computer.", "where": "window [minspecrequirements] unsupportedoperatingsystem"}
+{"sid": 4854, "en": "This computer has only %d MB of system memory. This game requires at least %d MB of system memory.", "where": "window [minspecrequirements] insufficientsystemmemory"}
+{"sid": 4855, "en": "This game requires DirectX 9.0c or later. To play this game you must install DirectX 9.0c or later (see Release Notes for instructions on how to obtain it).", "where": "window [minspecrequirements] insufficientdirectxversion"}
+{"sid": 4856, "en": "This video card in this computer does not support Hardware Transformation and Lighting. This game requires Hardware Transformation and Lighting support.", "where": "window [minspecrequirements] nohardwaretl"}
+{"sid": 4857, "en": "The video card in this computer has insufficient onboard video memory. This game requires graphics card with at least %d MB of onboard video memory.", "where": "window [minspecrequirements] insufficientvideomemory"}
+{"sid": 4858, "en": "The video card in this computer does not meet the minimum video requirements for this game.", "where": "window [minspecrequirements] videocardunsupported"}
+{"sid": 4859, "en": "Playing the game on this hardware is COMPLETELY UNSUPPORTED, UNSTABLE, AND NOT RECOMMENDED. Do you wish to Continue anyway?", "where": "window [minspecrequirements] querycontinueonnonminspec"}
+{"sid": 4860, "en": "No sound device was found. This game requires a compatible sound card.", "where": "window [minspecrequirements] nosounddeviceinstalled"}
+{"sid": 4861, "en": "Controller for Windows has been disconnected and will be disabled.", "where": "window [general] reconnectcontroller"}
+{"sid": 4862, "en": "...", "where": "window [general] browsebutton"}
+{"sid": 4863, "en": "Use", "where": "window [general] usebutton"}
+{"sid": 4864, "en": "Clear", "where": "window [general] clearbutton"}
+{"sid": 4865, "en": "Color", "where": "window [general] colorbutton"}
+{"sid": 4866, "en": "Pick", "where": "window [general] pickbutton"}
+{"sid": 4867, "en": "Find", "where": "window [general] findbutton"}
+{"sid": 4868, "en": "Add", "where": "window [general] addbutton"}
+{"sid": 4869, "en": "Empty", "where": "window [general] emptybutton"}
+{"sid": 4870, "en": "Reset To Defaults", "where": "window [general] defaultsbutton"}
+{"sid": 4871, "en": "< &Back", "where": "window [general] backbutton"}
+{"sid": 4872, "en": "&Next >", "where": "window [general] nextbutton"}
+{"sid": 4873, "en": "&Finish", "where": "window [general] finishbutton"}
+{"sid": 4874, "en": "&Install", "where": "window [general] installbutton"}
+{"sid": 4875, "en": "&Yes", "where": "window [general] yesbutton"}
+{"sid": 4876, "en": "&No", "where": "window [general] nobutton"}
+{"sid": 4877, "en": "I &Agree", "where": "window [general] agreebutton"}
+{"sid": 4878, "en": "Language:", "where": "window [general] languageprompt"}
+{"sid": 4879, "en": "Language Selection", "where": "window [general] languagewindow"}
+{"sid": 4880, "en": "%s Log Window", "where": "window [general] logwindow"}
+{"sid": 4881, "en": "Nothing Selected", "where": "window [general] propnone"}
+{"sid": 4882, "en": "%s Properties", "where": "window [general] propsingle"}
+{"sid": 4883, "en": "%s Properties (%i selected)", "where": "window [general] propmulti"}
+{"sid": 4884, "en": "Please insert the Bioshock CD-Rom into your drive and press OK to continue, or Cancel to exit.", "where": "window [general] insertcdtext"}
+{"sid": 4885, "en": "Cd Required At Startup", "where": "window [general] insertcdtitle"}
+{"sid": 4886, "en": "Advanced Options", "where": "window [general] advancedoptionstitle"}
+{"sid": 4887, "en": "Low", "where": "window [general] low"}
+{"sid": 4888, "en": "High", "where": "window [general] high"}
+{"sid": 4889, "en": "New", "where": "window [general] new"}
+{"sid": 4890, "en": "(AutoSave)", "where": "window [general] autosave"}
+{"sid": 4891, "en": "(QuickSave)", "where": "window [general] quicksave"}
+{"sid": 4892, "en": "New Save", "where": "window [general] newsavedisplayname"}
+{"sid": 4893, "en": "Game Saved.", "where": "window [general] gamesaved"}
+{"sid": 4894, "en": "Failed to load saved game. The downloadable content required by this game is missing. Please restore the downloadable content and then load the game from the main menu.", "where": "window [general] failedtoloadmissingcontent"}
+{"sid": 4895, "en": "Failed to load saved game.", "where": "window [general] failedtoloadcorrupt"}
+{"sid": 4896, "en": "Failed to retrieve list of saved games.", "where": "window [general] failedtogetsaves"}
+{"sid": 4897, "en": "Please Wait...", "where": "window [general] pleasewait"}
+{"sid": 4898, "en": "Loading...", "where": "window [general] loadingtext"}
+{"sid": 4899, "en": "Saving...", "where": "window [general] savingtext"}
+{"sid": 4900, "en": "This content is currently unavailable and will be installed soon. Please try again later.", "where": "window [general] dlcstillinstalling"}
+{"sid": 4901, "en": "Please wait while the game is being installed.", "where": "window [general] gamestillinstalling"}
+{"sid": 4902, "en": "Jan", "where": "window [months] monthjanuary"}
+{"sid": 4903, "en": "Feb", "where": "window [months] monthfebruary"}
+{"sid": 4904, "en": "Mar", "where": "window [months] monthmarch"}
+{"sid": 4905, "en": "Apr", "where": "window [months] monthapril"}
+{"sid": 4906, "en": "May", "where": "window [months] monthmay"}
+{"sid": 4907, "en": "Jun", "where": "window [months] monthjune"}
+{"sid": 4908, "en": "Jul", "where": "window [months] monthjuly"}
+{"sid": 4909, "en": "Aug", "where": "window [months] monthaugust"}
+{"sid": 4910, "en": "Sep", "where": "window [months] monthseptember"}
+{"sid": 4911, "en": "Oct", "where": "window [months] monthoctober"}
+{"sid": 4912, "en": "Nov", "where": "window [months] monthnovember"}
+{"sid": 4913, "en": "Dec", "where": "window [months] monthdecember"}
+{"sid": 4914, "en": "AM", "where": "window [months] am"}
+{"sid": 4915, "en": "PM", "where": "window [months] pm"}
+{"sid": 4916, "en": "[MONTH] [DAY] [YEAR] [HOUR]:[MINUTE]:[SECOND] [AMPM]", "where": "window [months] dateformat"}
+{"sid": 4917, "en": "Sign in is required for this title, please sign in.", "where": "window [platformmanager] mustselectprofile"}
+{"sid": 4918, "en": "Yes, sign in", "where": "window [platformmanager] signinyes"}
+{"sid": 4919, "en": "No, don't sign in", "where": "window [platformmanager] signinno"}
+{"sid": 4920, "en": "No profile", "where": "window [platformmanager] noprofile"}
+{"sid": 4921, "en": "No storage device is selected. Game data will not be saved.", "where": "window [platformmanager] nostoragedeviceselected"}
+{"sid": 4922, "en": "No Storage Device", "where": "window [platformmanager] savingdisabled"}
+{"sid": 4923, "en": "Saving content. Please do not turn off the computer.", "where": "window [platformmanager] savewarning"}
+{"sid": 4924, "en": "Saving content. Please do not turn off the console.", "where": "window [platformmanager] savewarningdurango"}
+{"sid": 4925, "en": "Saving content. Please do not turn off the PlayStation®4 system while saving.", "where": "window [platformmanager] savewarningorbis"}
+{"sid": 4926, "en": "Could not save progress because there is not enough space remaining on the Hard Drive.  Please free up space on the current Hard Drive or select another Hard Drive to save to.", "where": "window [platformmanager] notenoughdiskspace"}
+{"sid": 4927, "en": "Out of Space", "where": "window [platformmanager] notenoughdiskspaceheader"}
+{"sid": 4928, "en": "No input device is connected.  Please insert an input device to continue.", "where": "window [platformmanager] noinputdeviceselected"}
+{"sid": 4929, "en": "No Input Device", "where": "window [platformmanager] noinputdeviceheader"}
+{"sid": 4930, "en": "Save Failed", "where": "window [platformmanager] failedtosaveheader"}
+{"sid": 4931, "en": "Failed to save game.", "where": "window [platformmanager] failedtosave"}
+{"sid": 4932, "en": "Failed to save user settings. Please ensure that the current storage device is not full.", "where": "window [platformmanager] failedtosaveprofile"}
+{"sid": 4933, "en": "The in-use storage device was removed and you will be returned to the START screen.", "where": "window [platformmanager] failedtoloadcritical"}
+{"sid": 4934, "en": "Load Game Failed", "where": "window [platformmanager] failedtoloadcriticalheader"}
+{"sid": 4935, "en": "Could not save progress because there is not enough space remaining on the storage device.  Please select a different device or progress will not be saved.", "where": "window [platformmanager] failedtosavepromptreselectdevice"}
+{"sid": 4936, "en": "Please select a storage device.  If you do not select a storage device then progress will not be saved.", "where": "window [platformmanager] failedtosavepromptselectdevice"}
+{"sid": 4937, "en": "Could not save progress because no profile is currently selected.", "where": "window [platformmanager] failedtosavenoprofileselected"}
+{"sid": 4938, "en": "Could not save progress because no storage device is currently selected.  Future progress will not be saved until a storage device is selected.", "where": "window [platformmanager] failedtosavenostoragedeviceselected"}
+{"sid": 4939, "en": "Profile Changed", "where": "window [platformmanager] profilechangedheader"}
+{"sid": 4940, "en": "The game will now return to the START screen because the active profile was signed out.", "where": "window [platformmanager] profilechangedgamewillrestart"}
+{"sid": 4941, "en": "Could not save progress because there is not enough space remaining in Application Save Data. Please delete Application Save Data in order to create more saves.", "where": "window [platformmanager] failedtosavepromptappsavedataspace"}
+{"sid": 4942, "en": "Could not save progress because there isn't any local storage space available. Please delete saves or make space in order to create more saves.", "where": "window [platformmanager] failedtosaveoutoflocalspace"}
+{"sid": 4943, "en": "Could not save progress because you have exceeded your connected storage space. Please delete saves in order to create` more saves.", "where": "window [platformmanager] failedtosavequotaexceeded"}
+{"sid": 4944, "en": "Your save list is still loading. Please wait and try again.", "where": "window [platformmanager] failedsavesstillloading"}
+{"sid": 4945, "en": "Initial Configuration", "where": "window [firstrun] caption"}
+{"sid": 4946, "en": "Bioshock has detected that you have %i megabytes of memory available. To improve performance, the \"Low Detail Textures\" and \"Low Sound Quality\" options have been enabled.  You may change this settings in the \"Performance Settings\" menu.", "where": "window [firstrun] lowmemory"}
+{"sid": 4947, "en": "Bioshock has detected that you're using a non-MMX PC. Based on this, the sound playback rate has been set to use the least CPU power. You may change this settings in the \"Advanced Options / Audio\" menu.", "where": "window [firstrun] nonmmx"}
+{"sid": 4948, "en": "Bioshock is starting up with new settings. If you experience any problems, please read the Troubleshooting section of the Release Notes in the \"Start\" menu.", "where": "window [firstrun] starting"}
+{"sid": 4949, "en": "Installation Folder", "where": "window [iddialog_directory] idc_directory"}
+{"sid": 4950, "en": "Please choose the installation folder.", "where": "window [iddialog_directory] idc_chooseprompt"}
+{"sid": 4951, "en": "&Path:", "where": "window [iddialog_directory] idc_pathtitle"}
+{"sid": 4952, "en": "&Directories:", "where": "window [iddialog_directory] idc_directorytitle"}
+{"sid": 4953, "en": "Dri&ves:", "where": "window [iddialog_directory] idc_drivestitle"}
+{"sid": 4954, "en": "&Network", "where": "window [iddialog_directory] idc_networkbutton"}
+{"sid": 4955, "en": "&Password:", "where": "window [iddialog_password] idc_password"}
+{"sid": 4956, "en": "Please enter your name and password.", "where": "window [iddialog_password] idc_prompt"}
+{"sid": 4957, "en": "&Name:", "where": "window [iddialog_password] idc_name"}
+{"sid": 4958, "en": "Menu", "where": "window [idmenu_notifyicon] id_notifyicon"}
+{"sid": 4959, "en": "&BioshockServer Console", "where": "window [idmenu_notifyicon] id_notifyshowlog"}
+{"sid": 4960, "en": "&Advanced Options", "where": "window [idmenu_notifyicon] id_notifyadvancedoptions"}
+{"sid": 4961, "en": "E&xit BioshockServer", "where": "window [idmenu_notifyicon] id_notifyexit"}
+{"sid": 4962, "en": "&File", "where": "window [idmenu_log] id_logfile"}
+{"sid": 4963, "en": "E&xit", "where": "window [idmenu_log] id_logfileexit"}
+{"sid": 4964, "en": "Copy", "where": "window [iddialog_crashbox] idc_copy"}
+{"sid": 4965, "en": "Submit Bug Report", "where": "window [iddialog_crashbox] idc_bugreport"}
+{"sid": 4966, "en": "http://www.irrationalgames.com", "where": "window [iddialog_crashbox] bugreporturl"}
+{"sid": 4967, "en": "3d hardware initialization failed", "where": "windrv [errors] failed3d"}
+{"sid": 4968, "en": "DirectDraw was unable to set the requested video mode", "where": "windrv [errors] ddrawmode"}
+{"sid": 4969, "en": "Perspective map", "where": "windrv [general] viewpersp"}
+{"sid": 4970, "en": "Overhead map", "where": "windrv [general] viewxy"}
+{"sid": 4971, "en": "XZ map", "where": "windrv [general] viewxz"}
+{"sid": 4972, "en": "YZ map", "where": "windrv [general] viewyz"}
+{"sid": 4973, "en": "Viewport", "where": "windrv [general] viewother"}
+{"sid": 4974, "en": "&16-bit color", "where": "windrv [general] color16"}
+{"sid": 4975, "en": "&32-bit color", "where": "windrv [general] color32"}
+{"sid": 4976, "en": "\"Standard Windows Manager\"", "where": "windrv [windowsclient] classcaption"}
+{"sid": 5021, "en": "Title=\"Medical Pavilion\",MapName=\"1-Medical\",StartLocationLabel=\"Backtrack_MedicalStart\"", "where": "bathysphere [bioshockbathyspheres] destinations"}
+{"sid": 5022, "en": "Title=\"Neptune's Bounty\",MapName=\"2-Fisheries\",StartLocationLabel=\"PlayerStart1\"", "where": "bathysphere [bioshockbathyspheres] destinations"}
+{"sid": 5023, "en": "Title=\"Arcadia\",MapName=\"3-Arcadia\",StartLocationLabel=\"ArcBathyEndPS\"", "where": "bathysphere [bioshockbathyspheres] destinations"}
+{"sid": 5024, "en": "Title=\"Fort Frolic\",MapName=\"4-Recreation\",StartLocationLabel=\"PlayerStart0\"", "where": "bathysphere [bioshockbathyspheres] destinations"}
+{"sid": 5025, "en": "Title=\"Hephaestus\",MapName=\"5-Hephaestus\",StartLocationLabel=\"EngBathyStartPS\"", "where": "bathysphere [bioshockbathyspheres] destinations"}
+{"sid": 5026, "en": "Title=\"Apollo Square\",MapName=\"6-Slums\",StartLocationLabel=\"PlayerStart_FromDeck7Bathy\"", "where": "bathysphere [bioshockbathyspheres] destinations"}
+{"sid": 5027, "en": "Title=\"Point Prometheus\",MapName=\"7-Science\",StartLocationLabel=\"FromResidential\"", "where": "bathysphere [bioshockbathyspheres] destinations"}
+{"sid": 5028, "en": "Title=\"Download Content Hub\",MapName=\"DownloadHub\",StartLocationLabel=\"PlayerStart0\"", "where": "bathysphere [bioshockbathyspheres] destinations"}
+{"sid": 5035, "en": "\"Previous Ammo\"", "where": "bindings [ammoselectiondown] localizedcommandstring"}
+{"sid": 5036, "en": "\"Next Ammo\"", "where": "bindings [ammoselectionup] localizedcommandstring"}
+{"sid": 5037, "en": "\"Crouch\"", "where": "bindings [duck] localizedcommandstring"}
+{"sid": 5038, "en": "\"Equip Plasmid 1\"", "where": "bindings [equipability1] localizedcommandstring"}
+{"sid": 5039, "en": "\"Equip Plasmid 2\"", "where": "bindings [equipability2] localizedcommandstring"}
+{"sid": 5040, "en": "\"Equip Plasmid 3\"", "where": "bindings [equipability3] localizedcommandstring"}
+{"sid": 5041, "en": "\"Equip Plasmid 4\"", "where": "bindings [equipability4] localizedcommandstring"}
+{"sid": 5042, "en": "\"Equip Plasmid 5\"", "where": "bindings [equipability5] localizedcommandstring"}
+{"sid": 5043, "en": "\"Equip Plasmid 6\"", "where": "bindings [equipability6] localizedcommandstring"}
+{"sid": 5044, "en": "\"Equip Weapon 1\"", "where": "bindings [equipweapon1] localizedcommandstring"}
+{"sid": 5045, "en": "\"Equip Weapon 2\"", "where": "bindings [equipweapon2] localizedcommandstring"}
+{"sid": 5046, "en": "\"Equip Weapon 3\"", "where": "bindings [equipweapon3] localizedcommandstring"}
+{"sid": 5047, "en": "\"Equip Weapon 4\"", "where": "bindings [equipweapon4] localizedcommandstring"}
+{"sid": 5048, "en": "\"Equip Weapon 5\"", "where": "bindings [equipweapon5] localizedcommandstring"}
+{"sid": 5049, "en": "\"Equip Weapon 6\"", "where": "bindings [equipweapon6] localizedcommandstring"}
+{"sid": 5050, "en": "\"Equip Weapon 7\"", "where": "bindings [equipweapon7] localizedcommandstring"}
+{"sid": 5051, "en": "\"Equip Weapon 8\"", "where": "bindings [equipweapon8] localizedcommandstring"}
+{"sid": 5052, "en": "\"Fire\"", "where": "bindings [fireweapon] localizedcommandstring"}
+{"sid": 5053, "en": "\"Hack\"", "where": "bindings [hack] localizedcommandstring"}
+{"sid": 5054, "en": "\"Harvest Gatherer\"", "where": "bindings [harvestgathererexec] localizedcommandstring"}
+{"sid": 5055, "en": "\"Hints\"", "where": "bindings [hintbuttonalias] localizedcommandstring"}
+{"sid": 5056, "en": "\"Jump\"", "where": "bindings [jump] localizedcommandstring"}
+{"sid": 5057, "en": "\"Look Down\"", "where": "bindings [keylookdown] localizedcommandstring"}
+{"sid": 5058, "en": "\"Look Up\"", "where": "bindings [keylookup] localizedcommandstring"}
+{"sid": 5059, "en": "\"Turn Left\"", "where": "bindings [keyturnleft] localizedcommandstring"}
+{"sid": 5060, "en": "\"Turn Right\"", "where": "bindings [keyturnright] localizedcommandstring"}
+{"sid": 5061, "en": "\"Map / Goals / Messages / Help\"", "where": "bindings [launchmapscreen] localizedcommandstring"}
+{"sid": 5062, "en": "\"Weapon and Plasmid Selection\"", "where": "bindings [launchpcweaponselection] localizedcommandstring"}
+{"sid": 5063, "en": "\"First Aid\"", "where": "bindings [medhypo] localizedcommandstring"}
+{"sid": 5064, "en": "\"Move Backward\"", "where": "bindings [movebackward] localizedcommandstring"}
+{"sid": 5065, "en": "\"Move Forward\"", "where": "bindings [moveforward] localizedcommandstring"}
+{"sid": 5066, "en": "\"Next Weapon/Plasmid\"", "where": "bindings [nextweaponorplasmid] localizedcommandstring"}
+{"sid": 5067, "en": "\"Play Newest Unread Diary\"", "where": "bindings [playoldestunreadlog] localizedcommandstring"}
+{"sid": 5068, "en": "\"Previous Weapon/Plasmid\"", "where": "bindings [previousweaponorplasmid] localizedcommandstring"}
+{"sid": 5069, "en": "\"Quick Load\"", "where": "bindings [quickload] localizedcommandstring"}
+{"sid": 5070, "en": "\"Quick Save\"", "where": "bindings [quicksave] localizedcommandstring"}
+{"sid": 5071, "en": "\"Reload\"", "where": "bindings [reload] localizedcommandstring"}
+{"sid": 5072, "en": "\"Rescue Gatherer\"", "where": "bindings [savegathererexec] localizedcommandstring"}
+{"sid": 5073, "en": "\"Pause Game\"", "where": "bindings [secondaryaliaspausegame] localizedcommandstring"}
+{"sid": 5074, "en": "\"Strafe Left\"", "where": "bindings [strafeleft] localizedcommandstring"}
+{"sid": 5075, "en": "\"Strafe Right\"", "where": "bindings [straferight] localizedcommandstring"}
+{"sid": 5076, "en": "\"Switch to and Fire Plasmid\"", "where": "bindings [switchandfireability] localizedcommandstring"}
+{"sid": 5077, "en": "\"Switch to and Fire Weapon\"", "where": "bindings [switchandfireweapon] localizedcommandstring"}
+{"sid": 5078, "en": "\"Switch between Weapons and Plasmids\"", "where": "bindings [switchweaponsorplasmids] localizedcommandstring"}
+{"sid": 5079, "en": "\"Use\"", "where": "bindings [use] localizedcommandstring"}
+{"sid": 5080, "en": "\"Walk\"", "where": "bindings [walking] localizedcommandstring"}
+{"sid": 5081, "en": "\"Toggle Zoom\"", "where": "bindings [zoomcycle] localizedcommandstring"}
+{"sid": 5414, "en": "\"Finish Kyburz's EMP Bomb\"", "where": "quests [assemblebomb] friendlyname"}
+{"sid": 5415, "en": "\"Kyburz was working on a device that would overload the central harmonic core in Hephaestus.  Unfortunately he never finished it before he disappeared.  You'll have to finish his work.  Take all the required components to the Workshop Area where the casing is.  Place them in the bomb casing to complete the bomb.\"", "where": "quests [assemblebomb] description"}
+{"sid": 5416, "en": "\"Complete\"", "where": "quests [assemblebomb] completeddescription"}
+{"sid": 5417, "en": "(HintName=AssembleBomb_Hint01, Text=\"Kyburz never finished his EMP Bomb, so you will have to find the three remaining components, and then bring them back and assemble the bomb yourself.\")", "where": "quests [assemblebomb] questhints"}
+{"sid": 5418, "en": "\"Find 5 dollars.\"", "where": "quests [bathroomwall] friendlyname"}
+{"sid": 5419, "en": "\"You are unable to leave Kashmir through the hole in the bathroom wall.  If you found 5 dollars, you could buy your way into the bathroom stall.\"", "where": "quests [bathroomwall] description"}
+{"sid": 5420, "en": "\"Welcome\"", "where": "quests [bathroomwall] levelfriendlyname"}
+{"sid": 5421, "en": "\"Become a Big Daddy.\"", "where": "quests [becomeaprotector] friendlyname"}
+{"sid": 5422, "en": "\"Fontaine has hidden in the Big Daddy Training Grounds. You'll need to become a Big Daddy yourself in order to pursue him.  Search the nearby labs for what you will need.\"", "where": "quests [becomeaprotector] description"}
+{"sid": 5423, "en": "\"Bring the rose specimen to Langford.\"", "where": "quests [bringrosetolangford] friendlyname"}
+{"sid": 5424, "en": "\"You've obtained the rose specimen for Langford.  Bring it back to her labs near the Rolling Hills.\"", "where": "quests [bringrosetolangford] description"}
+{"sid": 5425, "en": "\"Put the rose in the Pneumo.\"", "where": "quests [bringrosetolangfordupdatea] friendlyname"}
+{"sid": 5426, "en": "\"You've obtained the rose specimen for Langford.  You need to send it to her through the pneumo outside her door.\"", "where": "quests [bringrosetolangfordupdatea] description"}
+{"sid": 5427, "en": "(Optional) Find all the hidden Roses", "where": "quests [crcroses] friendlyname"}
+{"sid": 5428, "en": "\"There are eight hidden Roses. Can you find them all?\"", "where": "quests [crcroses] description"}
+{"sid": 5429, "en": "(Optional Goal) Rose Found", "where": "quests [crcroses] objectivedescription"}
+{"sid": 5430, "en": "\"Rescue the Little Sister\"", "where": "quests [crcsister] friendlyname"}
+{"sid": 5431, "en": "\"The Little Sister is scared of all the dangerous things around here. Clear all eight arenas, and she will let you in.\"", "where": "quests [crcsister] description"}
+{"sid": 5432, "en": "\"Little Sister Saved\"", "where": "quests [crcsister] objectivedescription"}
+{"sid": 5433, "en": "\"Use the Elevator in the Hub to reach the Little Sister.\"", "where": "quests [crcsister2] friendlyname"}
+{"sid": 5434, "en": "\"Now that the scary things have been defeated, the Little Sister has unlocked the elevator in the Central Hub.\"", "where": "quests [crcsister2] description"}
+{"sid": 5435, "en": "\"There are four hidden Roses. Can you find them all?\"", "where": "quests [crdroses] description"}
+{"sid": 5436, "en": "\"With no weapons or damage-dealing plasmids, you need to kill the Big Daddy and rescue his Little Sister.\"", "where": "quests [crdsister] description"}
+{"sid": 5437, "en": "\"Escape this room\"", "where": "quests [creentry] friendlyname"}
+{"sid": 5438, "en": "\"Find a way out of this room.\"", "where": "quests [creentry] description"}
+{"sid": 5439, "en": "\"Door Opened\"", "where": "quests [creentry] objectivedescription"}
+{"sid": 5440, "en": "(Optional) Find all of the hidden Roses", "where": "quests [creroses] friendlyname"}
+{"sid": 5441, "en": "\"There are ten hidden Roses.  Can you find all of them?\"", "where": "quests [creroses] description"}
+{"sid": 5442, "en": "\"Electrify the Ferris Wheel Controls\"", "where": "quests [creshocks] friendlyname"}
+{"sid": 5443, "en": "\"You must electrify the Ferris Wheel controls six times to turn the ride enough for the Little Sister's carriage to reach the ground.\"", "where": "quests [creshocks] description"}
+{"sid": 5444, "en": "\"Ferris Wheel Turned\"", "where": "quests [creshocks] objectivedescription"}
+{"sid": 5445, "en": "\"Help the Little Sister Down!\"", "where": "quests [cresister] friendlyname"}
+{"sid": 5446, "en": "\"Find a way to help the Little Sister down from the Ferris Wheel.\"", "where": "quests [cresister] description"}
+{"sid": 5447, "en": "\"The Little Sister is safely on the ground.  Go save her!\"", "where": "quests [cresisterupdate] description"}
+{"sid": 5448, "en": "\"Invent the Lazarus Vector.\"", "where": "quests [craftmpr] friendlyname"}
+{"sid": 5449, "en": "\"Langford discovered a way to use genetic engineering to revive dead plants.  Her so-called \"Lazarus Vector\" should be able to reverse the effects of Ryan's herbicide.  To create the Lazarus Vector, you will need 7 units of Distilled Water, Chlorophyll Solution and Enzyme Samples.  Once acquired, bring all the ingredients to a U-Invent machine and make the Lazarus Vector!\"", "where": "quests [craftmpr] description"}
+{"sid": 5450, "en": "\"Create the Lazarus Vector.\"", "where": "quests [craftmprupdatea] friendlyname"}
+{"sid": 5451, "en": "\"You've acquired all the necessary ingredients!  Now go to a U-Invent machine and make the Lazarus Vector.\"", "where": "quests [craftmprupdatea] description"}
+{"sid": 5452, "en": "(HintName=CraftMPRUpdateA_Hint01, Text=\"There is a U-Invent machine in Langford's office, and in many other places throughout Arcadia.\")", "where": "quests [craftmprupdatea] questhints"}
+{"sid": 5453, "en": "\"Neptune's Bounty: Acquire ADAM from the Little Sisters\"", "where": "quests [deck2alllittleones] friendlyname"}
+{"sid": 5454, "en": "\"The Little Sisters are the only source of the ADAM you need to improve yourself. You can choose to rescue them or harvest them, but you should deal with as many as you can in order to survive.\"", "where": "quests [deck2alllittleones] description"}
+{"sid": 5455, "en": "\"ADAM from a Little Sister\"", "where": "quests [deck2alllittleones] objectivedescription"}
+{"sid": 5456, "en": "\"Neptune's Bounty: Find all Gene Tonics\"", "where": "quests [deck2findallplasmids] friendlyname"}
+{"sid": 5457, "en": "\"Find all of the Gene Tonics in Neptune's Bounty.\"", "where": "quests [deck2findallplasmids] description"}
+{"sid": 5458, "en": "\"Gene Tonic found\"", "where": "quests [deck2findallplasmids] objectivedescription"}
+{"sid": 5459, "en": "\"Hephaestus: Acquire ADAM from the Little Sisters\"", "where": "quests [deck5alllittleones] friendlyname"}
+{"sid": 5460, "en": "\"Hephaestus: Find all Gene Tonics\"", "where": "quests [deck5findallplasmids] friendlyname"}
+{"sid": 5461, "en": "\"Find all the Gene tonics in Hephaestus.\"", "where": "quests [deck5findallplasmids] description"}
+{"sid": 5462, "en": "\"Olympus Heights: Acquire ADAM from the Little Sisters\"", "where": "quests [deck6alllittleones] friendlyname"}
+{"sid": 5463, "en": "\"Olympus Heights: Find all Gene Tonics\"", "where": "quests [deck6findallplasmids] friendlyname"}
+{"sid": 5464, "en": "\"Find all the Gene Tonics in Olympus Heights.\"", "where": "quests [deck6findallplasmids] description"}
+{"sid": 5465, "en": "\"Drain ADAM from Fontaine!\"", "where": "quests [defeatatlas] friendlyname"}
+{"sid": 5466, "en": "\"Fontaine has infused himself with a massive dose of ADAM. Your only hope of killing him is to drain the ADAM out of him.  When he is in the ADAM inducer device you can drain his ADAM.  He will only return to the inducer when physically weakened.\"", "where": "quests [defeatatlas] description"}
+{"sid": 5467, "en": "\"Hold off Ryan's forces.\"", "where": "quests [defendmprambush] friendlyname"}
+{"sid": 5468, "en": "\"Hold off Ryan's forces until the misting control is ready.\"", "where": "quests [defendmprambush] description"}
+{"sid": 5469, "en": "\"Return to Fontaine Fisheries.\"", "where": "quests [deliverphotos] friendlyname"}
+{"sid": 5470, "en": "\"Return to Fontaine Fisheries in the Lower Wharf and deliver the splicer research to Peach.  Then, Peach promises to let you in so that you can find the hidden submarine bay and meet Atlas.\"", "where": "quests [deliverphotos] description"}
+{"sid": 5471, "en": "(HintName=DeliverPhotos_Hint01, Text=\"Return to Fontaine Fisheries, which is in the Lower Wharf. Knock on the door inside and Peaches will let you enter\")", "where": "quests [deliverphotos] questhints"}
+{"sid": 5472, "en": "\"Destroy the debris.\"", "where": "quests [destroysteinmandebris] friendlyname"}
+{"sid": 5473, "en": "\"Use something explosive to destroy the debris which is between you and Steinman's surgical suite.\"", "where": "quests [destroysteinmandebris] description"}
+{"sid": 5474, "en": "HintName=DestroySteinmanDebris_Hint00, Text=\"\"", "where": "quests [destroysteinmandebris] questhints"}
+{"sid": 5475, "en": "HintName=DestroySteinmanDebris_Hint01, Text=\"Use telekinesis to catch grenades and throw them at the debris blocking the entrance to the surgery wing.\"", "where": "quests [destroysteinmandebris] questhints"}
+{"sid": 5476, "en": "\"Take the elevator to confront Fontaine!\"", "where": "quests [elevatortoboss] friendlyname"}
+{"sid": 5477, "en": "\"The Elevator at the end of the Proving Grounds will take you to Fontaine. Be prepared before you leave, as there will be no returning from this fight!\"", "where": "quests [elevatortoboss] description"}
+{"sid": 5478, "en": "\"Escape!\"", "where": "quests [escape] friendlyname"}
+{"sid": 5479, "en": "\"Ryan is dead...but Atlas/Fontaine has betrayed you! Find a way out of there, and fast!  Maybe the Little Sisters can help you...\"", "where": "quests [escape] description"}
+{"sid": 5480, "en": "(HintName=Escape_Hint01, Text=\"Find a way out of Ryan's office! The Little Sisters might help you escape.\")", "where": "quests [escape] questhints"}
+{"sid": 5481, "en": "\"Escape the tunnel.\"", "where": "quests [escapetunnel] friendlyname"}
+{"sid": 5482, "en": "\"Run!  The tunnel is ready to collapse.  Get out of there, fast!\"", "where": "quests [escapetunnel] description"}
+{"sid": 5483, "en": "\"Escort the Little Sister\"", "where": "quests [escortgatherertoend] friendlyname"}
+{"sid": 5484, "en": "\"Only a Little Sister can unlock the doors in the Proving Grounds so that you can reach Fontaine. Keep her alive as long as you can. If she dies, summon another Little Sister from any glowing vent by banging on it with your Wrench.\"", "where": "quests [escortgatherertoend] description"}
+{"sid": 5485, "en": "\"Find Sander Cohen.\"", "where": "quests [findcohen] friendlyname"}
+{"sid": 5486, "en": "\"An artist named Sander Cohen has trapped you in Fort Frolic by cutting off access to the Bathysphere to Hephaestus. Find him and convince him to let you go.\"", "where": "quests [findcohen] description"}
+{"sid": 5487, "en": "(HintName=FindCohen_Hint01, Text=\"Cohen has sent some Splicers to test you. If you kill them, he will be interested enough to talk to you.\")", "where": "quests [findcohen] questhints"}
+{"sid": 5488, "en": "\"Search the workshops.\"", "where": "quests [findempbomb] friendlyname"}
+{"sid": 5489, "en": "\"Search the WORKSHOPS for any information that could help you determine how to overload the core.\"", "where": "quests [findempbomb] description"}
+{"sid": 5490, "en": "(HintName=FindEMPBomb_Hint01, Text=\"Someone here must know more about overloading the core, but they would have had to avoid discovery. Look around for a hidden alcove or secret door on the lower level.\")", "where": "quests [findempbomb] questhints"}
+{"sid": 5491, "en": "\"Find Kyburz's Device.\"", "where": "quests [findempbombupdate] friendlyname"}
+{"sid": 5492, "en": "\"You suspect that Kyburz and the WORKSHOPS holds the key to Ryan.  Kyburz mentioned that a \"device\" was almost finished.  It's likely to be hidden away from prying eyes.  Find it.\"", "where": "quests [findempbombupdate] description"}
+{"sid": 5493, "en": "(HintName=FindEMPBombUpdate_Hint01, Text=\"Kyburz was hiding a device that would overload the core. Look around for a hidden alcove or secret door on the lower level, in the area beyond his office.\")", "where": "quests [findempbombupdate] questhints"}
+{"sid": 5494, "en": "\"Find Fontaine!\"", "where": "quests [findfontaine] friendlyname"}
+{"sid": 5495, "en": "\"You've counteracted the effects of the kill-switch and you are no longer under Fontaine's thumb.  It's time to find him and discuss matters face to face.\"", "where": "quests [findfontaine] description"}
+{"sid": 5496, "en": "(HintName=FindFontaine_Hint01, Text=\"Fontaine is waiting for you in Point Prometheus. You'll have to take the Rapture Metro.\")", "where": "quests [findfontaine] questhints"}
+{"sid": 5497, "en": "\"Find two quarter-cans of Ionic Gel.\"", "where": "quests [findionicgel] friendlyname"}
+{"sid": 5498, "en": "\"The bomb requires two quarter-cans of Ionic Gel to supply the electrical charge.  You can find Ionic Gel throughout Hephaestus.\"", "where": "quests [findionicgel] description"}
+{"sid": 5499, "en": "(HintName=FindIonicGel_Hint01, Text=\"The EMP Bomb requires a half-can of Ionic Gel, which can be found as quarter-cans throughout Hephaestus. You'll need two of them. Look out for the cans in most major areas of Hephaestus.\")", "where": "quests [findionicgel] questhints"}
+{"sid": 5500, "en": "\"Find Julie Langford.\"", "where": "quests [findlangford] friendlyname"}
+{"sid": 5501, "en": "\"Ryan has killed off all of the plants in Arcadia in an attempt to suffocate you.  This has also sealed all the exits out of Arcadia. Atlas believes that the only person who might be able to stop him is a botanist named Julie Langford.  Find Langford in her labs just beyond the Rolling Hills.\"", "where": "quests [findlangford] description"}
+{"sid": 5502, "en": "(HintName=FindLangford_Hint01, Text=\"Langford's labs are on the far side of the Rolling Hills.  Look for the large sign that bears her name.\")", "where": "quests [findlangford] questhints"}
+{"sid": 5503, "en": "\"Search Langford's office.\"", "where": "quests [findmprformula] friendlyname"}
+{"sid": 5504, "en": "\"Ryan has ruthlessly killed Langford, but she's left a cryptic clue.  Search Langford's office for research notes that will make clear how you can revive the plants.\"", "where": "quests [findmprformula] description"}
+{"sid": 5505, "en": "(HintName=FindMPRFormula_Hint01, Text=\"There is a wall safe behind the picture on the wall of Langford's office.  The code is 9457.\")", "where": "quests [findmprformula] questhints"}
+{"sid": 5506, "en": "\"Find one Nitroglycerin Charge.\"", "where": "quests [findnitroglycerin] friendlyname"}
+{"sid": 5507, "en": "\"The device requires one Nitroglycerin Charge.  Kyburz is keeping it locked up in his office.\"", "where": "quests [findnitroglycerin] description"}
+{"sid": 5508, "en": "HintName=FindNitroglycerin_Hint01, Text=\"The EMP Bomb requires one charge of Nitroglycerin. You'll have to break in to Kyburz' office to get it. You could hack the door lock or look for the code around the Workshops area.\"", "where": "quests [findnitroglycerin] questhints"}
+{"sid": 5509, "en": "HintName=FindNitroglycerin_Hint02, Text=\"The EMP Bomb requires one charge of Nitroglycerin. You can find it in a cabinet inside Kyburz' office. To open the cabinet, look for a button on the desk nearby.\"", "where": "quests [findnitroglycerin] questhints"}
+{"sid": 5510, "en": "\"Find the submarine bay.\"", "where": "quests [findpassage] friendlyname"}
+{"sid": 5511, "en": "\"Find the secret passage that leads to the hidden submarine bay, and then locate the submarine that holds Atlas' Family. Access to the submarine bay is hidden within Fontaine Fisheries.\"", "where": "quests [findpassage] description"}
+{"sid": 5512, "en": "(HintName=FindPassage_Hint01, Text=\"The passage into the hidden submarine bay is in the basement of Fontaine Fisheries. Use your Incinerate plasmid power to melt the ice that is blocking entry to the freezer on the right, and then melt the ice within the freezer to reveal the hidden passageway.\")", "where": "quests [findpassage] questhints"}
+{"sid": 5513, "en": "\"Smell: Find 3 Big Daddy Pheromone Samples.\"", "where": "quests [findpheremonesamples] friendlyname"}
+{"sid": 5514, "en": "\"In order to smell like a Big Daddy, you will need to find three Big Daddy Pheromone Samples. These can be found by searching the Little Wonders Educational Facility.\"", "where": "quests [findpheremonesamples] description"}
+{"sid": 5515, "en": "\"Pheromone Sample found\"", "where": "quests [findpheremonesamples] objectivedescription"}
+{"sid": 5516, "en": "(HintName=FindPheromoneSamples_00, Text=\"The Pheromone Samples are in small red bottles in Little Wonders Educational Facility.\")", "where": "quests [findpheremonesamples] questhints"}
+{"sid": 5517, "en": "\"Find 4 R-34 Wire Clusters.\"", "where": "quests [findr34wires] friendlyname"}
+{"sid": 5518, "en": "\"The device requires four R-34 Wire Clusters. Find them.\"", "where": "quests [findr34wires] description"}
+{"sid": 5519, "en": "\"Find 4 R-34 Wire Clusters\"", "where": "quests [findr34wires] objectivedescription"}
+{"sid": 5520, "en": "(HintName=FindR34Wires_Hint01, Text=\"The EMP Bomb requires four R-34 Wire Clusters. These can be found in the loot of dead Big Daddies. You'll have to find and kill some, or return to their corpses. Live Big Daddies can be found roaming around the core, in Heat Loss Monitoring, and in the Workshops. Dead ones can be found near the entrance to Andrew Ryan's Office, or near the EMP Bomb.\")", "where": "quests [findr34wires] questhints"}
+{"sid": 5521, "en": "\"The device requires 4 R-34 Wire Clusters.  Unfortunately, the only source of R-34s are in suits worn by Big Daddies.\"", "where": "quests [findr34wiresupdate] description"}
+{"sid": 5522, "en": "(HintName=FindR34WiresUpdate_Hint01, Text=\"The EMP Bomb requires four R-34 Wire Clusters. These can be found in the loot of dead Big Daddies. You'll have to find and kill some, or return to their corpses. Live Big Daddies can be found roaming around the core, in Heat Loss Monitoring, and in the Workshops. Dead ones can be found near the entrance to Andrew Ryan's Office, or near the EMP Bomb.\")", "where": "quests [findr34wiresupdate] questhints"}
+{"sid": 5523, "en": "\"Find Telekinesis.\"", "where": "quests [findtelekinesis] friendlyname"}
+{"sid": 5524, "en": "\"Atlas thinks that Telekinesis is what you need to destroy the blockage.  Some ads on the wall suggest you might find the plasmid at a place called Dandy Dental.\"", "where": "quests [findtelekinesis] description"}
+{"sid": 5525, "en": "HintName=FindTelekinesis_Hint00, Text=\"\"", "where": "quests [findtelekinesis] questhints"}
+{"sid": 5526, "en": "HintName=FindTelekinesis_Hint01, Text=\"Telekinesis can be found in Dental services, which is blocked with ice. Find the Incinerate plasmid in Eternal Flame Crematorium to melt the blockage.\"", "where": "quests [findtelekinesis] questhints"}
+{"sid": 5527, "en": "HintName=FindTelekinesis_Hint02, Text=\"Use your Incinerate plasmid to melt the ice blocking dental services.\"", "where": "quests [findtelekinesis] questhints"}
+{"sid": 5528, "en": "HintName=FindTelekinesis_Hint03, Text=\"There is a telekinesis plasmid in Dandy Dental in the dental services area.\"", "where": "quests [findtelekinesis] questhints"}
+{"sid": 5529, "en": "\"Find a weapon.\"", "where": "quests [findweapon] friendlyname"}
+{"sid": 5530, "en": "\"You're vulnerable without a weapon.  Look around and see if you can find something.\"", "where": "quests [findweapon] description"}
+{"sid": 5531, "en": "\"Obtain 7 Chlorophyll Solution.\"", "where": "quests [gatherchloro] friendlyname"}
+{"sid": 5532, "en": "\"The formula for the Lazarus Vector specifies 7 units of chlorophyll solution.  Explore Arcadia and the Farmer's Market to obtain enough to create the Vector.\"", "where": "quests [gatherchloro] description"}
+{"sid": 5533, "en": "\"Chlorophyll Found\"", "where": "quests [gatherchloro] objectivedescription"}
+{"sid": 5534, "en": "(HintName=GatherChloro_Hint01, Text=\"A group of teleporting splicers called the Saturnine have stolen Langford's chlorophyll solution.  Find chlorophyll by discovering their hideouts in the Rolling Hills and looting their corpses.\")", "where": "quests [gatherchloro] questhints"}
+{"sid": 5535, "en": "\"The formula for the Lazarus Vector specifies 7 units of chlorophyll solution.  Explore Arcadia and the Farmer's Market to obtain enough to create the Vector.  A recording from Langford revealed that the Saturnine, a cult of teleporting splicers, stole her stock of chlorophyll and may still be carrying it.\"", "where": "quests [gatherchloroupdatea] description"}
+{"sid": 5536, "en": "(HintName=GatherChloroUpdateA_Hint01, Text=\"A group of teleporting splicers called the Saturnine have stolen Langford's chlorophyll solution.  Find chlorophyll by discovering their hideouts in the Rolling Hills and looting their corpses.\")", "where": "quests [gatherchloroupdatea] questhints"}
+{"sid": 5537, "en": "\"Obtain 7 Enzyme Samples.\"", "where": "quests [gatherenzymes] friendlyname"}
+{"sid": 5538, "en": "\"The formula for the Lazarus Vector specifies 7 samples of a special enzyme.  Explore Arcadia and the Farmer's Market to obtain enough of this to create the Vector.\"", "where": "quests [gatherenzymes] description"}
+{"sid": 5539, "en": "\"Enzyme Sample Found\"", "where": "quests [gatherenzymes] objectivedescription"}
+{"sid": 5540, "en": "(HintName=GatherEnzymes_Hint01, Text=\"Enzyme samples are produced by the bees in the Silverwing Apiary beyond the Farmer's Market.  Go there and search the hives.\")", "where": "quests [gatherenzymes] questhints"}
+{"sid": 5541, "en": "\"The formula for the Lazarus Vector specifies 7 samples of a special enzyme.  Explore Arcadia and the Farmer's Market to obtain enough of this to create the Vector.  The bees in the Silverwing Apiary in the Farmer's Market are a natural source of these enzymes.\"", "where": "quests [gatherenzymesupdatea] description"}
+{"sid": 5542, "en": "(HintName=GatherEnzymes_Hint01, Text=\"Enzyme samples are produced by the bees in the Silverwing Apiary.  Go there and search the hives.\")", "where": "quests [gatherenzymesupdatea] questhints"}
+{"sid": 5543, "en": "\"Obtain 7 Distilled Water.\"", "where": "quests [gatherwater] friendlyname"}
+{"sid": 5544, "en": "\"The formula for the Lazarus Vector specifies 7 units of Distilled Water.  Explore Arcadia and the Farmer's Market to obtain enough to create the Vector.\"", "where": "quests [gatherwater] description"}
+{"sid": 5545, "en": "\"Distilled Water Found\"", "where": "quests [gatherwater] objectivedescription"}
+{"sid": 5546, "en": "(HintName=GatherWater_Hint01, Text=\"Distilled water can be found in the Worley Winery, beyond the Farmer's Market.  Go there and search the wine cellars.\")", "where": "quests [gatherwater] questhints"}
+{"sid": 5547, "en": "\"The formula for the Lazarus Vector specifies 7 units of Distilled Water.  Explore Arcadia and the Farmer's Market to obtain enough to create the Vector.  A diary recording suggests that some can be found in Worley Winery in the Farmer's Market.\"", "where": "quests [gatherwaterupdatea] description"}
+{"sid": 5548, "en": "(HintName=GatherWaterUpdateA_Hint01, Text=\"Distilled water can be found in the Worley Winery.  Go there and search the wine cellars.\")", "where": "quests [gatherwaterupdatea] questhints"}
+{"sid": 5549, "en": "\"Get the Lot 192 remedy.\"", "where": "quests [get1stdose] friendlyname"}
+{"sid": 5550, "en": "\"Suchong developed an antidote to the kill-switch Fontaine is using to destroy you.  He dubbed it experimental Lot 192.  Tenenbaum has told you two possible locations to find it.  Suchong developed the drug in his lab at Artemis Suites, near Apollo Square, but Tenenbaum stole a sample and stashed it in her 2nd floor apartment in Mercury Suites.\"", "where": "quests [get1stdose] description"}
+{"sid": 5551, "en": "(HintName=Get1stDose_Hint01, Text=\"Lot 192 will help you break Fontaine's mind control. Tenenbaum is keeping a sample in her second floor Mercury Suites apartment. However, the front door is locked, so you'll have to find another way in. Try the third floor.\")", "where": "quests [get1stdose] questhints"}
+{"sid": 5552, "en": "\"Suchong developed an antidote to the kill-switch Fontaine is using to destroy you. The Lot 192 drug can be found in two possible locations. You know that Suchong developed the drug in his lab at Artemis Suites, near Apollo Square.  Tenenbaum's sample is missing.  She believes Fontaine stole it and probably has it in his Mercury Suites Penthouse.\"", "where": "quests [get1stdoseupdated] description"}
+{"sid": 5553, "en": "(HintName=Get1stDoseUpdated_Hint01, Text=\"The nearest sample of Lot 192 can be found at the top of Mercury Suites, in Fontaine's own penthouse apartment. The code to the elevator can be found in the Paparazzi's diary, which is on the third floor.\")", "where": "quests [get1stdoseupdated] questhints"}
+{"sid": 5554, "en": "\"Get a second dose of Lot 192.\"", "where": "quests [get2nddoseatlab] friendlyname"}
+{"sid": 5555, "en": "\"You took the compound, but it had side effects.  Tenenbaum believes a second dose of Lot 192 will fully restore your splices.  More of the drug can probably be found in Suchong's lab at Artemis Suites, near Apollo Square.\"", "where": "quests [get2nddoseatlab] description"}
+{"sid": 5556, "en": "(HintName=Get2ndDoseAtLab_Hint01, Text=\"The second sample of Lot 192 can be found in Suchong's lab, on the second floor of Artemis Suites. Go through the bulkhead outside the Olympus Heights Bistro, then follow the street to Apollo Square. From there, follow the signs to Artemis Suites.\")", "where": "quests [get2nddoseatlab] questhints"}
+{"sid": 5557, "en": "\"You took the compound, but it had side effects.  Tenenbaum believes a second dose of Lot 192 will fully restore your splices.  More of the drug can probably be found in Tenenbaum's 2nd floor Mercury Suites apartment.\"", "where": "quests [get2nddoseatten] description"}
+{"sid": 5558, "en": "(HintName=Get2ndDoseAtTen_Hint01, Text=\"The second sample of Lot 192 can be found in Tenenbaum's apartment, in Mercury Suites. Go through the bulkhead to Olympus Heights, then follow the signs to Mercury Suites. However, Tenenbaum's front door is locked, so you'll have to find another way in. Try the third floor.\")", "where": "quests [get2nddoseatten] questhints"}
+{"sid": 5559, "en": "\"You took the compound, but it had side effects. Tenenbaum believes a second dose of Lot 192 will fully restore your splices.  More of the drug can probably be found in Fontaine's Mercury Suites Penthouse.\"", "where": "quests [get2nddoseattenupdated] description"}
+{"sid": 5560, "en": "(HintName=Get2ndDoseAtTenUpdated_Hint01, Text=\"The next sample of Lot 192 can be found at the top of Mercury Suites, in Fontaine's own penthouse apartment. The code to the elevator can be found in the Paparazzi's diary, which is on the third floor.\")", "where": "quests [get2nddoseattenupdated] questhints"}
+{"sid": 5561, "en": "\"Summon a Little Sister.\"", "where": "quests [getagatherer] friendlyname"}
+{"sid": 5562, "en": "\"In order to pursue Fontaine through the Proving Grounds, you'll need to bring a Little Sister with you. Summon one from the nearby glowing vent by banging on it with your wrench.\"", "where": "quests [getagatherer] description"}
+{"sid": 5563, "en": "(HintName=GetAGatherer_00, Text=\"Hit the glowing vent with your wrench.\")", "where": "quests [getagatherer] questhints"}
+{"sid": 5564, "en": "\"Look: Find a Big Daddy Bodysuit.\"", "where": "quests [getbodysuit] friendlyname"}
+{"sid": 5565, "en": "\"To look like a Big Daddy, you will need an unused Bodysuit. Look in Failsafe Armored Escorts.\"", "where": "quests [getbodysuit] description"}
+{"sid": 5566, "en": "\"Suit piece found\"", "where": "quests [getbodysuit] objectivedescription"}
+{"sid": 5567, "en": "(HintName=GetBodysuit_00, Text=\"Big Daddy Bodysuits are stored in the Suit Assembly region of Failsafe Armored Escorts.\")", "where": "quests [getbodysuit] questhints"}
+{"sid": 5568, "en": "\"Look: Find Big Daddy Boots.\"", "where": "quests [getboots] friendlyname"}
+{"sid": 5569, "en": "\"To look like a Big Daddy, you will need an unused pair of Boots. Look in Failsafe Armored Escorts.\"", "where": "quests [getboots] description"}
+{"sid": 5570, "en": "HintName=GetBoots_00, Text=\"Big Daddy Boots are stored in Candidate Conversion, inside Failsafe Armored Escorts.\"", "where": "quests [getboots] questhints"}
+{"sid": 5571, "en": "HintName=GetBoots_01, Text=\"The Big Daddy Boots are not where they were supposed to be. Look for a clue to their location.\"", "where": "quests [getboots] questhints"}
+{"sid": 5572, "en": "\"Look: Find Big Daddy Boots in the library.\"", "where": "quests [getboots2] friendlyname"}
+{"sid": 5573, "en": "\"To look like a Big Daddy, you will need an unused pair of Boots. Some Big Daddy Boots were mis-shipped to Mendel Memorial library.\"", "where": "quests [getboots2] description"}
+{"sid": 5574, "en": "(HintName=GetBoots2_00, Text=\"Some Big Daddy Boots were mis-shipped to Mendel Memorial library.\")", "where": "quests [getboots2] questhints"}
+{"sid": 5575, "en": "\"Get the Adam Harvesting Tool\"", "where": "quests [getgatherertool] friendlyname"}
+{"sid": 5576, "en": "\"You will need the Adam Harvesting Tool that the Little Sister gave you to defeat Fontaine. Take it.\"", "where": "quests [getgatherertool] description"}
+{"sid": 5577, "en": "\"Look: Find a Big Daddy Helmet.\"", "where": "quests [gethelmet] friendlyname"}
+{"sid": 5578, "en": "\"To look like a Big Daddy, you will need an unused Helmet. Look in Failsafe Armored Escorts.\"", "where": "quests [gethelmet] description"}
+{"sid": 5579, "en": "(HintName=GetHelmet_00, Text=\"Big Daddy Helmets are stored in Candidate Induction, inside Failsafe Armored Escorts.\")", "where": "quests [gethelmet] questhints"}
+{"sid": 5580, "en": "\"Pick up radio.\"", "where": "quests [getradio] friendlyname"}
+{"sid": 5581, "en": "\"Someone on the radio is asking you to pick it up so he can communicate with you.  Pick up the radio.\"", "where": "quests [getradio] description"}
+{"sid": 5582, "en": "\"Collect a rose specimen.\"", "where": "quests [getroseforlangford] friendlyname"}
+{"sid": 5583, "en": "\"Master botanist Julie Langford has a way to restore the trees and has asked you to find a specimen of Rosa gallica.  Go to the Waterfall Grottos and collect a specimen for her.\"", "where": "quests [getroseforlangford] description"}
+{"sid": 5584, "en": "(HintName=GetRoseForLangford_Hint01, Text=\"The Waterfall Grottos can be reached through the Arcadia Glens.  Follow the signs from there.\")", "where": "quests [getroseforlangford] questhints"}
+{"sid": 5585, "en": "\"Find the research camera.\"", "where": "quests [getthecamera] friendlyname"}
+{"sid": 5586, "en": "\"Peach Wilkins wants you to find the Research Camera in the Wharf Master's office, which is in the Upper Wharf.  Atlas doesn't trust Peach, but he's your only way into the fisheries...and to the escape sub with Atlas' family inside.\"", "where": "quests [getthecamera] description"}
+{"sid": 5587, "en": "(HintName=GetTheCamera_Hint01, Text=\"You'll find the research camera in a back room of the WharfMaster's office. You need to travel through the Upper Wharf to get to the  WharfMaster's office. Once inside the  WharfMaster's office you'll need to navigate through a crawlspace located at the back of the room before reaching the Research Camera.\")", "where": "quests [getthecamera] questhints"}
+{"sid": 5588, "en": "\"Get to higher ground.\"", "where": "quests [gettohigherground] friendlyname"}
+{"sid": 5589, "en": "\"A survivor of the city named Atlas has contacted you over the radio. He has advised you to get to higher ground. It might be wise to listen.\"", "where": "quests [gettohigherground] description"}
+{"sid": 5590, "en": "HintName=GettoHigherGround_Hint01, Text=\"Find a wrench to smash the debris blocking the door, then crouch to get under the door.\"", "where": "quests [gettohigherground] questhints"}
+{"sid": 5591, "en": "HintName=GettoHigherGround_Hint02, Text=\"Look upstairs to find a plasmid to override the shorted door control.\"", "where": "quests [gettohigherground] questhints"}
+{"sid": 5592, "en": "HintName=GettoHigherGround_Hint03, Text=\"Zap the shorted door control with your Electro Bolt plasmid.\"", "where": "quests [gettohigherground] questhints"}
+{"sid": 5593, "en": "HintName=GettoHigherGround_Hint04, Text=\"Keep moving ahead until you find an elevator to take you to higher ground.\"", "where": "quests [gettohigherground] questhints"}
+{"sid": 5594, "en": "\"Relinquish your weapons\"", "where": "quests [giveweapons] friendlyname"}
+{"sid": 5595, "en": "\"Not so fast. Peach won't let you into Fontaine Fisheries until you give him your weapons. Place them into the pneumatic tube that's sitting in the entrance to Fontaine Fisheries, and Peach will let you through.\"", "where": "quests [giveweapons] description"}
+{"sid": 5596, "en": "(HintName=GiveWeapons_Hint01, Text=\"Use the pneumatic tube that is sitting in the entrance room to Fontaine Fisheries\")", "where": "quests [giveweapons] questhints"}
+{"sid": 5597, "en": "\"Go to Point Prometheus.\"", "where": "quests [gotobathysphere] friendlyname"}
+{"sid": 5598, "en": "\"Fontaine is in Point Prometheus. Travel there via the Metro Station outside Hestia Chambers.\"", "where": "quests [gotobathysphere] description"}
+{"sid": 5599, "en": "(HintName=GoToBathysphere_Hint01, Text=\"The nearest Metro Station can be found near Apollo Square. It's in the street outside Fontaine's Home for the Poor.\")", "where": "quests [gotobathysphere] questhints"}
+{"sid": 5600, "en": "\"Go to Andrew Ryan's Office.\"", "where": "quests [gotocentralcontrol] friendlyname"}
+{"sid": 5601, "en": "\"Andrew Ryan is the key to getting out of Rapture.  He's holed up in his office, here in Hephaestus.\"", "where": "quests [gotocentralcontrol] description"}
+{"sid": 5602, "en": "HintName=GoToCentralControl_Hint01, Text=\"Ryan is hiding in his office in Hephaestus. Follow the signs to Andrew Ryan's Office and look for a large circuit breaker.\"", "where": "quests [gotocentralcontrol] questhints"}
+{"sid": 5603, "en": "HintName=GoToCentralControl_Hint02, Text=\"You won't be able to get through to Ryan until you cause an overload in the Hephaestus Core. Return to the circuit breaker then.\"", "where": "quests [gotocentralcontrol] questhints"}
+{"sid": 5604, "en": "\"Escape the docking bay.\"", "where": "quests [gotodeck3] friendlyname"}
+{"sid": 5605, "en": "\"The submarine - and Atlas' family - has been destroyed by Ryan. Find a way out of the bay and head on to Arcadia to regroup.\"", "where": "quests [gotodeck3] description"}
+{"sid": 5606, "en": "(HintName=GoToDeck3_Hint01, Text=\"Follow the signs to Arcadia and exit the level through the bulkhead room.\")", "where": "quests [gotodeck3] questhints"}
+{"sid": 5607, "en": "\"Go to the Metro Station.\"", "where": "quests [gotodeck4] friendlyname"}
+{"sid": 5608, "en": "\"The only way out of the city now is Ryan.  You need to take a bathysphere to reach him.  The bathysphere Metro Station in Arcadia is accessed through the Rolling Hills.\"", "where": "quests [gotodeck4] description"}
+{"sid": 5609, "en": "(HintName=GoToDeck4_Hint01, Text=\"Follow the signs to reach the Metro Station in the Rolling Hills.\")", "where": "quests [gotodeck4] questhints"}
+{"sid": 5610, "en": "\"Go to Hephaestus.\"", "where": "quests [gotodeck5] friendlyname"}
+{"sid": 5611, "en": "\"Ryan is in Hephaestus.  Use the bathysphere in Fort Frolic to reach him.\"", "where": "quests [gotodeck5] description"}
+{"sid": 5612, "en": "(HintName=GoToDeck5_Hint01, Text=\"Go through the large door under the Hephaestus sign, and take the Bathysphere onward to Ryan.\")", "where": "quests [gotodeck5] questhints"}
+{"sid": 5613, "en": "\"Go to Fleet Hall.\"", "where": "quests [gotofleethall] friendlyname"}
+{"sid": 5614, "en": "\"Sander Cohen is preparing to entertain you, in the Fleet Hall Theater. Go there and investigate.\"", "where": "quests [gotofleethall] description"}
+{"sid": 5615, "en": "(HintName=GoToFleetHall_Hint01, Text=\"Cohen seems to want you to enter the theater in Fleet Hall, which is next to the Atrium on the upper floor.\")", "where": "quests [gotofleethall] questhints"}
+{"sid": 5616, "en": "\"Go to Fontaine Fisheries.\"", "where": "quests [gotofontainefisheries] friendlyname"}
+{"sid": 5617, "en": "\"Atlas's family is holed up in a submarine and desprerately waiting for rescue.  You need to get into Fontaine Fisheries to find the access to the submarine.  Fontaine Fisheries is located in the Lower Wharf.\"", "where": "quests [gotofontainefisheries] description"}
+{"sid": 5618, "en": "(HintName=GoToFontaineFisheries_Hint01, Text=\"Follow the signs to reach Fontaine Fisheries.\")", "where": "quests [gotofontainefisheries] questhints"}
+{"sid": 5619, "en": "\"Investigate the area.\"", "where": "quests [gotoheatloss] friendlyname"}
+{"sid": 5620, "en": "\"Andrew Ryan has sealed himself inside his office, and you'll have to find a way in. See if you can find any clues about how to break the seal on the door.  Maybe one of Ryan's victims also had a similar plan in mind.\"", "where": "quests [gotoheatloss] description"}
+{"sid": 5621, "en": "(HintName=GoToHeatLoss_Hint01, Text=\"Search the hall outside Andrew Ryan's Office for a clue to getting inside. Perhaps one of Ryan's trophies was on to something.\")", "where": "quests [gotoheatloss] questhints"}
+{"sid": 5622, "en": "\"Go to the Farmer's Market.\"", "where": "quests [gotomarket] friendlyname"}
+{"sid": 5623, "en": "\"The Farmer's Market has components you'll need to create the Lazarus Vector.  Langford's safe had a key to the front gates, so you should be able to go there now.  The entrance to the Market is just beyond the Tree Farm.\"", "where": "quests [gotomarket] description"}
+{"sid": 5624, "en": "(HintName=GoToMarket_Hint01, Text=\"The bulkhead to the Farmer's Market is just beyond the Tree Farm.  Follow the signs through Arcadia Glens.\")", "where": "quests [gotomarket] questhints"}
+{"sid": 5625, "en": "\"Head to Medical!\"", "where": "quests [gotomedical] friendlyname"}
+{"sid": 5626, "en": "\"Your way to Port Neptune has been blocked by Andrew Ryan. Atlas has told you there is another way to reach port Neptune through the Medical Pavilion. Get there now!\"", "where": "quests [gotomedical] description"}
+{"sid": 5627, "en": "(HintName=GoToMedical_Hint01, Text=\"Go down the corridor marked Medical Pavilion, opposite the Neptune's Bounty exit.\")", "where": "quests [gotomedical] questhints"}
+{"sid": 5628, "en": "\"Go to the submarine.\"", "where": "quests [gotothesub] friendlyname"}
+{"sid": 5629, "en": "\"Atlas is under attack!  Get down to the submarine and save him!\"", "where": "quests [gotothesub] description"}
+{"sid": 5630, "en": "(HintName=GoToTheSub_Hint01, Text=\"To get to the submarine leave the control room through the lefthand exit, and follow the path downward. Fight your way down to the path and don't let the attacking splicers push you back\")", "where": "quests [gotothesub] questhints"}
+{"sid": 5631, "en": "\"Go to the Men's room.\"", "where": "quests [gototheater] friendlyname"}
+{"sid": 5632, "en": "\"A recorded memo to the owner of Kashmir claims that there is a hole in the wall of the men's bathroom.  You might be able to use this passage to proceed to Neptune's Bounty.\"", "where": "quests [gototheater] description"}
+{"sid": 5633, "en": "\"Go to Kyburz's Workshops.\"", "where": "quests [gotoworkshops] friendlyname"}
+{"sid": 5634, "en": "\"Pablo pointed Anya towards Kyburz's WORKSHOPS.  Follow her trail there.\"", "where": "quests [gotoworkshops] description"}
+{"sid": 5635, "en": "(HintName=GoToWorkshops_Hint01, Text=\"Go through the Hephaestus Core area and follow the signs into the Workshops.\")", "where": "quests [gotoworkshops] questhints"}
+{"sid": 5636, "en": "\"Search Heat Loss Monitoring.\"", "where": "quests [heatlossmonitoring] friendlyname"}
+{"sid": 5637, "en": "\"Anya Andersdotter was trying to overload the core, but appears to have been caught.  Follow her trail to HEAT LOSS MONITORING and look for more information.\"", "where": "quests [heatlossmonitoring] description"}
+{"sid": 5638, "en": "(HintName=HeatLossMonitoring_Hint01, Text=\"Go through the Hephaestus Core area and follow the signs into Heat Loss Monitoring. Someone may have left an interesting diary behind. Look on the lower level.\")", "where": "quests [heatlossmonitoring] questhints"}
+{"sid": 5639, "en": "\"Put the Ionic Gel in the EMP Bomb.\"", "where": "quests [installionicgel] friendlyname"}
+{"sid": 5640, "en": "\"You have found two quarter-cans of Ionic Gel. Take them to the EMP Bomb casing in the hidden work area in Kyburz's Workshops.  Once there, add this component to the device.\"", "where": "quests [installionicgel] description"}
+{"sid": 5641, "en": "(HintName=InstallIonicGel_Hint01, Text=\"The EMP Bomb requires a half-can of Ionic Gel. Now that you have it, you just need to install it in the EMP Bomb Casing.\")", "where": "quests [installionicgel] questhints"}
+{"sid": 5642, "en": "\"Put the Nitroglycerin in the EMP Bomb.\"", "where": "quests [installnitroglycerin] friendlyname"}
+{"sid": 5643, "en": "\"You've located the Nitroglycerin Charge. Take it back to the device and add this component.\"", "where": "quests [installnitroglycerin] description"}
+{"sid": 5644, "en": "(HintName=InstallNitroglycerin_Hint01, Text=\"The EMP Bomb requires one charge of Nitroglycerin. Now that you have it, you just need to install it in the EMP Bomb Casing.\")", "where": "quests [installnitroglycerin] questhints"}
+{"sid": 5645, "en": "\"Put the R-34s in the EMP Bomb.\"", "where": "quests [installr34wires] friendlyname"}
+{"sid": 5646, "en": "\"You've obtained all the R-34 Wire Clusters you need. Take them back to the device and add this component.\"", "where": "quests [installr34wires] description"}
+{"sid": 5647, "en": "(HintName=InstallR34Wires_Hint01, Text=\"You have all the R-34s that you need. Return to the incomplete EMP Bomb in the Workshops, and install them in the Casing.\")", "where": "quests [installr34wires] questhints"}
+{"sid": 5648, "en": "\"Move along.\"", "where": "quests [keepmoving] friendlyname"}
+{"sid": 5649, "en": "\"The man on the radio has instructed you to exit the bathysphere and keep moving.  Sounds like he has a plan to deal with that thing that killed Johnny.\"", "where": "quests [keepmoving] description"}
+{"sid": 5650, "en": "\"Kill Silas Cobb.\"", "where": "quests [killcobb] friendlyname"}
+{"sid": 5651, "en": "\"Cohen wants you to find and kill Silas Cobb for his masterpiece. Cobb used to hang around a store called Rapture Records, in Poseidon Plaza.  You'll probably hear the lout before you spot him.\"", "where": "quests [killcobb] description"}
+{"sid": 5652, "en": "(HintName=KillCobb_Hint01, Text=\"Cobb used to hang around a store called Rapture Records, in the upstairs section of Poseidon Plaza.\")", "where": "quests [killcobb] questhints"}
+{"sid": 5653, "en": "\"Photograph Cobb's corpse.\"", "where": "quests [killcobbupdatea] friendlyname"}
+{"sid": 5654, "en": "\"Photograph Cobb's corpse so that it can be posted to the masterpiece.\"", "where": "quests [killcobbupdatea] description"}
+{"sid": 5655, "en": "(HintName=KillCobbUpdateA_Hint01, Text=\"Now that Cobb is dead, use your Research Camera to take a photo of his corpse.\")", "where": "quests [killcobbupdatea] questhints"}
+{"sid": 5656, "en": "\"Post Cobb's photo.\"", "where": "quests [killcobbupdateb] friendlyname"}
+{"sid": 5657, "en": "\"Now that you have photographed Cobb's corpse, return to the Atrium to post the photograph to Cohen's masterpiece.\"", "where": "quests [killcobbupdateb] description"}
+{"sid": 5658, "en": "(HintName=KillCobbUpdateB_Hint01, Text=\"Go back to the Atrium, and place your photo of Cobb into an empty frame in the Masterpiece.\")", "where": "quests [killcobbupdateb] questhints"}
+{"sid": 5659, "en": "\"Kill Martin Finnegan.\"", "where": "quests [killfinnegan] friendlyname"}
+{"sid": 5660, "en": "\"Cohen wants you to find and kill Martin Finnegan for his masterpiece. Finnegan has been locked in a frozen section of Poseidon Plaza.\"", "where": "quests [killfinnegan] description"}
+{"sid": 5661, "en": "(HintName=KillFinnegan_Hint01, Text=\"Finnegan has been locked in a frozen tunnel on the way to Poseidon Plaza. Seek him out and kill him.\")", "where": "quests [killfinnegan] questhints"}
+{"sid": 5662, "en": "\"Photograph Finnegan's corpse.\"", "where": "quests [killfinneganupdatea] friendlyname"}
+{"sid": 5663, "en": "\"Photograph Finnegan's corpse so that it can be posted to the masterpiece.\"", "where": "quests [killfinneganupdatea] description"}
+{"sid": 5664, "en": "(HintName=KillFinneganUpdateA_Hint01, Text=\"Now that Finnegan is dead, use your Research Camera to take a photo of his corpse.\")", "where": "quests [killfinneganupdatea] questhints"}
+{"sid": 5665, "en": "\"Post Finnegan's photo\"", "where": "quests [killfinneganupdateb] friendlyname"}
+{"sid": 5666, "en": "\"Now that you have photographed Finnegan's corpse, return to the atrium to post the photograph to Cohen's masterpiece.\"", "where": "quests [killfinneganupdateb] description"}
+{"sid": 5667, "en": "(HintName=KillFinneganUpdateB_Hint01, Text=\"Go back to the Atrium, and place your photo of Finnegan into an empty frame in the Masterpiece.\")", "where": "quests [killfinneganupdateb] questhints"}
+{"sid": 5668, "en": "\"Kill Hector Rodriguez.\"", "where": "quests [killrodriguez] friendlyname"}
+{"sid": 5669, "en": "\"Cohen wants you to find and kill Hector Rodriguez for his masterpiece. Rodriguez was a regular at Eve's Garden in Poseidon Plaza.  He was also legendarily fond of good (or not so good) drink.\"", "where": "quests [killrodriguez] description"}
+{"sid": 5670, "en": "(HintName=KillRodriguez_Hint01, Text=\"Rodriguez was a regular at Eve's Garden in Poseidon Plaza.\")", "where": "quests [killrodriguez] questhints"}
+{"sid": 5671, "en": "\"Upon seeing you, Rodriguez panicked and ran out of Eve's Garden. Chase him down and kill him.\"", "where": "quests [killrodrigueza] description"}
+{"sid": 5672, "en": "(HintName=KillRodriguezA_Hint01, Text=\"Rodriguez is running through Fort Frolic in a blind panic. Follow the Quest Arrow to find and kill him.\")", "where": "quests [killrodrigueza] questhints"}
+{"sid": 5673, "en": "\"Photograph Rodriguez's corpse.\"", "where": "quests [killrodriguezupdatea] friendlyname"}
+{"sid": 5674, "en": "\"Photograph Rodriguez's corpse so that it can be posted to the masterpiece.\"", "where": "quests [killrodriguezupdatea] description"}
+{"sid": 5675, "en": "(HintName=KillRodriguezUpdateA_Hint01, Text=\"Now that Rodriguez is dead, use your Research Camera to take a photo of his corpse.\")", "where": "quests [killrodriguezupdatea] questhints"}
+{"sid": 5676, "en": "\"Post Rodriguez's photo.\"", "where": "quests [killrodriguezupdateb] friendlyname"}
+{"sid": 5677, "en": "\"Now that you have photographed Rodriguez's corpse, return to the atrium to post the photograph to Cohen's masterpiece.\"", "where": "quests [killrodriguezupdateb] description"}
+{"sid": 5678, "en": "(HintName=KillRodriguezUpdateB_Hint01, Text=\"Go back to the Atrium, and place your photo of Rodriguez into an empty frame in the Masterpiece.\")", "where": "quests [killrodriguezupdateb] questhints"}
+{"sid": 5679, "en": "\"Kill Andrew Ryan.\"", "where": "quests [killryan] friendlyname"}
+{"sid": 5680, "en": "\"You've made it into Andrew Ryan's Office.  He is here somewhere.  Find him, and kill him.\"", "where": "quests [killryan] description"}
+{"sid": 5681, "en": "(HintName=KillRyan_Hint01, Text=\"Ryan is in his office. A maintenance tunnel upstairs will give you access. Once inside, you have only to kill him.\")", "where": "quests [killryan] questhints"}
+{"sid": 5682, "en": "\"Leave Fort Frolic.\"", "where": "quests [leaverec] friendlyname"}
+{"sid": 5683, "en": "\"With his masterpiece complete, Cohen has allowed you to leave Fort Frolic.  Take the bathysphere to Hephaestus - it's time to confront Ryan.\"", "where": "quests [leaverec] description"}
+{"sid": 5684, "en": "(HintName=LeaveRec_Hint01, Text=\"The bathysphere to Hephaestus has returned. Proceed to the Rapture Metro station and use the sphere to leave Fort Frolic.\")", "where": "quests [leaverec] questhints"}
+{"sid": 5685, "en": "\"Get into the Medical Pavilion.\"", "where": "quests [liftlocalquarantine] friendlyname"}
+{"sid": 5686, "en": "\"The Medical Pavilion is locked and preventing access to Steinman.  There should be a maintenance override panel upstairs that can open the gate.\"", "where": "quests [liftlocalquarantine] description"}
+{"sid": 5687, "en": "\"Use Emergency Access Route\"", "where": "quests [liftquarantinea] friendlyname"}
+{"sid": 5688, "en": "\"There is an Emergency Access Route near the entrance to the Medical Pavilion.  Use this emergency bathysphere to reach Neptune's Bounty.\"", "where": "quests [liftquarantinea] description"}
+{"sid": 5689, "en": "HintName=LiftQuarantineA_Hint00, Text=\"\"", "where": "quests [liftquarantinea] questhints"}
+{"sid": 5690, "en": "HintName=LiftQuarantineA_Hint01, Text=\"You need to hack the security bot blocking the door.\"", "where": "quests [liftquarantinea] questhints"}
+{"sid": 5691, "en": "HintName=LiftQuarantineA_Hint02, Text=\"Use the Emergency Access Control on the upper level of the Emergency Access area to unlock the bathysphere.\"", "where": "quests [liftquarantinea] questhints"}
+{"sid": 5692, "en": "\"Open the Emergency Access\"", "where": "quests [liftquarantineupdate] friendlyname"}
+{"sid": 5693, "en": "\"Now that you have Steinman's key, return to the Emergency Access area.  Use the key at the Emergency Access panel.\"", "where": "quests [liftquarantineupdate] description"}
+{"sid": 5694, "en": "\"Listen to the man on the radio.\"", "where": "quests [listenatlas] friendlyname"}
+{"sid": 5695, "en": "\"The man on the radio seems to want to help.  You had better listen to what he says.\"", "where": "quests [listenatlas] description"}
+{"sid": 5696, "en": "\"Meet Langford.\"", "where": "quests [meetlangford] friendlyname"}
+{"sid": 5697, "en": "\"Julie Langford has a plan to fix the damage that's been done to Arcadia, and she needs your help.  Go meet her in her office in the rear of the lab complex.\"", "where": "quests [meetlangford] description"}
+{"sid": 5698, "en": "(HintName=MeetLangford_Hint01, Text=\"Julie Langford's office is at the top of the stairs in her lab complex.\")", "where": "quests [meetlangford] questhints"}
+{"sid": 5699, "en": "\"Go to Neptune's Bounty.\"", "where": "quests [meetsurvivorsdeck1] friendlyname"}
+{"sid": 5700, "en": "\"Atlas needs your help to reach his wife and child. His family is in a section of Rapture called \"Neptune's Bounty\".  Find your way there!\"", "where": "quests [meetsurvivorsdeck1] description"}
+{"sid": 5701, "en": "HintName=MeetSurvivorsDeck1_Hint01, Text=\"Find a back way through the Kashmir restaurant. Try looking in the men's room.\"", "where": "quests [meetsurvivorsdeck1] questhints"}
+{"sid": 5702, "en": "HintName=MeetSurvivorsDeck1_Hint02, Text=\"Gather money to unlock the toilet stall in the men's room.\"", "where": "quests [meetsurvivorsdeck1] questhints"}
+{"sid": 5703, "en": "HintName=MeetSurvivorsDeck1_Hint03, Text=\"Move through the toilet stall and down to the theatre, then use a gun to shoot the lock.\"", "where": "quests [meetsurvivorsdeck1] questhints"}
+{"sid": 5704, "en": "HintName=MeetSurvivorsDeck1_Hint04, Text=\"Proceed downstairs to the bathysphere to Neptune's Bounty.\"", "where": "quests [meetsurvivorsdeck1] questhints"}
+{"sid": 5705, "en": "\"Open the hatch.\"", "where": "quests [opensubdoors] friendlyname"}
+{"sid": 5706, "en": "\"Atlas is waiting for you to unlock the hatch that will allow him access to the submarine bay from the rear entrance.  Operate the controls to let him in.\"", "where": "quests [opensubdoors] description"}
+{"sid": 5707, "en": "(HintName=OpenSubDoors_Hint01, Text=\"To get to the control panel you'll need to crawl and climb your way through the rocky passages that lead to the control room, which overlooks the submarine bay\")", "where": "quests [opensubdoors] questhints"}
+{"sid": 5708, "en": "\"Overload the Core.\"", "where": "quests [overloadgenerator] friendlyname"}
+{"sid": 5709, "en": "\"The door to Ryan is electromagnetically locked.  Harmonic Core #3 is the generator that is supplying power to the locks.  You need to overload this generator somehow.\"", "where": "quests [overloadgenerator] description"}
+{"sid": 5710, "en": "(HintName=OverloadGenerator_Hint01, Text=\"Overloading the core will firstly require some kind of device, and then direct access to the core. Once you have both, then you can cause a power surge that will blow off the locks on the door to Andrew Ryan's Office.\")", "where": "quests [overloadgenerator] questhints"}
+{"sid": 5711, "en": "\"Open the door.\"", "where": "quests [overridedoor] friendlyname"}
+{"sid": 5712, "en": "\"There should be a way to override the switch to force open the malfunctioning door.  Find it!\"", "where": "quests [overridedoor] description"}
+{"sid": 5713, "en": "\"Pick up the device.\"", "where": "quests [pickupbomb] friendlyname"}
+{"sid": 5714, "en": "\"You've finished building the device.  Pick it up.\"", "where": "quests [pickupbomb] description"}
+{"sid": 5715, "en": "(HintName=PickupBomb_Hint01, Text=\"You've finished building the EMP Bomb. Don't forget to take it with you!\")", "where": "quests [pickupbomb] questhints"}
+{"sid": 5716, "en": "\"Place the device on the Core.\"", "where": "quests [placebomb] friendlyname"}
+{"sid": 5717, "en": "\"You've finished building the device.  Bring it to the HARMONIC CORE in the center of Hephaestus that is powering the magnetic seals on Ryan's door.  The Core is accessible via a catwalk you can reach through lower GEOTHERMAL CONTROL.\"", "where": "quests [placebomb] description"}
+{"sid": 5718, "en": "(HintName=PlaceBomb_Hint01, Text=\"The device you constructed has the power to overload the core. To get to the core, follow the signs to Geothermal Control, and take the elevator to the lower level. You can reach the core from there.\")", "where": "quests [placebomb] questhints"}
+{"sid": 5719, "en": "\"Smell like a Big Daddy.\"", "where": "quests [protectorsmell] friendlyname"}
+{"sid": 5720, "en": "\"Inside the Little Wonders Education Facility you can find the means to make yourself smell like a Big Daddy.\"", "where": "quests [protectorsmell] description"}
+{"sid": 5721, "en": "(HintName=ProtectorSmell_00, Text=\"Inside the Little Wonders Education Facility you can find the means to make yourself smell like a Big Daddy.\")", "where": "quests [protectorsmell] questhints"}
+{"sid": 5722, "en": "\"Sound like a Big Daddy.\"", "where": "quests [protectorspeech] friendlyname"}
+{"sid": 5723, "en": "\"Inside Optimized Eugenics you can find the means to make yourself sound like a Big Daddy.\"", "where": "quests [protectorspeech] description"}
+{"sid": 5724, "en": "(HintName=ProtectorSpeech_00, Text=\"Inside Optimized Eugenics you can find the means to make yourself sound like a Big Daddy.\")", "where": "quests [protectorspeech] questhints"}
+{"sid": 5725, "en": "\"Look like a Big Daddy.\"", "where": "quests [protectorsuit] friendlyname"}
+{"sid": 5726, "en": "\"Inside Failsafe Armored Escorts you can find the means to make yourself look like a Big Daddy.\"", "where": "quests [protectorsuit] description"}
+{"sid": 5727, "en": "(HintName=ProtectorSuit_00, Text=\"Inside Failsafe Armored Escorts you can find the means to make yourself look like a Big Daddy.\")", "where": "quests [protectorsuit] questhints"}
+{"sid": 5728, "en": "\"Fontaine has fled at your approach. Pursue him!\"", "where": "quests [pursueatlas] description"}
+{"sid": 5729, "en": "\"Get the key from Steinman.\"", "where": "quests [quarantinekey] friendlyname"}
+{"sid": 5730, "en": "\"The Emergency Access Bathysphere can only be reached with a special key.  Atlas has informed you that Dr. Steinman has the key.  Steinman works at \"Aesthetic Ideals\" in the surgical wing of the Medical Pavilion.  Find him and get the Emergency Access key.\"", "where": "quests [quarantinekey] description"}
+{"sid": 5731, "en": "HintName=QuarantineKey_Hint00, Text=\"\"", "where": "quests [quarantinekey] questhints"}
+{"sid": 5732, "en": "HintName=QuarantineKey_Hint01, Text=\"You need to get into the main medical pavilion. There is an electrical override switch to open the gate in the Emergency Access Area\"", "where": "quests [quarantinekey] questhints"}
+{"sid": 5733, "en": "HintName=QuarantineKey_Hint02, Text=\"Dr. Steinman is in the surgical wing at the far end of the medical pavilion.\"", "where": "quests [quarantinekey] questhints"}
+{"sid": 5734, "en": "HintName=QuarantineKey_Hint03, Text=\"Dr. Steinman is at the end of the surgery wing.\"", "where": "quests [quarantinekey] questhints"}
+{"sid": 5735, "en": "\"Redirect the magma flow.\"", "where": "quests [redirectsteam] friendlyname"}
+{"sid": 5736, "en": "\"In order to clear the flood, you must crank the Redirect Valve until the interlock is fully engaged.  This will redirect the magma into the lower levels and should boil off the water.\"", "where": "quests [redirectsteam] description"}
+{"sid": 5737, "en": "(HintName=RedirectSteam_Hint01, Text=\"You have to clear the flood in Geothermal so that the elevator will function again. Press and hold the USE button on the Redirect Valve, to pour magma into the water and boil it off.\")", "where": "quests [redirectsteam] questhints"}
+{"sid": 5738, "en": "\"Deploy the Lazarus Vector.\"", "where": "quests [releasempr] friendlyname"}
+{"sid": 5739, "en": "\"The Lazarus Vector is being circulated throughout Arcadia's irrigation system.  Once the light on the Irrigation Control Panel turns green you can deploy the Lazarus Vector to restore the plants and Arcadia's air supply.\"", "where": "quests [releasempr] description"}
+{"sid": 5740, "en": "\"Lazarus Vector Circulation: 1/3 Complete.\"", "where": "quests [releasemprupdatea] friendlyname"}
+{"sid": 5741, "en": "\"The Lazarus Vector is circulating throughout Arcadia's irrigation system.\"", "where": "quests [releasemprupdatea] description"}
+{"sid": 5742, "en": "\"Lazarus Vector Circulation: 2/3 Complete.\"", "where": "quests [releasemprupdateb] friendlyname"}
+{"sid": 5743, "en": "\"The Lazarus Vector has finished circulating throughout Arcadia's irrigation system.  Hit the switch on the Irrigation Control Panel to restore the plants and Arcadia's air supply.\"", "where": "quests [releasemprupdatec] description"}
+{"sid": 5744, "en": "\"Remove the debris.\"", "where": "quests [removedebris] friendlyname"}
+{"sid": 5745, "en": "\"There is debris blocking the door, preventing your escape.  Use the wrench to clear the obstruction.\"", "where": "quests [removedebris] description"}
+{"sid": 5746, "en": "\"Find Cohen's Masterpiece.\"", "where": "quests [replacefirstphoto] friendlyname"}
+{"sid": 5747, "en": "\"Find Cohen's masterpiece in the Atrium, and post your photo in one of the frames.\"", "where": "quests [replacefirstphoto] description"}
+{"sid": 5748, "en": "(HintName=ReplaceFirstPhoto_Hint01, Text=\"Go back to the Atrium. Approach Cohen's masterpiece on the small stage there, and activate one of the frames to post your photo.\")", "where": "quests [replacefirstphoto] questhints"}
+{"sid": 5749, "en": "\"Finish Cohen's Masterpiece.\"", "where": "quests [replacethreemorephotos] friendlyname"}
+{"sid": 5750, "en": "\"Cohen has enlisted you to finish the so-called masterpiece that he has been working on.  He wants you to immortalize his 3 former disciples in his masterpiece by using your camera.\"", "where": "quests [replacethreemorephotos] description"}
+{"sid": 5751, "en": "\"Photograph 3 spider splicers.\"", "where": "quests [researchsplicers] friendlyname"}
+{"sid": 5752, "en": "\"Use the research camera to take a photo of 3 spider splicers (the ones who crawl on the ceilings). If you do this for Peach he'll let you into Fontaine Fisheries so that you can locate the hidden submarine.\"", "where": "quests [researchsplicers] description"}
+{"sid": 5753, "en": "\"Photographs taken\"", "where": "quests [researchsplicers] objectivedescription"}
+{"sid": 5754, "en": "(HintName=ResearchSplicers_Hint01, Text=\"There are 3 spider splicers that need to be photographed. The first can be found in the Upper Wharf, below the Harbor Master's office. The second is in the Fighting Mcdonagh's Tavern, hotel room 5. The 3rd is in the Jet Postal Substation\")", "where": "quests [researchsplicers] questhints"}
+{"sid": 5755, "en": "\"Return to Arcadia.\"", "where": "quests [returntoarcadia] friendlyname"}
+{"sid": 5756, "en": "\"You've created the Lazarus Vector.  To circulate it you'll first need to return to Arcadia, then continue on to Langford's labs.\"", "where": "quests [returntoarcadia] description"}
+{"sid": 5757, "en": "\"Destroy Ryan's mag-locks.\"", "where": "quests [returntoryan] friendlyname"}
+{"sid": 5758, "en": "\"You've overloaded the harmonic core powering the mag-locks on the door to Andrew Ryan's Office.  Throw the circuit breaker in front of the door to destroy them with a massive surge of power.\"", "where": "quests [returntoryan] description"}
+{"sid": 5759, "en": "(HintName=ReturnToRyan_Hint01, Text=\"Follow the signs back out to the trophy hall outside Andrew Ryan's Office. Throwing the circuit breaker should cause a power surge large enough to blast the locks off Ryan's front door.\")", "where": "quests [returntoryan] questhints"}
+{"sid": 5760, "en": "\"Clear the debris with enemy grenades.\"", "where": "quests [returntosteinmandebris] friendlyname"}
+{"sid": 5761, "en": "\"In order to destroy the debris Atlas has told you to use Telekinesis to launch the enemy's grenades at the debris.  Return to the surgical section and destroy the debris.\"", "where": "quests [returntosteinmandebris] description"}
+{"sid": 5762, "en": "\"Return to Proving Grounds.\"", "where": "quests [returntotesting] friendlyname"}
+{"sid": 5763, "en": "\"Now that you are a Big Daddy, you can pursue Fontaine through the Proving Grounds.\"", "where": "quests [returntotesting] description"}
+{"sid": 5764, "en": "(HintName=ReturnToTesting_00, Text=\"Return to the door Fontaine escaped through.\")", "where": "quests [returntotesting] questhints"}
+{"sid": 5765, "en": "(HintName=RunToSubmarine_Hint01, Text=\"To get to the submarine leave the control room through the lefthand exit, and follow the path downward. Fight your way down to the path and don't let the attacking splicers push you back\")", "where": "quests [runtosubmarine] questhints"}
+{"sid": 5766, "en": "\"Save yourself from Fontaine.\"", "where": "quests [saveyourself] friendlyname"}
+{"sid": 5767, "en": "\"Fontaine wants you dead. Tenenbaum has freed you from much of his mind control, but he still influences you in some very unpleasant ways. You must find a way to rid yourself of his mind control before it's too late.\"", "where": "quests [saveyourself] description"}
+{"sid": 5768, "en": "\"Seal the door to Langford Labs.\"", "where": "quests [sealambushdoor] friendlyname"}
+{"sid": 5769, "en": "\"Ryan has sent in his thugs to stop you from circulating the Lazarus Vector.  Seal the door to the labs section to buy yourself some time against them.\"", "where": "quests [sealambushdoor] description"}
+{"sid": 5770, "en": "(HintName=SealAmbushDoor_Hint01, Text=\"The door you need to seal is the one Langford opened for you when you first entered the labs.\")", "where": "quests [sealambushdoor] questhints"}
+{"sid": 5771, "en": "\"Search a Big Daddy corpse.\"", "where": "quests [searchprotector] friendlyname"}
+{"sid": 5772, "en": "\"Tenenbaum has asked you to search the body of a Big Daddy.\"", "where": "quests [searchprotector] description"}
+{"sid": 5773, "en": "(HintName=SearchProtector_00, Text=\"There is a dead Big Daddy near the door to the Proving Grounds.\")", "where": "quests [searchprotector] questhints"}
+{"sid": 5774, "en": "\"Search Suchong's Apartment.\"", "where": "quests [searchsuchong] friendlyname"}
+{"sid": 5775, "en": "\"Suchong designed your mind.  Go to Suchong's Apartment in Mercury Suites, and find some information on how to counteract Fontaine's influence.\"", "where": "quests [searchsuchong] description"}
+{"sid": 5776, "en": "(HintName=SearchSuChong_Hint01, Text=\"Go to Suchong's apartment on the ground floor of Mercury Suites, and look for a diary.\")", "where": "quests [searchsuchong] questhints"}
+{"sid": 5777, "en": "\"Shoot the lock.\"", "where": "quests [shootthelock] friendlyname"}
+{"sid": 5778, "en": "\"Use the pistol to shoot the lock off of the gate.\"", "where": "quests [shootthelock] description"}
+{"sid": 5779, "en": "\"Defeat Cohen's splicers.\"", "where": "quests [surviveoutburst] friendlyname"}
+{"sid": 5780, "en": "\"Cohen is convinced that you doubt his artistic genius, and is sending splicers to kill you. Fight them off!\"", "where": "quests [surviveoutburst] description"}
+{"sid": 5781, "en": "(HintName=SurviveOutburst_Hint01, Text=\"Kill all the splicers that Cohen sent after you. They are wearing rabbit masks.\")", "where": "quests [surviveoutburst] questhints"}
+{"sid": 5782, "en": "\"Photograph the dead pianist.\"", "where": "quests [takefirstphoto] friendlyname"}
+{"sid": 5783, "en": "\"Cohen wants you to photograph the corpse of Fitzpatrick, the dead pianist.\"", "where": "quests [takefirstphoto] description"}
+{"sid": 5784, "en": "(HintName=TakeFirstPhoto_Hint01, Text=\"Climb up onto the stage in the Fleet Hall Theater and use your Research Camera to take a photo of Kyle Fitzpatrick's corpse.\")", "where": "quests [takefirstphoto] questhints"}
+{"sid": 5785, "en": "\"Open the bathroom stall.\"", "where": "quests [usecredits] friendlyname"}
+{"sid": 5786, "en": "\"Now that you have the money required to use the pay toilet, return to the men's room.  You can buy your way through the bathroom stall and leave the Kashmir restaurant.\"", "where": "quests [usecredits] description"}
+{"sid": 5787, "en": "\"Circulate the Lazarus Vector.\"", "where": "quests [usempr] friendlyname"}
+{"sid": 5788, "en": "\"You've successfully created the Lazarus vector.  Now you need to put the vector into the Misting Station in Langford's office, which will circulate the vector throughout Arcadia's irrigation system.\"", "where": "quests [usempr] description"}
+{"sid": 5789, "en": "\"Use a Gene Bank.\"", "where": "quests [useplasmidmachine] friendlyname"}
+{"sid": 5790, "en": "\"Lot 192 had some unexpected side effects on your splices. Find a Gene Bank nearby and survey the damage.\"", "where": "quests [useplasmidmachine] description"}
+{"sid": 5791, "en": "(HintName=UsePlasmidMachine_Hint01, Text=\"Use a gene bank to see what Lot 192 has done to you. Gene Banks are marked on your map.\")", "where": "quests [useplasmidmachine] questhints"}
+{"sid": 5792, "en": "\"Sound: Use the Larynx Modification Machine.\"", "where": "quests [usevoiceboxmachine] friendlyname"}
+{"sid": 5793, "en": "\"There is a Larynx Modification Machine in Live Subject Testing that can change your voice to that of a Big Daddy.\"", "where": "quests [usevoiceboxmachine] description"}
+{"sid": 5794, "en": "(HintName=UseVoiceboxMachine_00, Text=\"Live Subject Testing is the first lab on the right inside Optimized Eugenics when you enter the right hand entrance from the Main Hall.\")", "where": "quests [usevoiceboxmachine] questhints"}
+{"sid": 6085, "en": "\"Chemical Thrower Consumption Rate\"", "where": "weapons [chemicalthrowerupgrade_consumptionrate] friendlyname"}
+{"sid": 6086, "en": "\"A tapered nozzle reduces the ammunition consumption rate of the Chemical Thrower.\"", "where": "weapons [chemicalthrowerupgrade_consumptionrate] description"}
+{"sid": 6087, "en": "\"Chemical Thrower consumption rate has already been upgraded.\"", "where": "weapons [chemicalthrowerupgrade_consumptionrate] description"}
+{"sid": 6088, "en": "\"Chemical Thrower Range\"", "where": "weapons [chemicalthrowerupgrade_range] friendlyname"}
+{"sid": 6089, "en": "\"A pressure-calibration hose increases the range of the Chemical Thrower.\"", "where": "weapons [chemicalthrowerupgrade_range] description"}
+{"sid": 6090, "en": "\"Chemical Thrower range has already been upgraded.\"", "where": "weapons [chemicalthrowerupgrade_range] description"}
+{"sid": 6091, "en": "\"Crossbow Breakage Chance\"", "where": "weapons [crossbowupgrade_breakagechance] friendlyname"}
+{"sid": 6092, "en": "\"An automatic tension adjuster greatly reduces the chance of bolts breaking on impact.\"", "where": "weapons [crossbowupgrade_breakagechance] description"}
+{"sid": 6093, "en": "\"Crossbow bolt breakage chance has already been upgraded.\"", "where": "weapons [crossbowupgrade_breakagechance] description"}
+{"sid": 6094, "en": "\"Crossbow Damage Increase\"", "where": "weapons [crossbowupgrade_damage] friendlyname"}
+{"sid": 6095, "en": "\"A high-tensile bow increases the damage done by crossbow bolts.\"", "where": "weapons [crossbowupgrade_damage] description"}
+{"sid": 6096, "en": "\"Crossbow bolt damage has already been upgraded.\"", "where": "weapons [crossbowupgrade_damage] description"}
+{"sid": 6097, "en": "\"Grenade Launcher Damage Increase\"", "where": "weapons [grenadelauncherupgrade_damage] friendlyname"}
+{"sid": 6098, "en": "\"Incendiary injectors increase the damage of the grenade launcher.\"", "where": "weapons [grenadelauncherupgrade_damage] description"}
+{"sid": 6099, "en": "\"Grenade Launcher damage already upgraded.\"", "where": "weapons [grenadelauncherupgrade_damage] description"}
+{"sid": 6100, "en": "\"Grenade Launcher Damage Immunity\"", "where": "weapons [grenadelauncherupgrade_immunity] friendlyname"}
+{"sid": 6101, "en": "\"Autogenerated shaped charges make you immune to the damage from your own grenades.\"", "where": "weapons [grenadelauncherupgrade_immunity] description"}
+{"sid": 6102, "en": "\"Grenade Launcher Damage Immunity has already been applied.\"", "where": "weapons [grenadelauncherupgrade_immunity] description"}
+{"sid": 6103, "en": "\"Machine Gun Damage Increase\"", "where": "weapons [machinegunupgrade_damage] friendlyname"}
+{"sid": 6104, "en": "\"An acceleration framework increases the damage of the machine gun.\"", "where": "weapons [machinegunupgrade_damage] description"}
+{"sid": 6105, "en": "\"Machine gun damage has already been upgraded.\"", "where": "weapons [machinegunupgrade_damage] description"}
+{"sid": 6106, "en": "\"Machine Gun Kickback Reduction\"", "where": "weapons [machinegunupgrade_kickback] friendlyname"}
+{"sid": 6107, "en": "\"A stabilization cylinder reduces the kickback of the machine gun.\"", "where": "weapons [machinegunupgrade_kickback] description"}
+{"sid": 6108, "en": "\"Machine gun kickback has already been upgraded.\"", "where": "weapons [machinegunupgrade_kickback] description"}
+{"sid": 6109, "en": "\"Pistol Damage Increase\"", "where": "weapons [pistolupgrade_damage] friendlyname"}
+{"sid": 6110, "en": "\"An ammunition accelerator increases the damage done by the pistol.\"", "where": "weapons [pistolupgrade_damage] description"}
+{"sid": 6111, "en": "\"Pistol damage has already been upgraded.\"", "where": "weapons [pistolupgrade_damage] description"}
+{"sid": 6112, "en": "\"Pistol Clip Size\"", "where": "weapons [pistolupgrade_magazinesize] friendlyname"}
+{"sid": 6113, "en": "\"An auto-loading clip effectively quadruples the clip size of the pistol.\"", "where": "weapons [pistolupgrade_magazinesize] description"}
+{"sid": 6114, "en": "\"Pistol clip size has already been upgraded.\"", "where": "weapons [pistolupgrade_magazinesize] description"}
+{"sid": 6115, "en": "\"Shotgun Damage Increase\"", "where": "weapons [shotgunupgrade_damage] friendlyname"}
+{"sid": 6116, "en": "\"A gas-assisted firing mechanism increases the shotgun's damage\"", "where": "weapons [shotgunupgrade_damage] description"}
+{"sid": 6117, "en": "\"Shotgun damage already upgraded\"", "where": "weapons [shotgunupgrade_damage] description"}
+{"sid": 6118, "en": "\"Shotgun Rate of Fire\"", "where": "weapons [shotgunupgrade_rateoffire] friendlyname"}
+{"sid": 6119, "en": "\"A steel gear accelerator increases the shotgun's rate of fire\"", "where": "weapons [shotgunupgrade_rateoffire] description"}
+{"sid": 6120, "en": "\"Shotgun fire rate already upgraded\"", "where": "weapons [shotgunupgrade_rateoffire] description"}

@@ -1,0 +1,891 @@
+{"sid": 891, "en": "CONTROL\\rROOM", "where": "gui [maps] 5-ryan_controlchamber"}
+{"sid": 892, "en": "UPPER WORKSHOPS", "where": "gui [maps] 5-hephaestus_upperworkshops"}
+{"sid": 893, "en": "LOWER WORKSHOPS", "where": "gui [maps] 5-hephaestus_workshopslower"}
+{"sid": 894, "en": "KYBURZ'S OFFICE", "where": "gui [maps] 5-hephaestus_kyburz"}
+{"sid": 895, "en": "UPPER HEAT LOSS MONITORING", "where": "gui [maps] 5-hephaestus_heatlossupper"}
+{"sid": 896, "en": "LOWER HEAT LOSS MONITORING", "where": "gui [maps] 5-hephaestus_heatlosslower"}
+{"sid": 897, "en": "GEOTHERMAL CONTROL", "where": "gui [maps] 5-hephaestus_geothermalouter"}
+{"sid": 898, "en": "CORE", "where": "gui [maps] 5-hephaestus_core"}
+{"sid": 899, "en": "CENTRAL CONTROL", "where": "gui [maps] 5-hephaestus_centralcontrol"}
+{"sid": 900, "en": "COCKTAIL\\rLOUNGE", "where": "gui [maps] 4-recreation_recthelounge"}
+{"sid": 901, "en": "PROJECTION BOOTH", "where": "gui [maps] 4-recreation_rectheaterprojection"}
+{"sid": 902, "en": "FLEET\\rHALL\\rTHEATER", "where": "gui [maps] 4-recreation_rectheater"}
+{"sid": 903, "en": "SIR\\rPRIZE", "where": "gui [maps] 4-recreation_recsirprizemainupper"}
+{"sid": 904, "en": "POSEIDON", "where": "gui [maps] 4-recreation_recstephensons"}
+{"sid": 905, "en": "RAPTURE\\rRECORDS", "where": "gui [maps] 4-recreation_recrecordstoebig"}
+{"sid": 906, "en": "LE MARQUIS\\rD'EPOQUE", "where": "gui [maps] 4-recreation_reclemarque"}
+{"sid": 907, "en": "FROZEN TUNNEL", "where": "gui [maps] 4-recreation_recfrozenlair"}
+{"sid": 908, "en": "EVE'S GARDEN", "where": "gui [maps] 4-recreation_receveslower"}
+{"sid": 909, "en": "PHARAOH'S\\rFORTUNE", "where": "gui [maps] 4-recreation_reccasionolower"}
+{"sid": 910, "en": "UPPER\\rATRIUM", "where": "gui [maps] 4-recreation_recatriumupper"}
+{"sid": 911, "en": "LOWER\\rATRIUM", "where": "gui [maps] 4-recreation_recatriumlower"}
+{"sid": 912, "en": "WINERY", "where": "gui [maps] 3-market_winery"}
+{"sid": 913, "en": "MARKET", "where": "gui [maps] 3-market_market"}
+{"sid": 914, "en": "TO ARCADIA", "where": "gui [maps] 3-market_toarcadia"}
+{"sid": 915, "en": "WINERY CELLAR BOTTOM FLOOR", "where": "gui [maps] 3-market_cellarlower"}
+{"sid": 916, "en": "WINERY CELLAR TOP FLOOR", "where": "gui [maps] 3-market_cellarupper"}
+{"sid": 917, "en": "APIARY", "where": "gui [maps] 3-market_apiary"}
+{"sid": 918, "en": "TREE FARM", "where": "gui [maps] 3-arcadia_treefarm"}
+{"sid": 919, "en": "TEA\\rGARDEN", "where": "gui [maps] 3-arcadia_teagarden"}
+{"sid": 920, "en": "LANGFORD'S\\rOFFICE", "where": "gui [maps] 3-arcadia_langfordsoffice"}
+{"sid": 921, "en": "RESEARCH LABORATORIES", "where": "gui [maps] 3-arcadia_labs"}
+{"sid": 922, "en": "LOWER\\rROLLING HILLS", "where": "gui [maps] 3-arcadia_hillswest"}
+{"sid": 923, "en": "UPPER ROLLING HILLS", "where": "gui [maps] 3_arcadia_rollinghillsupper"}
+{"sid": 924, "en": "WATERFALL\\rGROTTO", "where": "gui [maps] 3-arcadia_waterfallgrotto"}
+{"sid": 925, "en": "LOWER CONCOURSE", "where": "gui [maps] 3-arcadia_lowerconcourse"}
+{"sid": 926, "en": "STORAGE\\rROOM", "where": "gui [maps] 3-arcadia_storageroom"}
+{"sid": 927, "en": "BATHYSPHERE\\rSTATION", "where": "gui [maps] 3-arcadia_bathystation"}
+{"sid": 928, "en": "TO FARMER'S\\rMARKET", "where": "gui [maps] 3-arcadia_tofarmersmarket"}
+{"sid": 929, "en": "SUBMARINE BAY", "where": "gui [maps] 2-subbay_submarinebay"}
+{"sid": 930, "en": "TO NEPTUNE'S BOUNTY", "where": "gui [maps] 2-subbay_toneptune"}
+{"sid": 931, "en": "STORAGE\\rCAVE", "where": "gui [maps] 2-subbay_storagecave"}
+{"sid": 932, "en": "FLOODED\\rCAVE", "where": "gui [maps] 2-subbay_floodedcave"}
+{"sid": 933, "en": "LEDGE\\rPATH", "where": "gui [maps] 2-subbay_ledgepath"}
+{"sid": 934, "en": "CONTROL ROOM", "where": "gui [maps] 2-subbay_controlroom"}
+{"sid": 935, "en": "MAINTENANCE\\rTUNNEL", "where": "gui [maps] 2-subbay_maintenancetunnel"}
+{"sid": 936, "en": "UPPER\\rWHARF", "where": "gui [maps] 2-fisheries_upperwharf"}
+{"sid": 937, "en": "WHARFMASTER", "where": "gui [maps] 2-fisheries_harbormaster"}
+{"sid": 938, "en": "FIGHTING MCDONAGH", "where": "gui [maps] 2-fisheries_mcdonagh"}
+{"sid": 939, "en": "MCDONAGH\\rTOP FLOOR", "where": "gui [maps] 2-fisheries_uppermcdonagh"}
+{"sid": 940, "en": "JET POSTAL", "where": "gui [maps] 2-fisheries_jetpostal"}
+{"sid": 941, "en": "LOWER\\rWHARF", "where": "gui [maps] 2-fisheries_lowerwharf"}
+{"sid": 942, "en": "FREEZER BOTTOM FLOOR", "where": "gui [maps] 2-fisheries_upperfreezer"}
+{"sid": 943, "en": "FONTAINE\\rFISHERIES", "where": "gui [maps] 2-fisheries_fontainesfisheries"}
+{"sid": 944, "en": "TRANSIT HUB", "where": "gui [maps] 1-welcome_transithub"}
+{"sid": 945, "en": "TRANSIT HUB TOP FLOOR", "where": "gui [maps] 1-welcome_transitupper"}
+{"sid": 946, "en": "FOOTLIGHT\\rTHEATER", "where": "gui [maps] 1-welcome_footlight"}
+{"sid": 947, "en": "FOOTLIGHT BOTTOM FLOOR", "where": "gui [maps] 1-welcome_footlightlower"}
+{"sid": 948, "en": "TO MEDICAL PAVILION", "where": "gui [maps] 1-welcome_tomed"}
+{"sid": 949, "en": "KASHMIR RESTAURANT", "where": "gui [maps] 1-welcome_kashmirres"}
+{"sid": 950, "en": "KASHMIR\\rBOTTOM FLOOR", "where": "gui [maps] 1-welcome_kashmirlower"}
+{"sid": 951, "en": "ELEVATORS", "where": "gui [maps] 1-welcome_elevators"}
+{"sid": 952, "en": "LOUNGE", "where": "gui [maps] 1-welcome_lounge"}
+{"sid": 953, "en": "TWILIGHT FIELDS", "where": "gui [maps] 1-medical_twilightfields"}
+{"sid": 954, "en": "SURGERY", "where": "gui [maps] 1-medical_surgery"}
+{"sid": 955, "en": "SURGERY FOYER", "where": "gui [maps] 1-medical_surgeryfoyer"}
+{"sid": 956, "en": "EMERGENCY ACCESS", "where": "gui [maps] 1-medical_qc"}
+{"sid": 957, "en": "PAINLESS DENTAL", "where": "gui [maps] 1-medical_painlessdental"}
+{"sid": 958, "en": "FOYER", "where": "gui [maps] 1-medical_foyer"}
+{"sid": 959, "en": "KURE-ALL", "where": "gui [maps] 1-medical_kureall"}
+{"sid": 960, "en": "DANDY DENTAL", "where": "gui [maps] 1-medical_dandydental"}
+{"sid": 961, "en": "ETERNAL FLAME CREMATORIUM", "where": "gui [maps] 1-medical_eternalflame"}
+{"sid": 962, "en": "CHOMPERS DENTAL", "where": "gui [maps] 1-medical_chompers"}
+{"sid": 963, "en": "HEALTH STATION", "where": "gui [maps] healthstation"}
+{"sid": 964, "en": "VENDING MACHINE", "where": "gui [maps] vendingmachine"}
+{"sid": 965, "en": "GENE BANK", "where": "gui [maps] genebank"}
+{"sid": 966, "en": "BOT SHUTDOWN", "where": "gui [maps] securityshutoff"}
+{"sid": 967, "en": "GATHERER'S GARDEN", "where": "gui [maps] gatherersgarden"}
+{"sid": 968, "en": "U-INVENT", "where": "gui [maps] weaponupgrade"}
+{"sid": 969, "en": "Pan", "where": "gui [maps] rightstick"}
+{"sid": 970, "en": "Zoom In", "where": "gui [maps] zoomunzoom"}
+{"sid": 971, "en": "Zoom Out", "where": "gui [maps] unzoom"}
+{"sid": 972, "en": "SHOW HINT", "where": "gui [maps] showhint"}
+{"sid": 973, "en": "HIDE HINT", "where": "gui [maps] hidehint"}
+{"sid": 974, "en": "GOAL INFO", "where": "gui [maps] showinfo"}
+{"sid": 975, "en": "HIDE INFO", "where": "gui [maps] hideinfo"}
+{"sid": 976, "en": "No Active Goal", "where": "gui [maps] activequesttext"}
+{"sid": 977, "en": "ACTIVE GOAL", "where": "gui [maps] activequestpreface"}
+{"sid": 978, "en": "ZOOM IN", "where": "gui [maps] zoomin"}
+{"sid": 979, "en": "ZOOM OUT", "where": "gui [maps] zoomout"}
+{"sid": 980, "en": "FREEZER\\rTOP FLOOR", "where": "gui [mapspc] 2-fisheries_upperfreezer"}
+{"sid": 981, "en": "HEALTH \\rSTATION", "where": "gui [mapspc] healthstation"}
+{"sid": 982, "en": "VENDING \\rMACHINE", "where": "gui [mapspc] vendingmachine"}
+{"sid": 983, "en": "BOT \\rSHUTDOWN", "where": "gui [mapspc] securityshutoff"}
+{"sid": 984, "en": "GATHERER'S \\rGARDEN", "where": "gui [mapspc] gatherersgarden"}
+{"sid": 985, "en": "Zoomed Out", "where": "gui [mapspc] zoomunzoom"}
+{"sid": 986, "en": "Zoomed In", "where": "gui [mapspc] unzoom"}
+{"sid": 987, "en": "Adjust Contrast until you can clearly see an alternating set of grey and white boxes", "where": "gui [ntsccolorbars] adjustcontrast"}
+{"sid": 988, "en": "Cancel Changes", "where": "gui [ntsccolorbars] exitadjustment"}
+{"sid": 989, "en": "Left/Right - Adjust Slider", "where": "gui [ntsccolorbars] leftright"}
+{"sid": 990, "en": "Up/Down - Change Slider", "where": "gui [ntsccolorbars] updown"}
+{"sid": 991, "en": "Adjust the brightness slider until the dark gray box is\\rjust barely visible against the black background.", "where": "gui [ntsccolorbars] adjustbrightness"}
+{"sid": 992, "en": "When finished, the graffiti on this wall \\rshould be barely visible", "where": "gui [ntsccolorbars] adjustdone"}
+{"sid": 993, "en": "CONTRAST", "where": "gui [ntsccolorbars] contrastheader"}
+{"sid": 994, "en": "BRIGHTNESS", "where": "gui [ntsccolorbars] contrastbrightness"}
+{"sid": 995, "en": "ACCEPT CHANGES", "where": "gui [ntsccolorbars] acceptchangestext"}
+{"sid": 996, "en": "CANCEL CHANGES", "where": "gui [ntsccolorbars] cancelchangestext"}
+{"sid": 997, "en": "Links/Rechts - Schieberegler einstellen", "where": "gui [ntsccolorbarspc] leftright"}
+{"sid": 998, "en": "--/--/----", "where": "gui [pause] time"}
+{"sid": 999, "en": "EMPTY", "where": "gui [pause] level"}
+{"sid": 1000, "en": "Little Sisters In This Level", "where": "gui [pause] gatherertext"}
+{"sid": 1001, "en": "RESUME", "where": "gui [pause] mainscreenresume"}
+{"sid": 1002, "en": "SAVE", "where": "gui [pause] mainscreensave"}
+{"sid": 1003, "en": "LOAD", "where": "gui [pause] mainscreenload"}
+{"sid": 1004, "en": "OPTIONS", "where": "gui [pause] mainscreenoptions"}
+{"sid": 1005, "en": "QUIT", "where": "gui [pause] mainscreenquittomain"}
+{"sid": 1006, "en": "ADJUST BRIGHTNESS", "where": "gui [pause] mainscreenbrightness"}
+{"sid": 1007, "en": "VIEW CONTROLS", "where": "gui [pause] viewcontrols"}
+{"sid": 1008, "en": "Restart", "where": "gui [pause] pausescreenrestart"}
+{"sid": 1009, "en": "Ok", "where": "gui [pause] huddeletesaveyes"}
+{"sid": 1010, "en": "Quit to the main menu?\\r\\r", "where": "gui [pause] quittomainconfirmtext"}
+{"sid": 1011, "en": "CHANGE STORAGE OPTIONS", "where": "gui [pause] savetomemorycardtext"}
+{"sid": 1012, "en": "DELETE SAVE", "where": "gui [pause] deletesavetext"}
+{"sid": 1013, "en": "Overwrite existing save?\\rPreviously saved progress will be lost.", "where": "gui [pause] overwritesaveconfirmtext"}
+{"sid": 1014, "en": "Delete saved game?\\rSaved progress will be lost.", "where": "gui [pause] deletesaveconfirmtext2"}
+{"sid": 1015, "en": "Load saved game?\\rUnsaved progress will be lost.\\r", "where": "gui [pause] deletesaveconfirmtext"}
+{"sid": 1016, "en": "SELECT", "where": "gui [pause] selecttext"}
+{"sid": 1017, "en": "CHANGE WEAPONS", "where": "gui [pause] changevalue"}
+{"sid": 1018, "en": "Accept Changes", "where": "gui [pause] menuoptiontext"}
+{"sid": 1019, "en": "WARNING - ADJUSTING DIFFICULTY AFFECTS ACHIEVEMENTS", "where": "gui [pause] diffwarning"}
+{"sid": 1020, "en": "\"ON\" MAXIMIZES FRAMERATE BUT MAY DEGRADE VISUAL QUALITY", "where": "gui [pause] vsyncwarning"}
+{"sid": 1021, "en": "Accept this resolution?\\r(F to continue, ESC to cancel)", "where": "gui [pause] acceptresolutiontext"}
+{"sid": 1022, "en": "Graphics Options", "where": "gui [pause] header_stuboptions1"}
+{"sid": 1023, "en": "Input Options", "where": "gui [pause] header_stuboptions2"}
+{"sid": 1024, "en": "Audio Options", "where": "gui [pause] header_stuboptions3"}
+{"sid": 1025, "en": "Welcome To Rapture", "where": "gui [pause] frontendmovie1"}
+{"sid": 1026, "en": "Dr. Steinman", "where": "gui [pause] frontendmovie2"}
+{"sid": 1027, "en": "Sander Cohen", "where": "gui [pause] frontendmovie3"}
+{"sid": 1028, "en": "BioShock 2 Teaser Trailer (Unlocked)", "where": "gui [pause] frontendmovie4"}
+{"sid": 1029, "en": "EXTRAS", "where": "gui [pause] header_stuboptions4"}
+{"sid": 1030, "en": "NEW GAME PLUS", "where": "gui [pause] frontendnewgameplus"}
+{"sid": 1031, "en": "NEW GAME", "where": "gui [pause] frontendnewgame"}
+{"sid": 1032, "en": "(Achievements Are Not Awarded In This Mode)\\r", "where": "gui [pause] newgameplusnotawarded"}
+{"sid": 1033, "en": "(You must complete the final level to enable this feature!)\\r", "where": "gui [pause] newgameplusnotunlocked"}
+{"sid": 1034, "en": "You can start a new game with your character data (weapons, inventory, research , etc.) carried over from your last completed game. These stats will activate when you reach the Medical Pavilion. You will be able to equip your Plasmids and Gene Tonics at the first available Gene Bank found in Neptune's Bounty.", "where": "gui [pause] header_stuboptions5"}
+{"sid": 1035, "en": "Worlds of Hurt", "where": "gui [pause] frontendchallengeroomone"}
+{"sid": 1036, "en": "The 'I' in Team", "where": "gui [pause] frontendchallengeroomtwo"}
+{"sid": 1037, "en": "A Shocking Turn of Events", "where": "gui [pause] frontendchallengeroomthree"}
+{"sid": 1038, "en": "DownloadABLE Content", "where": "gui [pause] challengeroomselect"}
+{"sid": 1039, "en": "With no weapons and no damage-dealing plasmids, find a way to defeat the Big Daddy and rescue the Little Sister.", "where": "gui [pause] decoytext"}
+{"sid": 1040, "en": "Save a Little Sister trapped at the top of a malfunctioning Ferris wheel.", "where": "gui [pause] electrictext"}
+{"sid": 1041, "en": "To save the Little Sister, choose from a wide variety of tools, weapons and strategies in a set of combat arenas.", "where": "gui [pause] combattext"}
+{"sid": 1042, "en": "Please note that while this is a BioShock product, it is NOT meant to extend the BioShock story, or connect to the narrative events of the main game. This is a separate product, intended to be enjoyed on its own merits. We do recommend that you play BioShock first, to gain familiarity with the game's interface and systems.\\r\\rThese challenges require a mixture of puzzle solving, exploration, combat and experimentation. Each provides a different kind of experience. We hope you enjoy them!\\r\\r- The BioShock Challenge Room Team\\r\\r\\r", "where": "gui [pause] dlcwelcome2"}
+{"sid": 1043, "en": "CONTINUE", "where": "gui [pause] frontendcontinue"}
+{"sid": 1044, "en": "Welcome to the BioShock Challenge Rooms!\\r", "where": "gui [pause] dlcwelcome1"}
+{"sid": 1045, "en": "LOAD GAME", "where": "gui [pause] frontendloadgame"}
+{"sid": 1046, "en": "Extras", "where": "gui [pause] frontendoptions"}
+{"sid": 1047, "en": "CREDITS", "where": "gui [pause] frontendcredits"}
+{"sid": 1048, "en": "Options", "where": "gui [pause] frontendgraphicsoptions"}
+{"sid": 1049, "en": "Switch To PC Controls", "where": "gui [pause] frontendswitchtopccontrols"}
+{"sid": 1050, "en": "Exit To Windows", "where": "gui [pause] frontendquit"}
+{"sid": 1051, "en": "MUSEUM", "where": "gui [pause] frontendmuseum"}
+{"sid": 1052, "en": "Attention: You must download the latest patch in order to activate the Downloadable Content option!", "where": "gui [pause] dlcpatchwarning"}
+{"sid": 1053, "en": "New Add On Game Content for BioShock now available for purchase on XBOX LIVE.", "where": "gui [pause] dlcavailablenowtext"}
+{"sid": 1054, "en": "Accept", "where": "gui [pause] acceptexittowindowsconfirmtext"}
+{"sid": 1055, "en": "Cancel", "where": "gui [pause] cancelexittowindowsconfirmtext"}
+{"sid": 1056, "en": "Exit to Windows?\\r\\r", "where": "gui [pause] exittowindowsconfirmtext"}
+{"sid": 1057, "en": "Easy - You're new to shooters", "where": "gui [pause] frontendeasy"}
+{"sid": 1058, "en": "Medium - You've played other shooters", "where": "gui [pause] frontendnormal"}
+{"sid": 1059, "en": "Hard - You've played a LOT of shooters", "where": "gui [pause] frontendhard"}
+{"sid": 1060, "en": "Survivor - Every bullet counts", "where": "gui [pause] frontendextreme"}
+{"sid": 1061, "en": "Select A Difficulty", "where": "gui [pause] diffselect"}
+{"sid": 1062, "en": "BIOSHOCK", "where": "gui [pause] bioshockname"}
+{"sid": 1063, "en": "Please take a moment to adjust the brightness and contrast on your TV so that the text in the box above is visible.", "where": "gui [pause] adjustbrightness"}
+{"sid": 1064, "en": "Please select the saved game that contains the character data you wish to use. Only original game saved games after the Medical Pavilion are valid.", "where": "gui [pause] header_stuboptions10"}
+{"sid": 1065, "en": "OK", "where": "gui [pause] hudexityes"}
+{"sid": 1066, "en": "LOAD Level", "where": "gui [pause] header_load2"}
+{"sid": 1067, "en": "Story, Writing, and Creative Direction", "where": "gui [pause] storywriting"}
+{"sid": 1068, "en": "Director of Product Development", "where": "gui [pause] directorproduct"}
+{"sid": 1069, "en": "Project Lead", "where": "gui [pause] projectlead"}
+{"sid": 1070, "en": "Art Team", "where": "gui [pause] artteam"}
+{"sid": 1071, "en": "Art Director", "where": "gui [pause] artdirector"}
+{"sid": 1072, "en": "Lead Animator", "where": "gui [pause] leadanimator"}
+{"sid": 1073, "en": "Acting Environment Leads", "where": "gui [pause] actingenv"}
+{"sid": 1074, "en": "Performance Lead", "where": "gui [pause] perflead"}
+{"sid": 1075, "en": "Animation", "where": "gui [pause] animation"}
+{"sid": 1076, "en": "Concept Art", "where": "gui [pause] conceptart"}
+{"sid": 1077, "en": "Effects Artist", "where": "gui [pause] effects"}
+{"sid": 1078, "en": "Level Builders", "where": "gui [pause] levelbuild"}
+{"sid": 1079, "en": "Modelers", "where": "gui [pause] modelers"}
+{"sid": 1080, "en": "UI Art", "where": "gui [pause] uiart"}
+{"sid": 1081, "en": "Additional Concept Art", "where": "gui [pause] additionalconcept"}
+{"sid": 1082, "en": "Additional effects", "where": "gui [pause] additionaleffects"}
+{"sid": 1083, "en": "Additional Animation", "where": "gui [pause] additionalanimation"}
+{"sid": 1084, "en": "Additional UI Support", "where": "gui [pause] additionalui"}
+{"sid": 1085, "en": "Additional Art", "where": "gui [pause] additionalart"}
+{"sid": 1086, "en": "Design Team", "where": "gui [pause] designteam"}
+{"sid": 1087, "en": "Lead Designer", "where": "gui [pause] leaddesigner"}
+{"sid": 1088, "en": "Lead Level Designer", "where": "gui [pause] leadlevel"}
+{"sid": 1089, "en": "Designers", "where": "gui [pause] designers"}
+{"sid": 1090, "en": "Additional Design", "where": "gui [pause] adddesign"}
+{"sid": 1091, "en": "Additional Story/Writing", "where": "gui [pause] addstory"}
+{"sid": 1092, "en": "Additional Ingame Writing", "where": "gui [pause] addingame"}
+{"sid": 1093, "en": "Programming Team", "where": "gui [pause] programmingteam"}
+{"sid": 1094, "en": "Lead Programmer", "where": "gui [pause] leadprogrammer"}
+{"sid": 1095, "en": "Technical Director", "where": "gui [pause] techdirector"}
+{"sid": 1096, "en": "AI Lead", "where": "gui [pause] ailead"}
+{"sid": 1097, "en": "AI/Animation Programming", "where": "gui [pause] aianimation"}
+{"sid": 1098, "en": "Audio/Streaming Programming", "where": "gui [pause] audiostream"}
+{"sid": 1099, "en": "Gameplay Progamming", "where": "gui [pause] gameplay"}
+{"sid": 1100, "en": "Graphics Programming", "where": "gui [pause] graphicsprog"}
+{"sid": 1101, "en": "UI Programming", "where": "gui [pause] uiprog"}
+{"sid": 1102, "en": "Physics Programming", "where": "gui [pause] physicsprog"}
+{"sid": 1103, "en": "Engine Development Team", "where": "gui [pause] enginedev"}
+{"sid": 1104, "en": "Additional Programming", "where": "gui [pause] addprog"}
+{"sid": 1105, "en": "Production Team", "where": "gui [pause] productionteam"}
+{"sid": 1106, "en": "Associate Producer", "where": "gui [pause] associateproducer"}
+{"sid": 1107, "en": "Assistant Producers", "where": "gui [pause] aps"}
+{"sid": 1108, "en": "Production Assistant/Localization", "where": "gui [pause] prodassist"}
+{"sid": 1109, "en": "Additional Production Support", "where": "gui [pause] additionalprod"}
+{"sid": 1110, "en": "Sound Team", "where": "gui [pause] soundteam"}
+{"sid": 1111, "en": "Sound Designer", "where": "gui [pause] sounddesigner"}
+{"sid": 1112, "en": "Sound Assistants", "where": "gui [pause] soundassistants"}
+{"sid": 1113, "en": "Audio Consultant", "where": "gui [pause] audiocon"}
+{"sid": 1114, "en": "Quality Assurance", "where": "gui [pause] qairr"}
+{"sid": 1115, "en": "QA Manager", "where": "gui [pause] qaman"}
+{"sid": 1116, "en": "Assistant Leads", "where": "gui [pause] assistantleads"}
+{"sid": 1117, "en": "Testers", "where": "gui [pause] testers"}
+{"sid": 1118, "en": "Additional testing", "where": "gui [pause] addtesting"}
+{"sid": 1119, "en": "Operations Team", "where": "gui [pause] opsteam"}
+{"sid": 1120, "en": "Director of Operations", "where": "gui [pause] opsdir"}
+{"sid": 1121, "en": "Director of Operations, Australia", "where": "gui [pause] opsdiraus"}
+{"sid": 1122, "en": "IT Manager Australia", "where": "gui [pause] itmanaus"}
+{"sid": 1123, "en": "IT Manager Boston", "where": "gui [pause] itmanbos"}
+{"sid": 1124, "en": "IT Assistants", "where": "gui [pause] itassts"}
+{"sid": 1125, "en": "Team Support", "where": "gui [pause] teamsupp"}
+{"sid": 1126, "en": "HR Manager, Australia", "where": "gui [pause] hrmanaus"}
+{"sid": 1127, "en": "Operational Support", "where": "gui [pause] operationalsupport"}
+{"sid": 1128, "en": "Office Manager, Australia", "where": "gui [pause] officeman"}
+{"sid": 1129, "en": "Marketing / PR Support Team", "where": "gui [pause] marketing"}
+{"sid": 1130, "en": "Focus Test Wrangler", "where": "gui [pause] focustestwrangler"}
+{"sid": 1131, "en": "Additional Support", "where": "gui [pause] addsupport"}
+{"sid": 1132, "en": "2K Publishing", "where": "gui [pause] 2kpublishing"}
+{"sid": 1133, "en": "President", "where": "gui [pause] president"}
+{"sid": 1134, "en": "C.O.O.", "where": "gui [pause] coo"}
+{"sid": 1135, "en": "VP Product Development", "where": "gui [pause] vpproddev"}
+{"sid": 1136, "en": "Development Manager", "where": "gui [pause] devmanager"}
+{"sid": 1137, "en": "Producer", "where": "gui [pause] producer"}
+{"sid": 1138, "en": "Lead Game Analyst", "where": "gui [pause] leadgameanalyst"}
+{"sid": 1139, "en": "Game Analysts", "where": "gui [pause] game analysts"}
+{"sid": 1140, "en": "VP Marketing", "where": "gui [pause] vp marketing"}
+{"sid": 1141, "en": "Director of Marketing", "where": "gui [pause] director of marketing"}
+{"sid": 1142, "en": "Senior Product Manager/Promotions", "where": "gui [pause] senprodman"}
+{"sid": 1143, "en": "Associate Product Manager/Promotions", "where": "gui [pause] assprodman"}
+{"sid": 1144, "en": "Marketing Coordinator", "where": "gui [pause] marketingcoo"}
+{"sid": 1145, "en": "Director of Public Relations", "where": "gui [pause] dpr"}
+{"sid": 1146, "en": "Media Specialist", "where": "gui [pause] mediaspecialist"}
+{"sid": 1147, "en": "Art Director, Creative Services", "where": "gui [pause] artdircs"}
+{"sid": 1148, "en": "Web Manager", "where": "gui [pause] webman"}
+{"sid": 1149, "en": "Web Designer", "where": "gui [pause] webdesigner"}
+{"sid": 1150, "en": "Community Manager", "where": "gui [pause] comman"}
+{"sid": 1151, "en": "Senior Production Manager", "where": "gui [pause] seniorprodman"}
+{"sid": 1152, "en": "Production Manager", "where": "gui [pause] prodman"}
+{"sid": 1153, "en": "VP Sales & Licensing", "where": "gui [pause] vipsales"}
+{"sid": 1154, "en": "Strategic Sales and Licensing Manager", "where": "gui [pause] salesnlicence"}
+{"sid": 1155, "en": "Quality Assurance Director", "where": "gui [pause] qadirector"}
+{"sid": 1156, "en": "Lead Tester", "where": "gui [pause] leadtester"}
+{"sid": 1157, "en": "Senior Tester", "where": "gui [pause] senior tester"}
+{"sid": 1158, "en": "Quality Assurance Team", "where": "gui [pause] qateam"}
+{"sid": 1159, "en": "Standards Lead", "where": "gui [pause] standardslead"}
+{"sid": 1160, "en": "Standards Senior", "where": "gui [pause] standardssenior"}
+{"sid": 1161, "en": "Standards Team", "where": "gui [pause] standardsteam"}
+{"sid": 1162, "en": "Night Lead", "where": "gui [pause] nightlead"}
+{"sid": 1163, "en": "Night Senior Tester", "where": "gui [pause] nightseniortester"}
+{"sid": 1164, "en": "2K International", "where": "gui [pause] 2kinternational"}
+{"sid": 1165, "en": "General Manager", "where": "gui [pause] generalmanager"}
+{"sid": 1166, "en": "International Marketing Director", "where": "gui [pause] internationalmarketingdirector"}
+{"sid": 1167, "en": "International PR Director", "where": "gui [pause] internationalpr"}
+{"sid": 1168, "en": "International Product Manager", "where": "gui [pause] internationalproductman"}
+{"sid": 1169, "en": "Licensing Director", "where": "gui [pause] internationalprman"}
+{"sid": 1170, "en": "International Marketing Assistant", "where": "gui [pause] internationalmanass"}
+{"sid": 1171, "en": "2K International Product Development", "where": "gui [pause] 2kinternproductdev"}
+{"sid": 1172, "en": "Senior International Producer", "where": "gui [pause] seninterpro"}
+{"sid": 1173, "en": "International Producer", "where": "gui [pause] interpro"}
+{"sid": 1174, "en": "Localisation Manager", "where": "gui [pause] locman"}
+{"sid": 1175, "en": "External Localisation Teams", "where": "gui [pause] exlocteam"}
+{"sid": 1176, "en": "2K International Quality Assurance", "where": "gui [pause] 2kintqa"}
+{"sid": 1177, "en": "Functionality Supervisor", "where": "gui [pause] funcsuper"}
+{"sid": 1178, "en": "Localisation Supervisor", "where": "gui [pause] localisationsupervisor"}
+{"sid": 1179, "en": "Mastering Engineer", "where": "gui [pause] masteringengineer"}
+{"sid": 1180, "en": "Lead QA Technician", "where": "gui [pause] leadqatechnician"}
+{"sid": 1181, "en": "QA Technicians - Functionality", "where": "gui [pause] funcqatech"}
+{"sid": 1182, "en": "Localisation Project Lead", "where": "gui [pause] locproglead"}
+{"sid": 1183, "en": "QA Technicians - Localisation", "where": "gui [pause] qatechlocal"}
+{"sid": 1184, "en": "Take Two Publishing Team", "where": "gui [pause] t2pubteam"}
+{"sid": 1185, "en": "Thanks to our Marketing Partners", "where": "gui [pause] thanksmarketing"}
+{"sid": 1186, "en": "Special Thanks", "where": "gui [pause] specialthanks"}
+{"sid": 1187, "en": "Director", "where": "gui [pause] director"}
+{"sid": 1188, "en": "Lead Animation", "where": "gui [pause] leadanim"}
+{"sid": 1189, "en": "Lead Textures", "where": "gui [pause] animatorspw"}
+{"sid": 1190, "en": "Textures", "where": "gui [pause] textures"}
+{"sid": 1191, "en": "R&D", "where": "gui [pause] r&d"}
+{"sid": 1192, "en": "FX", "where": "gui [pause] fx"}
+{"sid": 1193, "en": "Lead Lighting\\Render", "where": "gui [pause] leadlight"}
+{"sid": 1194, "en": "Lighting\\Render", "where": "gui [pause] light"}
+{"sid": 1195, "en": "Lead Compositing", "where": "gui [pause] leadcompositing"}
+{"sid": 1196, "en": "Compositing", "where": "gui [pause] compositing"}
+{"sid": 1197, "en": "Editor", "where": "gui [pause] editor2"}
+{"sid": 1198, "en": "Scheduling", "where": "gui [pause] scheduling"}
+{"sid": 1199, "en": "IT Manager", "where": "gui [pause] itmanager"}
+{"sid": 1200, "en": "IT Support", "where": "gui [pause] itsupport2"}
+{"sid": 1201, "en": "CEO", "where": "gui [pause] ceo3"}
+{"sid": 1202, "en": "Shanghai Team", "where": "gui [pause] shanghaiteam"}
+{"sid": 1203, "en": "Animator", "where": "gui [pause] sanimator"}
+{"sid": 1204, "en": "Lead Artist", "where": "gui [pause] sleadartist"}
+{"sid": 1205, "en": "Artist", "where": "gui [pause] sartist"}
+{"sid": 1206, "en": "Game Designer", "where": "gui [pause] sgamedesigner"}
+{"sid": 1207, "en": "Programmer", "where": "gui [pause] sprogrammer"}
+{"sid": 1208, "en": "Supporting staff", "where": "gui [pause] ssupportingstaff"}
+{"sid": 1209, "en": "Venom Team", "where": "gui [pause] venomteam"}
+{"sid": 1210, "en": "External Support", "where": "gui [pause] externalsupport"}
+{"sid": 1211, "en": "Additional Sound By dSonic", "where": "gui [pause] dsonic"}
+{"sid": 1212, "en": "Additional character modeling by Lamplighter Studios", "where": "gui [pause] lamplighter"}
+{"sid": 1213, "en": "Bearcage", "where": "gui [pause] bearcage"}
+{"sid": 1214, "en": "Demiurge Studios, Inc.", "where": "gui [pause] demiurge"}
+{"sid": 1215, "en": "Epic", "where": "gui [pause] epic"}
+{"sid": 1216, "en": "Additional character models and textures by EyeCandy Studios", "where": "gui [pause] eyecandy"}
+{"sid": 1217, "en": "FMOD EX Sound System, Firelight Technologies", "where": "gui [pause] firelight"}
+{"sid": 1218, "en": "Havok", "where": "gui [pause] havok"}
+{"sid": 1219, "en": "Additional modeling by Rapan", "where": "gui [pause] rapan"}
+{"sid": 1220, "en": "Art contractors", "where": "gui [pause] artcontractors"}
+{"sid": 1221, "en": "Motion Capture and Animation", "where": "gui [pause] mocap"}
+{"sid": 1222, "en": "Animators", "where": "gui [pause] animators4"}
+{"sid": 1223, "en": "Technician", "where": "gui [pause] tech4"}
+{"sid": 1224, "en": "SPECIAL THANKS", "where": "gui [pause] sthanks4"}
+{"sid": 1225, "en": "Music", "where": "gui [pause] music"}
+{"sid": 1226, "en": "Conductor", "where": "gui [pause] conductor"}
+{"sid": 1227, "en": "Assistant To Gary Schyman", "where": "gui [pause] assistanttogary"}
+{"sid": 1228, "en": "Orchestrations", "where": "gui [pause] orchestrations"}
+{"sid": 1229, "en": "Music Contractor and Copyist", "where": "gui [pause] orcrecordingengineer"}
+{"sid": 1230, "en": "Orchestra", "where": "gui [pause] orchestra"}
+{"sid": 1231, "en": "Solo Violin", "where": "gui [pause] soloviolins"}
+{"sid": 1232, "en": "Violins", "where": "gui [pause] violins"}
+{"sid": 1233, "en": "Cello", "where": "gui [pause] cello"}
+{"sid": 1234, "en": "Piano", "where": "gui [pause] piano"}
+{"sid": 1235, "en": "Horn", "where": "gui [pause] horn"}
+{"sid": 1236, "en": "VO Production", "where": "gui [pause] voproduction"}
+{"sid": 1237, "en": "Telsey and Co", "where": "gui [pause] telseyandco"}
+{"sid": 1238, "en": "Star-Trax", "where": "gui [pause] startrax"}
+{"sid": 1239, "en": "POP Sound", "where": "gui [pause] popsound"}
+{"sid": 1240, "en": "Actors", "where": "gui [pause] actors3"}
+{"sid": 1241, "en": "Fox Studios", "where": "gui [pause] foxstudios"}
+{"sid": 1242, "en": "Focus Testers (Boston)", "where": "gui [pause] focustestersirr"}
+{"sid": 1243, "en": "Dedications", "where": "gui [pause] dedications"}
+{"sid": 1244, "en": "Press START button", "where": "gui [pause] frontendpressstart"}
+{"sid": 1245, "en": "On MEDIUM Difficulty", "where": "gui [pause] onmedium"}
+{"sid": 1246, "en": "On HARD Difficulty", "where": "gui [pause] onhard"}
+{"sid": 1247, "en": "On SURVIVOR Difficulty", "where": "gui [pause] onsurvivor"}
+{"sid": 1248, "en": "On EASY Difficulty", "where": "gui [pause] oneasy"}
+{"sid": 1249, "en": "\"The 'I' In Team\"", "where": "gui [pause] dlcendmapnametext"}
+{"sid": 1250, "en": "COMPLETED!", "where": "gui [pause] dlcendcompleted"}
+{"sid": 1251, "en": "00:00:00.000", "where": "gui [pause] dlcfinishtimetext"}
+{"sid": 1252, "en": "Final Time:", "where": "gui [pause] endtime"}
+{"sid": 1253, "en": "Best Time:", "where": "gui [pause] besttime"}
+{"sid": 1254, "en": "Roses Collected:", "where": "gui [pause] endroses"}
+{"sid": 1255, "en": "Award Time:", "where": "gui [pause] awardtime"}
+{"sid": 1256, "en": "FAILED!", "where": "gui [pause] dlcendfailed"}
+{"sid": 1257, "en": "YES", "where": "gui [pausepc] yesbuttontext"}
+{"sid": 1258, "en": "NO", "where": "gui [pausepc] nobuttontext"}
+{"sid": 1259, "en": "Quit to main menu?", "where": "gui [pausepc] quittomainmessagetext"}
+{"sid": 1260, "en": "Save your current game before exiting?", "where": "gui [pausepc] savecurrentgamemessagetext"}
+{"sid": 1261, "en": "Quit to Windows?", "where": "gui [pausepc] quittowindowsmessagetext"}
+{"sid": 1262, "en": "Keep these changes?  Reverting in:", "where": "gui [pausepc] changeresolutionmessagetext"}
+{"sid": 1263, "en": "Navigating away from this screen will cause you to lose your changes.\\rContinue?", "where": "gui [pausepc] losechangesmessagetext"}
+{"sid": 1264, "en": "QUIT TO MAIN MENU", "where": "gui [pausepc] mainscreenquittomain"}
+{"sid": 1265, "en": "QUIT TO Windows", "where": "gui [pausepc] mainscreenquittowindows"}
+{"sid": 1266, "en": "Quit to the main menu?\\rUnsaved progress will be lost.\\r\\r", "where": "gui [pausepc] quittomainconfirmtext"}
+{"sid": 1267, "en": "Exit to Windows?\\rUnsaved progress will be lost.\\r", "where": "gui [pausepc] exittowindowsconfirmtext"}
+{"sid": 1268, "en": "Delete Saved Game?\\r", "where": "gui [pausepc] deletesavegameconfirmtext"}
+{"sid": 1269, "en": "Overwrite Saved Game?\\r", "where": "gui [pausepc] overwritesavegameconfirmtext"}
+{"sid": 1270, "en": "Load Saved Game?\\rUnsaved progress will be lost.\\r", "where": "gui [pausepc] loadsavedgameconfirmtext"}
+{"sid": 1271, "en": "THIS CHANGE WILL NOT TAKE EFFECT UNTIL THE GAME IS RESTARTED", "where": "gui [pausepc] vsyncwarning"}
+{"sid": 1272, "en": "CUSTOMIZE KEYS", "where": "gui [pausepc] customizecontrols"}
+{"sid": 1273, "en": "Gameplay Options", "where": "gui [pausepc] gameplayoptions"}
+{"sid": 1274, "en": "ON", "where": "gui [pausepc] onlabel_on"}
+{"sid": 1275, "en": "OFF", "where": "gui [pausepc] offlabel_on"}
+{"sid": 1276, "en": "APPLY", "where": "gui [pausepc] applygraphicschanges"}
+{"sid": 1277, "en": "DISCARD", "where": "gui [pausepc] cancelgraphicschanges"}
+{"sid": 1278, "en": "Adjust Brightness", "where": "gui [pausepc] adjustbrightness"}
+{"sid": 1279, "en": "CUSTOMIZE CONTROLS", "where": "gui [pausepc] header_stuboptions2"}
+{"sid": 1280, "en": "SAVE BINDINGS", "where": "gui [pausepc] savekeybindings"}
+{"sid": 1281, "en": "DEFAULT BINDINGS", "where": "gui [pausepc] defaultkeybindings"}
+{"sid": 1282, "en": "Command", "where": "gui [pausepc] keybindcommandtext"}
+{"sid": 1283, "en": "Keybind 1", "where": "gui [pausepc] keybind1text"}
+{"sid": 1284, "en": "Keybind 2", "where": "gui [pausepc] keybind2text"}
+{"sid": 1285, "en": "Movement", "where": "gui [pausepc] keybindmovement"}
+{"sid": 1286, "en": "Equipment 1", "where": "gui [pausepc] keybindequipment1"}
+{"sid": 1287, "en": "Equipment 2", "where": "gui [pausepc] keybindequipment2"}
+{"sid": 1288, "en": "Misc", "where": "gui [pausepc] keybindmisc"}
+{"sid": 1289, "en": "Message Box", "where": "gui [pausepc] messagetext"}
+{"sid": 1290, "en": "STUB OPTIONS 6", "where": "gui [pausepc] header_stuboptions6"}
+{"sid": 1291, "en": "STUB OPTIONS 7", "where": "gui [pausepc] header_stuboptions7"}
+{"sid": 1292, "en": "STUB OPTIONS 8", "where": "gui [pausepc] header_stuboptions8"}
+{"sid": 1293, "en": "STUB OPTIONS 9", "where": "gui [pausepc] header_stuboptions9"}
+{"sid": 1294, "en": "ADDITIONAL CONTENT", "where": "gui [pausepc] frontendchallengeroom"}
+{"sid": 1295, "en": "SURVIVOR - EVERY BULLET COUNTS", "where": "gui [pausepc] frontendextreme"}
+{"sid": 1296, "en": "PC Producer", "where": "gui [pausepc] pcproducer"}
+{"sid": 1297, "en": "PC Specific Art", "where": "gui [pausepc] pcspecificart"}
+{"sid": 1298, "en": "PC Specific Design", "where": "gui [pausepc] pcspecificdesign"}
+{"sid": 1299, "en": "PC Lead Programmer", "where": "gui [pausepc] pcleadprogrammer"}
+{"sid": 1300, "en": "PC Programming Team", "where": "gui [pausepc] pcprogrammingteam"}
+{"sid": 1301, "en": "START GAME", "where": "gui [pausepc] frontendpressstart"}
+{"sid": 1302, "en": "(Achievements are not awarded in this mode.)\\r", "where": "gui [pausepc] newgameplusnotawarded"}
+{"sid": 1303, "en": "Additional Content", "where": "gui [pausepc] challengeroomselect"}
+{"sid": 1304, "en": "Press Any Key", "where": "gui [pausepc] genericpressanykey"}
+{"sid": 1305, "en": "(Trophies are not awarded in this mode.)\\r", "where": "gui [pausepc] newgameplusnotawardedorbis"}
+{"sid": 1306, "en": "Change Profile", "where": "gui [pausepc] xboxone_selectprofile"}
+{"sid": 1307, "en": "Open Help", "where": "gui [pausepc] xboxone_openhelpmenu"}
+{"sid": 1308, "en": "Content Is Installing", "where": "gui [pausepc] stillinstallingheader"}
+{"sid": 1309, "en": "This content will be available to play once installation is complete.\\r\\rPlease explore other available content from the Main Menu.", "where": "gui [pausepc] stillinstallingmessage"}
+{"sid": 1310, "en": "Plastic Wax", "where": "gui [pausepc] creditsplasticwax"}
+{"sid": 1311, "en": "Press", "where": "gui [pausepc] genericpressanykey_console"}
+{"sid": 1312, "en": "WARNING - ADJUSTING DIFFICULTY AFFECTS TROPHIES", "where": "gui [pausepc] diffwarningorbis"}
+{"sid": 1313, "en": "Press Enter", "where": "gui [pausepc] genericpressenter"}
+{"sid": 1314, "en": "Restart the current challenge room?\\rUnsaved progress will be lost.\\r", "where": "gui [pausepc] confirmrestartchallengeroom"}
+{"sid": 1315, "en": "(Achievements are not awarded in this mode.)", "where": "gui [pausepc] newgameplusnotawardedpc"}
+{"sid": 1316, "en": "Not Signed In", "where": "gui [pausepc] notloggedintext"}
+{"sid": 1317, "en": "Return To Main Menu\\r", "where": "gui [pausepc] mainmenutext"}
+{"sid": 1318, "en": "Director's Commentary", "where": "gui [pausepc] developerfilm"}
+{"sid": 1319, "en": "The Lighthouse", "where": "gui [pausepc] thelighthouse"}
+{"sid": 1320, "en": "Medical Pavilion", "where": "gui [pausepc] medicalpavilion"}
+{"sid": 1321, "en": "Neptune's Bounty", "where": "gui [pausepc] neptunesbounty"}
+{"sid": 1322, "en": "Smuggler's Hideout", "where": "gui [pausepc] smugglershideout"}
+{"sid": 1323, "en": "Arcadia", "where": "gui [pausepc] arcadia"}
+{"sid": 1324, "en": "Farmer's Market", "where": "gui [pausepc] farmersmarket"}
+{"sid": 1325, "en": "Fort Frolic", "where": "gui [pausepc] fortfrolic"}
+{"sid": 1326, "en": "Hephaestus", "where": "gui [pausepc] hephaestus"}
+{"sid": 1327, "en": "Rapture Central Control", "where": "gui [pausepc] rapturecentralcontrol"}
+{"sid": 1328, "en": "Olympus Heights", "where": "gui [pausepc] olympusheights"}
+{"sid": 1329, "en": "Apollo Sqaure", "where": "gui [pausepc] apollosquare"}
+{"sid": 1330, "en": "Point Prometheus", "where": "gui [pausepc] pointprometheus"}
+{"sid": 1331, "en": "Proving Grounds", "where": "gui [pausepc] provinggrounds"}
+{"sid": 1332, "en": "Fontaine", "where": "gui [pausepc] fontaine"}
+{"sid": 1333, "en": "Play Film", "where": "gui [pausepc] frontendplayfilm"}
+{"sid": 1334, "en": "GOLDEN FILM REELS", "where": "gui [pausepc] goldenfilmheader"}
+{"sid": 1335, "en": "You’ve unlocked an episode of the Director’s Commentary.\\n\\nPlay it now or view it later from the MAIN MENU.\\n\\nSPOILER WARNING: The commentary contains in-depth discussion of plot details, including the ending. First-time players may wish to complete the game before viewing.", "where": "gui [pausepc] goldenfilmbody"}
+{"sid": 1336, "en": "You have not yet unlocked this Golden Reel. You can find it in", "where": "gui [pausepc] mouseoverlocked"}
+{"sid": 1337, "en": "You have not yet unlocked any Golden Reels.", "where": "gui [pausepc] mouseovernoneunlocked"}
+{"sid": 1338, "en": "Behind the Pitch", "where": "gui [pausepc] behindthepitch"}
+{"sid": 1339, "en": "Making Rapture Real", "where": "gui [pausepc] makingrapturereal"}
+{"sid": 1340, "en": "The Deeper Shooter", "where": "gui [pausepc] thedeepershooter"}
+{"sid": 1341, "en": "The Creative Process", "where": "gui [pausepc] thecreativeprocess"}
+{"sid": 1342, "en": "Community Theatre", "where": "gui [pausepc] communitytheatre"}
+{"sid": 1343, "en": "Reality Check", "where": "gui [pausepc] realitycheck"}
+{"sid": 1344, "en": "A World of Themes", "where": "gui [pausepc] aworldofthemes"}
+{"sid": 1345, "en": "Rapture’s Denizens", "where": "gui [pausepc] rapturesdenizens"}
+{"sid": 1346, "en": "Questions of Morality", "where": "gui [pausepc] questionsofmorality"}
+{"sid": 1347, "en": "Excelsior", "where": "gui [pausepc] excelsior"}
+{"sid": 1348, "en": "GOLDEN FILM REELS\\nCONTENT IS INSTALLING", "where": "gui [pausepc] goldenfilminstallingheader"}
+{"sid": 1349, "en": "You've unlocked an episode of the Director's Commentary.\\n\\nThis content will be available to play from the MAIN MENU once installation is complete.\\n\\nSPOILER WARNING: The commentary contains in-depth discussion of plot details, including the ending. First-time players may wish to complete the game before viewing.", "where": "gui [pausepc] goldenfilminstallingbody"}
+{"sid": 1350, "en": "OFFLINE", "where": "gui [pausepc] stateoffline"}
+{"sid": 1351, "en": "LINKED", "where": "gui [pausepc] statelinked"}
+{"sid": 1352, "en": "<img src=Button_Y>NOT LINKED", "where": "gui [pausepc] statenotlinked"}
+{"sid": 1353, "en": "<img src=Button_Y>RETRY", "where": "gui [pausepc] stateretrylink"}
+{"sid": 1354, "en": "2K ACCOUNT", "where": "gui [pausepc] 2kaccount"}
+{"sid": 1355, "en": "CONNECTION ERROR", "where": "gui [pausepc] conerrortitle"}
+{"sid": 1356, "en": "A connection to 2K could not be established. Please connect to the internet and try again. If you are connected to the internet and are still experiencing continued difficulties, please contact 2K Support at support.2k.com.", "where": "gui [pausepc] conerrorbody"}
+{"sid": 1357, "en": "UNEXPECTED ERROR", "where": "gui [pausepc] unxerrortitle"}
+{"sid": 1358, "en": "We have encountered an unexpected error. Please try again later. If you continue to experience issues, please contact 2K Support at support.2k.com.", "where": "gui [pausepc] unxerrorbody"}
+{"sid": 1359, "en": "TRY AGAIN", "where": "gui [pausepc] tryagaintitle"}
+{"sid": 1360, "en": "SIGN IN", "where": "gui [pausepc] buttonsignin"}
+{"sid": 1361, "en": "SUBMIT", "where": "gui [pausepc] buttonsubmit"}
+{"sid": 1362, "en": "PAGE UP/DOWN", "where": "gui [pausepc] pageupdown"}
+{"sid": 1363, "en": "LEFT/RIGHT", "where": "gui [pausepc] leftright"}
+{"sid": 1364, "en": "EMAIL ADDRESS", "where": "gui [pausepc] formemail"}
+{"sid": 1365, "en": "PASSWORD", "where": "gui [pausepc] formpassword"}
+{"sid": 1366, "en": "2K GAMES ONLINE POLICIES, AGREEMENTS AND TERMS", "where": "gui [pausepc] legalpagetitle"}
+{"sid": 1367, "en": "Your use of this software is subject to the following policies, agreements and terms, including transfer of your data to countries that may have different levels of privacy protection than your own.", "where": "gui [pausepc] legalpagebody"}
+{"sid": 1368, "en": "SELECT AN ITEM TO READ", "where": "gui [pausepc] legaldocumenttitle"}
+{"sid": 1369, "en": "I AGREE TO ALL", "where": "gui [pausepc] legaldocumentagree"}
+{"sid": 1370, "en": "EXIT TO DESKTOP", "where": "gui [pausepc] legaldocumentdisagree"}
+{"sid": 1371, "en": "CREATE OR LINK A 2K ACCOUNT", "where": "gui [pausepc] createlinkaccounttitle"}
+{"sid": 1372, "en": "Unlock the potential for exclusive rewards and special offers by linking your 2K Account below. Don't have a 2K Account? Choose 'CREATE AN ACCOUNT' to create one today!", "where": "gui [pausepc] createaccountbody"}
+{"sid": 1373, "en": "SIGN IN TO YOUR EXISTING 2K ACCOUNT", "where": "gui [pausepc] signintitle"}
+{"sid": 1374, "en": "CREATE AN ACCOUNT", "where": "gui [pausepc] createaccountbutton"}
+{"sid": 1375, "en": "SIGN IN ERROR", "where": "gui [pausepc] signinerrortitle"}
+{"sid": 1376, "en": "The information entered is incorrect. Please try again. If you are experiencing continued difficulties signing in, you may reset your password by visiting accounts.2k.com or contact 2K Support at support.2k.com.", "where": "gui [pausepc] signinerrorbody"}
+{"sid": 1377, "en": "LINKING ERROR", "where": "gui [pausepc] linkerrortitle"}
+{"sid": 1378, "en": "The 2K Account you are attempting to link is already linked to another Nintendo account. Please visit accounts.2k.com and unlink that account, then try again.", "where": "gui [pausepc] accountalreadylinkedbodynx"}
+{"sid": 1379, "en": "The 2K Account you are attempting to link is already linked to another Account on PlayStation™Network. Please visit accounts.2k.com and unlink that account, then try again.", "where": "gui [pausepc] accountalreadylinkedbodyps"}
+{"sid": 1380, "en": "The 2K Account you are attempting to link is already linked to another Xbox Live Profile. Please visit accounts.2k.com and unlink that account, then try again.", "where": "gui [pausepc] accountalreadylinkedbodyxbox"}
+{"sid": 1381, "en": "The 2K Account you are attempting to link is already linked to another Steam account. Please visit accounts.2k.com and unlink that account, then try again.", "where": "gui [pausepc] accountalreadylinkedbodysteam"}
+{"sid": 1382, "en": "The 2K Account you are attempting to link is already linked to another Epic account. Please visit accounts.2k.com and unlink that account, then try again.", "where": "gui [pausepc] accountalreadylinkedbodyepic"}
+{"sid": 1383, "en": "The 2K Account you are attempting to link has not been verified. If you have lost your registration email, resetting your password will send another one. Please visit accounts.2k.com/forgot-password.", "where": "gui [pausepc] notverifiedbody"}
+{"sid": 1384, "en": "CREATE A 2K ACCOUNT", "where": "gui [pausepc] createaccounttitle"}
+{"sid": 1385, "en": "PROVIDE A VALID EMAIL ADDRESS", "where": "gui [pausepc] providevalidemailtitle"}
+{"sid": 1386, "en": "ACCOUNT CREATION ERROR", "where": "gui [pausepc] createerrortitle"}
+{"sid": 1387, "en": "The email address provided is already associated with a 2K Account. Please return to the previous screen and sign in using that email address. If you are unable to sign in, you may reset your password by visiting accounts.2k.com or contact 2K Support at support.2k.com.", "where": "gui [pausepc] emailalreadylinkedbody"}
+{"sid": 1388, "en": "Please provide a valid email address.", "where": "gui [pausepc] providevalidemailbody"}
+{"sid": 1389, "en": "This account has been locked because of too many failed authentication attempts. Please try again in approximately 5 minutes.", "where": "gui [pausepc] accountlockedbody"}
+{"sid": 1390, "en": "We have determined you are not old enough to perform this action. If you believe you are receiving this message in error, please contact 2K Support at support.2k.com.", "where": "gui [pausepc] childnotallowedbody"}
+{"sid": 1391, "en": "NEW", "where": "gui [pausepc] newupsell"}
+{"sid": 1392, "en": "THANK YOU!", "where": "gui [pausepc] thankyoutitle"}
+{"sid": 1393, "en": "Thank you for linking your 2K Account. Please visit accounts.2k.com to manage your account and review legal agreements.", "where": "gui [pausepc] thankyoubody"}
+{"sid": 1394, "en": "ONE MORE STEP!", "where": "gui [pausepc] onemoresteptitle"}
+{"sid": 1395, "en": "Thank you for creating a 2K Account. A verification email will be sent to the email address provided. Please follow the instructions within to complete your account registration. Complete registration may be required for certain rewards and special offers.", "where": "gui [pausepc] onemorestepbody"}
+{"sid": 1396, "en": "LEGAL AGREEMENT ACCEPTANCE REQUIRED", "where": "gui [pausepc] legalagreementtitle"}
+{"sid": 1397, "en": "In order to proceed, you must accept all 2K Games online policies, agreements and terms.", "where": "gui [pausepc] legalagreementbody"}
+{"sid": 1398, "en": "UNLINK ACCOUNT", "where": "gui [pausepc] unlinkaccountbutton"}
+{"sid": 1399, "en": "UNLINK 2K ACCOUNT", "where": "gui [pausepc] unlinkaccounttitle"}
+{"sid": 1400, "en": "Are you sure you want to unlink your 2K Account? Unlinking your account may impact game functionality and eligibility for 2K rewards and special offers. You can manage your account or review the legal and privacy policies online at www.2k.com.", "where": "gui [pausepc] unlinkaccountbody"}
+{"sid": 1401, "en": "CONFIRM UNLINK", "where": "gui [pausepc] confirmlinkbutton"}
+{"sid": 1402, "en": "2K ACCOUNT UNLINKED", "where": "gui [pausepc] unlinkedtitle"}
+{"sid": 1403, "en": "Your 2K Account has been successfully unlinked.", "where": "gui [pausepc] unlinkedbody"}
+{"sid": 1404, "en": "DATE OF BIRTH REQUIRED", "where": "gui [pausepc] dateofbirthtitle"}
+{"sid": 1405, "en": "In order to proceed, you must provide your date of birth.", "where": "gui [pausepc] dateofbirthbody"}
+{"sid": 1406, "en": "(Hold) Never show this again", "where": "gui [pausepc] shortcut3"}
+{"sid": 1407, "en": "Skip", "where": "gui [pausepc] shortcut4"}
+{"sid": 1408, "en": "This account has been locked due to repeated failed authentication attempts. Please wait at least 5 minutes and try again. If you continue experiencing issues, please contact 2K Support at support.2k.com.", "where": "gui [pausepc] lockedbody"}
+{"sid": 1409, "en": "Please launch the game from Epic Store.", "where": "gui [pausepc] epicrequired"}
+{"sid": 1410, "en": "Do Not Translate", "where": "gui [pcweaponselection] abilityname"}
+{"sid": 1411, "en": "Plasmids give you the power to change the world\\r\\rPress <img src=Button_A> to review the ones you have currently equipped.", "where": "gui [plasmidequipstation] descriptionplasmidscontroller"}
+{"sid": 1412, "en": "Plasmids give you the power to change the world\\r\\rClick <img src=Key_LeftMouse> to review the ones you have currently equipped.", "where": "gui [plasmidequipstation] descriptionplasmidspc"}
+{"sid": 1413, "en": "Physical Tonics make you stronger and more powerful.\\r\\rPress <img src=Button_A> to review the ones you have currently equipped.", "where": "gui [plasmidequipstation] descriptionphysicalcontroller"}
+{"sid": 1414, "en": "Physical Tonics make you stronger and more powerful.\\r\\rClick <img src=Key_LeftMouse> to review the ones you have currently equipped.", "where": "gui [plasmidequipstation] descriptionphysicalpc"}
+{"sid": 1415, "en": "Engineering Tonics improve your ability to interact with machines.\\r\\rPress <img src=Button_A> to review the ones you have currently equipped.", "where": "gui [plasmidequipstation] descriptionengineeringcontroller"}
+{"sid": 1416, "en": "Engineering Tonics improve your ability to interact with machines.\\r\\rClick <img src=Key_LeftMouse> to review the ones you have currently equipped.", "where": "gui [plasmidequipstation] descriptionengineeringpc"}
+{"sid": 1417, "en": "Combat Tonics improve your ability to deal and resist damage.\\r\\rPress <img src=Button_A> to review the ones you have currently equipped.", "where": "gui [plasmidequipstation] descriptioncombatcontroller"}
+{"sid": 1418, "en": "Combat Tonics improve your ability to deal and resist damage.\\r\\rClick <img src=Key_LeftMouse> to review the ones you have currently equipped.", "where": "gui [plasmidequipstation] descriptioncombatpc"}
+{"sid": 1419, "en": "These are your installed Plasmids. \\r\\rPress <img src=Button_A> to view your Gene Bank and make a swap.", "where": "gui [plasmidequipstation] descriptionplasmids1controller"}
+{"sid": 1420, "en": "These are your installed Plasmids. \\r\\rClick <img src=Key_LeftMouse> to view your Gene Bank and make a swap.", "where": "gui [plasmidequipstation] descriptionplasmids1pc"}
+{"sid": 1421, "en": "These are your installed Physical Tonics.\\r\\rPress <img src=Button_A> to view your Gene Bank and make a swap.", "where": "gui [plasmidequipstation] descriptionphysical2controller"}
+{"sid": 1422, "en": "These are your installed Physical Tonics.\\r\\rClick <img src=Key_LeftMouse> to view your Gene Bank and make a swap.", "where": "gui [plasmidequipstation] descriptionphysical2pc"}
+{"sid": 1423, "en": "These are your installed Engineering Tonics. \\r\\rPress <img src=Button_A> to view your Gene Bank and make a swap.", "where": "gui [plasmidequipstation] descriptionengineering2controller"}
+{"sid": 1424, "en": "These are your installed Engineering Tonics. \\r\\rClick <img src=Key_LeftMouse> to view your Gene Bank and make a swap.", "where": "gui [plasmidequipstation] descriptionengineering2pc"}
+{"sid": 1425, "en": "These are your installed Combat Tonics.\\r\\rPress <img src=Button_A> to view your Gene Bank and make a swap.", "where": "gui [plasmidequipstation] descriptioncombat2controller"}
+{"sid": 1426, "en": "These are your installed Combat Tonics.\\r\\rClick <img src=Key_LeftMouse> to view your Gene Bank and make a swap.", "where": "gui [plasmidequipstation] descriptioncombat2pc"}
+{"sid": 1427, "en": "Step 1 - Select Track", "where": "gui [plasmidequipstation] step1"}
+{"sid": 1428, "en": "Step 2 - Select Slot", "where": "gui [plasmidequipstation] step2"}
+{"sid": 1429, "en": "Step 3 - Replace", "where": "gui [plasmidequipstation] step3"}
+{"sid": 1430, "en": "No Plasmids To Use In New Slot", "where": "gui [plasminow] description"}
+{"sid": 1431, "en": "Aggressor Irritant", "where": "gui [plasminow] plasmidname"}
+{"sid": 1432, "en": "PLACE IN SLOT", "where": "gui [plasminow] plasminowconfirm"}
+{"sid": 1433, "en": "STORE IN GENE BANK", "where": "gui [plasminow] plasminowcancel"}
+{"sid": 1434, "en": "This slot is empty.", "where": "gui [plasminow] mydescription"}
+{"sid": 1435, "en": "DESCRIPTION", "where": "gui [plasminow] plasminowdescriptionshow"}
+{"sid": 1436, "en": "HIDE", "where": "gui [plasminow] plasminowdescriptionhide"}
+{"sid": 1437, "en": "PS3 Controller 2", "where": "gui [progressbar] infotext"}
+{"sid": 1438, "en": "WELCOME TO RAPTURE", "where": "gui [progressbar] 1-welcome"}
+{"sid": 1439, "en": "MEDICAL PAVILION", "where": "gui [progressbar] 1-medical"}
+{"sid": 1440, "en": "NEPTUNE'S BOUNTY", "where": "gui [progressbar] 2-fisheries"}
+{"sid": 1441, "en": "SMUGGLERS' HIDEOUT", "where": "gui [progressbar] 2-subbay"}
+{"sid": 1442, "en": "ARCADIA", "where": "gui [progressbar] 3-arcadia"}
+{"sid": 1443, "en": "FARMER'S MARKET", "where": "gui [progressbar] 3-markey"}
+{"sid": 1444, "en": "FORT FROLIC", "where": "gui [progressbar] 4-recreation"}
+{"sid": 1445, "en": "HEPHAESTUS", "where": "gui [progressbar] 5-hephaestus"}
+{"sid": 1446, "en": "RAPTURE CENTRAL CONTROL", "where": "gui [progressbar] 5-ryan"}
+{"sid": 1447, "en": "OLYMPUS HEIGHTS", "where": "gui [progressbar] 6-resi"}
+{"sid": 1448, "en": "APOLLO SQUARE", "where": "gui [progressbar] 6-slums"}
+{"sid": 1449, "en": "POINT PROMETHEUS", "where": "gui [progressbar] 7-science"}
+{"sid": 1450, "en": "PROVING GROUNDS", "where": "gui [progressbar] 7-gauntlet"}
+{"sid": 1451, "en": "FONTAINE", "where": "gui [progressbar] 7-bossfight"}
+{"sid": 1452, "en": "The 'I' In Team", "where": "gui [progressbar] challengeroomdecoy"}
+{"sid": 1453, "en": "Importing New Game Plus Data", "where": "gui [progressbar] importingngp"}
+{"sid": 1454, "en": "Museum", "where": "gui [progressbar] museum"}
+{"sid": 1455, "en": "AMMO SELECTION", "where": "gui [progressbar] ammo"}
+{"sid": 1456, "en": "Unlock", "where": "gui [sharedlibrary] unlocktext"}
+{"sid": 1457, "en": "SWAP", "where": "gui [sharedlibrary] swaptext"}
+{"sid": 1458, "en": "FINISHED", "where": "gui [sharedlibrary] speedflowtext"}
+{"sid": 1459, "en": "Make Active", "where": "gui [sharedlibrary] buttonshowdirectional"}
+{"sid": 1460, "en": "Craft", "where": "gui [sharedlibrary] crafttext"}
+{"sid": 1461, "en": "AUTOHACK", "where": "gui [sharedlibrary] button_autohacktext"}
+{"sid": 1462, "en": "ADAM OVERRIDE", "where": "gui [sharedlibrary] overridetext"}
+{"sid": 1463, "en": "PLASMIDS COLLECTED", "where": "gui [warning] plasmidscollected"}
+{"sid": 1464, "en": "PHYSICAL TONICS COLLECTED", "where": "gui [warning] physicalcollected"}
+{"sid": 1465, "en": "ENGINEERING TONICS COLLECTED", "where": "gui [warning] engineeringcollected"}
+{"sid": 1466, "en": "COMBAT TONICS COLLECTED", "where": "gui [warning] combatcollected"}
+{"sid": 1467, "en": "WARNING: You've reached the maximum number of save files for BioShock and BioShock 2.\\nPlease delete some older save files to ensure that you don't lose any progress.", "where": "gui [warning] savesmaxed"}
+{"sid": 1468, "en": "NEWS", "where": "gui [promopanel] promopaneltitle"}
+{"sid": 1469, "en": "OPEN", "where": "gui [promopanel] promopanelbutton"}
+{"sid": 1470, "en": "2K Account Link", "where": "gui [accountlink] accountlinktitle"}
+{"sid": 1471, "en": "We need some additional information to complete your account.\\nThis QR code and link will only be valid for the next 15 minutes.", "where": "gui [accountlink] accountlinkbody"}
+{"sid": 1472, "en": "SCAN THIS QR CODE:", "where": "gui [accountlink] accountscanqrcode"}
+{"sid": 1473, "en": "OR", "where": "gui [accountlink] accountlinkor"}
+{"sid": 1474, "en": "ENTER ACTIVATION CODE:", "where": "gui [accountlink] accountenteractivationcode"}
+{"sid": 1475, "en": "MANUAL SETUP", "where": "gui [accountlink] accountlinkmanualsetup"}
+{"sid": 1476, "en": "OPEN LINK", "where": "gui [accountlink] accountopenlink"}
+{"sid": 1477, "en": "Is this you?", "where": "gui [accountlink] userconfirmationbody"}
+{"sid": 1478, "en": "Thanks for linking your account! You received following reward:", "where": "gui [accountlink] rewardsget"}
+{"sid": 1479, "en": "The following weapon is now available in game:", "where": "gui [accountlink] rewardsavailable"}
+{"sid": 1480, "en": "2K ACCOUNT REWARDS", "where": "gui [accountlink] accountrewardstitle"}
+{"sid": 1481, "en": "REWARD CLAIMED", "where": "gui [accountlink] rewardclaimedtitle"}
+{"sid": 1482, "en": "REWARD", "where": "gui [accountlink] rewardtitle"}
+{"sid": 1483, "en": "Lore Items", "where": "gui [collectibles] manualcollectiblestext"}
+{"sid": 1484, "en": "Lore Item", "where": "gui [collectibles] itemcollectiblelabel"}
+{"sid": 1485, "en": "LORE ITEMS", "where": "gui [collectibles] acquirecollectiblespopuptitle"}
+{"sid": 1486, "en": "You’ve collected a new lore item!", "where": "gui [collectibles] acquirecollectiblespopupsubtitle"}
+{"sid": 1487, "en": "Journals and Newspaper articles can be read in the Lore Items section of your menu.", "where": "gui [collectibles] acquirecollectiblespopupbody"}
+{"sid": 1488, "en": "Newspapers", "where": "gui [collectibles] collectiblegroup1"}
+{"sid": 1489, "en": "Journals", "where": "gui [collectibles] collectiblegroup2"}
+{"sid": 1490, "en": "Investigate", "where": "gui [collectibles] buttoninvestigate"}
+{"sid": 1491, "en": "By logging in with your 2K Account, you've unlocked the melee weapon skin from the \"Striking Gold\" Weapon Skins Pack.\\n\\nTo use the other weapon skins listed below, you'll need to unlock the \"Timeless Munitions\" Weapon Skins Pack by opting in with your 2K Account to receive newsletters and promotional messages related to the BioShock franchise from 2K and its affiliates.", "where": "gui [dlcskins] pausescreendlcskinsbody"}
+{"sid": 1492, "en": "Default", "where": "gui [dlcskins] dlcweaponskin0"}
+{"sid": 1493, "en": "\"Striking Gold\" Wrench", "where": "gui [dlcskins] dlcweaponskin1"}
+{"sid": 1494, "en": "\"Sunken Six-Shooter\" Pistol", "where": "gui [dlcskins] dlcweaponskin2"}
+{"sid": 1495, "en": "\"Secession Day\" Shotgun", "where": "gui [dlcskins] dlcweaponskin3"}
+{"sid": 1496, "en": "Borderless", "where": "gui [graphicoptions] windowmode0"}
+{"sid": 1497, "en": "Fullscreen", "where": "gui [graphicoptions] windowmode1"}
+{"sid": 1498, "en": "Windowed", "where": "gui [graphicoptions] windowmode2"}
+{"sid": 1499, "en": "Account Linking Reward", "where": "gui [promopopup] accountlinkingtitle"}
+{"sid": 1500, "en": "By logging in with your 2K Account, you've unlocked the following Weapon Skin for BioShock:", "where": "gui [promopopup] accountlinkingbody"}
+{"sid": 1501, "en": "Newsletter Signup Reward", "where": "gui [promopopup] newslettersignuptitle"}
+{"sid": 1502, "en": "By opting in to receive newsletters and promotional messages related to the BioShock franchise from 2K and its affiliates, you've unlocked the following Weapon Skins for BioShock:", "where": "gui [promopopup] newslettersignupbody"}
+{"sid": 1503, "en": "You can toggle this weapon skin on or off during gameplay via the pause menu.", "where": "gui [promopopup] dlcskinsinstruction"}
+{"sid": 1504, "en": "MAYBE LATER", "where": "gui [promopopup] promopopupbuttonlater"}
+{"sid": 1505, "en": "GO TO", "where": "gui [promopopup] promopopupbuttongoto"}
+{"sid": 1506, "en": "DISMISS", "where": "gui [promopopup] promopopupbuttondismiss"}
+{"sid": 1507, "en": "updateserver", "where": "ipdrv [updateservercommandlet] helpcmd"}
+{"sid": 1508, "en": "Service Unreal Engine auto update requests.", "where": "ipdrv [updateservercommandlet] helponeliner"}
+{"sid": 1509, "en": "updateserver [-option...] [parm=value]", "where": "ipdrv [updateservercommandlet] helpusage"}
+{"sid": 1510, "en": "ConfigFile", "where": "ipdrv [updateservercommandlet] helpparm[0]"}
+{"sid": 1511, "en": "Configuration file to use.  Default: UpdateServer.ini", "where": "ipdrv [updateservercommandlet] helpdesc[0]"}
+{"sid": 1512, "en": "masterserver", "where": "ipdrv [masterservercommandlet] helpcmd"}
+{"sid": 1513, "en": "Maintain master list of servers.", "where": "ipdrv [masterservercommandlet] helponeliner"}
+{"sid": 1514, "en": "masterserver [-option...] [parm=value]", "where": "ipdrv [masterservercommandlet] helpusage"}
+{"sid": 1515, "en": "Configuration file to use.  Default: MasterServer.ini", "where": "ipdrv [masterservercommandlet] helpdesc[0]"}
+{"sid": 1516, "en": "compress", "where": "ipdrv [compresscommandlet] helpcmd"}
+{"sid": 1517, "en": "Compress an Unreal package for auto-downloading.  A file with extension .uz will be created.", "where": "ipdrv [compresscommandlet] helponeliner"}
+{"sid": 1518, "en": "compress File1 [File2 [File3 ...]]", "where": "ipdrv [compresscommandlet] helpusage"}
+{"sid": 1519, "en": "Files", "where": "ipdrv [compresscommandlet] helpparm[0]"}
+{"sid": 1520, "en": "The wildcard or file names to compress.", "where": "ipdrv [compresscommandlet] helpdesc[0]"}
+{"sid": 1521, "en": "decompress", "where": "ipdrv [decompresscommandlet] helpcmd"}
+{"sid": 1522, "en": "Decompress a file compressed with ucc compress.", "where": "ipdrv [decompresscommandlet] helponeliner"}
+{"sid": 1523, "en": "decompress CompressedFile", "where": "ipdrv [decompresscommandlet] helpusage"}
+{"sid": 1524, "en": "CompressedFile", "where": "ipdrv [decompresscommandlet] helpparm[0]"}
+{"sid": 1525, "en": "The .uz file to decompress.", "where": "ipdrv [decompresscommandlet] helpdesc[0]"}
+{"sid": 1526, "en": "\"TCP/IP Network Play\"", "where": "ipdrv [tcpnetdriver] classcaption"}
+{"sid": 1527, "en": "\"Server LAN Beacon\"", "where": "ipdrv [udpbeacon] classcaption"}
+{"sid": 1528, "en": "\"World of Rapture\"", "where": "manual [adam] topictype"}
+{"sid": 1529, "en": "\"ADAM\"", "where": "manual [adam] friendlyname"}
+{"sid": 1530, "en": "(\"ADAM is the miracle-working genetic elixir of Rapture.  It is used at Gatherer's Gardens to acquire improvements to your character, like more slots for your Plasmids, and increases to your health and EVE bars.\",\"\\nADAM can only be acquired from Little Sisters.\")", "where": "manual [adam] entry"}
+{"sid": 1531, "en": "\"Snacks and Medicinals\"", "where": "manual [absinthe] topictype"}
+{"sid": 1532, "en": "\"Absinthe\"", "where": "manual [absinthe] friendlyname"}
+{"sid": 1533, "en": "(\"A bottle of absinthe will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.  Absinthe makes the brain go yonder!\")", "where": "manual [absinthe] entry"}
+{"sid": 1534, "en": "\"Plasmids\"", "where": "manual [activeplasmidoverview] friendlyname"}
+{"sid": 1535, "en": "(\"Plasmids alter your genes to give you powers.  These powers include setting creatures and objects on fire, causing security systems to attack your enemies, shocking your foes with electricity ... and more.\",\"\\nTo use your Plasmid powers, go into Plasmid Mode by pressing <img src=Button_LB>.  Once in Plasmid Mode, press <img src=Button_LT> to use your currently-active power.\",\"\\nYou can change your currently-active power by holding down <img src=Button_LB> to bring up a radial menu, and selecting a power with <img src=Button_RS>.\",\"\\nYou can increase the number of Plasmids available to you at once, by buying Plasmid Slots at a Gatherer's Garden using ADAM from LITTLE SISTERS.\",\"\\nAll Plasmids require EVE to use.  As you use Plasmids, your blue EVE bar in the upper left of the screen will grow shorter.\",\"\\nYou will automatically use your next EVE hypo when your EVE bar runs out, but you can always 'manually reload' by pressing <img src=Button_X> while in Plasmid Mode.\")", "where": "manual [activeplasmidoverview] entry"}
+{"sid": 1536, "en": "(\"Plasmids alter your genes to give you powers, such as setting creatures on fire or causing security systems to attack your enemies.\",\"\\nEnter Plasmid Mode by pressing <Mapping=SwitchWeaponsOrPlasmids>.  Press <Mapping=Fire> to use your currently-active power.\",\"\\nChange your currently-active power by pressing <Mapping=LaunchPCWeaponSelection> and selecting a power with the MOUSE.\",\"\\nYou can increase the number of Plasmids you can equip by buying Plasmid Slots at a Gatherer's Garden.\",\"\\nAll Plasmids require EVE to use.  You will automatically use an EVE hypo when your EVE bar runs out, but you can 'manually reload' by pressing <Mapping=Reload>.\")", "where": "manual [activeplasmidoverview] entrypc"}
+{"sid": 1537, "en": "\"Ammo Vending Machines\"", "where": "manual [ammovending] friendlyname"}
+{"sid": 1538, "en": "(\"An Ammo Vending Machine offers a variety of ammunition for sale.\",\"\\nMost Ammo Vending Machines have a limited selection of rare advanced ammo types.  A successful hack will reduce the prices of all available ammunition.\")", "where": "manual [ammovending] entry"}
+{"sid": 1539, "en": "\"Ammo\"", "where": "manual [antipersonnelbullet] topictype"}
+{"sid": 1540, "en": "\"Anitpersonnel Pistol Rounds\"", "where": "manual [antipersonnelbullet] friendlyname"}
+{"sid": 1541, "en": "(\".38 caliber antipersonnel rounds are the Inventable ammunition for the pistol.\",\"\\nThese bullets are specially designed to neutralize non-armored targets -- like Splicers.\")", "where": "manual [antipersonnelbullet] entry"}
+{"sid": 1542, "en": "\"Armor-piercing Pistol Rounds\"", "where": "manual [armorpiercingbullet] friendlyname"}
+{"sid": 1543, "en": "(\".38 caliber armor-piercing rounds are the advanced ammunition for the pistol.\",\"\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.\")", "where": "manual [armorpiercingbullet] entry"}
+{"sid": 1544, "en": "\"Enemies\"", "where": "manual [assassin] topictype"}
+{"sid": 1545, "en": "\"Houdini Splicer\"", "where": "manual [assassin] friendlyname"}
+{"sid": 1546, "en": "(\"Houdini Splicers have the ability to teleport from place to place in the middle of combat.  Keep an eye out for the cloud of mist that forms where they're about to appear.\",\"\\n\"Splicer\" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.\")", "where": "manual [assassin] entry"}
+{"sid": 1547, "en": "\"Auto-Hack Device\"", "where": "manual [autohackdevice] friendlyname"}
+{"sid": 1548, "en": "(\"When used at any hackable machine or device, an Auto-Hack Device results in an automatically successful hack.\")", "where": "manual [autohackdevice] entry"}
+{"sid": 1549, "en": "\"Beer\"", "where": "manual [beer] friendlyname"}
+{"sid": 1550, "en": "(\"A bottle of beer will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [beer] entry"}
+{"sid": 1551, "en": "\"Spider Splicer\"", "where": "manual [ceilingcrawler] friendlyname"}
+{"sid": 1552, "en": "(\"Spider Splicers have the ability to cling to and crawl on ceilings, so beware of their attacks from above!\",\"\\n\"Splicer\" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.\")", "where": "manual [ceilingcrawler] entry"}
+{"sid": 1553, "en": "\"Notes\"", "where": "manual [changingabilities] topictype"}
+{"sid": 1554, "en": "\"Changing Your Plasmid Abilities.\"", "where": "manual [changingabilities] friendlyname"}
+{"sid": 1555, "en": "(\"Press <img src=Button_LB> to change your current ability. This will switch you to Plasmid Mode if you weren't already in it.\",\"\\nHolding down <img src=Button_LB> will temporarily pause the game and bring up a radial menu, allowing you to choose your Plasmid with <img src=Button_RS>.\")", "where": "manual [changingabilities] entry"}
+{"sid": 1556, "en": "(\"Use <Mapping=NextWeaponOrPlasmid> and <Mapping=PreviousWeaponOrPlasmid> to change your current ability.\",\"\\nPress <Mapping=LaunchPCWeaponSelection> to temporarily pause the game and bring up a menu where you can select from all of your plasmids.\")", "where": "manual [changingabilities] entrypc"}
+{"sid": 1557, "en": "\"Changing Your Weapon.\"", "where": "manual [changingweapons] friendlyname"}
+{"sid": 1558, "en": "(\"Tap <img src=Button_RB> to change your current weapon. This will switch you to Weapon Mode if you aren't already in it.\",\" Holding down <img src=Button_RB> will temporarily pause the game and bring up a radial menu, allowing you to choose your weapon with <img src=Button_RS>.\")", "where": "manual [changingweapons] entry"}
+{"sid": 1559, "en": "(\"Use <Mapping=NextWeaponOrPlasmid> and <Mapping=PreviousWeaponOrPlasmid> to change your current weapon.\",\"\\nPress <Mapping=LaunchPCWeaponSelection> to temporarily pause the game and bring up a menu where you can select from all of your weapons and ammunition.\")", "where": "manual [changingweapons] entrypc"}
+{"sid": 1560, "en": "\"Weapons\"", "where": "manual [chemicalthrower] topictype"}
+{"sid": 1561, "en": "\"Chemical Thrower\"", "where": "manual [chemicalthrower] friendlyname"}
+{"sid": 1562, "en": "(\"Press and hold <img src=Button_RT> to fire.\",\"\\nSprays a stream of chemicals at short range.\",\"\\nBase ammo: Napalm -- Moderate amount of heat damage, plus a chance of setting opponent on fire.\",\"\\nAdvanced ammo: Liquid Nitrogen -- Moderate amount of cold damage, plus a chance of freezing opponent.\",\"\\nInventable ammo: Electric Gel -- Moderate amount of electrical damage, plus a chance of shocking opponent.\")", "where": "manual [chemicalthrower] entry"}
+{"sid": 1563, "en": "(\"Press <Mapping=Fire> to fire.\",\"\\nSprays a stream of chemicals at short range.\",\"\\nBase ammo: Napalm -- Moderate amount of heat damage, plus a chance of setting opponent on fire.\",\"\\nAdvanced ammo: Liquid Nitrogen -- Moderate amount of cold damage, plus a chance of freezing opponent.\",\"\\nInventable ammo: Electric Gel -- Moderate amount of electrical damage, plus a chance of shocking opponent.\")", "where": "manual [chemicalthrower] entrypc"}
+{"sid": 1564, "en": "\"Coffee\"", "where": "manual [coffee] friendlyname"}
+{"sid": 1565, "en": "(\"The burst of caffeine from a thermos of coffee will restore a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [coffee] entry"}
+{"sid": 1566, "en": "\"Containers\"", "where": "manual [container] friendlyname"}
+{"sid": 1567, "en": "(\"Containers are objects like desks, cabinets and shipping crates.  Press <img src=Button_A> to open a container.  Once open, press <img src=Button_A> again to take the contents.\",\"\\nIf you have already searched and emptied a container, the name of the container will be gray and there will be no prompt to open it.\")", "where": "manual [container] entry"}
+{"sid": 1568, "en": "(\"Containers are objects like desks, cabinets and shipping crates.  Press <Mapping=Use> to open a container.  Once open, press <Mapping=Use> again to take the contents.\",\"\\nIf you have already searched and emptied a container, the name of the container will be gray and there will be no prompt to open it.\")", "where": "manual [container] entrypc"}
+{"sid": 1569, "en": "\"Invention Machine\"", "where": "manual [craftingmachine] friendlyname"}
+{"sid": 1570, "en": "(\"The U-Invent Machine allows you to take some of Rapture's random garbage (rubber hoses, steel screws, etc.) and turn it into useful items.  Most items you create are only rarely -- if ever -- found elsewhere in Rapture.\",\"\\nSuccessfully hacking a U-Invent reduces how many of each component you need in order to make an item.\")", "where": "manual [craftingmachine] entry"}
+{"sid": 1571, "en": "\"Crossbow\"", "where": "manual [crossbow] friendlyname"}
+{"sid": 1572, "en": "(\"Press <img src=Button_RT> to fire.\",\"\\nFires highly accurate crossbow bolts.  Its accuracy and higher head-shot bonus makes it an excellent sniper weapon.\",\"\\nBase ammo: Standard Bolt -- Large amount of piercing damage.\",\"\\nAdvanced ammo: Incendiary Bolt -- Large amount of heat damage.\",\"\\nInventable ammo: Trap Bolt -- Creates an electric wire which, when triggered, does a large amount of electric damage.\")", "where": "manual [crossbow] entry"}
+{"sid": 1573, "en": "(\"Press <Mapping=Fire> to fire.\",\"\\nFires highly accurate crossbow bolts.  Its accuracy and higher head-shot bonus makes it an excellent sniper weapon.\",\"\\nBase ammo: Standard Bolt -- Large amount of piercing damage.\",\"\\nAdvanced ammo: Incendiary Bolt -- Large amount of heat damage.\",\"\\nInventable ammo: Trap Bolt -- Creates a electric wire which, when triggered, does a large amount of electric damage.\")", "where": "manual [crossbow] entrypc"}
+{"sid": 1574, "en": "\"Welcome to the BioShock Challenge Rooms!\"", "where": "manual [dlc1] topictype"}
+{"sid": 1575, "en": "\"(Downloaded Content)\"", "where": "manual [dlc1] friendlyname"}
+{"sid": 1576, "en": "(\"\\nPlease note that while this is a BioShock product, it is NOT meant to extend the BioShock story, or connect to the narrative events of the main game.  This is a separate product, intended to be enjoyed on its own merits.  We do recommend that you play BioShock first, to gain familiarity with the game's interface and systems. \",\"\\nThese challenges require a mixture of puzzle solving, exploration, combat and experimentation, and each provides a different kind of experience.  We hope you enjoy them!\",\"\\n- The BioShock Challenge Room Team\")", "where": "manual [dlc1] entry"}
+{"sid": 1577, "en": "\"Damage Types\"", "where": "manual [damagetypes] friendlyname"}
+{"sid": 1578, "en": "(\"Different types of ammunition are effective against different opponents.  Using the correct ammo for an enemy will kill them faster, and will leave you with more ammunition at the end of the fight.\",\"\\nFor example, Armor-Piercing bullets do more damage to metal opponents like Security Cameras and Turrets.  \")", "where": "manual [damagetypes] entry"}
+{"sid": 1579, "en": "\"Engineering Gene Tonics\"", "where": "manual [engineeringplasmidoverview] friendlyname"}
+{"sid": 1580, "en": "(\"Engineering Tonics alter your genes to improve your affinity with electronic systems.  Like all Gene Tonics, Engineering Tonics are PASSIVE, meaning they have their effect automatically when installed.\",\"\\nYou can increase the number of Engineering Tonics available to you at once, by buying Engineering Tonic Slots at a Gatherer's Garden using ADAM from LITTLE SISTERS.\",\"\\nIf you install multiple versions of a Engineering Tonic, their effects will be cumulative.\")", "where": "manual [engineeringplasmidoverview] entry"}
+{"sid": 1581, "en": "\"EVE Hypo\"", "where": "manual [evehypo] friendlyname"}
+{"sid": 1582, "en": "(\"An EVE Hypo fully fills your EVE bar (no matter what its current level), so that you can use your Active Plasmids.  \",\"\\nThe number of EVE hypos you have remaining is displayed along with the blue bar at the top of the screen.  Press <img src=Button_X> while in Plasmid Mode to use an EVE Hypo.\")", "where": "manual [evehypo] entry"}
+{"sid": 1583, "en": "(\"An EVE Hypo fully fills your EVE bar (no matter what its current level), so that you can use your Active Plasmids.  \",\"\\nThe number of EVE hypos you have remaining is displayed along with the blue bar at the top of the screen.\\nPress <Mapping=Reload> while in Plasmid Mode to use an EVE Hypo.\")", "where": "manual [evehypo] entrypc"}
+{"sid": 1584, "en": "\"Film\"", "where": "manual [film] friendlyname"}
+{"sid": 1585, "en": "(\"Film is ammunition for your Research Camera.  One unit of film allows you to take one research photo.\")", "where": "manual [film] entry"}
+{"sid": 1586, "en": "\"Firing Your Weapon.\"", "where": "manual [firing] friendlyname"}
+{"sid": 1587, "en": "(\"Press <img src=Button_RT> to fire your current weapon. This will also automatically reload your weapon if it's empty and you have more ammo of the current type.\")", "where": "manual [firing] entry"}
+{"sid": 1588, "en": "(\"Press <Mapping=Fire> to fire your current weapon. This will also automatically reload your weapon if it's empty and you have more ammo of the current type.\")", "where": "manual [firing] entrypc"}
+{"sid": 1589, "en": "\"Napalm\"", "where": "manual [flamechemical] friendlyname"}
+{"sid": 1590, "en": "(\"Napalm is the base ammunition for the chemical thrower.\",\"\\nNapalm is particularly effective against targets vulnerable to fire, and will set things on fire if continuously applied.\")", "where": "manual [flamechemical] entry"}
+{"sid": 1591, "en": "\"Frag Grenade\"", "where": "manual [fraggrenade] friendlyname"}
+{"sid": 1592, "en": "(\"Frag Grenades are the base ammunition for the grenade launcher.\",\"\\nThese basic frag grenades are massively damaging, and have a significant blast radius.\")", "where": "manual [fraggrenade] entry"}
+{"sid": 1593, "en": "\"Liquid Nitrogen\"", "where": "manual [freezechemical] friendlyname"}
+{"sid": 1594, "en": "(\"Liquid Nitrogen is the advanced ammunition for the chemical thrower.\",\"\\nLiquid Nitrogen is particularly effective against targets vulnerable to cold, and will freeze creatures if continuously applied.\")", "where": "manual [freezechemical] entry"}
+{"sid": 1595, "en": "\"Little Sister\"", "where": "manual [gatherer] friendlyname"}
+{"sid": 1596, "en": "(\"The Little Sisters move through Rapture and collect ADAM from corpses.  After collecting ADAM, they return to their vents.  \",\"\\nThe ADAM from Little Sisters is necessary for improving your character, so you'll have to either rescue or harvest them to improve. Unfortunately, this cannot be done without first disposing of their Big Daddy...\")", "where": "manual [gatherer] entry"}
+{"sid": 1597, "en": "\"Gin\"", "where": "manual [gin] friendlyname"}
+{"sid": 1598, "en": "(\"A bottle of gin will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [gin] entry"}
+{"sid": 1599, "en": "\"Grenade Launcher\"", "where": "manual [grenadelauncher] friendlyname"}
+{"sid": 1600, "en": "(\"Press <img src=Button_RT> to fire.\",\"\\nLaunches a variety of grenades.\",\"\\nBase ammo: Fragmentation Grenade -- Large amount of piercing damage in a radius.\",\"\\nAdvanced ammo: Proximity Mine -- A proximity mine that does a large amount of piercing damage in a radius when triggered.\",\"\\nInventable ammo: Heat-seeking Rocket-propelled Grenade -- A guided rocket that does a large amount of heat damage in a radius.\")", "where": "manual [grenadelauncher] entry"}
+{"sid": 1601, "en": "(\"Press <Mapping=Fire> to fire.\",\"\\nLaunches a variety of grenades.\",\"\\nBase ammo: Fragmentation Grenade -- Large amount of piercing damage in a radius.\",\"\\nAdvanced ammo: Proximity Mine -- A proximity mine that does a large amount of piercing damage in a radius when triggered.\",\"\\nInventable ammo: Heat-seeking Rocket-propelled Grenade -- A guided rocket that does a large amount of heat damage in a radius.\")", "where": "manual [grenadelauncher] entrypc"}
+{"sid": 1602, "en": "\"Nitro Splicer\"", "where": "manual [grenadier] friendlyname"}
+{"sid": 1603, "en": "(\"Nitro Splicers are so-named because of the grenades they use in combat.  Some use conventional frag grenades, while others use incendiary grenades.\",\"\\n\"Splicer\" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.\")", "where": "manual [grenadier] entry"}
+{"sid": 1604, "en": "\"Gatherer's Garden\"", "where": "manual [growthstation] friendlyname"}
+{"sid": 1605, "en": "(\"A Gatherer's Garden is where you spend your ADAM to improve your character.\",\"\\nEach Gatherer's Garden offers upgrades to your maximum Health and EVE, as well as additional slots in which you can install Plasmids and Gene Tonics.\",\"\\nMost Gatherer's Gardens also offer specific Plasmids and Tonics.  Some of these are new, and others are upgrades of existing powers. \",\"\\nAt any specific Gatherer's Garden, each item for sale may only be purchased once.\")", "where": "manual [growthstation] entry"}
+{"sid": 1606, "en": "\"Security System\"", "where": "manual [hackingsecurity] topictype"}
+{"sid": 1607, "en": "\"Hacking Security\"", "where": "manual [hackingsecurity] friendlyname"}
+{"sid": 1608, "en": "(\"\\nHacking a Security Camera or a Turret makes it react to other creatures as intruders.  It will no longer care about you.\",\"\\nHacking a Security Bot makes it an ally, which will then follow you around and attack your enemies.\")", "where": "manual [hackingsecurity] entry"}
+{"sid": 1609, "en": "\"Health Stations\"", "where": "manual [health] friendlyname"}
+{"sid": 1610, "en": "(\"Health stations cost a significant amount of money but completely refill your health bar when used.\",\"\\nSuccessfully hacking a health station lowers the price of healing, and will cause that particular station to deal damage to Splicers who try to use it.\",\"\\nDestroying a Health Station may cause some First Aid Kits to spill out, but the station itself will become unusable.\")", "where": "manual [health] entry"}
+{"sid": 1611, "en": "\"Exploding Buck\"", "where": "manual [highexplosivebuckshot] friendlyname"}
+{"sid": 1612, "en": "(\"Exploding Buck is the Inventable ammunition for the shotgun.\",\"\\nThis powerful buckshot explodes on contact with a target, dealing extra damage to all targets and sometimes setting them on fire.\")", "where": "manual [highexplosivebuckshot] entry"}
+{"sid": 1613, "en": "\"Electric Buck\"", "where": "manual [ionicbuckshot] friendlyname"}
+{"sid": 1614, "en": "(\"Electric Buck is the advanced ammunition for the shotgun.\",\"\\nElectric buckshot is particularly effective against targets vulnerable to electricity.\")", "where": "manual [ionicbuckshot] entry"}
+{"sid": 1615, "en": "\"Electric Gel\"", "where": "manual [ionicchemical] friendlyname"}
+{"sid": 1616, "en": "(\"Electric Gel is the inventable ammunition for the chemical thrower.\",\"\\nElectric Gel deals electric damage to targets, and may send them into shocked convulsions.  It is also good for temporarily disabling machines.\")", "where": "manual [ionicchemical] entry"}
+{"sid": 1617, "en": "\"Diaries\"", "where": "manual [log] friendlyname"}
+{"sid": 1618, "en": "(\"Diaries are messages recorded by the people of Rapture, either as notes for themselves or as messages for other residents.\",\"\\nHold <img src=Button_A> to play the last diary you picked up.  You can access a full list of diary messages from the HELP menu, from which you can play back diaries that you've previously acquired.\")", "where": "manual [log] entry"}
+{"sid": 1619, "en": "(\"Diaries are messages recorded by the people of Rapture, either as notes for themselves or as messages for other residents.\",\"\\nPress <Mapping=PlayOldestUnreadLog> to play the last diary you picked up.  You can access a full list of diary messages from the MESSAGES tab, from which you can play back diaries that you've previously acquired.\")", "where": "manual [log] entrypc"}
+{"sid": 1620, "en": "\"Machine Gun\"", "where": "manual [machinegun] friendlyname"}
+{"sid": 1621, "en": "(\"Press and hold <img src=Button_RT> to fire.\",\"\\nFires a rapid spray of bullets. Very effective against groups or at close range.\",\"\\nBase ammo: Machine Gun Rounds -- Small amount of piercing damage.\",\"\\nAdvanced ammo: Antipersonnel Auto Rounds -- Small amount of antipersonnel damage.\",\"\\nInventable ammo: Armor-piercing Auto Rounds -- Small amount of armor-piercing damage.\")", "where": "manual [machinegun] entry"}
+{"sid": 1622, "en": "(\"Press <Mapping=Fire> to fire.\",\"\\nFires a rapid spray of bullets. Very effective against groups or at close range.\",\"\\nBase ammo: Machine Gun Rounds -- Small amount of piercing damage.\",\"\\nAdvanced ammo: Antipersonnel Auto Rounds -- Small amount of antipersonnel damage.\",\"\\nInventable ammo: Armor-piercing Auto Rounds -- Small amount of armor-piercing damage.\")", "where": "manual [machinegun] entrypc"}
+{"sid": 1623, "en": "\"Armor-piercing Auto Rounds\"", "where": "manual [machinegunarmorpiercingbullet] friendlyname"}
+{"sid": 1624, "en": "(\".45 caliber armor-piercing rounds are the Inventable ammunition for the machine gun.\",\"\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.\")", "where": "manual [machinegunarmorpiercingbullet] entry"}
+{"sid": 1625, "en": "\"Machine Gun Rounds\"", "where": "manual [machinegunbullet] friendlyname"}
+{"sid": 1626, "en": "(\".45 caliber rounds are the base ammunition for the machine gun.\",\"\\nThese bullets will do the job you want, if the job is spraying death at your enemies.\")", "where": "manual [machinegunbullet] entry"}
+{"sid": 1627, "en": "\"Antipersonnel Auto Rounds\"", "where": "manual [machinegunfrozenbullet] friendlyname"}
+{"sid": 1628, "en": "(\".45 caliber antipersonnel rounds are the advanced ammunition for the machine gun.\",\"\\nThese bullets are specially designed to neutralize non-armored targets -- like Splicers.\")", "where": "manual [machinegunfrozenbullet] entry"}
+{"sid": 1629, "en": "\"Machines\"", "where": "manual [machines] friendlyname"}
+{"sid": 1630, "en": "(\"Machines in BioShock do various things.\")", "where": "manual [machines] entry"}
+{"sid": 1631, "en": "\"First Aid Kit\"", "where": "manual [medhypo] friendlyname"}
+{"sid": 1632, "en": "(\"A First Aid Kit instantly restores some of your health when used, filling up some or all of your red health bar depending on how badly you've been hurt.\",\"\\nThe number of First Aid Kits you have remaining is displayed along with the red bar at the top of the screen.  Press <img src=Button_B> to use a First Aid Kit at any time.\")", "where": "manual [medhypo] entry"}
+{"sid": 1633, "en": "(\"A First Aid Kit instantly restores some of your health when used, filling up some or all of your red health bar depending on how badly you've been hurt.\",\"\\nThe number of First Aid Kits you have remaining is displayed along with the red bar at the top of the screen.\\nPress <Mapping=MedHypo> to use a First Aid Kit at any time.\")", "where": "manual [medhypo] entrypc"}
+{"sid": 1634, "en": "\"Thuggish Splicer\"", "where": "manual [meleethug] friendlyname"}
+{"sid": 1635, "en": "(\"Thuggish Splicers rely on brute force, bashing their enemies with heavy metal pipes.  Keep them at a distance!\",\"\\n\"Splicer\" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.\")", "where": "manual [meleethug] entry"}
+{"sid": 1636, "en": "\"Money\"", "where": "manual [money] friendlyname"}
+{"sid": 1637, "en": "(\"Money is used primarily to purchase items at Vending Machines, but it can also be used to automatically succeed at hacking, get health from Health Stations, and turn off Security Alarms at Security Shutdown Panels.  There may be other uses for money as well.\")", "where": "manual [money] entry"}
+{"sid": 1638, "en": "\"Physical Gene Tonics\"", "where": "manual [physicalplasmidoverview] friendlyname"}
+{"sid": 1639, "en": "(\"Physical Tonics alter your genes to improve your physical abilities.  Like all Gene Tonics, Physical Tonics are PASSIVE, meaning they have their effect automatically when installed.\",\"\\nYou can increase the number of Physical Tonics available to you at once, by buying Physical Tonic Slots at a Gatherer's Garden using ADAM from LITTLE SISTERS.\",\"\\nIf you install multiple versions of a Physical Tonic, their effects will be cumulative.\")", "where": "manual [physicalplasmidoverview] entry"}
+{"sid": 1640, "en": "\"Pistol\"", "where": "manual [pistol] friendlyname"}
+{"sid": 1641, "en": "(\"Press <img src=Button_RT> to fire.\",\"\\nBase ammo: .38 caliber rounds -- Moderate amount of piercing damage.\",\"\\nAdvanced ammo: .38 caliber armor-piercing rounds -- Moderate amount of armor-piercing damage.\",\"\\nInventable ammo: .38 caliber antipersonnel rounds -- Moderate amount of antipersonnel damage.\")", "where": "manual [pistol] entry"}
+{"sid": 1642, "en": "(\"Press <Mapping=Fire> to fire.\",\"\\nBase ammo: .38 caliber rounds -- Moderate amount of piercing damage.\",\"\\nAdvanced ammo: .38 caliber armor-piercing rounds -- Moderate amount of armor-piercing damage.\",\"\\nInventable ammo: .38 caliber antipersonnel rounds -- Moderate amount of antipersonnel damage.\")", "where": "manual [pistol] entrypc"}
+{"sid": 1643, "en": "\"Gene Bank\"", "where": "manual [plasmidequip] friendlyname"}
+{"sid": 1644, "en": "(\"A Gene Bank is used for swapping out PLASMIDS and GENE TONICS and replacing them with others.  Any PLASMID or GENE TONIC you've collected thus far will be available for swapping.  You can also use the Gene Bank simply to review your collection of PLASMIDS and GENE TONICS.\",\"\\nThere are four different tracks: Plasmids, Physical Tonics, Engineering Tonics, and Combat Tonics.  To review your Plasmids and Tonics or to swap one in or out, first select the track you're interested in.\",\"\\nNext, select the Plasmid or Tonic that you'd like to swap out.  Finally, review your list of collected Plasmids or Tonics for that track, and select the one you'd like to swap in.  You can always reinstall the one you just removed, if you still like that one best.\")", "where": "manual [plasmidequip] entry"}
+{"sid": 1645, "en": "\"Gene Tonics Unlocked!\"", "where": "manual [plasmidpack1] topictype"}
+{"sid": 1646, "en": "(\"\\nNEW FROM RYAN INDUSTRIES! \",\"\\nHaving concluded clinical trials on four new Genetic Improvements, Ryan Industries is proud to announce the general release of their newest products: \",\"\\nMachine Buster\",\"Vending Expert\",\"Sonic Boom\",\"EVE Saver\",\"\\nLook for them at a Gatherer's Garden near you!\")", "where": "manual [plasmidpack1] entry"}
+{"sid": 1647, "en": "\"Pep Bar\"", "where": "manual [powerbar] friendlyname"}
+{"sid": 1648, "en": "(\"A tasty Pep Bar will replenish small amounts of Health and EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [powerbar] entry"}
+{"sid": 1649, "en": "\"Reward from Tenenbaum\"", "where": "manual [present] friendlyname"}
+{"sid": 1650, "en": "(\"These pink teddy bears contain gifts for saving Little Sisters, placed on Tenenbaum's behalf.\")", "where": "manual [present] entry"}
+{"sid": 1651, "en": "\"Big Daddy\"", "where": "manual [protector] friendlyname"}
+{"sid": 1652, "en": "(\"Big Daddies are the powerful bodyguards of the Little Sisters.  When the Little Sisters are threatened, the Big Daddy will defend her with all of his formidable strength.\",\"\\nThere are two kinds of Big Daddies: the Bouncer, who has a powerful punch, and the Rosie, who fires hot chunks of metal from a rivet gun.\")", "where": "manual [protector] entry"}
+{"sid": 1653, "en": "\"Proximity Mine\"", "where": "manual [proximitygrenade] friendlyname"}
+{"sid": 1654, "en": "(\"Proximity Mines are the advanced ammunition for the grenade launcher.\",\"\\nThese are effectively used as land-mines, staying primed and ready until an unwitting victim walks too close.\")", "where": "manual [proximitygrenade] entry"}
+{"sid": 1655, "en": "\"Heat-seeking RPG\"", "where": "manual [rpg] friendlyname"}
+{"sid": 1656, "en": "(\"Heat-seeking RPGs are the Inventable ammunition for the grenade launcher.\",\"\\nThese homing missiles are the perfect solution for moving targets, delivering a devastating payload even around corners!\")", "where": "manual [rpg] entry"}
+{"sid": 1657, "en": "(\"The Radio is the means by which your friend Atlas communicates with you inside Rapture.\")", "where": "manual [radio] entry"}
+{"sid": 1658, "en": "\"Leadhead Splicer\"", "where": "manual [rangedaggressor] friendlyname"}
+{"sid": 1659, "en": "(\"Leadhead Splicers use pistols or tommy guns as their weapons of choice.  You'll recognize them by the flying lead.\",\"\\n\"Splicer\" is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.\")", "where": "manual [rangedaggressor] entry"}
+{"sid": 1660, "en": "\"Research\"", "where": "manual [research] friendlyname"}
+{"sid": 1661, "en": "(\"You can research enemies and gain a variety of bonuses by using the Research Camera.\",\"The Camera is equipped and used like a weapon, and takes Film as \"ammunition\".\",\"Better quality pictures advance your research more -- keep your subject well-centered and at a pleasing distance.\",\"Quality is also increased for action shots and pictures with multiple subjects.\",\"Pictures are worth less if the subject is dead, or you're taking multiple photos of the same creature.\",\"Each type of enemy has a unique set of bonuses. Research as many as you can!\")", "where": "manual [research] entry"}
+{"sid": 1662, "en": "\"Research Camera\"", "where": "manual [researchcamera] friendlyname"}
+{"sid": 1663, "en": "(\"Press <img src=Button_RT> to take pictures.\",\"\\nUsed to take pictures of the various creatures of Rapture.\",\"\\nTaking enough pictures will give you various bonuses against the type of creature you're photographing.\",\"\\nThe Research Camera requires film, in the same way that weapons require ammunition.\")", "where": "manual [researchcamera] entry"}
+{"sid": 1664, "en": "(\"Press <Mapping=Fire> to take pictures.\",\"\\nUsed to take pictures of the various creatures of Rapture.\",\"\\nTaking enough pictures will give you various bonuses against the type of creature you're photographing.\",\"\\nThe Research Camera requires film, in the same way that weapons require ammunition.\")", "where": "manual [researchcamera] entrypc"}
+{"sid": 1665, "en": "\"Vita-Chamber\"", "where": "manual [resurrection] friendlyname"}
+{"sid": 1666, "en": "(\"If you are killed by the hostile denizens of Rapture, you will be revived live and whole at the last Vita-Chamber you passed.  Some of your health will be restored, and you will always have at least a small amount of EVE.\",\"\\nVita-Chambers work automatically -- there is no need to use or activate them.\")", "where": "manual [resurrection] entry"}
+{"sid": 1667, "en": "\"Incendiary Bolt\"", "where": "manual [searingbolt] friendlyname"}
+{"sid": 1668, "en": "(\"Incendiary Bolts are the advanced ammunition for the crossbow.\",\"\\nThese bolts are particularly effective against targets vulnerable to fire.\")", "where": "manual [searingbolt] entry"}
+{"sid": 1669, "en": "\"Bot Shutdown Panel\"", "where": "manual [security] friendlyname"}
+{"sid": 1670, "en": "(\"Bot Shutdown Panels are used to cancel active Security Alarms and shut down any Security Bots that have been summoned by the alarm.  Using a Bot Shutdown Panel costs 20 dollars.\")", "where": "manual [security] entry"}
+{"sid": 1671, "en": "\"Security Bots\"", "where": "manual [securitybot] friendlyname"}
+{"sid": 1672, "en": "(\"Security Bots are the muscle of the security system.  When an alarm sounds they will go to the location where the camera last saw you.  You can hide from them, but cameras will tell them where you are if you are seen again during an active alarm.\",\"\\nIf you cancel an alarm early with a Security Shutdown Panel, the bot is instantly shut down and goes into a dormant state.\",\"\\nWhen dormant, bots can be hacked.  If you successfully hack a dormant Security Bot, it will reactivate and follow you around, helping fight your enemies.\",\"\\nHacked Security Bots will not attack your enemies unprovoked, but will join in attacking any target you yourself have attacked.\")", "where": "manual [securitybot] entry"}
+{"sid": 1673, "en": "\"Security Camera\"", "where": "manual [securitycamera] friendlyname"}
+{"sid": 1674, "en": "(\"Security Cameras are the eyes of the security system.  If you are spotted by a Security Camera and stay in its field of vision for a few seconds, it will sound an alarm and summon Security Bots to attack.\",\"\\nIf you successfully hack a Security Camera, it will ignore you and start looking for enemies.  If an enemy stays in its field of vision for long enough, the alarm will sound and Security Bots will come to attack it!\")", "where": "manual [securitycamera] entry"}
+{"sid": 1675, "en": "\"Security System Overview\"", "where": "manual [securityoverview] friendlyname"}
+{"sid": 1676, "en": "(\"When a Security Camera emits a bright cone of white light, it has caught a glimpse of you and is trying to focus on you. If you stay in its field of view for a few seconds it will see you clearly and sound an alarm.  If you duck out of sight before the light turns red, the camera will soon return to its unalerted state.\",\"\\nWhile the alarm is on, Security Bots will seek you out and try to kill you.  Alarms typically last for a while, but can be manually turned off at a Security Shutdown Panel.  If you shut off the system at a Shutdown Panel the bots go dormant and can then be hacked.  When the alarm ends, any active Security Bots fly away.\",\"\\nCameras can be destroyed with your weapons. Armor-Piercing or Electrical attacks are most effective.  The Security Bullseye Plasmid can turn Security Cameras to your advantage, so you may want to think twice about destroying them!\",\"\\nSecurity systems are localized within relatively small regions.\")", "where": "manual [securityoverview] entry"}
+{"sid": 1677, "en": "\"Shotgun\"", "where": "manual [shotgun] friendlyname"}
+{"sid": 1678, "en": "(\"Press <img src=Button_RT> to fire.\",\"\\nFires a wide burst of pellets, most effective at short range.\",\"\\nBase ammo: 00 Buck -- Moderate amount of piercing damage.\",\"\\nAdvanced ammo: Electric Buck -- Moderate amount of electrical damage.\",\"\\nInventable ammo: Exploding Buck -- Large amount of combined piercing and heat damage.\")", "where": "manual [shotgun] entry"}
+{"sid": 1679, "en": "(\"Press <Mapping=Fire> to fire.\",\"\\nFires a wide burst of pellets, most effective at short range.\",\"\\nBase ammo: 00 Buck -- Moderate amount of piercing damage.\",\"\\nAdvanced ammo: Electric Buck -- Moderate amount of electrical damage.\",\"\\nInventable ammo: Exploding Buck -- Large amount of combined piercing and heat damage.\")", "where": "manual [shotgun] entrypc"}
+{"sid": 1680, "en": "\"Steel-Tip Bolt\"", "where": "manual [standardbolt] friendlyname"}
+{"sid": 1681, "en": "(\"Steel-Tip Bolts are the base ammunition for the crossbow.\",\"\\nThese bolts fly true even at long ranges.\")", "where": "manual [standardbolt] entry"}
+{"sid": 1682, "en": "\"00 Buck\"", "where": "manual [standardbuckshot] friendlyname"}
+{"sid": 1683, "en": "(\"00 Buck is the base ammunition for the shotgun.\",\"\\nThis basic buckshot for the shotgun provides a devastating blast at short range.\")", "where": "manual [standardbuckshot] entry"}
+{"sid": 1684, "en": "\"Pistol Rounds\"", "where": "manual [standardbullet] friendlyname"}
+{"sid": 1685, "en": "(\".38 caliber rounds are the base ammunition for the pistol.\",\"\\nThese bullets are a reliable way to deal moderate damage to almost anything.\")", "where": "manual [standardbullet] entry"}
+{"sid": 1686, "en": "\"Trap Bolt\"", "where": "manual [trapbolt] friendlyname"}
+{"sid": 1687, "en": "(\"Trap Bolts are the Inventable ammunition for the crossbow.\",\"\\nThese ingenious bolts shoot out an electrified tripwire when fired into a wall.\")", "where": "manual [trapbolt] entry"}
+{"sid": 1688, "en": "\"Turrets\"", "where": "manual [turret] friendlyname"}
+{"sid": 1689, "en": "(\"Security turrets are gun emplacements that protect areas of Rapture.  They will attack you on sight regardless of whether a security alarm is sounding.\",\"\\nTurrets can be hacked when they are unaware of you, or when Shocked or Frozen.  When you successfully hack a turret, it will thereafter ignore you and attack your enemies instead.\")", "where": "manual [turret] entry"}
+{"sid": 1690, "en": "\"Creme-filled Cake\"", "where": "manual [twinkie] friendlyname"}
+{"sid": 1691, "en": "(\"This delicious creme-filled cake will give you a small amount of Health.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [twinkie] entry"}
+{"sid": 1692, "en": "\"Using Your Active Plasmid.\"", "where": "manual [usingabilities] friendlyname"}
+{"sid": 1693, "en": "(\"While in Plasmid Mode, press <img src=Button_LT> to use your current ability.\")", "where": "manual [usingabilities] entry"}
+{"sid": 1694, "en": "(\"While in Plasmid Mode, press <Mapping=Fire> to use your current ability.\")", "where": "manual [usingabilities] entrypc"}
+{"sid": 1695, "en": "\"Vending Machines\"", "where": "manual [vending] friendlyname"}
+{"sid": 1696, "en": "(\"A Vending Machine offers a variety of items for sale, often including ammunition, first aid kits and EVE hypos.  Each machine will offer a different selection of items.\",\"\\nMost Vending Machines have items at the bottom that will only become available if you successfully hack the machine.  A successful hack will also reduce the prices of all available goods.\")", "where": "manual [vending] entry"}
+{"sid": 1697, "en": "\"Vodka\"", "where": "manual [vodka] friendlyname"}
+{"sid": 1698, "en": "(\"A bottle of vodka will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [vodka] entry"}
+{"sid": 1699, "en": "\"Weapon Upgrade Machines\"", "where": "manual [weaponupgrade] friendlyname"}
+{"sid": 1700, "en": "(\"The Power to the People machines allow you to upgrade your weapons.  Each such machine can only be used ONE time, to acquire ONE of the listed upgrades.  There are two upgrades for each weapon.\")", "where": "manual [weaponupgrade] entry"}
+{"sid": 1701, "en": "\"Combat Gene Tonics\"", "where": "manual [weaponsplasmidoverview] friendlyname"}
+{"sid": 1702, "en": "(\"Combat Tonics alter your genes to improve your abilities in combat.  Like all Gene Tonics, Combat Tonics are PASSIVE, meaning they have their effect automatically when installed.\",\"\\nYou can increase the number of Combat Tonics available to you at once, by buying Combat Tonic Slots at a Gatherer's Garden using ADAM from LITTLE SISTERS.\",\"\\nIf you install multiple versions of a Combat Tonic, their effects will be cumulative.\")", "where": "manual [weaponsplasmidoverview] entry"}
+{"sid": 1703, "en": "\"Whiskey\"", "where": "manual [whiskey] friendlyname"}
+{"sid": 1704, "en": "(\"A bottle of Old Tom Whiskey will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [whiskey] entry"}
+{"sid": 1705, "en": "\"Wine\"", "where": "manual [wine] friendlyname"}
+{"sid": 1706, "en": "(\"A bottle of Merlot will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [wine] entry"}
+{"sid": 1707, "en": "\"Wrench\"", "where": "manual [wrench] friendlyname"}
+{"sid": 1708, "en": "(\"Press <img src=Button_RT> to swing.\",\"\\nDoes a small amount of bludgeoning damage.\",\"\\nDoes bonus damage if your target has been Stunned with electricity.\")", "where": "manual [wrench] entry"}
+{"sid": 1709, "en": "(\"Press <Mapping=Fire> to swing.\",\"\\nDoes a small amount of bludgeoning damage.\",\"\\nDoes bonus damage if your target has been Stunned with electricity.\")", "where": "manual [wrench] entrypc"}
+{"sid": 1710, "en": "\"Bandages\"", "where": "manual [bandages] friendlyname"}
+{"sid": 1711, "en": "(\"Applying a roll of bandages to your wounds will provide a modest boost in Health.  They are used immediately when picked up.\")", "where": "manual [bandages] entry"}
+{"sid": 1712, "en": "\"Brandy\"", "where": "manual [brandy] friendlyname"}
+{"sid": 1713, "en": "(\"A bottle of brandy will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [brandy] entry"}
+{"sid": 1714, "en": "\"Chips\"", "where": "manual [chips] friendlyname"}
+{"sid": 1715, "en": "(\"A bag of delicious potato chips will give you a small amount of Health.  Like all food and drink, they are consumed immediately when picked up.\")", "where": "manual [chips] entry"}
+{"sid": 1716, "en": "\"Cigarettes\"", "where": "manual [cigarettes] friendlyname"}
+{"sid": 1717, "en": "(\"A pack of cigarettes will give you a very small boost of EVE.  WARNING:  May cause health complications. \",\"\\nThey are consumed immediately when picked up.\")", "where": "manual [cigarettes] entry"}
+{"sid": 1718, "en": "\"Safes\"", "where": "manual [safe] friendlyname"}
+{"sid": 1719, "en": "(\"Safes are securely-locked containers.  The only way to open them is to hack them, but they always contain valuable items.\",\"\\nSafes typically present the most difficult hacks in the world of Rapture.\")", "where": "manual [safe] entry"}
+{"sid": 1720, "en": "\"Scotch\"", "where": "manual [scotch] friendlyname"}
+{"sid": 1721, "en": "(\"A bottle of scotch will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.\")", "where": "manual [scotch] entry"}
+{"sid": 1722, "en": "\"Sonic Boom 2\"", "where": "shockdesignerclasses [airblasttwoability] friendlyname"}
+{"sid": 1723, "en": "\"An EVE hypo immediately restores your EVE to your current maximum capacity.\"", "where": "shockdesignerclasses [bioammohypo] description"}
+{"sid": 1724, "en": "\"Is your old Static Discharge not slowing them down enough? Upgrade to new Static Discharge Two, today! (A Ryan Industries gene tonic.)\"", "where": "shockdesignerclasses [chargedburststwo] flavordescription"}
+{"sid": 1725, "en": "\"You emit a huge burst of ELECTRICITY when struck, damaging all around you.\"", "where": "shockdesignerclasses [chargedburststwo] description"}
+{"sid": 1726, "en": "\"Static Discharge 2\"", "where": "shockdesignerclasses [chargedburststwo] friendlyname"}
+{"sid": 1727, "en": "\"Electro Bolt 3\"", "where": "shockdesignerclasses [electricboltthreeability] friendlyname"}
+{"sid": 1728, "en": "\"Electro Bolt 2\"", "where": "shockdesignerclasses [electricbolttwoability] friendlyname"}
+{"sid": 1729, "en": "\"Temporary Electro Bolt\"", "where": "shockdesignerclasses [electricboltzeroability] friendlyname"}
+{"sid": 1730, "en": "\"Everyone has a hidden weakness -- but with Photographer's Eye Two, they won't stay hidden for long!\"", "where": "shockdesignerclasses [eyefordetailtwo] flavordescription"}
+{"sid": 1731, "en": "\"Greatly increases RESEARCH scores from taking pictures.\"", "where": "shockdesignerclasses [eyefordetailtwo] description"}
+{"sid": 1732, "en": "\"Photographer's Eye 2\"", "where": "shockdesignerclasses [eyefordetailtwo] friendlyname"}
+{"sid": 1733, "en": "\"\\n\\nCurrent speed: {GroundSpeed_Bonus,0} units/s\"", "where": "shockdesignerclasses [fasttwitchtwo] currenteffectstring"}
+{"sid": 1734, "en": "\"Tired of being outrun by your neighbor with SportBoost installed? Get new SportBoost Two, and outrun HIM!\"", "where": "shockdesignerclasses [fasttwitchtwo] flavordescription"}
+{"sid": 1735, "en": "\"You move and SWING the wrench MUCH FASTER.\"", "where": "shockdesignerclasses [fasttwitchtwo] description"}
+{"sid": 1736, "en": "\"SportBoost 2\"", "where": "shockdesignerclasses [fasttwitchtwo] friendlyname"}
+{"sid": 1737, "en": "\"The latest in the Extra Nutrition line makes food taste twice as good as it used to. Try it today!\"", "where": "shockdesignerclasses [healthyconsumerthree] flavordescription"}
+{"sid": 1738, "en": "\"You gain a great deal of HEALTH from SNACKS and BANDAGES.\"", "where": "shockdesignerclasses [healthyconsumerthree] description"}
+{"sid": 1739, "en": "\"Extra Nutrition 3\"", "where": "shockdesignerclasses [healthyconsumerthree] friendlyname"}
+{"sid": 1740, "en": "\"Winter Blast 3\"", "where": "shockdesignerclasses [icicleassaultthreeability] friendlyname"}
+{"sid": 1741, "en": "\"Winter Blast 2\"", "where": "shockdesignerclasses [icicleassaulttwoability] friendlyname"}
+{"sid": 1742, "en": "\"Incinerate! 3\"", "where": "shockdesignerclasses [incinerationthreeability] friendlyname"}
+{"sid": 1743, "en": "\"Incinerate! 2\"", "where": "shockdesignerclasses [incinerationtwoability] friendlyname"}
+{"sid": 1744, "en": "\"Temporary Incinerate!\"", "where": "shockdesignerclasses [incinerationzeroability] friendlyname"}
+{"sid": 1745, "en": "\"Insect Swarm 3\"", "where": "shockdesignerclasses [insectswarmthreeability] friendlyname"}
+{"sid": 1746, "en": "\"Insect Swarm 2\"", "where": "shockdesignerclasses [insectswarmtwoability] friendlyname"}
+{"sid": 1747, "en": "\"Lockbox\"", "where": "shockdesignerclasses [lockbox] friendlyname"}
+{"sid": 1748, "en": "\"A first aid kit contains a variety of healing agents designed to regenerate tissue at the genetic level.  \"", "where": "shockdesignerclasses [medhypo] description"}
+{"sid": 1749, "en": "\"When your opponent has Wrench Jockey, how can you hope to beat him in a fight? By installing new Wrench Jockey Two, of course! Don't get caught with last year's model, upgrade today!\"", "where": "shockdesignerclasses [meleemastertwo] flavordescription"}
+{"sid": 1750, "en": "\"Greatly increases WRENCH damage.\"", "where": "shockdesignerclasses [meleemastertwo] description"}
+{"sid": 1751, "en": "\"Wrench Jockey 2\"", "where": "shockdesignerclasses [meleemastertwo] friendlyname"}
+{"sid": 1752, "en": "\"Your enemies have been upgrading their security -- so YOU need to upgrade your hacking ability! Get Security Expert Two, the latest from HackSmart.\"", "where": "shockdesignerclasses [securitysystemsexperttwo] flavordescription"}
+{"sid": 1753, "en": "\"Greatly reduces DIFFICULTY when HACKING turrets, bots and cameras.\"", "where": "shockdesignerclasses [securitysystemsexperttwo] description"}
+{"sid": 1754, "en": "\"Security Expert 2\"", "where": "shockdesignerclasses [securitysystemsexperttwo] friendlyname"}
+{"sid": 1755, "en": "\"Cyclone Trap 2\"", "where": "shockdesignerclasses [springboardtraptwoability] friendlyname"}
+{"sid": 1756, "en": "\"Hypnotize Big Daddy 2\"", "where": "shockdesignerclasses [summonprotectortwoability] friendlyname"}
+{"sid": 1757, "en": "\"Key to the 13th Muse\"", "where": "shockdesignerclasses [13thmusekey] friendlyname"}
+{"sid": 1758, "en": "\"A bottle of absinthe will restore a small amount of Health, but drain a small amount of EVE.\"", "where": "shockdesignerclasses [absinthe] description"}
+{"sid": 1759, "en": "\"Moonbeam Absinthe\"", "where": "shockdesignerclasses [absinthe] friendlyname"}
+{"sid": 1760, "en": "\"Drink\"", "where": "shockdesignerclasses [absinthepickup] useverbtext"}
+{"sid": 1761, "en": "\"Lysergic Acid\"", "where": "shockdesignerclasses [acidvial] friendlyname"}
+{"sid": 1762, "en": "\"Lysergic Acid Solution\"", "where": "shockdesignerclasses [acidvialbpickup] friendlyname"}
+{"sid": 1763, "en": "\"Sonic Boom not strong enough to push people around any more? Try our new version, with even more BOOM! Sonic Boom 2 -- when you need that extra push.\"", "where": "shockdesignerclasses [airblasttwo] flavordescription"}
+{"sid": 1764, "en": "\"Hurls creatures and objects BACK with a POWERFUL BLAST of force.\"", "where": "shockdesignerclasses [airblasttwo] description"}
+{"sid": 1765, "en": "\"Are your hacks still being interrupted by Alarms? Then you need Alarm Expert Two, today! (A HackSmart gene tonic.)\"", "where": "shockdesignerclasses [alarmexperttwo] flavordescription"}
+{"sid": 1766, "en": "\"4 fewer ALARM tiles when HACKING.\"", "where": "shockdesignerclasses [alarmexperttwo] description"}
+{"sid": 1767, "en": "\"Alarm Expert 2\"", "where": "shockdesignerclasses [alarmexperttwo] friendlyname"}
+{"sid": 1768, "en": "\"Alcohol\"", "where": "shockdesignerclasses [alcoholcomponent] friendlyname"}
+{"sid": 1769, "en": "(\"Everything all right there? Sounds like the whole world's coming apart!\")", "where": "shockdesignerclasses [all_at_comingapart] entry"}
+{"sid": 1770, "en": "\"Rapture\"", "where": "shockdesignerclasses [all_at_comingapart] relevantlevel"}
+{"sid": 1771, "en": "\"Atlas\"", "where": "shockdesignerclasses [all_at_comingapart] creatorfriendlyname"}
+{"sid": 1772, "en": "\"World Coming Apart?\"", "where": "shockdesignerclasses [all_at_comingapart] friendlyname"}
+{"sid": 1773, "en": "(\"That door just needs some juice and she'll open right up. Hit her with the electro bolt.\")", "where": "shockdesignerclasses [all_at_hitwithelectro] entry"}
+{"sid": 1774, "en": "\"Hit Door With ElectroBolt\"", "where": "shockdesignerclasses [all_at_hitwithelectro] friendlyname"}
+{"sid": 1775, "en": "(\"Now go on, son. Hit the door with the electro bolt...you wanna live down here?\")", "where": "shockdesignerclasses [all_at_hitwithelectrob] entry"}
+{"sid": 1776, "en": "\"Go On, Hit Door\"", "where": "shockdesignerclasses [all_at_hitwithelectrob] friendlyname"}
+{"sid": 1777, "en": "(\"Sounds like nasty things are stirring. You keep a watch out, now.\")", "where": "shockdesignerclasses [all_at_nastythingsstirring] entry"}
+{"sid": 1778, "en": "\"Nasty Things Stirring\"", "where": "shockdesignerclasses [all_at_nastythingsstirring] friendlyname"}
+{"sid": 1779, "en": "(\"So here's the deal. You're gonna put the genetic key you just fished off the human golf ball into that machine. When that happens, I'm gonna run this place, tits to toes. Then I'm gonna have you waxed. Now pop that key in, would you kindly. You been a pal, but you know what they say about mixing business and friendship. Always leaves a bad taste.\")", "where": "shockdesignerclasses [all_at_outrouseb] entry"}
+{"sid": 1780, "en": "\"The Genetic Key\"", "where": "shockdesignerclasses [all_at_outrouseb] friendlyname"}
+{"sid": 1781, "en": "(\"They're all dying. For months, they are fine, and then...poof. And from what? Influenza. The goddamned flu. The little things are virtually indestructible. A bullet, they heal. Fire, they heal. But if they catch the bug, boom, they are gone in days. Something about the implantation process. Only one of them remains, und she must be resistant to this particular strain. This one little girl. One set of genes. Even if all the others die, it will be enough to save the program from extinction.\")", "where": "shockdesignerclasses [all_tn_gathererflu] entry"}

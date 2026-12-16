@@ -1,0 +1,891 @@
+{"sid": 2673, "en": "(\"What are you waiting for? Fitzpatrick can't hold that pose forever!\")", "where": "shockdesignerclasses [rec_co_takepicfitztwo] entry"}
+{"sid": 2674, "en": "\"Can't Hold That Pose\"", "where": "shockdesignerclasses [rec_co_takepicfitztwo] friendlyname"}
+{"sid": 2675, "en": "(\"That was bracing. Take a photo of him, and place it in the quadtych. I'm feeling full, like an expectant mama.\")", "where": "shockdesignerclasses [rec_co_takepicrod] entry"}
+{"sid": 2676, "en": "\"Take Finnegan's Picture\"", "where": "shockdesignerclasses [rec_co_takepicrod] friendlyname"}
+{"sid": 2677, "en": "(\"The Wild Bunny by Sander Cohen: I want to take the ears off, but I can't. I hop, and when I hop, I never get off the ground. It's my curse, my eternal curse! I want to take the ears off but I can't! It's my curse! It's my fucking curse! I want to take the ears off! Please! Take them off! Please!\")", "where": "shockdesignerclasses [rec_co_taketheearsoff] entry"}
+{"sid": 2678, "en": "\"The Wild Bunny\"", "where": "shockdesignerclasses [rec_co_taketheearsoff] friendlyname"}
+{"sid": 2679, "en": "(\"You flutter all around the Fort, taking life as you go. You're not a moth...you're an angel. I've never painted an angel...maybe I should....\")", "where": "shockdesignerclasses [rec_co_takinglives] entry"}
+{"sid": 2680, "en": "\"Taking Lives\"", "where": "shockdesignerclasses [rec_co_takinglives] friendlyname"}
+{"sid": 2681, "en": "(\"Ah, that's better...Atlas, Ryan, Atlas, Ryan, duh duh duh, duh duh dudg... Time was you could get something decent on the radio. The artist has a duty to seduce the ear and delight the spirit ...so say goodbye to those two blowhards and hello, to an evening with Sander Cohen!\")", "where": "shockdesignerclasses [rec_co_thatsbetter] entry"}
+{"sid": 2682, "en": "\"That's Better\"", "where": "shockdesignerclasses [rec_co_thatsbetter] friendlyname"}
+{"sid": 2683, "en": "(\"For example, I test you, little moth, but for a reason. I test all my disciples. Some shine like galaxies..and some...some burn like a moth at the flame! Come now...into my home. \")", "where": "shockdesignerclasses [rec_co_theaterambush] entry"}
+{"sid": 2684, "en": "\"Test All My Disciples\"", "where": "shockdesignerclasses [rec_co_theaterambush] friendlyname"}
+{"sid": 2685, "en": "(\"That's three of four...what's that look- you don't like it, do you? I don't need to be judged by you...by anyone...screw you! Screw all you fucking Doubters!!! Here's what I say to all of you!!!!\")", "where": "shockdesignerclasses [rec_co_threeoffour] entry"}
+{"sid": 2686, "en": "\"Screw All You Doubters\"", "where": "shockdesignerclasses [rec_co_threeoffour] friendlyname"}
+{"sid": 2687, "en": "(\"Yes! Now put the picture in the frame! Let's see what we've got here!\")", "where": "shockdesignerclasses [rec_co_uploadfin] entry"}
+{"sid": 2688, "en": "\"Put Picture In Frame\"", "where": "shockdesignerclasses [rec_co_uploadfin] friendlyname"}
+{"sid": 2689, "en": "(\"Do you see it? When I am dust, this is what they'll point to! My quadtych! My masterpiece. Go ahead, don't be afraid, touch it...\")", "where": "shockdesignerclasses [rec_co_uploadpicfitz] entry"}
+{"sid": 2690, "en": "\"Touch The Quadtych\"", "where": "shockdesignerclasses [rec_co_uploadpicfitz] friendlyname"}
+{"sid": 2691, "en": "(\"WELCOME - to - Fort - Frolic! \")", "where": "shockdesignerclasses [rec_co_welcome] entry"}
+{"sid": 2692, "en": "\"Welcome!\"", "where": "shockdesignerclasses [rec_co_welcome] friendlyname"}
+{"sid": 2693, "en": "(\"Watch yourself, you clumsy sow...that's...my...work!\")", "where": "shockdesignerclasses [rec_co_whatyourself] entry"}
+{"sid": 2694, "en": "\"Watch Yourself!\"", "where": "shockdesignerclasses [rec_co_whatyourself] friendlyname"}
+{"sid": 2695, "en": "(\"(His music starts playing over your radio. He hums along with it))\")", "where": "shockdesignerclasses [rec_co_humming] entry"}
+{"sid": 2696, "en": "\"Interruption\"", "where": "shockdesignerclasses [rec_co_humming] friendlyname"}
+{"sid": 2697, "en": "(\"That creepy Dr. Tenenbaum promised me it wasn't gonna be a real pregnancy, they'd just take the egg out once Mr. Ryan and I had...I needed the money so bad...But I know Mr. Ryan's gonna suss it out, gonna know I wasn't being careful...gonna know I sold the...Mr. Ryan's gonna be so mad at me...\")", "where": "shockdesignerclasses [rec_jj_pregnancy] entry"}
+{"sid": 2698, "en": "\"Jasmine Jolene\"", "where": "shockdesignerclasses [rec_jj_pregnancy] creatorfriendlyname"}
+{"sid": 2699, "en": "\"Pregnancy\"", "where": "shockdesignerclasses [rec_jj_pregnancy] friendlyname"}
+{"sid": 2700, "en": "(\"Fontaine knew our blokes were coming. We were done over. Them splicers come screaming out the woodwork. Burping fire, spitting ice...demons out of the Bible they were. Never seen nothing like it. It wasn't a business he was building, it was an army. \")", "where": "shockdesignerclasses [rec_md_doneover] entry"}
+{"sid": 2701, "en": "\"Fontaine's Army\"", "where": "shockdesignerclasses [rec_md_doneover] friendlyname"}
+{"sid": 2702, "en": "(\"The good people of Rapture didn't sign up to see us government-types shutting down shops, killing their owners ...even with a ponce like Fontaine. But he brung it upon himself. 'Stead of copping it on the chin, bugger gets it into his 'ead that he's gonna go down guns blazing. Who does he think he is? John bloody Wayne? We can get on top of this. We can. Here's what we do: we find Fontaine's will and make what was his go to where it was intended - and not into the pockets of us that put 'im into the ground.\")", "where": "shockdesignerclasses [rec_md_gunsblazing] entry"}
+{"sid": 2703, "en": "\"Guns Blazing\"", "where": "shockdesignerclasses [rec_md_gunsblazing] friendlyname"}
+{"sid": 2704, "en": "(\"I just got the word to put the bump on Anna Culpepper. This isn't some gangster or hard-nosed political operative. We're talking about a dizzy twist what wrote a song or two that got under Ryan's wig. \")", "where": "shockdesignerclasses [rec_pd_bumpculpepper] entry"}
+{"sid": 2705, "en": "\"Bump Culpepper?\"", "where": "shockdesignerclasses [rec_pd_bumpculpepper] friendlyname"}
+{"sid": 2706, "en": "(\"I worked the meatball beat in Little Italy, and even I'm shocked at the cold blood that oozes out of these artistic types. This broad Culpepper and that fruitjob Cohen are in some kind of feud, and Cohen's lookin' for MY security detail to pick sides. The next thing I know I get called into Ryan's office to talk about the whole mess. Goddamn nutjob artist.\")", "where": "shockdesignerclasses [rec_pd_meatballbeat] entry"}
+{"sid": 2707, "en": "\"Artists' Feud\"", "where": "shockdesignerclasses [rec_pd_meatballbeat] friendlyname"}
+{"sid": 2708, "en": "(\"You think you gonna finish me in here, you old fruit? The other saps you tossed in this meat locker all panicked like rabbits. I just watched and waited. And when they started to kick, I started to scavenge. Made myself a little splicer cocktail I did. If you can't come in from the cold, then you gotta grow ice over your heart. And the iceman cometh, Sander baby. The iceman fucking cometh.\")", "where": "shockdesignerclasses [rec_po_hallucination] entry"}
+{"sid": 2709, "en": "\"The Iceman Cometh\"", "where": "shockdesignerclasses [rec_po_hallucination] friendlyname"}
+{"sid": 2710, "en": "(\"You know what? Art...music...poetry...It's all grift. Cohen's got Ryan wrapped around his lil' pinky...and why? Because he tells him what he wants to hear. 'Rise, Rapture, Rise!' Nuts! That stuff was stale before it came out Cohen's pen. I'm through with the whole pinata. Let's see that old fruit try an' keep me here...\")", "where": "shockdesignerclasses [rec_pq_art] entry"}
+{"sid": 2711, "en": "\"Rodriguez\"", "where": "shockdesignerclasses [rec_pq_art] creatorfriendlyname"}
+{"sid": 2712, "en": "\"It's All Grift\"", "where": "shockdesignerclasses [rec_pq_art] friendlyname"}
+{"sid": 2713, "en": "(\"My collection is almost complete. Then we'll see who the REAL artist is down here. \")", "where": "shockdesignerclasses [rec_pr_collection] entry"}
+{"sid": 2714, "en": "\"Recreation\"", "where": "shockdesignerclasses [rec_pr_collection] relevantlevel"}
+{"sid": 2715, "en": "\"Cobb\"", "where": "shockdesignerclasses [rec_pr_collection] creatorfriendlyname"}
+{"sid": 2716, "en": "(\"You wanna lock us in, old man? Oh, that's fine with Cobbsie. I used to love you. I used you to think you were a musical genius. You know why? Because you paid my rent, you ancient hack! Come on to the record store, I'll show you what I think of your plinkity, plink, plink!\")", "where": "shockdesignerclasses [rec_pr_gorecordstore] entry"}
+{"sid": 2717, "en": "\"Come To The Record Store\"", "where": "shockdesignerclasses [rec_pr_gorecordstore] friendlyname"}
+{"sid": 2718, "en": "\"When you stand still, your body regenerates 0.12 EVE per second.\\n\\nEveryone wishes they had more EVE, and now you can replenish your supply without lifting a finger.  With EVE Regen spliced, you'll regain EVE without even trying.  Stop.  Think.  Regenerate!\"", "where": "shockdesignerclasses [rechargeabletwo] description"}
+{"sid": 2719, "en": "\"EVE Regeneration v.2\"", "where": "shockdesignerclasses [rechargeabletwo] friendlyname"}
+{"sid": 2720, "en": "\"Record Player\"", "where": "shockdesignerclasses [recordplayer] friendlyname"}
+{"sid": 2721, "en": "\"When you recycle, the ADAM you earn is increased by 30%.\\n\\nWho in Rapture doesn't find themselves with an unwanted surplus now and again?  When turning your excess baggage to ADAM, splice in Recycling Expert and marvel at the bounty of ADAM you'll receive.\"", "where": "shockdesignerclasses [recyclingexperttwo] description"}
+{"sid": 2722, "en": "\"Recycling Expert v.2\"", "where": "shockdesignerclasses [recyclingexperttwo] friendlyname"}
+{"sid": 2723, "en": "\"Refrigerator\"", "where": "shockdesignerclasses [redfridge] friendlyname"}
+{"sid": 2724, "en": "(\"I bribed one of the gorillas at the gate to let me in. It's awful in here...to my right, I can see a dead woman lying in the street...everybody's just walking by her, like she isn't there. But I noticed something, spray-painted everywhere...'Atlas lives.' I don't know what it means, but something tells me it's important to these people...\")", "where": "shockdesignerclasses [res_cf_lives] entry"}
+{"sid": 2725, "en": "\"Olympus Heights -- Apollo Square\"", "where": "shockdesignerclasses [res_cf_lives] relevantlevel"}
+{"sid": 2726, "en": "\"Atlas Lives\"", "where": "shockdesignerclasses [res_cf_lives] friendlyname"}
+{"sid": 2727, "en": "(\"We went on a raid outside the wire today. We snagged 31 rounds of buckshot, 4 frag grenades, a shotgun, and 34 Adam. We lost McGee, Epstein and Vallette. We got one of those goddamn Big Daddies in the bargain, though. It was something awful what they had to do to that little girl to get the Adam, but we didn't start this thing. Ryan did. I can't wait to tell Atlas. He'll be so pleased...\")", "where": "shockdesignerclasses [res_cf_raid] entry"}
+{"sid": 2728, "en": "\"Today's Raid\"", "where": "shockdesignerclasses [res_cf_raid] friendlyname"}
+{"sid": 2729, "en": "(\"I was so angry when I came down here, but...my god...I had no idea...there's armed men all over the place...I saw a woman climb over the fence trying to escape...one of Ryan's guards pointed at her, and she lit on fire...just like that. What's happening here?\")", "where": "shockdesignerclasses [res_cf_soangry] entry"}
+{"sid": 2730, "en": "\"What's Happening Here?\"", "where": "shockdesignerclasses [res_cf_soangry] friendlyname"}
+{"sid": 2731, "en": "(\"The people here have grown to trust me...Ryan's mistress, and still they take me in! They finally brought me to Atlas. Without him, the people of 'pollo Square would give up. I asked him if he was going to lead the people in some kind of uprising against Ryan. He sighed and said, 'I am not a liberator. Liberators do not exist. These people will liberate themselves.' I thought Andrew Ryan was a great man. I was a fool. \")", "where": "shockdesignerclasses [res_cf_theytrustme] entry"}
+{"sid": 2732, "en": "\"Meeting Atlas\"", "where": "shockdesignerclasses [res_cf_theytrustme] friendlyname"}
+{"sid": 2733, "en": "(\"When will you ever learn to take instruction? I'm coming down there, little moth...coming down to teach you to dance.\")", "where": "shockdesignerclasses [res_co_comingdown] entry"}
+{"sid": 2734, "en": "\"Coming Down\"", "where": "shockdesignerclasses [res_co_comingdown] friendlyname"}
+{"sid": 2735, "en": "(\"I hear your wings flapping in my home...flip flap flip flap flip flap. Come into the light, little moth, come in... \")", "where": "shockdesignerclasses [res_co_inmyhome] entry"}
+{"sid": 2736, "en": "\"Hear Your Wings\"", "where": "shockdesignerclasses [res_co_inmyhome] friendlyname"}
+{"sid": 2737, "en": "(\"I see you're still testing your wings, little moth. Stay and enjoy the dance, if you wish...but don't dare rattle their rhythm. \")", "where": "shockdesignerclasses [res_co_stayifyouwish] entry"}
+{"sid": 2738, "en": "\"Stay If You Wish\"", "where": "shockdesignerclasses [res_co_stayifyouwish] friendlyname"}
+{"sid": 2739, "en": "(\"Made Ryan good and mad when I started playing the charity angle. Fontaine's Home for the Poor. 'Fore I knew it, I was calling myself Atlas and leading an army. Ryan and his precious Rapture. You don't have to build a city to make people worship you...just make the chumps believe they're worth a nickel.\")", "where": "shockdesignerclasses [res_ft_charity] entry"}
+{"sid": 2740, "en": "\"Charity Angle\"", "where": "shockdesignerclasses [res_ft_charity] friendlyname"}
+{"sid": 2741, "en": "(\"I'm gonna miss this place. Rapture was a candy store for a guy like me. Guys who thought they knew it all. Dames who thought they'd SEEN it all. Give me a smart mark over a dumb one every time.\")", "where": "shockdesignerclasses [res_ft_explaina] entry"}
+{"sid": 2742, "en": "\"Give Me A Smart Mark\"", "where": "shockdesignerclasses [res_ft_explaina] friendlyname"}
+{"sid": 2743, "en": "(\"You think you're some kind of hero? I ordered you up from Suchong like a Chinese dinner, a little from column A, a little from column B. What do you plan on going back to? Your fake family? Your phony dreams? Putting you out of your misery will be the nicest thing anyone's ever done for you.\")", "where": "shockdesignerclasses [res_ft_hammera] entry"}
+{"sid": 2744, "en": "\"Some Kind Of Hero?\"", "where": "shockdesignerclasses [res_ft_hammera] friendlyname"}
+{"sid": 2745, "en": "(\"I don't like this any more than you do, kid. But you gotta understand where I'm coming from... I've got twelve years down here...big investment. Man can't walk away from a long con like that...\")", "where": "shockdesignerclasses [res_ft_hammerb] entry"}
+{"sid": 2746, "en": "\"A Big Investment\"", "where": "shockdesignerclasses [res_ft_hammerb] friendlyname"}
+{"sid": 2747, "en": "(\"Kills me to turn my fist to you, but business is business. Don't let it get you down...won't make a difference when this whole place is fish food.\")", "where": "shockdesignerclasses [res_ft_hammerc] entry"}
+{"sid": 2748, "en": "\"Won't Make A Difference\"", "where": "shockdesignerclasses [res_ft_hammerc] friendlyname"}
+{"sid": 2749, "en": "(\"Hate to see you this way, kid. Hell, I was there when you were born. You ever have a dog you gotta put down? Breaks your heart.\")", "where": "shockdesignerclasses [res_ft_hammerd] entry"}
+{"sid": 2750, "en": "\"Breaks The Heart\"", "where": "shockdesignerclasses [res_ft_hammerd] friendlyname"}
+{"sid": 2751, "en": "(\"Whoops! It's not looking too good for you there. You're almost out of stuff. Sorry about that. But I can't have you running around here with a full tank. If it's any consolation, I don't bother icing people who I don't consider a threat.\")", "where": "shockdesignerclasses [res_ft_hammere] entry"}
+{"sid": 2752, "en": "\"Not Looking Too Good\"", "where": "shockdesignerclasses [res_ft_hammere] friendlyname"}
+{"sid": 2753, "en": "(\"Ryan's flesh and blood. Why'd I go to the trouble? Otherwise, you'd have been cut in two by the first security bot you crossed paths with. But not Ryan...he made it so his security would recognize his genetic structure. With half his genes, you ain't immune, but you got just enough to throw them metallic mooks off their game.\")", "where": "shockdesignerclasses [res_ft_hammerf] entry"}
+{"sid": 2754, "en": "\"Ryan's Flesh And Blood\"", "where": "shockdesignerclasses [res_ft_hammerf] friendlyname"}
+{"sid": 2755, "en": "(\"Adam's the ultimate score, kid. No more grifts. No more scams. A monopoly on Adam makes Standard Oil look like the Piggly Wiggly. All that's left is burying the bodies...and when they're already six miles under the Atlantic, you got one helluva head start!\")", "where": "shockdesignerclasses [res_ft_hammerg] entry"}
+{"sid": 2756, "en": "\"The Ultimate Score\"", "where": "shockdesignerclasses [res_ft_hammerg] friendlyname"}
+{"sid": 2757, "en": "(\"That's it, kid. You're busto. My new friends will catch up with you soon... ah, kid... I hope they make it quick...\")", "where": "shockdesignerclasses [res_ft_hammerh] entry"}
+{"sid": 2758, "en": "\"I Hope They Make It Quick\"", "where": "shockdesignerclasses [res_ft_hammerh] friendlyname"}
+{"sid": 2759, "en": "(\"And now you've got hooked up with Tenenbaum, huh, kid? She's a regular Mother Goose. All right, fun's fun, kid, but now...go get stepped on by a Big Daddy, would you kindly?\")", "where": "shockdesignerclasses [res_ft_introe1a] entry"}
+{"sid": 2760, "en": "\"Go Get Stepped On\"", "where": "shockdesignerclasses [res_ft_introe1a] friendlyname"}
+{"sid": 2761, "en": "(\"Huh? I says, would you kindly go get stepped on by a Big Daddy?\")", "where": "shockdesignerclasses [res_ft_introe2a] entry"}
+{"sid": 2762, "en": "\"Huh?\"", "where": "shockdesignerclasses [res_ft_introe2a] friendlyname"}
+{"sid": 2763, "en": "(\"Ah. Seems like Mother Goose has been playing around in your egg salad. If you won't dance to that tune, I got others. 'Code Yellow'.\")", "where": "shockdesignerclasses [res_ft_introe3a] entry"}
+{"sid": 2764, "en": "\"Code Yellow\"", "where": "shockdesignerclasses [res_ft_introe3a] friendlyname"}
+{"sid": 2765, "en": "(\"I just told your brain to tell your heart to stop beating. Not right off the bat, mind you. The heart's a stubborn muscle. But it ain't that stubborn.\")", "where": "shockdesignerclasses [res_ft_introf] entry"}
+{"sid": 2766, "en": "\"A Stubborn Muscle\"", "where": "shockdesignerclasses [res_ft_introf] friendlyname"}
+{"sid": 2767, "en": "(\"Frank Fontaine: Never play a man for the short con when you can play 'em for the long one. Atlas is the longest con of all. Ryan wanted Frank Fontaine dead, I just gave him what he wanted. As Atlas, I got a new face, a clean record, and a fresh start. Now it's time to take back Rapture and-<p>    Diane McClintock: ...Ryan did. I can't wait to tell Atlas. He'll be so pleased...<p>    Frank Fontaine: Uhh, Miss McClintock...what are you doing here? Let me just turn this off...\")", "where": "shockdesignerclasses [res_ft_longcon] entry"}
+{"sid": 2768, "en": "\"The Longest Con\"", "where": "shockdesignerclasses [res_ft_longcon] friendlyname"}
+{"sid": 2769, "en": "(\"Not so quick, kid. I still got enough of a leash on that brain of yours to keep you from getting any closer to my roost. \")", "where": "shockdesignerclasses [res_ft_notsoquick] entry"}
+{"sid": 2770, "en": "\"Not So Quick\"", "where": "shockdesignerclasses [res_ft_notsoquick] friendlyname"}
+{"sid": 2771, "en": "(\"You broke the spell?! But layin' all your chips on Mother Goose- it's not like you never been double-crossed before, you know what I'm sayin'? Hoof it to Point Prometheus. We'll discuss this like men. You, me, a submarine topside, and more Adam than you could possibly imagine...\")", "where": "shockdesignerclasses [res_ft_nowwhat] entry"}
+{"sid": 2772, "en": "\"Broke The Mind Control\"", "where": "shockdesignerclasses [res_ft_nowwhat] friendlyname"}
+{"sid": 2773, "en": "(\"What you take me for, some kind of mental incompetent? We tossed Mother Goose's roost the moment she decided to grow a conscience. You won't find nothing here, kid, 'cept maybe her memories. And trust me on this: you don't want 'em.\")", "where": "shockdesignerclasses [res_ft_ransack] entry"}
+{"sid": 2774, "en": "\"Tossed Tenenbaum's Roost\"", "where": "shockdesignerclasses [res_ft_ransack] friendlyname"}
+{"sid": 2775, "en": "(\"That Tenenbaum ain't what you think. Florence Nightengale, huh? That'll all come crashing down 'fore you can say canned tomatoes. I've seen good bunco, and I've seen great bunco, but when you waltz through Rapture and World War Two without even a scratch? You got more than leprechauns watching over you.\")", "where": "shockdesignerclasses [res_ft_reveal] entry"}
+{"sid": 2776, "en": "\"More Than Leprechauns\"", "where": "shockdesignerclasses [res_ft_reveal] friendlyname"}
+{"sid": 2777, "en": "(\"These sad saps. They come to Rapture, thinking they're gonna be captains of industry. But they all forget that somebody's gotta scrub the toilets. What an angle they gave me- I hand these mugs a cot and a bowl of soup, and they give me their lives. Who needs an army when I got Fontaine's Home for the Poor?\")", "where": "shockdesignerclasses [res_ft_sadsaps] entry"}
+{"sid": 2778, "en": "\"Sad Saps\"", "where": "shockdesignerclasses [res_ft_sadsaps] friendlyname"}
+{"sid": 2779, "en": "(\"When it was done with Culpepper, I left her as she was in the bathroom. I seen she had a blanket half-knitted by her bed. It was nice, you know, black and red, real pretty. So I took it, so I could, you know, have somebody finish it. So it could be of use to someone. It just didn't seem right to leave it lying there, lying there all by itself.\")", "where": "shockdesignerclasses [res_pd_artistwoman] entry"}
+{"sid": 2780, "en": "\"Artist Woman\"", "where": "shockdesignerclasses [res_pd_artistwoman] friendlyname"}
+{"sid": 2781, "en": "(\"All those years we thought we were making progress: with our Skinner boxes and our electric shocks... what a waste of time. Until Adam, you could no more domesticate a child than a boa constrictor... Fontaine gives Suchong history for child that he wants to imprint into child head. Kid not a person, he jukebox, ready to play whatever tune Fontaine wants to hear.\")", "where": "shockdesignerclasses [res_sg_aboutchild] entry"}
+{"sid": 2782, "en": "\"Fontaine's Human Jukebox\"", "where": "shockdesignerclasses [res_sg_aboutchild] friendlyname"}
+{"sid": 2783, "en": "(\"That's quite a little monster Fontaine's dug up. When she does speak, which is almost never, her accent is thick and grating. Her hair is filthy and she seems to wear the same mustard-stained jumper day after day. But I've got to hand it to Frank: Tenenbaum is the all-time diamond in the rough. No formal training, no experience... but put her in front of a gene sequence, and she's Mozart at the harpsichord. \")", "where": "shockdesignerclasses [res_sg_abouttenenbaum] entry"}
+{"sid": 2784, "en": "\"Mozart Of Genetics\"", "where": "shockdesignerclasses [res_sg_abouttenenbaum] friendlyname"}
+{"sid": 2785, "en": "(\"Fontaine's become some kind of boogeyman in Rapture, that myth gives him power. But peel back flim-flam and the humbug, he's just another con man. And like all con men, he worries he'll end up on the wrong side of grift. That's why he commissioned Lot 192 - the antidote to the mental control plasmid. Fontaine said I better not tell anybody about the antidote, not even Tenenbaum. And Suchong is inclined to listen. \")", "where": "shockdesignerclasses [res_sg_firstquesttarget] entry"}
+{"sid": 2786, "en": "\"Mind Control Antidote\"", "where": "shockdesignerclasses [res_sg_firstquesttarget] friendlyname"}
+{"sid": 2787, "en": "(\"Suchong: Clinical Trial Protector System Plasmid Lot 255 Dr. Suchong/Client Ryan Industries. Very frustrating day. I can't seem to get the damn Big Daddies to imprint on the little brats. The protection bond is just not forming...<p>    Gatherer: Papa Suchong!<p>    Suchong: Get away...maybe if I modify the genetic sequence to...<p>    Gatherer: Papa Suchong!<p>    Suchong: Shoo...sequence to allow for...<p>    Gatherer: Papa Suchong! Papa Suchong!<p>    Suchong: Get away, you filthy little shit! ...What? What are you doing? Get back...get back!!! Argh!<p>\")", "where": "shockdesignerclasses [res_sg_protectionbond] entry"}
+{"sid": 2788, "en": "\"Protection Bond\"", "where": "shockdesignerclasses [res_sg_protectionbond] friendlyname"}
+{"sid": 2789, "en": "(\"Yes! The compound is taking hold. The effects of the mental suggestion are now gone, but there will certainly be side effects.\")", "where": "shockdesignerclasses [res_tn_findplasmiquik] entry"}
+{"sid": 2790, "en": "\"Survey The Damage\"", "where": "shockdesignerclasses [res_tn_findplasmiquik] friendlyname"}
+{"sid": 2791, "en": "(\"Now hold there for a moment...there is that drug again. Did we not see that at Fontaine's flat? We'll find some at Suchong's lab as well.\")", "where": "shockdesignerclasses [res_tn_findsome] entry"}
+{"sid": 2792, "en": "\"Drug At Suchong's Flat\"", "where": "shockdesignerclasses [res_tn_findsome] friendlyname"}
+{"sid": 2793, "en": "(\"We made your mind with many locks and keys. Fontaine has most of those keys, but not all. Suchong designed your mind, taught Fontaine to control you. You might find answers in Suchong's flat in Mercury Suites. \")", "where": "shockdesignerclasses [res_tn_firstquest] entry"}
+{"sid": 2794, "en": "\"Go To Suchong's Flat\"", "where": "shockdesignerclasses [res_tn_firstquest] friendlyname"}
+{"sid": 2795, "en": "(\"Once you are free of Fontaine's control, then you can have your revenge...and we can keep my Little Ones out of his filthy hands.\")", "where": "shockdesignerclasses [res_tn_firstquestb] entry"}
+{"sid": 2796, "en": "\"Out Of His Hands\"", "where": "shockdesignerclasses [res_tn_firstquestb] friendlyname"}
+{"sid": 2797, "en": "(\"Welcome back, child. Welcome to the city where you were born.\")", "where": "shockdesignerclasses [res_tn_introa] entry"}
+{"sid": 2798, "en": "\"Welcome Back\"", "where": "shockdesignerclasses [res_tn_introa] friendlyname"}
+{"sid": 2799, "en": "(\"You are angry at Fontaine, yes? Now you know the truth. You are his tool. Brought back to Rapture to save him.\")", "where": "shockdesignerclasses [res_tn_introb] entry"}
+{"sid": 2800, "en": "\"Angry At Fontaine\"", "where": "shockdesignerclasses [res_tn_introb] friendlyname"}
+{"sid": 2801, "en": "(\"So many innocents, and their blood is on your hands. I too know this shame. How will we ever account for our sins? But we must now set all of this aside, there is work to be done.\")", "where": "shockdesignerclasses [res_tn_introcevil] entry"}
+{"sid": 2802, "en": "\"Blood On Your Hands\"", "where": "shockdesignerclasses [res_tn_introcevil] friendlyname"}
+{"sid": 2803, "en": "(\"They say to save one life is to save the world entire. I made a place for the children here, but it is you who are their savior. Will you stop here, or will you deliver them from this terrible city at long last?\")", "where": "shockdesignerclasses [res_tn_introcgood] entry"}
+{"sid": 2804, "en": "\"Saved The Children\"", "where": "shockdesignerclasses [res_tn_introcgood] friendlyname"}
+{"sid": 2805, "en": "(\"While you sleep, I undo some of Fontaine's mental conditioning. His control is no longer complete, but he can still pull some very unpleasant strings.\")", "where": "shockdesignerclasses [res_tn_introd] entry"}
+{"sid": 2806, "en": "\"Mind Control Weakened\"", "where": "shockdesignerclasses [res_tn_introd] friendlyname"}
+{"sid": 2807, "en": "(\"You've committed many sins. But perhaps you can redeem yourself.\")", "where": "shockdesignerclasses [res_tn_introeevil] entry"}
+{"sid": 2808, "en": "\"Redeem Yourself\"", "where": "shockdesignerclasses [res_tn_introeevil] friendlyname"}
+{"sid": 2809, "en": "(\"You have saved many of my Little Ones. I owe you a debt.\")", "where": "shockdesignerclasses [res_tn_introegood] entry"}
+{"sid": 2810, "en": "\"I Owe You A Debt\"", "where": "shockdesignerclasses [res_tn_introegood] friendlyname"}
+{"sid": 2811, "en": "(\"It is too dangerous to re-engineer your plasmids in the state Fontaine has put you in. You'll just have to make do with what you have.\")", "where": "shockdesignerclasses [res_tn_makedo] entry"}
+{"sid": 2812, "en": "\"Making Do\"", "where": "shockdesignerclasses [res_tn_makedo] friendlyname"}
+{"sid": 2813, "en": "(\"Gut. Now go and pick up the trail in Mercury Suites. No doubt there we will find more of this Lot 192. \")", "where": "shockdesignerclasses [res_tn_morelot192a] entry"}
+{"sid": 2814, "en": "\"Head To Mercury Suites\"", "where": "shockdesignerclasses [res_tn_morelot192a] friendlyname"}
+{"sid": 2815, "en": "(\"I knew there was something to that. Always secrets with Suchong, always secrets. He must have this Lot 192 in his labs near Apollo Square. But, I once in secret stole a dose and brought it to my flat on the second floor. I never knew what it was for, but I figured if that bastard was doing something in the shadows, on this I keep my eye.\")", "where": "shockdesignerclasses [res_tn_secondquest] entry"}
+{"sid": 2816, "en": "\"Find Lot 192\"", "where": "shockdesignerclasses [res_tn_secondquest] friendlyname"}
+{"sid": 2817, "en": "(\"Always secrets when with Suchong, always secrets. He must have this Lot 192 in his labs near Apollo Square. I once stole a dose and brought it to my flat on the second floor, but those apes would have taken it back to Fontaine's penthouse upstairs. I never knew what Lot 192 was for, but if Suchong was doing something in secret, on this I keep my eye. \")", "where": "shockdesignerclasses [res_tn_secondquestb] entry"}
+{"sid": 2818, "en": "\"Suchong's Secrets\"", "where": "shockdesignerclasses [res_tn_secondquestb] friendlyname"}
+{"sid": 2819, "en": "(\"Good! Now you can use the gene bank again. It is time to, oh how do you say? To take the fight to that son of ze bitch.\")", "where": "shockdesignerclasses [res_tn_takethefight] entry"}
+{"sid": 2820, "en": "\"Take Fight To Fontaine\"", "where": "shockdesignerclasses [res_tn_takethefight] friendlyname"}
+{"sid": 2821, "en": "(\"Look at my home, torn apart by Fontaine and his pigs. Why? Who knows, but I am sure there is answer in Suchong's flat. You will not believe me, but there was a time when this was all so beautiful..\")", "where": "shockdesignerclasses [res_tn_tenenbaumhome] entry"}
+{"sid": 2822, "en": "\"Home Torn Apart\"", "where": "shockdesignerclasses [res_tn_tenenbaumhome] friendlyname"}
+{"sid": 2823, "en": "(\"Look at my home, torn apart by Fontaine and his pigs. No doubt he had the samples of Lot 192 taken to his penthouse. Entrance is in lobby, but the damn thing is always locked. You will not believe me, but there was a time when this place was all so beautiful..\")", "where": "shockdesignerclasses [res_tn_thirdquest] entry"}
+{"sid": 2824, "en": "\"Samples In Penthouse\"", "where": "shockdesignerclasses [res_tn_thirdquest] friendlyname"}
+{"sid": 2825, "en": "(\"Now you are having freedom. Suchong's drugs should have no hold on you. Take the bathysphere to Point Prometheus. It is time for this matter to be settled.\")", "where": "shockdesignerclasses [res_tn_thirdquestdone] entry"}
+{"sid": 2826, "en": "\"Freed From Drugs\"", "where": "shockdesignerclasses [res_tn_thirdquestdone] friendlyname"}
+{"sid": 2827, "en": "(\"Lot 192 has reorganized your entire plasmid structure. I should have known you would need a larger dosage. You'll have to locate another dosage to fully remove the effects.\")", "where": "shockdesignerclasses [res_tn_thirdquesthalf] entry"}
+{"sid": 2828, "en": "\"Need Another Dose\"", "where": "shockdesignerclasses [res_tn_thirdquesthalf] friendlyname"}
+{"sid": 2829, "en": "(\"Gut. Now go and find Suchong's lab in Artemis Suites. In there no doubt there will be more of this Lot 192.\")", "where": "shockdesignerclasses [res_tn_thirdquesthalfb] entry"}
+{"sid": 2830, "en": "\"To Suchong's Lab\"", "where": "shockdesignerclasses [res_tn_thirdquesthalfb] friendlyname"}
+{"sid": 2831, "en": "(\"Looks like things have gone busto between Fontaine and his little German beanpole. Why a guy like Fontaine would waste his time with that spooky Kraut when he could be gettin' the gravy from any dish he chooses is beyond the understanding of this paparazzi. Even reset the door code to 5744, maybe to be double-sure that beanpole don't sprout up in his yard again...\")", "where": "shockdesignerclasses [res_zi_fontcode] entry"}
+{"sid": 2832, "en": "\"Paparazzi\"", "where": "shockdesignerclasses [res_zi_fontcode] creatorfriendlyname"}
+{"sid": 2833, "en": "\"Fontaine's Breakup\"", "where": "shockdesignerclasses [res_zi_fontcode] friendlyname"}
+{"sid": 2834, "en": "\"Camera\"", "where": "shockdesignerclasses [researchcameraandfilm] friendlyname"}
+{"sid": 2835, "en": "\"Sewer Gate Control\"", "where": "shockdesignerclasses [resisewergatebutton] friendlyname"}
+{"sid": 2836, "en": "\"OPEN GATE\"", "where": "shockdesignerclasses [resisewergatebutton] useverbtext"}
+{"sid": 2837, "en": "\"Rubber Hose\"", "where": "shockdesignerclasses [rubberhosecomponent] friendlyname"}
+{"sid": 2838, "en": "(\"I really wound you up with that wife and child bit...Oh, me poor Moira...Ay, me wee baby Patrick. Maybe one day I'll get me a real family...they play well with the suckers.\")", "where": "shockdesignerclasses [sci_ft_betterorworse] entry"}
+{"sid": 2839, "en": "\"Point Prometheus -- Proving Grounds\"", "where": "shockdesignerclasses [sci_ft_betterorworse] relevantlevel"}
+{"sid": 2840, "en": "\"Moira and Patrick\"", "where": "shockdesignerclasses [sci_ft_betterorworse] friendlyname"}
+{"sid": 2841, "en": "(\"I remember when me and the Kraut put you in that sub. You were no more than two. You were my ace in the hole, but you were also the closest thing I ever had to a son. And that's why this hurts. Betrayal, kid. Life ain't strictly business. \")", "where": "shockdesignerclasses [sci_ft_final1a] entry"}
+{"sid": 2842, "en": "\"Ain't Strictly Business\"", "where": "shockdesignerclasses [sci_ft_final1a] friendlyname"}
+{"sid": 2843, "en": "(\"I had you built! I sent you top side! I called you back, showed you what you was, what you was capable of! Even that life you thought you had, that was something I dreamed up and had tattooed inside your head. Now, if you don't call that family, I don't know what is. And now-\")", "where": "shockdesignerclasses [sci_ft_final2a] entry"}
+{"sid": 2844, "en": "(\"You're playing a bad hand, kid! You're just too spliced to smell it! Roll on back to Mother Goose now, or everything's gonna go busto!\")", "where": "shockdesignerclasses [sci_ft_flee0a] entry"}
+{"sid": 2845, "en": "\"Playing A Bad Hand\"", "where": "shockdesignerclasses [sci_ft_flee0a] friendlyname"}
+{"sid": 2846, "en": "(\"All right, all right, you looking to slug it out? I'm game. But I've got all the Adam in the city, pal. And now, I'm jake to take her out for a spin... \")", "where": "shockdesignerclasses [sci_ft_gauntlettaunt1a] entry"}
+{"sid": 2847, "en": "\"Take Her Out For A Spin\"", "where": "shockdesignerclasses [sci_ft_gauntlettaunt1a] friendlyname"}
+{"sid": 2848, "en": "(\"(exhilarated) Don't know what I was thinking...never spliced up once the whole time I was down here in this aquarium...figured it was bad to mix business with pleasure, but, whew!!! Forget all the nose candy and floor polish I've been wasting time with- This stuff is the mother's milk...\")", "where": "shockdesignerclasses [sci_ft_gauntlettaunt2a] entry"}
+{"sid": 2849, "en": "\"The Mother's Milk\"", "where": "shockdesignerclasses [sci_ft_gauntlettaunt2a] friendlyname"}
+{"sid": 2850, "en": "(\"-Hah! That might be plenty for the working scrubs and the pencil-pushers, but I need more, more...I want to splice 'til there ain't nothing left to splice with!\")", "where": "shockdesignerclasses [sci_ft_gauntlettaunt3a] entry"}
+{"sid": 2851, "en": "\"Need More\"", "where": "shockdesignerclasses [sci_ft_gauntlettaunt3a] friendlyname"}
+{"sid": 2852, "en": "(\"I'd turn tail if I were you, kid. Ain't nothin' here for you but tears.\")", "where": "shockdesignerclasses [sci_ft_helmetshere] entry"}
+{"sid": 2853, "en": "\"Nothing But Tears\"", "where": "shockdesignerclasses [sci_ft_helmetshere] friendlyname"}
+{"sid": 2854, "en": "(\"That's it, kid. It's been a long road. You don't even remember most of it. Put you on a sub when you were just a sprout. \")", "where": "shockdesignerclasses [sci_ft_longroad] entry"}
+{"sid": 2855, "en": "\"A Long Road\"", "where": "shockdesignerclasses [sci_ft_longroad] friendlyname"}
+{"sid": 2856, "en": "(\"You know, you should be THANKING me! I brought you here! I showed you who you are! Nobody never told you nothing but lies till I come along!\")", "where": "shockdesignerclasses [sci_ft_taunt10a] entry"}
+{"sid": 2857, "en": "\"You Should Thank Me\"", "where": "shockdesignerclasses [sci_ft_taunt10a] friendlyname"}
+{"sid": 2858, "en": "(\"Shame things turned out this way, kid. You and me coulda run the table in this place. Now there's nothing left for you but a long cold nothing.\")", "where": "shockdesignerclasses [sci_ft_taunt1a] entry"}
+{"sid": 2859, "en": "\"Coulda Run The Table\"", "where": "shockdesignerclasses [sci_ft_taunt1a] friendlyname"}
+{"sid": 2860, "en": "(\"Look around you, kid. You think two-bit heroics count for a fig in this pit? You're staring down the puke stain of Ryan's busted dream. You think there's something worth saving down here? Then you deserve to gargle with the rest of these scrubs.\")", "where": "shockdesignerclasses [sci_ft_taunt2a] entry"}
+{"sid": 2861, "en": "\"Ryan's Busted Dream\"", "where": "shockdesignerclasses [sci_ft_taunt2a] friendlyname"}
+{"sid": 2862, "en": "(\"Has Mother Goose really got her hooks into you. You can knock Ryan all you want, but the old man was bingo on one point of fact: you won't even walk till somebody says 'go'!\")", "where": "shockdesignerclasses [sci_ft_taunt3a] entry"}
+{"sid": 2863, "en": "\"Hooks In You\"", "where": "shockdesignerclasses [sci_ft_taunt3a] friendlyname"}
+{"sid": 2864, "en": "(\"You think turning yourself into one of those tin men is a two-way street? The Kraut's holding auditions for the Frankenstein parade and you're first in line!\")", "where": "shockdesignerclasses [sci_ft_taunt4a] entry"}
+{"sid": 2865, "en": "\"The Frankenstein Parade\"", "where": "shockdesignerclasses [sci_ft_taunt4a] friendlyname"}
+{"sid": 2866, "en": "(\"I've got Rapture now! I've got the Adam now! You think that tin suit's even half enough to put the scare in me?\")", "where": "shockdesignerclasses [sci_ft_taunt6a] entry"}
+{"sid": 2867, "en": "\"Tin Suit\"", "where": "shockdesignerclasses [sci_ft_taunt6a] friendlyname"}
+{"sid": 2868, "en": "(\"Where you gonna go? Your life? Your family? They're a fairy-tale, kid. No more real than something you read about in the Saturday Evening Post. Poor bastard...a motherless freak whipped up in a half-baked science experiment.\")", "where": "shockdesignerclasses [sci_ft_taunt7a] entry"}
+{"sid": 2869, "en": "\"Poor Bastard\"", "where": "shockdesignerclasses [sci_ft_taunt7a] friendlyname"}
+{"sid": 2870, "en": "(\"You pushed me too far, kid. When you're cold and stiff, I'm going over to Mother Goose's house, and I'm going to take it apart piece by piece, and brat by brat. Consider it your legacy.\")", "where": "shockdesignerclasses [sci_ft_taunt8a] entry"}
+{"sid": 2871, "en": "\"Your Legacy\"", "where": "shockdesignerclasses [sci_ft_taunt8a] friendlyname"}
+{"sid": 2872, "en": "(\"Look around you! There's nothing to save! Rapture's a mausoleum, a god damn cemetery funhouse. And you and the Kraut is just ghosts...just a matter time till you realize it.\")", "where": "shockdesignerclasses [sci_ft_taunt9a] entry"}
+{"sid": 2873, "en": "\"Rapture's A Mausoleum\"", "where": "shockdesignerclasses [sci_ft_taunt9a] friendlyname"}
+{"sid": 2874, "en": "\"Temporary Generator Override\"", "where": "shockdesignerclasses [sci_generatorswitch] friendlyname"}
+{"sid": 2875, "en": "(\"I'll admit Fontaine showed some foresight when he built up the plasmid business, but the man really never understood sales. Hiding those little girls beneath a bushel. I've just seen the preliminary design work on the new plasmid machines, and they're exactly what I wanted. Mark my words- presented properly, those little sisters are marketing gold.\")", "where": "shockdesignerclasses [sci_ry_littlegirls] entry"}
+{"sid": 2876, "en": "\"Marketing Gold\"", "where": "shockdesignerclasses [sci_ry_littlegirls] friendlyname"}
+{"sid": 2877, "en": "(\"Could I have made mistakes? One does not build cities if one is guided by doubt. But can one govern in absolute certainty? I know that my beliefs have elevated me, just as I know that the things I have rejected would have destroyed me. But the city...it is collapsing before my...have I become so convinced by my own beliefs that I have stopped seeing the truth? Perhaps. But Atlas is out there, and he aims to destroy me, and destroy my city. To question is to surrender. I will not question.\")", "where": "shockdesignerclasses [sci_ry_mistakes] entry"}
+{"sid": 2878, "en": "\"Mistakes\"", "where": "shockdesignerclasses [sci_ry_mistakes] friendlyname"}
+{"sid": 2879, "en": "(\"Goddamnit! The Big Daddy boots need to be shipped here, not to damn library! What kind of idiots is Ryan hiring nowadays? This kind of bullshit never happen under Fontaine.\")", "where": "shockdesignerclasses [sci_sg_bootsmissinglog] entry"}
+{"sid": 2880, "en": "\"Missing Boots\"", "where": "shockdesignerclasses [sci_sg_bootsmissinglog] friendlyname"}
+{"sid": 2881, "en": "(\"Ryan sent over extra munitions. He must've suspected trouble. I've locked them up near the Protector Labs and set the code to 1921. I don't expect we'll ever be needing them though. Once Big Daddy is ready, nobody cross the Big Daddy.\")", "where": "shockdesignerclasses [sci_sg_extramunitions] entry"}
+{"sid": 2882, "en": "\"Extra Munitions\"", "where": "shockdesignerclasses [sci_sg_extramunitions] friendlyname"}
+{"sid": 2883, "en": "(\"Fontaine is dead. Hmmm. Bad for Fontaine. Good for Suchong. Play hard to get for a bit, then Mr. Ryan get hungry for me. Tenenbaum gone, Fontaine gone, Suchong only one who know all about Little Sisters. Like I said, this very good for Suchong.\")", "where": "shockdesignerclasses [sci_sg_goodforsuchong] entry"}
+{"sid": 2884, "en": "\"Changing Employers\"", "where": "shockdesignerclasses [sci_sg_goodforsuchong] friendlyname"}
+{"sid": 2885, "en": "(\"Fontaine scary son of a bitch, but Ryan cheap son of a bitch. You can no reuse protector suit. Take a man, graft skin and organs straight into suit, otherwise suit not work. Ryan say Big Daddy too expensive. Ryan can go suck egg.\")", "where": "shockdesignerclasses [sci_sg_oneusesuits] entry"}
+{"sid": 2886, "en": "\"Cheap Son Of A Bitch\"", "where": "shockdesignerclasses [sci_sg_oneusesuits] friendlyname"}
+{"sid": 2887, "en": "(\"War a terrible thing. Japanese kill every man in my city, except for Suchong. Suchong have opium. Very good opium. This war, terrible thing, too, but not for Suchong. Everyone scared now. Everyone need Adam. More than Little Sisters can make. Good news is war makes lots of corpses. Suchong knows way to recycle Adam from corpse. But can't send Little Sister out to street unprotected. Suchong must think on this.\")", "where": "shockdesignerclasses [sci_sg_opium] entry"}
+{"sid": 2888, "en": "\"Protecting Little Ones\"", "where": "shockdesignerclasses [sci_sg_opium] friendlyname"}
+{"sid": 2889, "en": "(\"Big Daddy make a terrible stink, very smelly. Maybe something can be done, but Little Sisters seem to like odor. Now we have to find recruits...you become Big Daddy, it's a one way street. But Ryan says, don't worry, recruits will be no problem. That Ryan- he's a good guy.\")", "where": "shockdesignerclasses [sci_sg_stink] entry"}
+{"sid": 2890, "en": "\"Protector Smell\"", "where": "shockdesignerclasses [sci_sg_stink] friendlyname"}
+{"sid": 2891, "en": "(\"Good. I hear the squawk of the voice box, and I can only imagine how you must smell with those awful pheromones. Once you find those Frankenstein boots, you will be ready.\")", "where": "shockdesignerclasses [sci_tn_almostready] entry"}
+{"sid": 2892, "en": "\"Need To Find Boots\"", "where": "shockdesignerclasses [sci_tn_almostready] friendlyname"}
+{"sid": 2893, "en": "(\"You see the Suit Control System? Sehr Gut. Get it. That is step one of turning you into one of those disgusting Big Daddys. The only way to get through that door Fontaine went through is to have a Little One open it for you. And they'll only trust you if you look like, sound like, and even smell like one of those big stinking brutes...\")", "where": "shockdesignerclasses [sci_tn_becomeaprotector] entry"}
+{"sid": 2894, "en": "\"Becoming A Big Daddy\"", "where": "shockdesignerclasses [sci_tn_becomeaprotector] friendlyname"}
+{"sid": 2895, "en": "(\"<concerned> The boots! I was sure the boots would be here! Schiesse!\")", "where": "shockdesignerclasses [sci_tn_bootsmissing] entry"}
+{"sid": 2896, "en": "\"Where Are The Boots?\"", "where": "shockdesignerclasses [sci_tn_bootsmissing] friendlyname"}
+{"sid": 2897, "en": "(\"<agitated> What is this you wait for? Go and get this idiot...\")", "where": "shockdesignerclasses [sci_tn_chase] entry"}
+{"sid": 2898, "en": "\"Get Fontaine!\"", "where": "shockdesignerclasses [sci_tn_chase] friendlyname"}
+{"sid": 2899, "en": "(\"There, you must use the needle of the Little Sister to drain Fontaine of his Adam...it is the only way to defeat him. \")", "where": "shockdesignerclasses [sci_tn_drainfontaine] entry"}
+{"sid": 2900, "en": "\"Draining Fontaine\"", "where": "shockdesignerclasses [sci_tn_drainfontaine] friendlyname"}
+{"sid": 2901, "en": "(\"<pleased> Gut, gut. Now you must go to the Autopsy Room and inject yourself.\")", "where": "shockdesignerclasses [sci_tn_enoughsamples] entry"}
+{"sid": 2902, "en": "(\"We bred Little Ones to imprint to certain smells, the pheromones. But this is not like putting on aftershave...you'll need three industrial applications of this stuff...and then the Little Ones will be drawn to you like a bee to honey... You will have to gather three pheromones here, so that you smell disgusting, just like a Big Daddy.\")", "where": "shockdesignerclasses [sci_tn_enteringgathererlabs] entry"}
+{"sid": 2903, "en": "\"Need Pheromones\"", "where": "shockdesignerclasses [sci_tn_enteringgathererlabs] friendlyname"}
+{"sid": 2904, "en": "(\"Here is where you be finding the voicebox to have sound like one of those Big Daddies. Repulsive creatures...\")", "where": "shockdesignerclasses [sci_tn_enteringplasmidlabs] entry"}
+{"sid": 2905, "en": "\"Voicebox In Plasmid Labs\"", "where": "shockdesignerclasses [sci_tn_enteringplasmidlabs] friendlyname"}
+{"sid": 2906, "en": "(\"After Ryan takes this place, here is where they build their filthy golems, their Frankensteins. <dark> Find the pieces of the suit. Guide the Little Ones.\")", "where": "shockdesignerclasses [sci_tn_enteringprotectorlabs] entry"}
+{"sid": 2907, "en": "\"Protector Labs\"", "where": "shockdesignerclasses [sci_tn_enteringprotectorlabs] friendlyname"}
+{"sid": 2908, "en": "(\"<sharp> No. Always trying the simple way, but it is not so simple is it? The Big Daddy, the suit, is, ah, it is- it's 'fused'. Once you become Big Daddy, you are always Big Daddy.. So.\")", "where": "shockdesignerclasses [sci_tn_explainnoscavengingsui] entry"}
+{"sid": 2909, "en": "(\"I can only be glad I am nowhere near you and that awful stink...why the Little Ones are drawn to the smell of those pheromones is beyond anything I can understand.\")", "where": "shockdesignerclasses [sci_tn_firstpheromonesplash] entry"}
+{"sid": 2910, "en": "\"Awful Stink\"", "where": "shockdesignerclasses [sci_tn_firstpheromonesplash] friendlyname"}
+{"sid": 2911, "en": "(\"Better for the girls to be with you, better with you than alone, alone in the crawling darkness.\")", "where": "shockdesignerclasses [sci_tn_gathererflavortext] entry"}
+{"sid": 2912, "en": "\"Better To Be With You\"", "where": "shockdesignerclasses [sci_tn_gathererflavortext] friendlyname"}
+{"sid": 2913, "en": "(\"Und bitte. It would mean very much to me if you will be gentle with the girls. Mein kleines maedchen.\")", "where": "shockdesignerclasses [sci_tn_gathererflavortext2a] entry"}
+{"sid": 2914, "en": "\"Mein Kleines Maedchen\"", "where": "shockdesignerclasses [sci_tn_gathererflavortext2a] friendlyname"}
+{"sid": 2915, "en": "(\"Only the Little Ones can open these doors. You must protect them. \")", "where": "shockdesignerclasses [sci_tn_gauntdoor] entry"}
+{"sid": 2916, "en": "\"Opening The Doors\"", "where": "shockdesignerclasses [sci_tn_gauntdoor] friendlyname"}
+{"sid": 2917, "en": "(\"Fontaine is nearby. You are reaching close now. \")", "where": "shockdesignerclasses [sci_tn_gauntfontaine] entry"}
+{"sid": 2918, "en": "\"Fontaine Is Near\"", "where": "shockdesignerclasses [sci_tn_gauntfontaine] friendlyname"}
+{"sid": 2919, "en": "(\"Watch out! For certain their harvesting will draw the attention of the splicers! \")", "where": "shockdesignerclasses [sci_tn_gauntharvest1a] entry"}
+{"sid": 2920, "en": "\"Splicer Attack!\"", "where": "shockdesignerclasses [sci_tn_gauntharvest1a] friendlyname"}
+{"sid": 2921, "en": "(\"Keep an eye opening for the splicers! \")", "where": "shockdesignerclasses [sci_tn_gauntharvest2a] entry"}
+{"sid": 2922, "en": "\"Another Splicer Attack!\"", "where": "shockdesignerclasses [sci_tn_gauntharvest2a] friendlyname"}
+{"sid": 2923, "en": "(\"Hurry! The harvesting will draw the attention of the splicers! \")", "where": "shockdesignerclasses [sci_tn_gauntharvest3a] entry"}
+{"sid": 2924, "en": "\"More Splicers!\"", "where": "shockdesignerclasses [sci_tn_gauntharvest3a] friendlyname"}
+{"sid": 2925, "en": "(\"Watch out! For certain more splicers will come now! \")", "where": "shockdesignerclasses [sci_tn_gauntharvest4a] entry"}
+{"sid": 2926, "en": "\"Splicer Ambush Again\"", "where": "shockdesignerclasses [sci_tn_gauntharvest4a] friendlyname"}
+{"sid": 2927, "en": "(\"She stops again?! More splicers will attack for certain! \")", "where": "shockdesignerclasses [sci_tn_gauntharvest5a] entry"}
+{"sid": 2928, "en": "\"Splicers Coming!\"", "where": "shockdesignerclasses [sci_tn_gauntharvest5a] friendlyname"}
+{"sid": 2929, "en": "(\"Splicers, here they come!\")", "where": "shockdesignerclasses [sci_tn_gauntharvest6a] entry"}
+{"sid": 2930, "en": "\"Splicers Still Coming!\"", "where": "shockdesignerclasses [sci_tn_gauntharvest6a] friendlyname"}
+{"sid": 2931, "en": "(\"Splicers!\")", "where": "shockdesignerclasses [sci_tn_gauntharvest7a] entry"}
+{"sid": 2932, "en": "(\"Watch out! The Little One is hurt!\")", "where": "shockdesignerclasses [sci_tn_gaunthurt1a] entry"}
+{"sid": 2933, "en": "\"Watch Out!\"", "where": "shockdesignerclasses [sci_tn_gaunthurt1a] friendlyname"}
+{"sid": 2934, "en": "(\"Careful! The Little One is in trouble!\")", "where": "shockdesignerclasses [sci_tn_gaunthurt2a] entry"}
+{"sid": 2935, "en": "\"Little One In Trouble\"", "where": "shockdesignerclasses [sci_tn_gaunthurt2a] friendlyname"}
+{"sid": 2936, "en": "(\"The Little One, watch out!\")", "where": "shockdesignerclasses [sci_tn_gaunthurt3a] entry"}
+{"sid": 2937, "en": "\"Watch Out for Little One!\"", "where": "shockdesignerclasses [sci_tn_gaunthurt3a] friendlyname"}
+{"sid": 2938, "en": "(\"No! You have lost her!\")", "where": "shockdesignerclasses [sci_tn_gauntkilled1a] entry"}
+{"sid": 2939, "en": "\"Lost her\"", "where": "shockdesignerclasses [sci_tn_gauntkilled1a] friendlyname"}
+{"sid": 2940, "en": "(\"What have you done? The Little One has fallen!\")", "where": "shockdesignerclasses [sci_tn_gauntkilled2a] entry"}
+{"sid": 2941, "en": "\"The Little One Has Fallen\"", "where": "shockdesignerclasses [sci_tn_gauntkilled2a] friendlyname"}
+{"sid": 2942, "en": "(\"No! You have let them take the Little One!\")", "where": "shockdesignerclasses [sci_tn_gauntkilled3a] entry"}
+{"sid": 2943, "en": "\"Taken Little One\"", "where": "shockdesignerclasses [sci_tn_gauntkilled3a] friendlyname"}
+{"sid": 2944, "en": "(\"If a Little One falls, you can call for another at a vent. But to lose even one is a sin. \")", "where": "shockdesignerclasses [sci_tn_gauntlose] entry"}
+{"sid": 2945, "en": "\"Call Another Little One\"", "where": "shockdesignerclasses [sci_tn_gauntlose] friendlyname"}
+{"sid": 2946, "en": "(\"Now you must find a vent and bring forth another Little One!\")", "where": "shockdesignerclasses [sci_tn_gauntnewgath] entry"}
+{"sid": 2947, "en": "\"Find Another Little One\"", "where": "shockdesignerclasses [sci_tn_gauntnewgath] friendlyname"}
+{"sid": 2948, "en": "(\"The Little Ones have prepared a present to thank you for your kindness to them. You will find it at any Gatherer's Garden machine.\")", "where": "shockdesignerclasses [sci_tn_gauntpresent] entry"}
+{"sid": 2949, "en": "\"A Present For You\"", "where": "shockdesignerclasses [sci_tn_gauntpresent] friendlyname"}
+{"sid": 2950, "en": "(\"The Little Ones will lead you to Fontaine...but you must protect them. \")", "where": "shockdesignerclasses [sci_tn_gauntprotect] entry"}
+{"sid": 2951, "en": "\"Must Protect Little Ones\"", "where": "shockdesignerclasses [sci_tn_gauntprotect] friendlyname"}
+{"sid": 2952, "en": "(\"Find a vent, and summon another Little One. \")", "where": "shockdesignerclasses [sci_tn_gauntvent] entry"}
+{"sid": 2953, "en": "\"Summon Another Little One\"", "where": "shockdesignerclasses [sci_tn_gauntvent] friendlyname"}
+{"sid": 2954, "en": "(\"You need to bring them out of hiding, and then they'll let you in the door. Go on, hit the vent with your wrench.\")", "where": "shockdesignerclasses [sci_tn_getagatherer] entry"}
+{"sid": 2955, "en": "\"Get Gatherer From Vent\"", "where": "shockdesignerclasses [sci_tn_getagatherer] friendlyname"}
+{"sid": 2956, "en": "(\"Was ist this you wait for? Go on, hit the vent with your wrench.\")", "where": "shockdesignerclasses [sci_tn_getagatherer2a] entry"}
+{"sid": 2957, "en": "\"Hit Vent With Wrench\"", "where": "shockdesignerclasses [sci_tn_getagatherer2a] friendlyname"}
+{"sid": 2958, "en": "(\"What are you waiting for!? Hit him with the needle!\")", "where": "shockdesignerclasses [sci_tn_hitneedledelay] entry"}
+{"sid": 2959, "en": "\"What Are You Waiting For?\"", "where": "shockdesignerclasses [sci_tn_hitneedledelay] friendlyname"}
+{"sid": 2960, "en": "(\"Go! Go now! Hit him with the needle!\")", "where": "shockdesignerclasses [sci_tn_hitwithneedle] entry"}
+{"sid": 2961, "en": "\"Use Needle On Fontaine\"", "where": "shockdesignerclasses [sci_tn_hitwithneedle] friendlyname"}
+{"sid": 2962, "en": "(\"Ach. Forget these boots. Just find the bodysuit und the helmet.\")", "where": "shockdesignerclasses [sci_tn_ignoreboots] entry"}
+{"sid": 2963, "en": "\"Forget The Boots\"", "where": "shockdesignerclasses [sci_tn_ignoreboots] friendlyname"}
+{"sid": 2964, "en": "(\"You must protect the Little Ones! They're not longer infused with Adam. They are as vulnerable as any child!\")", "where": "shockdesignerclasses [sci_tn_keepalive] entry"}
+{"sid": 2965, "en": "\"Protect The Little Ones!\"", "where": "shockdesignerclasses [sci_tn_keepalive] friendlyname"}
+{"sid": 2966, "en": "(\"<fatalistic tone of voice> Scheisse! You let him get away! I need a moment for thinking. Ah! Ach, of course! This will be no problem. Find a Big Daddy and search his body. I would suggest you to be finding a dead one.\")", "where": "shockdesignerclasses [sci_tn_lockedgathererdoor] entry"}
+{"sid": 2967, "en": "\"Find Dead Big Daddy\"", "where": "shockdesignerclasses [sci_tn_lockedgathererdoor] friendlyname"}
+{"sid": 2968, "en": "(\"You have enough of those now.\")", "where": "shockdesignerclasses [sci_tn_morethanenoughsamples] entry"}
+{"sid": 2969, "en": "\"More Than Enough Samples\"", "where": "shockdesignerclasses [sci_tn_morethanenoughsamples] friendlyname"}
+{"sid": 2970, "en": "(\"Was ist los? Why are these boots here? They should be in Failsafe Armored Escorts. Ach, no matter. Take them, take them. \")", "where": "shockdesignerclasses [sci_tn_mysteryboots] entry"}
+{"sid": 2971, "en": "\"Why Are The Boots Here?\"", "where": "shockdesignerclasses [sci_tn_mysteryboots] friendlyname"}
+{"sid": 2972, "en": "(\"Ah, Look at you. You look just the same as those...Ah...What things we have done...what things... Now the boots...\")", "where": "shockdesignerclasses [sci_tn_needboots] entry"}
+{"sid": 2973, "en": "\"Find Boots\"", "where": "shockdesignerclasses [sci_tn_needboots] friendlyname"}
+{"sid": 2974, "en": "(\"Gut. Now it is time to locate some pheromones to change your smell...and you also will need to locate those boots.\")", "where": "shockdesignerclasses [sci_tn_needbootsandsmell] entry"}
+{"sid": 2975, "en": "\"Find Boots And Pheromones\"", "where": "shockdesignerclasses [sci_tn_needbootsandsmell] friendlyname"}
+{"sid": 2976, "en": "(\"Gut. Now you'll need to modify your voice and find a pair of boots for yourself.\")", "where": "shockdesignerclasses [sci_tn_needbootsandvoice] entry"}
+{"sid": 2977, "en": "\"Find Boots And Voicebox\"", "where": "shockdesignerclasses [sci_tn_needbootsandvoice] friendlyname"}
+{"sid": 2978, "en": "(\"<pleased> Wunderbar. All you need now is helmet.\")", "where": "shockdesignerclasses [sci_tn_needhelmet] entry"}
+{"sid": 2979, "en": "\"Find Helmet\"", "where": "shockdesignerclasses [sci_tn_needhelmet] friendlyname"}
+{"sid": 2980, "en": "(\"<approving> Boots and bodysuit. You must go back to Failsafe Armored Escorts und find helmet. Now. Schnell, there is no time to waste.\")", "where": "shockdesignerclasses [sci_tn_needhelmet2a] entry"}
+{"sid": 2981, "en": "(\"Das ist gut! We will make disgusting Frankenstein out of you yet. There is helmet and pair of boots and we will be, how you say, in business?\")", "where": "shockdesignerclasses [sci_tn_needhelmetandboots] entry"}
+{"sid": 2982, "en": "\"Find Helmet And Boots\"", "where": "shockdesignerclasses [sci_tn_needhelmetandboots] friendlyname"}
+{"sid": 2983, "en": "(\"Look at you! We will make Big Daddy out of you yet, I think. There is only one piece missing: the pheromones. Go to the Little Wonders Educational Facility.\")", "where": "shockdesignerclasses [sci_tn_needsmell] entry"}
+{"sid": 2984, "en": "\"Find Pheromones\"", "where": "shockdesignerclasses [sci_tn_needsmell] friendlyname"}
+{"sid": 2985, "en": "(\"<approving> We are getting somewhere. Now we will find some pheromones for you und a voicebox. Let us go now...we have got the work to do.\")", "where": "shockdesignerclasses [sci_tn_needsmellandvoice] entry"}
+{"sid": 2986, "en": "\"Pheromones And Voicebox\"", "where": "shockdesignerclasses [sci_tn_needsmellandvoice] friendlyname"}
+{"sid": 2987, "en": "(\"Ah! Look at you! We will make Big Daddy out of you yet, I think. There is only one piece missing: the bodysuit. Go to Failsafe Armored Escorts.\")", "where": "shockdesignerclasses [sci_tn_needsuit] entry"}
+{"sid": 2988, "en": "\"Find Bodysuit\"", "where": "shockdesignerclasses [sci_tn_needsuit] friendlyname"}
+{"sid": 2989, "en": "(\"One down, two steps to go. Now you need only to be finding the bodysuit and the pheromones from the other labs. What you wait for, engraved invitation?\")", "where": "shockdesignerclasses [sci_tn_needsuitandsmell] entry"}
+{"sid": 2990, "en": "\"Find Suit And Pheromones\"", "where": "shockdesignerclasses [sci_tn_needsuitandsmell] friendlyname"}
+{"sid": 2991, "en": "(\"<approving> Is good start. Now you need only to find the bodysuit and the voicebox from the other labs and you will be a proper brute. Get moving.\")", "where": "shockdesignerclasses [sci_tn_needsuitandvoice] entry"}
+{"sid": 2992, "en": "\"Find Suit And Voicebox\"", "where": "shockdesignerclasses [sci_tn_needsuitandvoice] friendlyname"}
+{"sid": 2993, "en": "(\"Und so, all we need now is bodysuit.\")", "where": "shockdesignerclasses [sci_tn_needtorso] entry"}
+{"sid": 2994, "en": "(\"<approving> Boots und helmet. You must go back to Failsafe Armored Escorts and find bodysuit now. Schnell. There is no time to waste.\")", "where": "shockdesignerclasses [sci_tn_needtorso2a] entry"}
+{"sid": 2995, "en": "(\"Ja. It makes a good start! Now you go to find a bodysuit und a pair of boots.\")", "where": "shockdesignerclasses [sci_tn_needtorsoandboots] entry"}
+{"sid": 2996, "en": "\"Find Bodysuit And Boots\"", "where": "shockdesignerclasses [sci_tn_needtorsoandboots] friendlyname"}
+{"sid": 2997, "en": "(\"<admiring> Ach! You'll make terrible racket, but it's start... now you will have need of bodysuit und helmet.\")", "where": "shockdesignerclasses [sci_tn_needtorsoandhelmet] entry"}
+{"sid": 2998, "en": "\"Find Bodysuit And Helmet\"", "where": "shockdesignerclasses [sci_tn_needtorsoandhelmet] friendlyname"}
+{"sid": 2999, "en": "(\"Look at you! We will make Big Daddy out of you yet, I think. There is only one piece missing: the Voicebox Modification Machine in Optimized Eugenics.\")", "where": "shockdesignerclasses [sci_tn_needvoice] entry"}
+{"sid": 3000, "en": "\"Find Voicebox\"", "where": "shockdesignerclasses [sci_tn_needvoice] friendlyname"}
+{"sid": 3001, "en": "(\"Where do you think you're going? You need to become a Big Daddy before you are able to draw out the Little Ones...\")", "where": "shockdesignerclasses [sci_tn_questnotdone] entry"}
+{"sid": 3002, "en": "\"Where Are You Going?\"", "where": "shockdesignerclasses [sci_tn_questnotdone] friendlyname"}
+{"sid": 3003, "en": "(\"<approving> Yes, now this is a Big Daddy. Are you ready? Now go to the Little Sister vent by the Proving Grounds.\")", "where": "shockdesignerclasses [sci_tn_returntodoor] entry"}
+{"sid": 3004, "en": "\"Go To Gatherer Vent\"", "where": "shockdesignerclasses [sci_tn_returntodoor] friendlyname"}
+{"sid": 3005, "en": "(\"Let us hope the boots are here!\")", "where": "shockdesignerclasses [sci_tn_seekingboots] entry"}
+{"sid": 3006, "en": "(\"Ach, look at them...even though they are physically free of the need to gather, Suchong's mental conditioning still holds them to their terrible task. For sins such as this, we can never atone...\")", "where": "shockdesignerclasses [sci_tn_stillgathering] entry"}
+{"sid": 3007, "en": "\"Lingering Conditioning\"", "where": "shockdesignerclasses [sci_tn_stillgathering] friendlyname"}
+{"sid": 3008, "en": "(\"This is where you find bodysuit...\")", "where": "shockdesignerclasses [sci_tn_torsoshere] entry"}
+{"sid": 3009, "en": "\"Bodysuit Here\"", "where": "shockdesignerclasses [sci_tn_torsoshere] friendlyname"}
+{"sid": 3010, "en": "(\"Fontaine waits above. There will no going back from here. Make sure you are ready to face him before moving on.   \")", "where": "shockdesignerclasses [sci_tn_waitsabove] entry"}
+{"sid": 3011, "en": "\"Ready For Fontaine\"", "where": "shockdesignerclasses [sci_tn_waitsabove] friendlyname"}
+{"sid": 3012, "en": "(\"I know why it has to be children, but why just girls? This I cannot determine why, but I know it is so. Fontaine says 'ah, one less bathroom to build in the orphanage'. It is amazing to watch the effect of Adam on their small bodies. Their own cells, replaced by the new stems the instant they are damaged. These children are practically invulnerable. It is a shame you could not do the same thing to an adult. There would be quite a market for a man you could not kill.\")", "where": "shockdesignerclasses [sci_tn_whygirls] entry"}
+{"sid": 3013, "en": "\"Why Just Girls?\"", "where": "shockdesignerclasses [sci_tn_whygirls] friendlyname"}
+{"sid": 3014, "en": "\"Security Bullseye\"", "where": "shockdesignerclasses [securitybeaconnonballisticability] friendlyname"}
+{"sid": 3015, "en": "\"Self Destruct Override\"", "where": "shockdesignerclasses [selfdestructoverrideconsole] friendlyname"}
+{"sid": 3016, "en": "\"Gate Crank\"", "where": "shockdesignerclasses [sewerwheelitem] friendlyname"}
+{"sid": 3017, "en": "\"Gate Crank Socket\"", "where": "shockdesignerclasses [sewerwheelsocket] friendlyname"}
+{"sid": 3018, "en": "\"REPAIR\"", "where": "shockdesignerclasses [sewerwheelsocket] useverbtext"}
+{"sid": 3019, "en": "\"Shell Casing\"", "where": "shockdesignerclasses [shellcasingcomponent] friendlyname"}
+{"sid": 3020, "en": "\"Are frequent Security Alarms driving you deaf? Reduce the pain with new, improved Shorten Alarms Two.\"", "where": "shockdesignerclasses [shorteralarmtwo] flavordescription"}
+{"sid": 3021, "en": "\"Greatly reduces DURATION of camera ALARMS.\"", "where": "shockdesignerclasses [shorteralarmtwo] description"}
+{"sid": 3022, "en": "\"Shorten Alarms 2\"", "where": "shockdesignerclasses [shorteralarmtwo] friendlyname"}
+{"sid": 3023, "en": "\"Sink\"", "where": "shockdesignerclasses [sink_highrent] friendlyname"}
+{"sid": 3024, "en": "\"In our ever-accelerating world of progress, it's hard to find time to stop and think. But now you can buy yourself that time -- with new Speedy Hacker Two! Only from HackSmart.\"", "where": "shockdesignerclasses [slowflowtwo] flavordescription"}
+{"sid": 3025, "en": "\"Greatly reduces FLOW SPEED when HACKING.\"", "where": "shockdesignerclasses [slowflowtwo] description"}
+{"sid": 3026, "en": "\"Speedy Hacker 2\"", "where": "shockdesignerclasses [slowflowtwo] friendlyname"}
+{"sid": 3027, "en": "\"Smoking Pipe\"", "where": "shockdesignerclasses [smoking_pipe] friendlyname"}
+{"sid": 3028, "en": "\"Only a fool fights fair. When you want to take them down from behind, be smart, use Wrench Lurker Two!\"", "where": "shockdesignerclasses [sneakattacktwo] flavordescription"}
+{"sid": 3029, "en": "\"Quiets your footsteps, and greatly increases DAMAGE from melee attacks on UNAWARE opponents.\"", "where": "shockdesignerclasses [sneakattacktwo] description"}
+{"sid": 3030, "en": "\"Wrench Lurker 2\"", "where": "shockdesignerclasses [sneakattacktwo] friendlyname"}
+{"sid": 3031, "en": "\"Soda\"", "where": "shockdesignerclasses [sodapickup] friendlyname"}
+{"sid": 3032, "en": "\"Cyclone Trap 2 sends your enemies even higher -- because Ryan Industries never stops improving. (Ryan Industries is not liable for damage done to ceiling fans, chandeliers, or other ceiling fixtures.)\"", "where": "shockdesignerclasses [springboardtraptwo] flavordescription"}
+{"sid": 3033, "en": "\"Launches Splicers HIGHER into the air when they walk over the swirling vortex.\"", "where": "shockdesignerclasses [springboardtraptwo] description"}
+{"sid": 3034, "en": "\"Are your enemies trying to lock away what's rightfully yours? Don't let them keep your hard-earned goods! Get them back with new Safecracker Two. HackSmart wants you to get what's coming to you!\"", "where": "shockdesignerclasses [stationexperttwo] flavordescription"}
+{"sid": 3035, "en": "\"Greatly reduces DIFFICULTY when HACKING SAFES and COMBO LOCKS.\"", "where": "shockdesignerclasses [stationexperttwo] description"}
+{"sid": 3036, "en": "\"Safecracker 2\"", "where": "shockdesignerclasses [stationexperttwo] friendlyname"}
+{"sid": 3037, "en": "\"Valve\"", "where": "shockdesignerclasses [steamvalve] friendlyname"}
+{"sid": 3038, "en": "\"Steamer Trunk\"", "where": "shockdesignerclasses [steamertrunk] friendlyname"}
+{"sid": 3039, "en": "\"Steel Screw\"", "where": "shockdesignerclasses [steelscrewcomponent] friendlyname"}
+{"sid": 3040, "en": "\"Emergency Access Key\"", "where": "shockdesignerclasses [steinmanquarantinekey] friendlyname"}
+{"sid": 3041, "en": "\"Storage Crate\"", "where": "shockdesignerclasses [storagecrate] friendlyname"}
+{"sid": 3042, "en": "\"Control Panel\"", "where": "shockdesignerclasses [subbaycontrolpanel] friendlyname"}
+{"sid": 3043, "en": "\"Guardian Summons\"", "where": "shockdesignerclasses [summonprotectornonballisticability] friendlyname"}
+{"sid": 3044, "en": "\"Our newest Hypnotize plasmid lasts longer than ever! Make a Bid Daddy befriend YOU today!\"", "where": "shockdesignerclasses [summonprotectortwo] flavordescription"}
+{"sid": 3045, "en": "\"Causes a BIG DADDY to PROTECT YOU for a LONGER TIME.\"", "where": "shockdesignerclasses [summonprotectortwo] description"}
+{"sid": 3046, "en": "(\"This is the formula for superheated crossbow bolts.\")", "where": "shockdesignerclasses [superheatedboltformula] entry"}
+{"sid": 3047, "en": "\"Superheated Crossbow Bolt Formula\"", "where": "shockdesignerclasses [superheatedboltformula] friendlyname"}
+{"sid": 3048, "en": "\"Human Inferno Two -- hotter than ever!\"", "where": "shockdesignerclasses [superheatedtwo] flavordescription"}
+{"sid": 3049, "en": "\"You take much less DAMAGE from FIRE and inflict a lot more DAMAGE when you use FIRE.\"", "where": "shockdesignerclasses [superheatedtwo] description"}
+{"sid": 3050, "en": "\"Human Inferno 2\"", "where": "shockdesignerclasses [superheatedtwo] friendlyname"}
+{"sid": 3051, "en": "(\"This is the formula for the Superheated plasmid.\")", "where": "shockdesignerclasses [superheatedplasmidformula] entry"}
+{"sid": 3052, "en": "\"Superheated Plasmid Formula\"", "where": "shockdesignerclasses [superheatedplasmidformula] friendlyname"}
+{"sid": 3053, "en": "\"Surgery Theater Key\"", "where": "shockdesignerclasses [surgerytheateronekey] friendlyname"}
+{"sid": 3054, "en": "\"Surgery Wing Key\"", "where": "shockdesignerclasses [surgerywingkey] friendlyname"}
+{"sid": 3055, "en": "\"Switch\"", "where": "shockdesignerclasses [switch] friendlyname"}
+{"sid": 3056, "en": "\"Mind over matter has never been better, with new, improved Telekinesis!\"", "where": "shockdesignerclasses [telekinesistwo] flavordescription"}
+{"sid": 3057, "en": "\"PULLS an object to you, then THROWS it with IMMENSE FORCE.\"", "where": "shockdesignerclasses [telekinesistwo] description"}
+{"sid": 3058, "en": "\"Telekinesis 2\"", "where": "shockdesignerclasses [telekinesistwo] friendlyname"}
+{"sid": 3059, "en": "\"Temporary Berserk Hypo\"", "where": "shockdesignerclasses [tempberserk] friendlyname"}
+{"sid": 3060, "en": "\"Temporary Electric Bolt Hypo\"", "where": "shockdesignerclasses [tempelectricbolt] friendlyname"}
+{"sid": 3061, "en": "\"Temporary Incineration Hypo\"", "where": "shockdesignerclasses [tempincineration] friendlyname"}
+{"sid": 3062, "en": "\"A gift from the Little Ones\"", "where": "shockdesignerclasses [tenenbaumpresent] friendlyname"}
+{"sid": 3063, "en": "(\" Sorry to lock you out, Winston, but with Crichton snooping around, a girl can't take any chances. I left you a genie key in the R&D supply closet. It's dumped into the biohazard bin—don't worry, every since the hoovers have been modded to get fat on bio-waste, the bins have been standing empty.\")", "where": "shockdesignerclasses [tennenbaummailbox] entry"}
+{"sid": 3064, "en": "\"Mailbox\"", "where": "shockdesignerclasses [tennenbaummailbox] friendlyname"}
+{"sid": 3065, "en": "\"Makeshift Ball Launcher\"", "where": "shockdesignerclasses [tennisturret] friendlyname"}
+{"sid": 3066, "en": "\"Bulkhead to Arcadia\"", "where": "shockdesignerclasses [toarcadiadoor] friendlyname"}
+{"sid": 3067, "en": "\"LOAD\"", "where": "shockdesignerclasses [toarcadiadoor] useverbtext"}
+{"sid": 3068, "en": "\"Bulkhead to Proving Grounds\"", "where": "shockdesignerclasses [togauntdoor] friendlyname"}
+{"sid": 3069, "en": "\"Bulkhead to Hephaestus\"", "where": "shockdesignerclasses [tohephdoor] friendlyname"}
+{"sid": 3070, "en": "\"Bulkhead to Market\"", "where": "shockdesignerclasses [tomarketdoor] friendlyname"}
+{"sid": 3071, "en": "\"Bulkhead to Medical Pavilion\"", "where": "shockdesignerclasses [tomedicaldoor] friendlyname"}
+{"sid": 3072, "en": "\"Bulkhead to Olympus Heights\"", "where": "shockdesignerclasses [toresidoor] friendlyname"}
+{"sid": 3073, "en": "\"Bulkhead to Rapture Control\"", "where": "shockdesignerclasses [toryandoor] friendlyname"}
+{"sid": 3074, "en": "\"Bulkhead to Point Prometheus\"", "where": "shockdesignerclasses [tosciencedoor] friendlyname"}
+{"sid": 3075, "en": "\"Bulkhead to Apollo Square\"", "where": "shockdesignerclasses [toslumsdoor] friendlyname"}
+{"sid": 3076, "en": "\"Bulkhead to Smugglers' Hideout\"", "where": "shockdesignerclasses [tosubbaydoor] friendlyname"}
+{"sid": 3077, "en": "\"Bulkhead to Welcome\"", "where": "shockdesignerclasses [towelcomedoor] friendlyname"}
+{"sid": 3078, "en": "\"Toaster\"", "where": "shockdesignerclasses [toaster] friendlyname"}
+{"sid": 3079, "en": "\"Toast\"", "where": "shockdesignerclasses [toaster] useverbtext"}
+{"sid": 3080, "en": "\"Toilet\"", "where": "shockdesignerclasses [toiletliddown] friendlyname"}
+{"sid": 3081, "en": "(\"This is the formula for trap crossbow bolts.\")", "where": "shockdesignerclasses [trapcrossbowboltformula] entry"}
+{"sid": 3082, "en": "\"Trap Crossbow Bolt Formula\"", "where": "shockdesignerclasses [trapcrossbowboltformula] friendlyname"}
+{"sid": 3083, "en": "\"Trash Can\"", "where": "shockdesignerclasses [trashcan] friendlyname"}
+{"sid": 3084, "en": "\"Culpepper's \"Ryan's Songbird\"\"", "where": "shockdesignerclasses [truerecordquestitem] friendlyname"}
+{"sid": 3085, "en": "\"Coinslot\"", "where": "shockdesignerclasses [turnstilecoinslot] friendlyname"}
+{"sid": 3086, "en": "\"Insert 5 Dollars\"", "where": "shockdesignerclasses [turnstilecoinslot] useverbtext"}
+{"sid": 3087, "en": "\"Detroyed Turret\"", "where": "shockdesignerclasses [turretcorpse] friendlyname"}
+{"sid": 3088, "en": "\"This delicious creme-filled cake will give you a small amount of Health.\"", "where": "shockdesignerclasses [twinkie] description"}
+{"sid": 3089, "en": "\"Universal Cure Hypo\"", "where": "shockdesignerclasses [universalcurehypo] friendlyname"}
+{"sid": 3090, "en": "\"Corporate conspiracies let the \"important\" people negotiate better prices for themselves at all of our vending machines. Is that fair? You know it isn't! Get a taste of how the better half lives, with Vending Expert Two.\"", "where": "shockdesignerclasses [vendingexperttwo] flavordescription"}
+{"sid": 3091, "en": "\"Greatly reduces PRICES in VENDING machines.\"", "where": "shockdesignerclasses [vendingexperttwo] description"}
+{"sid": 3092, "en": "\"Vending Expert 2\"", "where": "shockdesignerclasses [vendingexperttwo] friendlyname"}
+{"sid": 3093, "en": "\"A bottle of Vodka will restore a small amount of Health, but drain a small amount of EVE.\"", "where": "shockdesignerclasses [vodka] description"}
+{"sid": 3094, "en": "\"Chechnya Vodka\"", "where": "shockdesignerclasses [vodka] friendlyname"}
+{"sid": 3095, "en": "\"Voicebox Modification Machine\"", "where": "shockdesignerclasses [voiceboxmodificationmachine] friendlyname"}
+{"sid": 3096, "en": "(\"This is the formula for the Weakness Watcher plasmid.\")", "where": "shockdesignerclasses [vulnerabilityknowledgeplasmidformula] entry"}
+{"sid": 3097, "en": "\"Weakness Watcher Plasmid Formula\"", "where": "shockdesignerclasses [vulnerabilityknowledgeplasmidformula] friendlyname"}
+{"sid": 3098, "en": "\"Wheelchair\"", "where": "shockdesignerclasses [wheelchairsafehouse] friendlyname"}
+{"sid": 3099, "en": "\"A bottle of Old Tom Whiskey will restore a small amount of Health, but drain a small amount of EVE.\"", "where": "shockdesignerclasses [whiskey] description"}
+{"sid": 3100, "en": "\"Old Tom Whiskey\"", "where": "shockdesignerclasses [whiskey] friendlyname"}
+{"sid": 3101, "en": "\"A bottle of merlot will restore a small amount of Health, but drain a small amount of EVE.\"", "where": "shockdesignerclasses [wine] description"}
+{"sid": 3102, "en": "\"Arcadia Merlot\"", "where": "shockdesignerclasses [wine] friendlyname"}
+{"sid": 3103, "en": "\"Ashtray\"", "where": "shockdesignerclasses [ashtray] friendlyname"}
+{"sid": 3104, "en": "\"Applying a roll of bandages to your wounds will provide a modest boost in Health.\"", "where": "shockdesignerclasses [bandages] description"}
+{"sid": 3105, "en": "\"Bee Hive\"", "where": "shockdesignerclasses [beehive] friendlyname"}
+{"sid": 3106, "en": "\"A bottle of brandy will restore a small amount of Health, but drain a small amount of EVE.\"", "where": "shockdesignerclasses [brandy] description"}
+{"sid": 3107, "en": "\"Red Ribbon Brandy\"", "where": "shockdesignerclasses [brandy] friendlyname"}
+{"sid": 3108, "en": "\"Briefcase\"", "where": "shockdesignerclasses [briefcase] friendlyname"}
+{"sid": 3109, "en": "\"Candle\"", "where": "shockdesignerclasses [candle] friendlyname"}
+{"sid": 3110, "en": "\"A bag of delicious potato chips will give you a small amount of Health.\"", "where": "shockdesignerclasses [chips] description"}
+{"sid": 3111, "en": "\"Potato Chips\"", "where": "shockdesignerclasses [chips] friendlyname"}
+{"sid": 3112, "en": "\"A pack of cigarettes will give you a very small boost of EVE.  WARNING:  May cause health complications.\"", "where": "shockdesignerclasses [cigarettes] description"}
+{"sid": 3113, "en": "\"Control Console\"", "where": "shockdesignerclasses [consoleswitch] friendlyname"}
+{"sid": 3114, "en": "\"Crates\"", "where": "shockdesignerclasses [fishcratestack] friendlyname"}
+{"sid": 3115, "en": "\"Electromagnetic Lock Generator\"", "where": "shockdesignerclasses [generator] friendlyname"}
+{"sid": 3116, "en": "\"Jukebox\"", "where": "shockdesignerclasses [jukebox] friendlyname"}
+{"sid": 3117, "en": "\"Locker\"", "where": "shockdesignerclasses [locker_closed] friendlyname"}
+{"sid": 3118, "en": "\"Suitcase\"", "where": "shockdesignerclasses [luggage] friendlyname"}
+{"sid": 3119, "en": "\"Smoking a pipe will give you a very small boost of EVE.  WARNING:  May cause health complications.\"", "where": "shockdesignerclasses [pipe] description"}
+{"sid": 3120, "en": "\"Pipe\"", "where": "shockdesignerclasses [pipe] friendlyname"}
+{"sid": 3121, "en": "\"A bottle of scotch will restore a small amount of Health, but drain a small amount of EVE.\"", "where": "shockdesignerclasses [scotch] description"}
+{"sid": 3122, "en": "\"Lacas Scotch\"", "where": "shockdesignerclasses [scotch] friendlyname"}
+{"sid": 3123, "en": "\"Shoebox\"", "where": "shockdesignerclasses [shoebox] friendlyname"}
+{"sid": 3124, "en": "\"Stove\"", "where": "shockdesignerclasses [stove] friendlyname"}
+{"sid": 3125, "en": "\"Director's Commentary\"", "where": "shockdesignerclasses [developerfilm] friendlyname"}
+{"sid": 3126, "en": "\"PLAY FILM\"", "where": "shockdesignerclasses [developerfilm] useverbtext"}
+{"sid": 3127, "en": "\"Director Commentary\"", "where": "shockdesignerclasses [0-lighthouse] friendlyname"}
+{"sid": 3128, "en": "\"The 'FriendlyName' field needs to be configured in Abilities.ini for this Ability\"", "where": "shockgame [ability] friendlyname"}
+{"sid": 3129, "en": "\"Goal Failed\"", "where": "shockgame [actionfailquest] failquestmessage"}
+{"sid": 3130, "en": "\"New Goal\"", "where": "shockgame [actioninitiatequest] newquestmessage"}
+{"sid": 3131, "en": "\"Goal Updated\"", "where": "shockgame [actionreplacequest] updatedmessage"}
+{"sid": 3132, "en": "\"Objective Un-Completed\"", "where": "shockgame [actionuncompletequestobjective] objectivemessage"}
+{"sid": 3133, "en": "\"Unlock a PLASMID SLOT.\\n\\nPlasmids give you incredible powers, and more slots allow you to use more of them.\"", "where": "shockgame [activegeneticslotupgrade] description"}
+{"sid": 3134, "en": "\"Plasmid Slot\"", "where": "shockgame [activegeneticslotupgrade] friendlyname"}
+{"sid": 3135, "en": "\"When just yelling GET BACK isn't working, it's nice to have some repelling force to back up your request. Sonic Boom -- when push comes to shove.\"", "where": "shockgame [airblast] flavordescription"}
+{"sid": 3136, "en": "\"Hurls creatures and objects BACK with a BLAST of force.\"", "where": "shockgame [airblast] description"}
+{"sid": 3137, "en": "\"Sonic Boom\"", "where": "shockgame [airblast] friendlyname"}
+{"sid": 3138, "en": "\"A staple in the HackSmart line of gene tonics, Alarm Expert uses your body's electrochemical composition to defuse circuitry alarms in secure systems. Try it today!\"", "where": "shockgame [alarmexpert] flavordescription"}
+{"sid": 3139, "en": "\"2 fewer ALARM tiles when HACKING.\"", "where": "shockgame [alarmexpert] description"}
+{"sid": 3140, "en": "\"Alarm Expert\"", "where": "shockgame [alarmexpert] friendlyname"}
+{"sid": 3141, "en": "\"Item Description Not Yet Configured In Weapons.ini for this Ammunition\"", "where": "shockgame [ammunition] description"}
+{"sid": 3142, "en": "\"The 'FriendlyName' field needs to be configured in Weapons.ini for this Ammunition\"", "where": "shockgame [ammunition] friendlyname"}
+{"sid": 3143, "en": "\"Useful in any hazardous situation, Armored Shell offers fantastic protection against life's bumps and bruises. Don't be a softie -- use Armored Shell now!\"", "where": "shockgame [armoredbody] flavordescription"}
+{"sid": 3144, "en": "\"Reduces all physical damage.\"", "where": "shockgame [armoredbody] description"}
+{"sid": 3145, "en": "\"Armored Shell \"", "where": "shockgame [armoredbody] friendlyname"}
+{"sid": 3146, "en": "\"Inventable Item: 4 Rubber Hose, 4 Battery, 1 Brass Tube\\n\\n Automatic Hack Tools allow anyone, no matter how unskilled, to hack electronic devices.  Unfortunately they short out after only a single use.\"", "where": "shockgame [autohack] description"}
+{"sid": 3147, "en": "\"Automatic Hack Tool\"", "where": "shockgame [autohack] friendlyname"}
+{"sid": 3148, "en": "\"Vita-Chamber (Deactivated)\"", "where": "shockgame [baseresurrectionstation] friendlyname"}
+{"sid": 3149, "en": "\"Vita-Chamber (Broken)\"", "where": "shockgame [baseresurrectionstation] unavailablefriendlyname"}
+{"sid": 3150, "en": "\"activate\"", "where": "shockgame [baseresurrectionstation] useverbtext"}
+{"sid": 3151, "en": "\"Open Doors\"", "where": "shockgame [baseresurrectionstation] activateduseverbtext"}
+{"sid": 3152, "en": "\"%credits% dollars consumed in resurrection.\"", "where": "shockgame [baseresurrectionstation] resurrectionmessage"}
+{"sid": 3153, "en": "\"Developed for use in today's uncertain environment, ENRAGE! will make your victim forget what side he's on, and attack anyone nearby. Just make sure 'anyone' isn't you!\"", "where": "shockgame [berserkrage] flavordescription"}
+{"sid": 3154, "en": "\"ENRAGES target, causing it to attack someone other than you.\"", "where": "shockgame [berserkrage] description"}
+{"sid": 3155, "en": "\"Enrage\"", "where": "shockgame [berserkrageability] friendlyname"}
+{"sid": 3156, "en": "\"In today's genetic wonderland, you probably feel like there's never enough EVE at hand. With EVE Saver, your EVE will go farther than ever before!\"", "where": "shockgame [bioammoefficiency] flavordescription"}
+{"sid": 3157, "en": "\"Plasmids use less EVE.\"", "where": "shockgame [bioammoefficiency] description"}
+{"sid": 3158, "en": "\"EVE Saver\"", "where": "shockgame [bioammoefficiency] friendlyname"}
+{"sid": 3159, "en": "\"Eve Already Full\"", "where": "shockgame [bioammohypobase] atfullevemessage"}
+{"sid": 3160, "en": "\"Increase your Maximum EVE\"", "where": "shockgame [bioammoupgrade] description"}
+{"sid": 3161, "en": "\"EVE Upgrade\"", "where": "shockgame [bioammoupgrade] friendlyname"}
+{"sid": 3162, "en": "\"Bloodlust heals your body and your mind as you swing! Be red in tooth and claw -- with Bloodlust!\"", "where": "shockgame [bloodlust] flavordescription"}
+{"sid": 3163, "en": "\"You gain small amounts of HEALTH and EVE when inflicting damage with the WRENCH.\"", "where": "shockgame [bloodlust] description"}
+{"sid": 3164, "en": "\"Bloodlust\"", "where": "shockgame [bloodlust] friendlyname"}
+{"sid": 3165, "en": "\"Take full advantage of Rapture's distilleries and vintners. Drink to your health, with Booze Hound!\"", "where": "shockgame [boozehound] flavordescription"}
+{"sid": 3166, "en": "\"Drinking ALCOHOL restores a small amount of EVE, rather than draining it.\"", "where": "shockgame [boozehound] description"}
+{"sid": 3167, "en": "\"Booze Hound\"", "where": "shockgame [boozehound] friendlyname"}
+{"sid": 3168, "en": "\"This organ is mysterious in its function.  Perhaps if you research the Spider Splicer, you'll learn more about it.\"", "where": "shockgame [ceilingcrawlerorgan] description"}
+{"sid": 3169, "en": "\"Spider Splicer Organ\"", "where": "shockgame [ceilingcrawlerorgan] friendlyname"}
+{"sid": 3170, "en": "\"Need some peace and quiet? Splice in Natural Camouflage, stop moving, and just fade away. Remember, not seeing is believing!\"", "where": "shockgame [chameleonblood] flavordescription"}
+{"sid": 3171, "en": "\"When STANDING STILL, you become INVISIBLE.\"", "where": "shockgame [chameleonblood] description"}
+{"sid": 3172, "en": "\"Natural Camouflage \"", "where": "shockgame [chameleonblood] friendlyname"}
+{"sid": 3173, "en": "\"Ryan Industries introduces the latest in wartime deterrent genetics. Static Discharge makes you a walking Tesla Coil, zapping anything and everything foolish enough to strike you. Feel safe, be safe with Static Discharge.\"", "where": "shockgame [chargedbursts] flavordescription"}
+{"sid": 3174, "en": "\"You emit a burst of ELECTRICITY when struck, damaging all around you.\"", "where": "shockgame [chargedbursts] description"}
+{"sid": 3175, "en": "\"Static Discharge \"", "where": "shockgame [chargedbursts] friendlyname"}
+{"sid": 3176, "en": "\"Inventable Item: 3 Distilled Water, 2 Battery, 1 Alcohol\\n\\nElectric Gel for the chemical thrower.\\n\\nElectric Gel deals electric damage to targets, and may send them into shocked convulsions.  Also good for temporarily disabling machines.\"", "where": "shockgame [chemicalthrower_ionicgel] description"}
+{"sid": 3177, "en": "\"Napalm for the chemical thrower.\\n\\nNapalm is particularly effective against targets vulnerable to fire, and will set things on fire if continuously applied.\"", "where": "shockgame [chemicalthrower_kerosene] description"}
+{"sid": 3178, "en": "\"Liquid nitrogen for the chemical thrower.\\n\\nLiquid Nitrogen is particularly effective against targets vulnerable to cold, and will freeze creatures if continuously applied.\"", "where": "shockgame [chemicalthrower_liquidnitrogen] description"}
+{"sid": 3179, "en": "\"Health Already Full\"", "where": "shockgame [consumable] atfullhealthmessage"}
+{"sid": 3180, "en": "\"EVE Already Full\"", "where": "shockgame [consumable] atfullbioammomessage"}
+{"sid": 3181, "en": "\"Health Filled To Full\"", "where": "shockgame [consumable] justfilledhealthmessage"}
+{"sid": 3182, "en": "\"EVE Filled To Full\"", "where": "shockgame [consumable] justfilledbioammomessage"}
+{"sid": 3183, "en": "\"Efficient Crafter: 50% Fewer Components Required\"", "where": "shockgame [craftingstation] efficientcraftermessage"}
+{"sid": 3184, "en": "\"Prolific Crafter: Crafted Items Doubled\"", "where": "shockgame [craftingstation] prolificcraftermessage"}
+{"sid": 3185, "en": "\"RESULT OF SUCCESSFUL HACK:  Inventions require fewer components.\"", "where": "shockgame [craftingstation] hackingsuccessfeedbacktext"}
+{"sid": 3186, "en": "\"Crafting Station\"", "where": "shockgame [craftingstation] friendlyname"}
+{"sid": 3187, "en": "\"Wallet Already Full\"", "where": "shockgame [credits] atfullcreditsmessage"}
+{"sid": 3188, "en": "\"Wallet Filled To Full\"", "where": "shockgame [credits] justfilledcreditsmessage"}
+{"sid": 3189, "en": "\"Dollars\"", "where": "shockgame [credits] friendlyname"}
+{"sid": 3190, "en": "\"Steel-Tip Bolts for the crossbow.\\n\\nThese bolts fly true even at long ranges.\"", "where": "shockgame [crossbow_bolt] description"}
+{"sid": 3191, "en": "\"Incendiary Bolts for the crossbow.\\n\\nThese bolts are particularly effective against targets vulnerable to fire.\"", "where": "shockgame [crossbow_superheatedbolt] description"}
+{"sid": 3192, "en": "\"Inventable Item: 2 Battery, 3 Glue, 1 Alcohol\\n\\nTripwire bolts for the crossbow.\\n\\nThese ingenious bolts shoot out an electrified tripwire when fired into a wall.\"", "where": "shockgame [crossbow_trapbolt] description"}
+{"sid": 3193, "en": "\"Enemies on your back? Distract their attention with a helpful decoy. They take the heat...so you don't have to!\"", "where": "shockgame [decoyhuman] flavordescription"}
+{"sid": 3194, "en": "\"Creates a DECOY that draws attacks away from you.\"", "where": "shockgame [decoyhuman] description"}
+{"sid": 3195, "en": "\"Target Dummy\"", "where": "shockgame [decoyhuman] friendlyname"}
+{"sid": 3196, "en": "\"Get more bang for your Research buck with Damage Research. Carry your analysis further than you ever thought possible!\"", "where": "shockgame [deepresearcher] flavordescription"}
+{"sid": 3197, "en": "\"Increases DAMAGE bonuses gained from RESEARCH.\"", "where": "shockgame [deepresearcher] description"}
+{"sid": 3198, "en": "\"Damage Research\"", "where": "shockgame [deepresearcher] friendlyname"}
+{"sid": 3199, "en": "\"PRESS\"", "where": "shockgame [doorbuttoncontrol] useverbtext"}
+{"sid": 3200, "en": "\"Successfully hacking this door will unlock it.\"", "where": "shockgame [doorkeypadcontrol] hackingsuccessfeedbacktext"}
+{"sid": 3201, "en": "\"Keypad\"", "where": "shockgame [doorkeypadcontrol] friendlyname"}
+{"sid": 3202, "en": "\"ENTER CODE\"", "where": "shockgame [doorkeypadcontrol] useverbtext"}
+{"sid": 3203, "en": "\"Incorrect code entered.\"", "where": "shockgame [doorkeypadcontrol] keypadfailuretext"}
+{"sid": 3204, "en": "\"U-Invent Stations truly are a marvel of modern engineering, and now you'll need fewer raw materials to make what you want. It's not witchcraft -- it's Clever Inventor!\"", "where": "shockgame [efficientcrafter] flavordescription"}
+{"sid": 3205, "en": "\"INVENTING items requires 1 fewer of each COMPONENT (minimum of 1).\"", "where": "shockgame [efficientcrafter] description"}
+{"sid": 3206, "en": "\"Clever Inventor\"", "where": "shockgame [efficientcrafter] friendlyname"}
+{"sid": 3207, "en": "\"Supercharge your body with Electric Flesh, the ultimate in electricity enhancements. Insulate yourself from harm with new EF!\"", "where": "shockgame [electricbody] flavordescription"}
+{"sid": 3208, "en": "\"You take less DAMAGE from ELECTRICITY.\\nYou deal more DAMAGE when you use ELECTRICAL attacks.\"", "where": "shockgame [electricbody] description"}
+{"sid": 3209, "en": "\"Electric Flesh\"", "where": "shockgame [electricbody] friendlyname"}
+{"sid": 3210, "en": "\"Don't be a dolt -- use Electro Bolt!\"", "where": "shockgame [electricbolt] flavordescription"}
+{"sid": 3211, "en": "\"A bolt of ELECTRICITY that STUNS both man and machine.\\nDEVASTATING against enemies in WATER.\"", "where": "shockgame [electricbolt] description"}
+{"sid": 3212, "en": "\"Electro Bolt\"", "where": "shockgame [electricbolt] friendlyname"}
+{"sid": 3213, "en": "\"Another favorite in the HackSmart line of gene tonics, Focused Hacker defuses overload traps in secure systems. Fewer fried circuits guaranteed or your money back!\"", "where": "shockgame [electronicsexpert] flavordescription"}
+{"sid": 3214, "en": "\"2 fewer OVERLOAD tiles when HACKING.\"", "where": "shockgame [electronicsexpert] description"}
+{"sid": 3215, "en": "\"Focused Hacker\"", "where": "shockgame [electronicsexpert] friendlyname"}
+{"sid": 3216, "en": "\"Unlock an ENGINEERING TONIC SLOT.\\n\\nEngineering Tonics improve your ability to HACK or use machines, and more Slots allow you to use more of them.\"", "where": "shockgame [engineeringgeneticslotupgrade] description"}
+{"sid": 3217, "en": "\"Engineering Tonic Slot\"", "where": "shockgame [engineeringgeneticslotupgrade] friendlyname"}
+{"sid": 3218, "en": "\"Shutdown Expert gives you more freedom from odious security systems, once you've hacked into their controls.  Now you see them, now they don't!\"", "where": "shockgame [extendedshutdown] flavordescription"}
+{"sid": 3219, "en": "\"HACKED TURRETS and CAMERAS remain hacked for an additional minute.\"", "where": "shockgame [extendedshutdown] description"}
+{"sid": 3220, "en": "\"Shutdown Expert\"", "where": "shockgame [extendedshutdown] friendlyname"}
+{"sid": 3221, "en": "\"Every research photographer wants an edge, and Photographer's Eye is yours. Once you've spliced this invaluable gene tonic, you'll get the picture!\"", "where": "shockgame [eyefordetail] flavordescription"}
+{"sid": 3222, "en": "\"Increases RESEARCH scores from taking pictures.\"", "where": "shockgame [eyefordetail] description"}
+{"sid": 3223, "en": "\"Photographer's Eye\"", "where": "shockgame [eyefordetail] friendlyname"}
+{"sid": 3224, "en": "\"In today's dangerous times, it never hurts to be a little faster, a little quicker on the draw. Remember, you don't have to outrun the crazed Splicer -- just your neighbor!\"", "where": "shockgame [fasttwitch] flavordescription"}
+{"sid": 3225, "en": "\"You MOVE and swing the WRENCH FASTER.\"", "where": "shockgame [fasttwitch] description"}
+{"sid": 3226, "en": "\"SportBoost\"", "where": "shockgame [fasttwitch] friendlyname"}
+{"sid": 3227, "en": "\"Film for the research camera.\\n\\nEach unit of film is good for a single research photograph.\"", "where": "shockgame [film] description"}
+{"sid": 3228, "en": "\"Easy\"", "where": "shockgame [flashstrings] low"}
+{"sid": 3229, "en": "\"Hard\"", "where": "shockgame [flashstrings] high"}
+{"sid": 3230, "en": "\"Survivor\"", "where": "shockgame [flashstrings] extreme"}
+{"sid": 3231, "en": "\"Auto-Aim\"", "where": "shockgame [flashstrings] autoaim"}
+{"sid": 3232, "en": "\"Use Controller\"", "where": "shockgame [flashstrings] controller"}
+{"sid": 3233, "en": "\"Invert Y-Axis\"", "where": "shockgame [flashstrings] yaxis"}
+{"sid": 3234, "en": "\"Sound Effects Volume\"", "where": "shockgame [flashstrings] sfxvolume"}
+{"sid": 3235, "en": "\"Speech Volume\"", "where": "shockgame [flashstrings] speechvolume"}
+{"sid": 3236, "en": "\"Disable Vita-Chamber\"", "where": "shockgame [flashstrings] novitachamber"}
+{"sid": 3237, "en": "\"Contrast\"", "where": "shockgame [flashstrings] contrast"}
+{"sid": 3238, "en": "\"Brightness\"", "where": "shockgame [flashstrings] brightness"}
+{"sid": 3239, "en": "\"Gamma\"", "where": "shockgame [flashstrings] gamma"}
+{"sid": 3240, "en": "\"Unlock Framerate\"", "where": "shockgame [flashstrings] unlockframerate"}
+{"sid": 3241, "en": "\"Center\"", "where": "shockgame [flashstrings] center"}
+{"sid": 3242, "en": "\"Size\"", "where": "shockgame [flashstrings] size"}
+{"sid": 3243, "en": "\"BONUS\"", "where": "shockgame [flashstrings] bonus"}
+{"sid": 3244, "en": "\"Track\"", "where": "shockgame [flashstrings] track"}
+{"sid": 3245, "en": "\"MULTIPLE SUBJECTS\"", "where": "shockgame [flashstrings] subjects"}
+{"sid": 3246, "en": "\"Grade\"", "where": "shockgame [flashstrings] grade"}
+{"sid": 3247, "en": "\"Points\"", "where": "shockgame [flashstrings] points"}
+{"sid": 3248, "en": "\"PENALTY\"", "where": "shockgame [flashstrings] deadpenalty"}
+{"sid": 3249, "en": "\"SUBJECT IS DEAD\"", "where": "shockgame [flashstrings] deadpenaltymessage"}
+{"sid": 3250, "en": "\" SUBJECT ALREADY PHOTOGRAPHED\"", "where": "shockgame [flashstrings] repeatpenaltymessage"}
+{"sid": 3251, "en": "\" ACTION SHOT!\"", "where": "shockgame [flashstrings] actionbonusmessage"}
+{"sid": 3252, "en": "\"Collected\"", "where": "shockgame [flashstrings] collected"}
+{"sid": 3253, "en": "\"Picked up a Diary\"", "where": "shockgame [flashstrings] collectedquestlog"}
+{"sid": 3254, "en": "\"ACTIVE: \"", "where": "shockgame [flashstrings] activequesttext"}
+{"sid": 3255, "en": "\"Radio Messages\"", "where": "shockgame [flashstrings] radiosstring"}
+{"sid": 3256, "en": "\"New Journal Entry\"", "where": "shockgame [flashstrings] newjournalentry"}
+{"sid": 3257, "en": "\" Dollars\"", "where": "shockgame [flashstrings] creditsstring"}
+{"sid": 3258, "en": "\"(The machine must be hacked to access this item)\"", "where": "shockgame [flashstrings] hackonlyvendingitemdescription"}
+{"sid": 3259, "en": "\"(You cannot carry any more of this item)\"", "where": "shockgame [flashstrings] stacksizevendingitemdescription"}
+{"sid": 3260, "en": "\"(Insufficient funds to purchase this item)\"", "where": "shockgame [flashstrings] insufficientcreditsvendingitemdescription"}
+{"sid": 3261, "en": "\"You currently have \"", "where": "shockgame [flashstrings] vendingplayeramount"}
+{"sid": 3262, "en": "\" out of a maximum of \"", "where": "shockgame [flashstrings] vendingplayeramount2"}
+{"sid": 3263, "en": "\"Exorcised %1/%2 Gatherers\"", "where": "shockgame [flashstrings] exorcisedgatherer"}
+{"sid": 3264, "en": "\"Leave your foes out in the cold with Frozen Field!\"", "where": "shockgame [freezingnimbus] flavordescription"}
+{"sid": 3265, "en": "\"You take less DAMAGE from COLD and can FREEZE enemies when you hit them with the WRENCH.\"", "where": "shockgame [freezingnimbus] description"}
+{"sid": 3266, "en": "\"Frozen Field \"", "where": "shockgame [freezingnimbus] friendlyname"}
+{"sid": 3267, "en": "\"Fuse Box\"", "where": "shockgame [fusebox] friendlyname"}
+{"sid": 3268, "en": "\"REPLACE FUSE\"", "where": "shockgame [fusebox] useverbtext"}
+{"sid": 3269, "en": "\"With Hacker's Delight, your body converts the altered current from a hacked machine into a powerful healing agent. Hack and heal!\"", "where": "shockgame [genetichacker] flavordescription"}
+{"sid": 3270, "en": "\"Every time you HACK something, you gain a little HEALTH and EVE.\"", "where": "shockgame [genetichacker] description"}
+{"sid": 3271, "en": "\"Hacker's Delight\"", "where": "shockgame [genetichacker] friendlyname"}
+{"sid": 3272, "en": "\"Fragmentation grenades for the grenade launcher.\\n\\nThese basic frag grenades are massively damaging, and have a significant blast radius.\"", "where": "shockgame [grenadelauncher_fraggrenade] description"}
+{"sid": 3273, "en": "\"Inventable Item: 3 Distilled Water, 2 Kerosene, 1 Brass Tube\\n\\nHeat-seeking RPGs for the grenade launcher.\\n\\nThese homing missiles are the perfect solution for moving targets, delivering a devastating payload even around corners!\"", "where": "shockgame [grenadelauncher_rpg] description"}
+{"sid": 3274, "en": "\"Proximity mines for the grenade launcher.\\n\\nThese are effectively used as land-mines, staying primed and ready until an unwitting victim walks too close.\"", "where": "shockgame [grenadelauncher_stickygrenade] description"}
+{"sid": 3275, "en": "\"Growth Station\"", "where": "shockgame [growthstation] friendlyname"}
+{"sid": 3276, "en": "\"ShockAIClasses.SpawnedMediumSecurityBotA\"", "where": "shockgame [hackinfo] alarmbottype"}
+{"sid": 3277, "en": "\"The original HackSmart gene tonic, Hacking Expert defuses alarms and helps avoid overloads. It's the must-have Plasmid of the HackSmart line.\"", "where": "shockgame [hackingexpert] flavordescription"}
+{"sid": 3278, "en": "\"1 fewer ALARM tile and 1 fewer OVERLOAD tile when HACKING.\"", "where": "shockgame [hackingexpert] description"}
+{"sid": 3279, "en": "\"Hacking Expert\"", "where": "shockgame [hackingexpert] friendlyname"}
+{"sid": 3280, "en": "\"Already at full health.\"", "where": "shockgame [healthstation] usedfeedbacktextfullhealth"}
+{"sid": 3281, "en": "\"Broken\"", "where": "shockgame [healthstation] brokenstring"}
+{"sid": 3282, "en": "\"RESULT OF SUCCESSFUL HACK:  Cost reduced, and enemies who use it will take damage.\"", "where": "shockgame [healthstation] hackingsuccessfeedbacktext"}
+{"sid": 3283, "en": "\"Health Station\"", "where": "shockgame [healthstation] friendlyname"}
+{"sid": 3284, "en": "\"Increase your Maximum Health\"", "where": "shockgame [healthupgrade] description"}
+{"sid": 3285, "en": "\"Health Upgrade\"", "where": "shockgame [healthupgrade] friendlyname"}
+{"sid": 3286, "en": "\"Extra Nutrition boosts your body's natural ability to turn food into renewed vitality.\"", "where": "shockgame [healthyconsumer] flavordescription"}
+{"sid": 3287, "en": "\"You gain a little extra HEALTH from SNACKS and BANDAGES.\"", "where": "shockgame [healthyconsumer] description"}
+{"sid": 3288, "en": "\"Extra Nutrition\"", "where": "shockgame [healthyconsumer] friendlyname"}
+{"sid": 3289, "en": "\"Don't get caught without this powerful self-defense tool at the ready. Give your foes the cold shoulder with Winter Blast!\"", "where": "shockgame [icicleassault] flavordescription"}
+{"sid": 3290, "en": "\"Freeze your foes in place. Shatter them into a thousand pieces! What's not to like?\"", "where": "shockgame [icicleassault] description"}
+{"sid": 3291, "en": "\"Incineration: when it absolutely positively has to erupt in flames, don't wait -- Incinerate!\"", "where": "shockgame [incineration] flavordescription"}
+{"sid": 3292, "en": "\"Sets objects and creatures ON FIRE.  Repeated use to increase the pain! Ages 12 and up.\"", "where": "shockgame [incineration] description"}
+{"sid": 3293, "en": "\"Incinerate!\"", "where": "shockgame [incineration] friendlyname"}
+{"sid": 3294, "en": "\"Insect Swarm\"", "where": "shockgame [insectswarmability] friendlyname"}
+{"sid": 3295, "en": "\"Nothing clears a room like swarms of stinging hornets. (Warning: not recommended for users with allergies.)\"", "where": "shockgame [insectswarmplasmid] flavordescription"}
+{"sid": 3296, "en": "\"Releases a swarm of stinging INSECTS that ATTACK multiple enemies.\"", "where": "shockgame [insectswarmplasmid] description"}
+{"sid": 3297, "en": "\"Insect Swarm \"", "where": "shockgame [insectswarmplasmid] friendlyname"}
+{"sid": 3298, "en": "\"You cannot carry any more of item: %s.\"", "where": "shockgame [inventorymanager] inventorystackfullmessage"}
+{"sid": 3299, "en": "\"Item Description Not Yet Configured In Inventory.ini for this Item\"", "where": "shockgame [item] description"}
+{"sid": 3300, "en": "\"The 'FriendlyName' field needs to be configured in Inventory.ini for this Item\"", "where": "shockgame [item] friendlyname"}
+{"sid": 3301, "en": "\"In today's automated environment, you may find yourself up against hostiles not made of flesh and blood. Machine Buster gives you the edge you've been looking for against metal-plated antagonists.\"", "where": "shockgame [machinebully] flavordescription"}
+{"sid": 3302, "en": "\"Increases DAMAGE you deal to CAMERAS, BOTS and TURRETS.\"", "where": "shockgame [machinebully] description"}
+{"sid": 3303, "en": "\"Machine Buster\"", "where": "shockgame [machinebully] friendlyname"}
+{"sid": 3304, "en": "\"Inventable Item: 2 Kerosene, 3 Shell Casing, 1 Brass Tube\\n\\n.45 caliber armor-piercing rounds for the machine gun.\\n\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.\"", "where": "shockgame [machinegun_armorpiercingbullet] description"}
+{"sid": 3305, "en": "\"Armor-piercing Auto Rounds \"", "where": "shockgame [machinegun_armorpiercingbullet] friendlyname"}
+{"sid": 3306, "en": "\".45 caliber rounds for the machine gun.\\n\\nThese bullets will do the job you want, if the job is spraying death at your opponents.\"", "where": "shockgame [machinegun_bullet] description"}
+{"sid": 3307, "en": "\".45 caliber antipersonnel rounds for the machine gun.  These bullets are specially designed to neutralize non-armored targets -- like Splicers.\"", "where": "shockgame [machinegun_frozenbullet] description"}
+{"sid": 3308, "en": "\"Antipersonnel Auto Rounds \"", "where": "shockgame [machinegun_frozenbullet] friendlyname"}
+{"sid": 3309, "en": "\"Get more out of your First Aid Kits with EVE Link. This revolutionary new gene tonic causes your body to produce EVE whenever you use First Aid Kits.\"", "where": "shockgame [medhypoomnisynthesis] flavordescription"}
+{"sid": 3310, "en": "\"FIRST AID Kits also give you EVE.\"", "where": "shockgame [medhypoomnisynthesis] description"}
+{"sid": 3311, "en": "\"EVE Link\"", "where": "shockgame [medhypoomnisynthesis] friendlyname"}
+{"sid": 3312, "en": "\"With Medical Expert, your First Aid Kits will go farther, healing sickness and injury at a rate you're sure to find astonishing. Don't use a First Aid Kit without your best friend, Medical Expert!\"", "where": "shockgame [medicinefriendly] flavordescription"}
+{"sid": 3313, "en": "\"FIRST AID Kits give you slightly more HEALTH.\"", "where": "shockgame [medicinefriendly] description"}
+{"sid": 3314, "en": "\"Medical Expert\"", "where": "shockgame [medicinefriendly] friendlyname"}
+{"sid": 3315, "en": "\"Wrench Jockey bulks up your upper body, allowing you to wield club-like weapons with unprecedented skill and power!\"", "where": "shockgame [meleemaster] flavordescription"}
+{"sid": 3316, "en": "\"Increases WRENCH damage.\"", "where": "shockgame [meleemaster] description"}
+{"sid": 3317, "en": "\"Wrench Jockey\"", "where": "shockgame [meleemaster] friendlyname"}
+{"sid": 3318, "en": "\"Has a rival faction set up Security Cameras and Turrets where you need to go? Security Evasion adjusts the thermal signature of your epidermal layer, confusing cameras and turrets and delaying their response.\"", "where": "shockgame [nearsightedcameras] flavordescription"}
+{"sid": 3319, "en": "\"SECURITY CAMERAS and TURRETS take longer to SEE you.\"", "where": "shockgame [nearsightedcameras] description"}
+{"sid": 3320, "en": "\"Security Evasion \"", "where": "shockgame [nearsightedcameras] friendlyname"}
+{"sid": 3321, "en": "\"There's a lot to carry around in this world, and we're here to help!  Organic Pockets literally creates stretchy folds in your epidermis capable of storing almost anything you can think of.  Carry the day with Organic Pockets!\"", "where": "shockgame [organicpockets] flavordescription"}
+{"sid": 3322, "en": "\"Lets you carry more ammo, hypos, first aid kits and other stuff.\"", "where": "shockgame [organicpockets] description"}
+{"sid": 3323, "en": "\"Organic Pockets\"", "where": "shockgame [organicpockets] friendlyname"}
+{"sid": 3324, "en": "\"Unlock a PHYSICAL TONIC SLOT.\\n\\nPhysical Tonics make you stronger and more powerful and more Slots allow you to use more of them.\"", "where": "shockgame [physicalgeneticslotupgrade] description"}
+{"sid": 3325, "en": "\"Physical Tonic Slot\"", "where": "shockgame [physicalgeneticslotupgrade] friendlyname"}
+{"sid": 3326, "en": "\"Inventable Item: 2 Rubber Hose, 3 Shell Casing, 1 Steel Screw\\n\\n .38 caliber antipersonnel rounds for the pistol.\\n\\nThese bullets are specially designed to neutralize non-armored targets -- like Splicers.\"", "where": "shockgame [pistol_antipersonnel] description"}
+{"sid": 3327, "en": "\"Antipersonnel Pistol Rounds\"", "where": "shockgame [pistol_antipersonnel] friendlyname"}
+{"sid": 3328, "en": "\".38 cailber armor-piercing rounds for the pistol.\\n\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.\"", "where": "shockgame [pistol_armorpiercing] description"}
+{"sid": 3329, "en": "\"These .38 caliber rounds for the pistol are a reliable way to deal damage to almost anything.\"", "where": "shockgame [pistol_bullet] description"}
+{"sid": 3330, "en": "\"Inventing is already a valuable pastime in the resource-strapped halls of Rapture. Make yourself a Prolific Inventor and you'll be the envy of your peers, as you turn worthless junk into valuable commodities.\"", "where": "shockgame [prolificcrafter] flavordescription"}
+{"sid": 3331, "en": "\"Whenever you INVENT an item you get TWICE AS MANY as normal.\"", "where": "shockgame [prolificcrafter] description"}
+{"sid": 3332, "en": "\"Prolific Inventor\"", "where": "shockgame [prolificcrafter] friendlyname"}
+{"sid": 3333, "en": "\"LevelFriendlyName missing\"", "where": "shockgame [quest] levelfriendlyname"}
+{"sid": 3334, "en": "\"Goal Completed\"", "where": "shockgame [quest] completemessage"}
+{"sid": 3335, "en": "\"Objective Completed\"", "where": "shockgame [quest] objectivemessage"}
+{"sid": 3336, "en": "\"CreatorFriendlyName Missing\"", "where": "shockgame [questlog] creatorfriendlyname"}
+{"sid": 3337, "en": "\"Research Station\"", "where": "shockgame [researchstation] friendlyname"}
+{"sid": 3338, "en": "\"HARVEST\"", "where": "shockgame [seaslugpickup] useverbtext"}
+{"sid": 3339, "en": "\"Are those pesky security cameras getting you down? Simply tag your enemies with our photoelectric insects and those cameras and turrets become your best friend. Splice Security Bullseye today!\"", "where": "shockgame [securitybeacon] flavordescription"}
+{"sid": 3340, "en": "\"Creatures hit by this will be attacked by CAMERAS and TURRETS.\"", "where": "shockgame [securitybeacon] description"}
+{"sid": 3341, "en": "\"Alarm is already off.\"", "where": "shockgame [securitystation] usedfeedbacktextnoalarmactive"}
+{"sid": 3342, "en": "\"RESULT OF SUCCESSFUL HACK: Security systems temporarily disabled.\"", "where": "shockgame [securitystation] hackingsuccessfeedbacktext"}
+{"sid": 3343, "en": "\"Security Station\"", "where": "shockgame [securitystation] friendlyname"}
+{"sid": 3344, "en": "\"A new offering in the HackSmart line, Security Expert was designed for the Hacker specializing in disabling electronic security measures. You won't be secure without Security Expert!\"", "where": "shockgame [securitysystemsexpert] flavordescription"}
+{"sid": 3345, "en": "\"Reduces DIFFICULTY when HACKING turrets, bots and cameras.\"", "where": "shockgame [securitysystemsexpert] description"}
+{"sid": 3346, "en": "\"Security Expert\"", "where": "shockgame [securitysystemsexpert] friendlyname"}
+{"sid": 3347, "en": "\"Hack successful\"", "where": "shockgame [shockmachine] hackingsuccessfeedbacktext"}
+{"sid": 3348, "en": "\"machine\"", "where": "shockgame [shockmachine] friendlyname"}
+{"sid": 3349, "en": "\"ACTIVATE\"", "where": "shockgame [shockmachine] useverbtext"}
+{"sid": 3350, "en": "\"Arrived at goal destination.\"", "where": "shockgame [shockplayer] gpsdestinationarrivedmessage"}
+{"sid": 3351, "en": "\"No location information is available for this goal.\"", "where": "shockgame [shockplayer] gpsnodestinationmessage"}
+{"sid": 3352, "en": "\"This goal's location is on a different level.\"", "where": "shockgame [shockplayer] gpsnotinlevelmessage"}
+{"sid": 3353, "en": "\"You have run out of SLOTS and will have to replace a PLASMID.\\n\\nYou can buy more slots at a GATHERER'S GARDEN.\\n\\nReplaced plasmids can be re-equipped at a GENE BANK.\"", "where": "shockgame [shockplayer] newplasmidactivetrackmessage"}
+{"sid": 3354, "en": "\"You have picked up your first PHYSICAL TONIC!\\n\\nPhysical tonics make you stronger or more powerful. They are equipped separately from Plasmids and other types of Tonics.\"", "where": "shockgame [shockplayer] newplasmidphysicaltrackmessage"}
+{"sid": 3355, "en": "\"You have picked up your first ENGINEERING TONIC!\\n\\nEngineering tonics make you better at hacking or using machines. They are equipped separately from Plasmids and other types of Tonics.\"", "where": "shockgame [shockplayer] newplasmidengineeringtrackmessage"}
+{"sid": 3356, "en": "\"You have picked up a COMBAT TONIC!\\n\\nCombat tonics make you better at dealing and resisting damage. They are equipped separately from Plasmids and other types of Tonics.\"", "where": "shockgame [shockplayer] newplasmidcombattrackmessage"}
+{"sid": 3357, "en": "\"Select a Plasmid to place in your new unlocked slot.\"", "where": "shockgame [shockplayer] newslotactivetrackmessage"}
+{"sid": 3358, "en": "\"Select a Physical Tonic to place in your new unlocked slot.\"", "where": "shockgame [shockplayer] newslotphysicaltrackmessage"}
+{"sid": 3359, "en": "\"Select an Engineering Tonic to place in your new unlocked slot.\"", "where": "shockgame [shockplayer] newslotengineeringtrackmessage"}
+{"sid": 3360, "en": "\"Select a Combat Tonic to place in your new unlocked slot.\"", "where": "shockgame [shockplayer] newslotcombattrackmessage"}
+{"sid": 3361, "en": "\"REPLACE\"", "where": "shockgame [shockplayer] comfirmactionnewplasmidmessage"}
+{"sid": 3362, "en": "\"PLACE IN SLOT\"", "where": "shockgame [shockplayer] comfirmactionemptyslotmessage"}
+{"sid": 3363, "en": "\"OK\"", "where": "shockgame [shockplayer] comfirmactionnoplasmidsmessage"}
+{"sid": 3364, "en": "\"SELECT PLASMID TO REPLACE\"", "where": "shockgame [shockplayer] plasminowuihighlightnewplasmidmessage"}
+{"sid": 3365, "en": "\"SELECT PLASMID FROM GENE BANK\"", "where": "shockgame [shockplayer] plasminowuihighlightnewslotmessage"}
+{"sid": 3366, "en": "\"SELECT TONIC TO REPLACE\"", "where": "shockgame [shockplayer] plasminowuihighlightnewtonicmessage"}
+{"sid": 3367, "en": "\"SELECT TONIC FROM GENE BANK\"", "where": "shockgame [shockplayer] plasminowuihighlightnewtonicslotmessage"}
+{"sid": 3368, "en": "\"Replaced %s with %s.\"", "where": "shockgame [shockplayer] replacedactiveplasmidmessage"}
+{"sid": 3369, "en": "\"The machine has OVERLOADED.\"", "where": "shockgame [shockplayer] hackingresultoverloadedtext"}
+{"sid": 3370, "en": "\"The machine has short circuited.\"", "where": "shockgame [shockplayer] hackingresultshortcircuittext"}
+{"sid": 3371, "en": "\" Bots released due to security alarm being activated.\"", "where": "shockgame [shockplayer] hackingresultalarmtext"}
+{"sid": 3372, "en": "\"No hack attempted.\"", "where": "shockgame [shockplayer] hackingresultnohackattemptedtext"}
+{"sid": 3373, "en": "\"Hack successful!\"", "where": "shockgame [shockplayer] hackingresultsuccesstext"}
+{"sid": 3374, "en": "\"Your speed is bioShocking! CHANGE MY TEXT in ShockPawn.ini\"", "where": "shockgame [shockplayer] goldmedalinchallengeroomsuccesstext"}
+{"sid": 3375, "en": "\"A little sister can go faster than you! CHANGE MY TEXT in ShockPawn.ini\"", "where": "shockgame [shockplayer] goldmedalinchallengeroomfailuretext"}
+{"sid": 3376, "en": "\"No Subject in view. Photo not taken.\"", "where": "shockgame [shockplayer] nophotosubjectonscreenmessage"}
+{"sid": 3377, "en": "\"Subject was mostly out of frame. Photo not taken.\"", "where": "shockgame [shockplayer] nophotosubjectinframemessage"}
+{"sid": 3378, "en": "\"Subject is friendly. Photo not taken.\"", "where": "shockgame [shockplayer] noenemyphotosubjectmessage"}
+{"sid": 3379, "en": "\"Score too low. Photo not taken.\"", "where": "shockgame [shockplayer] lowscoremessage"}
+{"sid": 3380, "en": "\"Subject research complete. Photo not taken\"", "where": "shockgame [shockplayer] researchcompletemessage"}
+{"sid": 3381, "en": "FriendlyName=\"Thuggish Splicer\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3382, "en": "FriendlyName=\"Leadhead Splicer\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3383, "en": "FriendlyName=\"Nitro Splicer\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3384, "en": "FriendlyName=\"Spider Splicer\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3385, "en": "FriendlyName=\"Houdini Splicer\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3386, "en": "FriendlyName=\"Bouncer\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3387, "en": "FriendlyName=\"Rosie\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3388, "en": "FriendlyName=\"Security Bot\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3389, "en": "FriendlyName=\"Little Sister\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3390, "en": "FriendlyName=\"Turret\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3391, "en": "FriendlyName=\"Security Camera\"", "where": "shockgame [shockplayer] researchtrackdata"}
+{"sid": 3392, "en": "Text=\"THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nThuggish Splicers vulnerable to antipersonnel rounds.\",ExtendedText=\"Melee Aggressor ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3393, "en": "Text=\"THUGGISH SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: SportBoost.\",ExtendedText=\"Melee Aggressor ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3394, "en": "Text=\"THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"Melee Aggressor ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3395, "en": "Text=\"THUGGISH SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: SportBoost 2.\",ExtendedText=\"Melee Aggressor ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3396, "en": "Text=\"THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Melee Aggressor ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3397, "en": "Text=\"LEADHEAD SPLICER Research Bonus\\n\\nIncreased Damage +\\n\\nLeadhead Splicers are vulnerable to antipersonnel rounds.\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3398, "en": "Text=\"LEADHEAD SPLICER Research Bonus:\\n\\n¬quired Physical Tonic: Scrounger\",ExtendedText=\"Melee Aggressor ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3399, "en": "Text=\"LEADHEAD SPLICER Research Bonus\\n\\nIncreased Damage ++\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3400, "en": "Text=\"LEADHEAD SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: Charged Bursts 2\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3401, "en": "Text=\"LEADHEAD SPLICER Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3402, "en": "Text=\"NITRO SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nNitro Splicers are vulnerable to antipersonnel rounds.\",ExtendedText=\"Grenadier ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3403, "en": "Text=\"NITRO SPLICER Research Bonus:\\n\\nPermanent 15% chance that any enemy grenade will be a dud.\",ExtendedText=\"Grenadier ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3404, "en": "Text=\"NITRO SPLICER Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"Grenadier ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3405, "en": "Text=\"NITRO SPLICER Research Bonus:\\n\\nPermanent 35% chance that any enemy grenade will be a dud.\",ExtendedText=\"Grenadier ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3406, "en": "Text=\"NITRO SPLICER Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Grenadier ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3407, "en": "Text=\"SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nSpider Splicers are vulnerable to antipersonnel rounds.\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3408, "en": "Text=\"SPIDER SPLICER Research Bonus:\\n\\nSpider Splicer Organs can be used like first aid kits\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3409, "en": "Text=\"SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3410, "en": "Text=\"SPIDER SPLICER Research Bonus:\\n\\nAcquired Plasmid: Extra Nutrition 3\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3411, "en": "Text=\"SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Ceiling Crawler ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3412, "en": "Text=\"HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nHoudini Splicers are vulnerable to antipersonnel rounds\",ExtendedText=\"Assassin ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3413, "en": "Text=\"HOUDINI SPLICER Research Bonus:\\n\\nAcquired Physical Tonic: Natural Camouflage\",ExtendedText=\"Assassin ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3414, "en": "Text=\"HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"Assassin ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3415, "en": "Text=\"HOUDINI SPLICER Research Bonus:\\n\\nEasier to predict Houdini Splicers' teleportation destination.\",ExtendedText=\"Assassin ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3416, "en": "Text=\"HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Assassin ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3417, "en": "Text=\"BOUNCER Research Bonus:\\n\\nIncreased Damage +\\n\\nBouncers are vulnerable to armor-piercing rounds\",ExtendedText=\"Bouncer ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3418, "en": "Text=\"BOUNCER Research Bonus:\\n\\nAcquired Combat Tonic: Wrench Jockey 2\",ExtendedText=\"Bouncer ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3419, "en": "Text=\"BOUNCER Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"Bouncer ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3420, "en": "Text=\"BOUNCER Research Bonus:\\n\\nPermanent 50% increase to all wrench damage\",ExtendedText=\"Bouncer ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3421, "en": "Text=\"BOUNCER Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Bouncer ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3422, "en": "Text=\"ROSIE Research Bonus:\\n\\nIncreased Damage +\\n\\nRosies are vulnerable to armor-piercing rounds\",ExtendedText=\"Rosie ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3423, "en": "Text=\"ROSIE Research Bonus:\\n\\nAcquired Combat Tonic: Photographer's Eye 2\",ExtendedText=\"Rosie ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3424, "en": "Text=\"ROSIE Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"Rosie ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3425, "en": "Text=\"ROSIE Research Bonus:\\n\\nRosie Loot almost always contains rare Invention materials\",ExtendedText=\"Rosie ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3426, "en": "Text=\"ROSIE Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Rosie ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3427, "en": "Text=\"SECURITY BOT Research Bonus:\\n\\nIncreased Damage +\\n\\nSecurity Bots are vulnerable to armor-piercing rounds and electricity\",ExtendedText=\"SecurityBot ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3428, "en": "Text=\"SECURITY BOT Research Bonus:\\n\\nAcquired Engineering Tonic: Security Expert 2\",ExtendedText=\"SecurityBot ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3429, "en": "Text=\"SECURITY BOT Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"SecurityBot ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3430, "en": "Text=\"SECURITY BOT Research Bonus:\\n\\nHacking Security Bots automatically succeeds\",ExtendedText=\"SecurityBot ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3431, "en": "Text=\"SECURITY BOT Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"SecurityBot ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3432, "en": "Text=\"LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE\",ExtendedText=\"Gatherer ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3433, "en": "Text=\"LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE\",ExtendedText=\"Gatherer ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3434, "en": "Text=\"LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE\",ExtendedText=\"Gatherer ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3435, "en": "Text=\"LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE\",ExtendedText=\"Gatherer ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3436, "en": "Text=\"LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE\",ExtendedText=\"Gatherer ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3437, "en": "Text=\"TURRET Research Bonus:\\n\\nIncreased Damage +\\n\\nTurrets are vulnerable to armor-piercing rounds and electricity\",ExtendedText=\"Turret ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3438, "en": "Text=\"TURRET Research Bonus:\\n\\nYou find twice the ammunition on destroyed Turrets\",ExtendedText=\"Turret ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3439, "en": "Text=\"TURRET Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"Turret ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3440, "en": "Text=\"TURRET Research Bonus:\\n\\nHacking Turrets automatically succeeds\",ExtendedText=\"Turret ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3441, "en": "Text=\"TURRET Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Turret ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3442, "en": "Text=\"SECURITY CAMERA Research Bonus:\\n\\nIncreased Damage +\\n\\nSecurity Cameras are vulnerable to armor-piercing rounds and electricity\",ExtendedText=\"Security Camera ExtendedText for Level 1\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3443, "en": "Text=\"SECURITY CAMERA Research Bonus:\\n\\nYou find twice the film on destroyed Security Cameras\",ExtendedText=\"Security Cameras ExtendedText for Level 2\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3444, "en": "Text=\"SECURITY CAMERA Research Bonus:\\n\\nIncreased Damage ++\",ExtendedText=\"Security Camera ExtendedText for Level 3\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3445, "en": "Text=\"SECURITY CAMERA Research Bonus:\\n\\nFlow Speed reduced when hacking any Security Camera\",ExtendedText=\"Security Camera ExtendedText for Level 4\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3446, "en": "Text=\"SECURITY CAMERA Research Bonus:\\n\\nIncreased Damage +++\",ExtendedText=\"Security Camera ExtendedText for Level 5\"", "where": "shockgame [shockplayer] researchlevels"}
+{"sid": 3447, "en": "FriendlyName=\"Bludgeoning\"", "where": "shockgame [shockplayer] researchdamagetypes"}
+{"sid": 3448, "en": "FriendlyName=\"Heat\"", "where": "shockgame [shockplayer] researchdamagetypes"}
+{"sid": 3449, "en": "FriendlyName=\"Cold\"", "where": "shockgame [shockplayer] researchdamagetypes"}
+{"sid": 3450, "en": "FriendlyName=\"Electric\"", "where": "shockgame [shockplayer] researchdamagetypes"}
+{"sid": 3451, "en": "\"Resistance To: \"", "where": "shockgame [shockplayer] researchresistancetostring"}
+{"sid": 3452, "en": "\"Enemy weakness information obtained.\\nVulnerable To: \"", "where": "shockgame [shockplayer] researchvulnerabletostring"}
+{"sid": 3453, "en": "\"RESCUE\"", "where": "shockgame [shockplayercontroller] savetext"}
+{"sid": 3454, "en": "\"Search Again\"", "where": "shockgame [shockplayercontroller] rerolltext"}
+{"sid": 3455, "en": "\"WHAT IS THIS?\"", "where": "shockgame [shockplayercontroller] whatisthistext"}
+{"sid": 3456, "en": "\"<Mapping=ShowContextHelp> WHAT IS THIS?\"", "where": "shockgame [shockplayercontroller] pcwhatisthistext"}
+{"sid": 3457, "en": "\"HACK\"", "where": "shockgame [shockplayercontroller] localizedhacktext"}
+{"sid": 3458, "en": "\"Rescue\"", "where": "shockgame [shockplayercontroller] collecttext"}
+{"sid": 3459, "en": "\"What sound is more ominous than a yammering security alarm? With Shorten Alarms spliced, your personal EM signature becomes altered to interact uniquely with alarm sensors, shortening the period until you'll be free and clear.\"", "where": "shockgame [shorteralarm] flavordescription"}
+{"sid": 3460, "en": "\"Reduces DURATION of camera ALARMS.\"", "where": "shockgame [shorteralarm] description"}
+{"sid": 3461, "en": "\"Shorten Alarms\"", "where": "shockgame [shorteralarm] friendlyname"}
+{"sid": 3462, "en": "\"Standard buckshot for the shotgun.\\n\\nThis basic buckshot for the shotgun provides a devastating blast at short range.\"", "where": "shockgame [shotgun_00buck] description"}
+{"sid": 3463, "en": "\"Inventable Item: 3 Kerosene, 2 Shell Casing, 1 Steel Screw\\n\\nExplosive buckshot for the shotgun.\\n\\nThis powerful buckshot explodes on contact with a target, dealing extra damage to all targets.\"", "where": "shockgame [shotgun_highexplosivebuck] description"}
+{"sid": 3464, "en": "\"Electric Buckshot for the shotgun.\\n\\nElectric buckshot is particularly effective against targets vulnerable to electricity.\"", "where": "shockgame [shotgun_ionicbuck] description"}
+{"sid": 3465, "en": "\"The most popular of the HackSmart line, Speedy Hacker buys you the time you need to Hack any electronic device. Time is on YOUR side with Speedy Hacker!\"", "where": "shockgame [slowflow] flavordescription"}
+{"sid": 3466, "en": "\"Reduces FLOW SPEED when HACKING.\"", "where": "shockgame [slowflow] description"}
+{"sid": 3467, "en": "\"Speedy Hacker\"", "where": "shockgame [slowflow] friendlyname"}
+{"sid": 3468, "en": "\"When fighting those stronger or faster than yourself, you'll need every advantage possible in a scrum. Wrench Lurker allows you to make the most of your opportunities when your antagonist is caught off-guard.\"", "where": "shockgame [sneakattack] flavordescription"}
+{"sid": 3469, "en": "\"Quiets your footsteps, and increases DAMAGE from melee attacks on UNAWARE opponents\"", "where": "shockgame [sneakattack] description"}
+{"sid": 3470, "en": "\"Wrench Lurker\"", "where": "shockgame [sneakattack] friendlyname"}
+{"sid": 3471, "en": "\"Cyclone Trap\"", "where": "shockgame [springboardtrapability] friendlyname"}
+{"sid": 3472, "en": "\"Teach your enemies a lesson they'll never forget with Cyclone Trap from Ryan Industries. (Ryan Industries is not liable for damage done to ceiling fans, chandeliers, or other ceiling fixtures.)\"", "where": "shockgame [springboardtrap] flavordescription"}
+{"sid": 3473, "en": "\"Launches Splicers into the air- and hurts them badly on the way down!\"", "where": "shockgame [springboardtrap] description"}
+{"sid": 3474, "en": "\"One of HackSmart's more popular offerings, Safecracker lets you into places that THEY want to keep you out of. Splice it now, and get Hacking!\"", "where": "shockgame [stationexpert] flavordescription"}
+{"sid": 3475, "en": "\"Reduces DIFFICULTY when HACKING SAFES and COMBO LOCKS.\"", "where": "shockgame [stationexpert] description"}
+{"sid": 3476, "en": "\"Safecracker\"", "where": "shockgame [stationexpert] friendlyname"}
+{"sid": 4475, "en": "\"Need a bodyguard in a pinch? Our new Hypnotize plasmid will fool a Big Daddy into protecting you as if you were its own Little Sister.\"", "where": "shockgame [summonprotector] flavordescription"}
+{"sid": 4476, "en": "\"Causes a BIG DADDY to PROTECT YOU for a BRIEF TIME.\"", "where": "shockgame [summonprotector] description"}
+{"sid": 4477, "en": "\"Hypnotize Big Daddy\"", "where": "shockgame [summonprotector] friendlyname"}
+{"sid": 4478, "en": "\"Human Inferno -- the hottest Plasmid in Rapture!\"", "where": "shockgame [superheated] flavordescription"}
+{"sid": 4479, "en": "\"You take less DAMAGE from FIRE and inflict more DAMAGE when you use FIRE.\"", "where": "shockgame [superheated] description"}
+{"sid": 4480, "en": "\"Human Inferno\"", "where": "shockgame [superheated] friendlyname"}
+{"sid": 4481, "en": "\"Pick up big stuff with your mind. Throw them at your enemies. What else do you need to know?\"", "where": "shockgame [telekinesis] flavordescription"}
+{"sid": 4482, "en": "\"PULLS an object to you, then HURLS it (even enemy grenades!).\\nAlso useful for holding objects as a SHIELD or grabbing objects OUT OF REACH.\"", "where": "shockgame [telekinesis] description"}
+{"sid": 4483, "en": "\"Telekinesis\"", "where": "shockgame [telekinesis] friendlyname"}
+{"sid": 4484, "en": "\"Splicing Scrounger is like having a sixth sense. You'll spot things you'd otherwise miss and discover things you'd otherwise leave behind. With Scrounger, you'll swear you have X-Ray vision!\"", "where": "shockgame [thoroughscavenger] flavordescription"}
+{"sid": 4485, "en": "\"When SEARCHING containers or corpses, you can search again to get DIFFERENT LOOT.\"", "where": "shockgame [thoroughscavenger] description"}
+{"sid": 4486, "en": "\"Scrounger\"", "where": "shockgame [thoroughscavenger] friendlyname"}
+{"sid": 4487, "en": "Text=\"Use <img src=Button_LS> to MOVE.\",TextPC=\"Press <Mapping=MoveForward>, <Mapping=MoveBackward>, <Mapping=StrafeLeft> and <Mapping=StrafeRight>  to MOVE.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4488, "en": "Text=\"Click <img src=Button_LS> to CROUCH.\",TextPC=\"Press <Mapping=Duck> to CROUCH\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4489, "en": "Text=\"Click <img src=Button_LS> to STAND UP.\",TextPC=\"Press <Mapping=Duck> to STAND UP.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4490, "en": "Text=\"Press <img src=Button_Y> to JUMP.\",TextPC=\"Press <Mapping=Jump> to JUMP.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4491, "en": "Text=\"Use <img src=Button_RS> to LOOK around.\",TextPC=\"Use the MOUSE to LOOK around.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4492, "en": "Text=\"Click <img src=Button_LS> to CROUCH and crawl through small passages.\",TextPC=\"Press <Mapping=Duck> to CROUCH and crawl through small passages.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4493, "en": "Text=\"Hide from the SECURITY CAMERA!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4494, "en": "Text=\"You have hidden from the SECURITY CAMERA.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4495, "en": "Text=\"ALARM activated!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4496, "en": "Text=\"Cancel the alarm at a BOT SHUTDOWN MACHINE.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4497, "en": "Text=\"Pull <img src=Button_RT> to swing your WRENCH.\",TextPC=\"Press <Mapping=Fire> to swing your WRENCH.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4498, "en": "Text=\"Press <img src=Button_RB> for NEXT WEAPON.\",TextPC=\"Use <Mapping=NextWeaponOrPlasmid> to select NEXT WEAPON.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4499, "en": "Text=\"Hold <img src=Button_RB> to CHOOSE WEAPON from menu.\",TextPC=\"Press <Mapping=LaunchPCWeaponSelection> to CHOOSE WEAPON from menu.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4500, "en": "Text=\"Press <img src=Button_X> to LOAD your weapon.\",TextPC=\"Press <Mapping=Reload> to LOAD your weapon.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4501, "en": "Text=\"Use <img src=Button_DPad> to CHANGE AMMO when in WEAPON MODE.\",TextPC=\"Use <Mapping=AmmoSelectionUp> and <Mapping=AmmoSelectionDown> to CHANGE AMMO when in WEAPON MODE.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4502, "en": "Text=\"Click <img src=Button_RS> to ZOOM.\",TextPC=\"Press <Mapping=ZoomCycle> to ZOOM.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4503, "en": "Text=\"Click <img src=Button_RS> to EXIT ZOOM.\",TextPC=\"Press <Mapping=ZoomCycle> to EXIT ZOOM.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4504, "en": "Text=\"Press <img src=Button_RB> to EQUIP WEAPON.\",TextPC=\"Press <Mapping=SwitchWeaponsOrPlasmids> to EQUIP WEAPON.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4505, "en": "Text=\"OUT of AMMO (press <img src=Button_RB> for NEXT WEAPON)\",TextPC=\"OUT of AMMO (use <Mapping=NextWeaponOrPlasmid> to select NEXT WEAPON)\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4506, "en": "Text=\"\\n\\nYou got SPECIAL AMMO!\\n\\nPress <img src=Button_DPad> to CHANGE AMMO type.\\n\\nPick the right ammo for the right enemy!\",TextPC=\"\\n\\nYou got SPECIAL AMMO!\\n\\nUse <Mapping=AmmoSelectionUp> and <Mapping=AmmoSelectionDown> to CHANGE AMMO type.\\n\\nPick the right ammo for the right enemy!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4507, "en": "Text=\"This GRENADE can only be fired from a GRENADE LAUNCHER.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4508, "en": "Text=\"Use Armor Piercing Pistol ammo against armored targets.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4509, "en": "Text=\"Use Antipersonnel Pistol ammo against unarmored targets.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4510, "en": "Text=\"Use Electric Buck Shotgun ammo\\nagainst targets vulnerable to electricity.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4511, "en": "Text=\"Use Exploding Buck Shotgun ammo to damage multiple targets.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4512, "en": "Text=\"Use Trap Bolt Crossbow ammo to set electrified tripwires.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4513, "en": "Text=\"Use Incendiary Crossbow ammo against targets vulnerable to fire.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4514, "en": "Text=\"Use Heat-Seeking Grenade ammo against moving targets.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4515, "en": "Text=\"Use Proximity Mine Grenade ammo to mine an area.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4516, "en": "Text=\"Use Liquid Nitrogen Chemical Thrower ammo\\nagainst targets vulnerable to cold.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4517, "en": "Text=\"Use Electric Gel Chemical Thrower ammo\\nagainst targets vulnerable to electricity.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4518, "en": "Text=\"Use Antipersonnel Machine Gun ammo against unarmored targets.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4519, "en": "Text=\"Use Armor Piercing Machine Gun ammo against armored targets.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4520, "en": "Text=\"ELECTRO bolt STUNS but does NO DAMAGE.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4521, "en": "Text=\"Hit WATER with ELECTRO bolt to FRY anyone in it!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4522, "en": "Text=\"Equip and fire weapon (hold <img src=Button_RT>) to kill a STUNNED enemy.\",TextPC=\"Equip and fire weapon (press <Mapping=Fire>) to kill a STUNNED enemy.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4523, "en": "Text=\"SHATTER enemies QUICKLY before they THAW.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4524, "en": "Text=\"Target already FROZEN.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4525, "en": "Text=\"FROZEN enemies can be easily killed, but they SHATTER leaving no loot.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4526, "en": "Text=\"Target already ON FIRE.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4527, "en": "Text=\"DON'T enrage SOLITARY enemies.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4528, "en": "Text=\"Target already ENRAGED.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4529, "en": "Text=\"Press <img src=Button_RB> to equip a WEAPON.\",TextPC=\"Press <Mapping=SwitchWeaponsOrPlasmids> to equip a WEAPON.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4530, "en": "Text=\"Pull <img src=Button_RT> to kill the STUNNED enemy.\",TextPC=\"Press <Mapping=Fire> to kill the STUNNED enemy.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4531, "en": "Text=\"Pull <img src=Button_LT> to STUN the enemy.\",TextPC=\"Press <Mapping=Fire> to STUN the enemy.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4532, "en": "Text=\"If your plasmids are losing effectiveness against tougher enemies,\\nfind the improved versions of those Plasmids.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4533, "en": "Text=\"Hold <img src=Button_LB> to CHOOSE PLASMID from menu.\",TextPC=\"Press <Mapping=LaunchPCWeaponSelection> to CHOOSE PLASMID from menu.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4534, "en": "Text=\"Pull <img src=Button_LT> to use PLASMID.\",TextPC=\"Press <Mapping=Fire> to use PLASMID.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4535, "en": "Text=\"Press <img src=Button_LB> to EQUIP PLASMID.\",TextPC=\"Press <Mapping=SwitchWeaponsOrPlasmids> to EQUIP PLASMID.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4536, "en": "Text=\"Press <img src=Button_LB> for NEXT PLASMID.\",TextPC=\"Use <Mapping=NextWeaponOrPlasmid> to select NEXT PLASMID.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4537, "en": "Text=\"NO PLASMIDS to equip.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4538, "en": "Text=\"\\n\\nHold <img src=Button_LT> to GRAB objects.\\n\\nRelease <img src=Button_LT> to THROW them or press <img src=Button_X> to DROP.\\n\\nHold <img src=Button_LT> to CATCH grenades or tennis balls.\",TextPC=\"\\n\\nHold <Mapping=Fire> to GRAB objects.\\n\\nRelease <Mapping=Fire>\\nto THROW them or press <Mapping=Hack> to DROP.\\n\\nHold <Mapping=Fire> to CATCH grenades or tennis balls.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4539, "en": "Text=\"Hold <img src=Button_LT> to MARK your location.\\n\\nPress <img src=Button_LT> to RETURN to it.\",TextPC=\"Hold <Mapping=Fire> to MARK your location.\\n\\nPress <Mapping=Fire> to RETURN to it.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4540, "en": "Text=\"WARNING: you have EMPTY Gene Tonic Slots.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4541, "en": "Text=\"WARNING: You have an EMPTY SLOT that you could put\\na PLASMID or GENE TONIC into.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4542, "en": "Text=\"The enemy is already tagged with SECURITY BULLSEYE.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4543, "en": "Text=\"This Big Daddy is already your friend.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4544, "en": "Text=\"Befriend will only work on a Big Daddy.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4545, "en": "Text=\"You got a FIRST AID kit. When hurt, press <img src=Button_B> to use it to HEAL.\",TextPC=\"You got a FIRST AID kit. When hurt, press <Mapping=MedHypo> to use it to HEAL.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4546, "en": "Text=\"Press <img src=Button_B> to use FIRST AID.\",TextPC=\"Press <Mapping=MedHypo> to use FIRST AID.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4547, "en": "Text=\"You are WOUNDED! Find a FIRST AID kit.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4548, "en": "Text=\"You are WOUNDED! Find a HEALTH STATION.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4549, "en": "Text=\"Out of EVE. Press <img src=Button_RB> to EQUIP WEAPON.\",TextPC=\"Out of EVE. Press <Mapping=SwitchWeaponsOrPlasmids> to EQUIP WEAPON.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4550, "en": "Text=\"HEALTH LOST but EVE GAINED from smoking.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4551, "en": "Text=\"HEALTH GAINED from cake.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4552, "en": "Text=\"HEALTH GAINED from chips.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4553, "en": "Text=\"HEALTH GAINED but EVE LOST from drinking.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4554, "en": "Text=\"EVE GAINED from coffee.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4555, "en": "Text=\"HEALTH and EVE GAINED from Pep Bar.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4556, "en": "Text=\"HEALTH GAINED from bandages.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4557, "en": "Text=\"SEARCH containers for LOOT.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4558, "en": "Text=\"SEARCH corpses for LOOT.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4559, "en": "Text=\"You got an AUTO HACK TOOL. Use it to HACK FOR FREE!\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4560, "en": "Text=\"Spend your MONEY at a VENDING station.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}
+{"sid": 4561, "en": "Text=\"You are low on health but wealthy.\\nBuy some FIRST AID at a VENDING station.\"", "where": "shockgame [trainingmessagemanager] trainingmessages"}

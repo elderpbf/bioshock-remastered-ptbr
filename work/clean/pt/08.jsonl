@@ -1,0 +1,887 @@
+{"sid": 4562, "pt": "Text=\"Sua EVA está baixa, mas você está rico.\\nCompre HIPOS DE EVA numa máquina de VENDA.\""}
+{"sid": 4563, "pt": "Text=\"Sua MUNIÇÃO está baixa, mas você está rico.\\nCompre MUNIÇÃO numa máquina de VENDA.\""}
+{"sid": 4564, "pt": "Text=\"Seu FILME está acabando. Compre mais FILME\\nnuma máquina de VENDA.\""}
+{"sid": 4565, "pt": "Text=\"Alterne entre armas e plasmídeos usando <img src=Button_LB> e <img src=Button_RB>.\",TextPC=\"Alterne entre armas e plasmídeos usando <Mapping=SwitchWeaponsOrPlasmids>.\""}
+{"sid": 4566, "pt": "Text=\"A máquina que você acabou de danificar\\nestá HACKEADA e AMIGÁVEL com você.\""}
+{"sid": 4567, "pt": "Text=\"Gaste ADÃO em novos PODERES num JARDIM DAS COLETORAS!\""}
+{"sid": 4568, "pt": "Text=\"O URSINHO DE PELÚCIA ainda não está VAZIO! Verifique de novo.\""}
+{"sid": 4569, "pt": "Text=\"IRMÃZINHAS não podem ser COLHIDAS enquanto o PAIZÃO estiver vivo.\""}
+{"sid": 4570, "pt": "Text=\"Você só pode SALVAR ou COLHER a IRMÃZINHA.\""}
+{"sid": 4571, "pt": "Text=\"\\nVocê não SALVOU nem COLHEU\\nnenhuma IRMÃZINHA neste andar.\\n\\nPrecisa do ADÃO delas para ficar\\nmais poderoso.\\n\\nNÃO saia sem pegar mais ADÃO.\""}
+{"sid": 4572, "pt": "Text=\"\\nVocê não SALVOU nem COLHEU\\ntodas as IRMÃZINHAS deste andar.\\n\\nPrecisa do ADÃO delas para ficar\\nmais poderoso.\\n\\nSerá muito DIFÍCIL sobreviver\\nsem mais ADÃO.\""}
+{"sid": 4573, "pt": "Text=\"\\n\\n\\nTenenbaum quer recompensar você.\\n\\nA recompensa estará dentro de um URSINHO\\nnum JARDIM DAS COLETORAS.\""}
+{"sid": 4574, "pt": "Text=\"Sua recompensa estará dentro de um URSINHO DE PELÚCIA num JARDIM DAS COLETORAS.\""}
+{"sid": 4575, "pt": "Text=\"\\n\\n\\nParabéns!\\n\\nVocê achou sua primeira RECOMPENSA de Tenenbaum por SALVAR IRMÃZINHAS.\""}
+{"sid": 4576, "pt": "Text=\"\\n\\n\\n\\nVocê está sendo REVIVIDO numa Câmara Vital.\""}
+{"sid": 4577, "pt": "Text=\"CUIDADO! Um enxertado está tentando se CURAR numa Estação de Saúde!\""}
+{"sid": 4578, "pt": "Text=\"Não esqueça de PESQUISAR os inimigos com sua CÂMERA.\""}
+{"sid": 4579, "pt": "Text=\"Se tiver dificuldade para derrotar um inimigo, PESQUISE-o para ganhar bônus de combate.\""}
+{"sid": 4580, "pt": "Text=\"Você pegou um Componente! Colete componentes\\npara criar coisas numa Tu Inventa.\""}
+{"sid": 4581, "pt": "Text=\"Você tem componentes para INVENTAR um item.\\nProcure uma máquina Tu Inventa.\""}
+{"sid": 4582, "pt": "Text=\"VETOR LÁZARO já pode ser inventado.\""}
+{"sid": 4583, "pt": "Text=\"Munição ANTIPESSOAL já pode ser inventada.\""}
+{"sid": 4584, "pt": "Text=\"Munição de ALTO EXPLOSIVO já pode ser inventada.\""}
+{"sid": 4585, "pt": "Text=\"GEL IÔNICO já pode ser inventado.\""}
+{"sid": 4586, "pt": "Text=\"VIROTES-ARMADILHA já podem ser inventados.\""}
+{"sid": 4587, "pt": "Text=\"Granadas de FOGUETE já podem ser inventadas.\""}
+{"sid": 4588, "pt": "Text=\"Munição PERFURANTE já pode ser inventada.\""}
+{"sid": 4589, "pt": "Text=\"Dispositivo de AUTOHACK já pode ser inventado.\""}
+{"sid": 4590, "pt": "Text=\"Tônico SEDE DE SANGUE já pode ser inventado.\""}
+{"sid": 4591, "pt": "Text=\"Tônico BEBERRÃO já pode ser inventado.\""}
+{"sid": 4592, "pt": "Text=\"Tônico DELÍCIA DO HACKER já pode ser inventado.\""}
+{"sid": 4593, "pt": "Text=\"Pressione <img src=Button_Start> para SALVAR o jogo.\",TextPC=\"Pressione <Mapping=SecondaryAliasPauseGame> para SALVAR o jogo.\""}
+{"sid": 4594, "pt": "Text=\"Pressione <img src=Button_Back> para ver o MAPA e dicas do seu OBJETIVO ATIVO.\",TextPC=\"Pressione <Mapping=ShowContextHelp> para ver o MAPA e dicas do seu OBJETIVO ATIVO.\""}
+{"sid": 4595, "pt": "Text=\"\\nVocê ganhou um OBJETIVO OPCIONAL.\\n\\nPara rever seus OBJETIVOS, pressione <img src=Button_Back>\\ne vá à aba OBJETIVOS.\\n\\nPara seguir outro OBJETIVO,\\ndefina-o como ATIVO na aba OBJETIVOS.\",TextPC=\"\\nVocê ganhou um OBJETIVO OPCIONAL.\\n\\nPara rever seus OBJETIVOS, pressione <Mapping=ShowContextHelp>.\\n\\nPara seguir outro OBJETIVO,\\ndefina-o como ATIVO na aba OBJETIVOS.\""}
+{"sid": 4596, "pt": "Text=\"Mude a dificuldade a qualquer momento nas OPÇÕES.\""}
+{"sid": 4597, "pt": "Text=\"\\nVocê tem um OBJETIVO EM VÁRIAS PARTES.\\n\\nPressione <img src=Button_Back> e vá à aba OBJETIVOS para ver todas as partes e trocar qual está ATIVA.\\n\\nA SETA e o MAPA vão\\nguiar você ao objetivo ATIVO.\",TextPC=\"\\nVocê tem um OBJETIVO EM VÁRIAS PARTES.\\n\\nPressione <Mapping=ShowContextHelp> para ver todas as partes e trocar qual está ATIVA.\\n\\nA SETA e o MAPA vão\\nguiar você ao objetivo ATIVO.\""}
+{"sid": 4598, "pt": "Text=\"Esta porta está trancada do outro lado.\""}
+{"sid": 4599, "pt": "Text=\"Você pode anular um hack com dinheiro ou usar uma ferramenta de autohack.\""}
+{"sid": 4600, "pt": "Text=\"Segure <img src=Button_Dpad_Right> para ver uma dica se estiver travado.\",TextPC=\"Segure <Mapping=HintButtonAlias> para ver uma dica se estiver travado.\""}
+{"sid": 4601, "pt": "Text=\"Pegue o RÁDIO.\""}
+{"sid": 4602, "pt": "Text=\"Pegue o RÁDIO no nicho da parede.\""}
+{"sid": 4603, "pt": "Text=\"ACHE uma ARMA. Procure perto da porta quebrada.\""}
+{"sid": 4604, "pt": "Text=\"QUEBRE os ENTULHOS que bloqueiam a porta.\""}
+{"sid": 4605, "pt": "Text=\"A PORTA BLOQUEADA fica perto de onde você pegou a CHAVE INGLESA. Quebre os ENTULHOS para seguir.\""}
+{"sid": 4606, "pt": "Text=\"Use o RAIO ELÉTRICO no INTERRUPTOR da porta para FORÇÁ-LA.\""}
+{"sid": 4607, "pt": "Text=\"A EVA alimenta os PLASMÍDEOS. Ache um HIPO DE EVA.\""}
+{"sid": 4608, "pt": "Text=\"Ache um HIPO DE EVA para alimentar seu PLASMÍDEO.\""}
+{"sid": 4609, "pt": "Text=\"A EVA alimenta os PLASMÍDEOS. Procure um HIPO DE EVA no PNEUMO.\""}
+{"sid": 4610, "pt": "Text=\"Esta tranca é forte demais para quebrar com a chave inglesa.\""}
+{"sid": 4611, "pt": "Text=\"Ache MUNIÇÃO para sua pistola.\""}
+{"sid": 4612, "pt": "Text=\"Siga a SETA da bússola até seu OBJETIVO.\""}
+{"sid": 4613, "pt": "Text=\"Ache um caminho pelos fundos do restaurante para continuar.\""}
+{"sid": 4614, "pt": "Text=\"Junte dinheiro para destrancar o reservado do banheiro masculino.\""}
+{"sid": 4615, "pt": "Text=\"Atire na tranca para descer.\""}
+{"sid": 4616, "pt": "Text=\"Siga pelo corredor marcado Pavilhão Médico.\""}
+{"sid": 4617, "pt": "Text=\"Gaste seu dinheiro no reservado do banheiro para seguir.\""}
+{"sid": 4618, "pt": "Text=\"Dinheiro insuficiente para abrir o reservado.\""}
+{"sid": 4619, "pt": "Text=\"Use o plasmídeo Telecinesia para pegar granadas e jogá-las na porta bloqueada.\""}
+{"sid": 4620, "pt": "Text=\"ESCOLHA entre SALVAR a Irmãzinha\\nou COLHÊ-LA.\\n\\nSe a colher, você recebe o MÁXIMO de ADÃO para gastar em plasmídeos, mas ela NÃO SOBREVIVERÁ ao processo.\\n\\nSe a salvar, recebe MENOS ADÃO, mas Tenenbaum prometeu\\nque vai valer a pena.\""}
+{"sid": 4621, "pt": "Text=\"\\n\\n\\nHá outra IRMÃZINHA adiante.\\n\\nPara pegar o ADÃO dela,\\nantes você deve lidar com o PAIZÃO.\""}
+{"sid": 4622, "pt": "Text=\"HACKEIE esta TORRETA para torná-la sua ALIADA.\""}
+{"sid": 4623, "pt": "Text=\"HACKEIE uma máquina ELETROCUTADA enquanto está desativada.\""}
+{"sid": 4624, "pt": "Text=\"INCINERE a MANCHA DE ÓLEO próxima.\""}
+{"sid": 4625, "pt": "Text=\"Você precisa da CHAVE DO CONSULTÓRIO DO DENTISTA DENTÃO.\""}
+{"sid": 4626, "pt": "Text=\"Procure a Pesqueira Fontaine para achar a Baía dos Submarinos escondida.\""}
+{"sid": 4627, "pt": "Text=\"Pressione <img src=Button_A> para bater à porta.\",TextPC=\"Pressione <Mapping=Use> para bater à porta.\""}
+{"sid": 4628, "pt": "Text=\"Ache a Câmera no escritório do Mestre do Cais.\""}
+{"sid": 4629, "pt": "Text=\"Use a Câmera para fotografar Enxertados.\""}
+{"sid": 4630, "pt": "Text=\"Lembre-se de fotografar enxertados para cumprir seu objetivo.\""}
+{"sid": 4631, "pt": "Text=\"Você pode comprar mais filme na 13ª Musa.\""}
+{"sid": 4632, "pt": "Text=\"Volte à Pesqueira Fontaine com a pesquisa sobre os Enxertados.\""}
+{"sid": 4633, "pt": "Text=\"Bloqueios de gelo podem ser derretidos por fontes de calor.\""}
+{"sid": 4634, "pt": "Text=\"Use Incinerar para derreter bloqueios de gelo.\""}
+{"sid": 4635, "pt": "Text=\"Você precisa de filme para tirar fotos. Procure mais na escrivaninha.\""}
+{"sid": 4636, "pt": "Text=\"Fotografe inimigos com a Câmera\\npara PESQUISÁ-LOS.\\n\\nCada tipo de inimigo tem bônus\\nde pesquisa únicos.\\n\\nTente TIRAR UMA FOTO do enxertado\\ndo outro lado da janela,\\ncentralizado e por perto.\""}
+{"sid": 4637, "pt": "Text=\"\\n\\nTIRE UMA FOTO do enxertado\\ndo outro lado da janela.\\n\\nQuanto mais perto e mais ao centro\\nda imagem, melhor a foto.\""}
+{"sid": 4638, "pt": "Text=\"Só a primeira foto de cada inimigo dá benefícios de pesquisa, então ache outro inimigo para fotografar agora.\""}
+{"sid": 4639, "pt": "Text=\"Você pode fotografar INIMIGOS MORTOS,\\nmas ganha menos pontos de pesquisa.\""}
+{"sid": 4640, "pt": "Text=\"Agora você só tem a chave inglesa como arma.\""}
+{"sid": 4641, "pt": "Text=\"Vá a uma Tu Inventa para criar o Vetor Lázaro.\""}
+{"sid": 4642, "pt": "Text=\"Você tem todos os componentes para criar o Vetor Lázaro numa máquina Tu Inventa.\""}
+{"sid": 4643, "pt": "Text=\"Pegue a Batisfera para Hefesto.\""}
+{"sid": 4644, "pt": "Text=\"Procure Sander Cohen.\""}
+{"sid": 4645, "pt": "Text=\"Confira a Galeria de Cohen.\""}
+{"sid": 4646, "pt": "Text=\"Ache os amigos de Cohen.\""}
+{"sid": 4647, "pt": "Text=\"Fotografe o cadáver do amigo de Cohen.\""}
+{"sid": 4648, "pt": "Text=\"Ache uma das molduras de Cohen.\""}
+{"sid": 4649, "pt": "Text=\"Troque suas fotos pelas obras de Cohen.\""}
+{"sid": 4650, "pt": "Text=\"Vá à Cabine de Projeção do teatro.\""}
+{"sid": 4651, "pt": "Text=\"Acione o interruptor para destrancar a batisfera para Hefesto.\""}
+{"sid": 4652, "pt": "Text=\"Pegue a besta que Cohen lhe deu de recompensa.\""}
+{"sid": 4653, "pt": "Text=\"Vá até Ryan no Controle Central.\""}
+{"sid": 4654, "pt": "Text=\"Procure uma pista de como passar pela porta de Ryan.\""}
+{"sid": 4655, "pt": "Text=\"Ache a bancada de Pablo no Monitoramento de Perda de Calor.\""}
+{"sid": 4656, "pt": "Text=\"Ache a Bomba EMP de Pablo.\""}
+{"sid": 4657, "pt": "Text=\"Ache e instale as peças para completar a Bomba EMP.\""}
+{"sid": 4658, "pt": "Text=\"Acione a Alavanca de Controle do Magma para escoar a inundação.\""}
+{"sid": 4659, "pt": "Text=\"Leve a Bomba EMP pronta ao Núcleo.\""}
+{"sid": 4660, "pt": "Text=\"Pegue a Bomba EMP pronta.\""}
+{"sid": 4661, "pt": "Text=\"Você não tem os componentes necessários. Os itens estão listados no seu diário.\""}
+{"sid": 4662, "pt": "Text=\"O dispositivo parece incompleto. Ache um diário que explique como completá-lo.\""}
+{"sid": 4663, "pt": "Text=\"A influência de Fontaine reduziu sua SAÚDE máxima.\""}
+{"sid": 4664, "pt": "Text=\"A influência de Fontaine reduziu sua EVA máxima.\""}
+{"sid": 4665, "pt": "Text=\"\\n\\nO Lote 192 causou EFEITOS COLATERAIS.\\n\\nSeus plasmídeos ficaram INSTÁVEIS\\ne por ora você não pode escolher\\nqual está EQUIPADO.\""}
+{"sid": 4666, "pt": "Text=\"O controle do portão está incompleto. Ache o componente que falta.\""}
+{"sid": 4667, "pt": "Text=\"\\n\\n\\n\\nEsta batisfera está temporariamente indisponível,\\ntente novamente mais tarde.\""}
+{"sid": 4668, "pt": "Text=\"Reviste o corpo do Paizão perto da porta do Campo de Provas.\""}
+{"sid": 4669, "pt": "Text=\"Você precisa achar Amostras de Feromônio de Coletora.\""}
+{"sid": 4670, "pt": "Text=\"Use a Máquina de Injeção de Feromônios na Sala de Autópsia.\""}
+{"sid": 4671, "pt": "Text=\"Ache a Máquina de Modificação de Caixa de Voz em Testes em Cobaias Vivas.\""}
+{"sid": 4672, "pt": "Text=\"Ache as peças de um traje de Paizão.\""}
+{"sid": 4673, "pt": "Text=\"Ache um par de botas de Paizão.\""}
+{"sid": 4674, "pt": "Text=\"Procure um par de Botas de Paizão nas bibliotecas.\""}
+{"sid": 4675, "pt": "Text=\"Procure um traje em Escoltas Blindadas Failsafe.\""}
+{"sid": 4676, "pt": "Text=\"\\n\\n\\nO traje de Paizão dá\\n25% de resistência a todo dano!\\n\\nAlgo diz que você vai precisar.\""}
+{"sid": 4677, "pt": "Text=\"Procure um capacete em Escoltas Blindadas Failsafe.\""}
+{"sid": 4678, "pt": "Text=\"Vá ao Instituto Educacional Pequenas Maravilhas para modificar seu cheiro.\""}
+{"sid": 4679, "pt": "Text=\"Vá à Eugenia Otimizada para modificar sua voz.\""}
+{"sid": 4680, "pt": "Text=\"Vá a Escoltas Blindadas Failsafe para pegar um traje blindado.\""}
+{"sid": 4681, "pt": "Text=\"Volte à entrada do Campo de Provas.\""}
+{"sid": 4682, "pt": "Text=\"Bata na ventilação próxima com a chave inglesa para chamar uma Irmãzinha.\""}
+{"sid": 4683, "pt": "Text=\"Vá a qualquer ventilação brilhante e bata nela com a chave inglesa para chamar uma nova Irmãzinha.\""}
+{"sid": 4684, "pt": "Text=\"Você já chamou uma Irmãzinha. Proteja-a!\""}
+{"sid": 4685, "pt": "Text=\"Esta ventilação ainda não foi ativada por uma Irmãzinha. Volte a uma ventilação brilhante para chamar uma nova Irmãzinha.\""}
+{"sid": 4686, "pt": "Text=\"Pegue a Ferramenta de coleta de ADÃO. Você vai precisar dela para derrotar Fontaine!\""}
+{"sid": 4687, "pt": "Text=\"Pegue o elevador para enfrentar Fontaine!\""}
+{"sid": 4688, "pt": "Text=\"Atlas está vulnerável na cadeira. Drene o ADÃO dele AGORA!\""}
+{"sid": 4689, "pt": "Text=\"Agora você não pode Salvar o jogo e não há Câmaras Vitais por perto.  Se morrer, deverá Continuar do progresso salvo.\""}
+{"sid": 4690, "pt": "Text=\"Saguão Médico\""}
+{"sid": 4691, "pt": "Text=\"Acesso de Emergência\""}
+{"sid": 4692, "pt": "Text=\"Saguão Cirúrgico\""}
+{"sid": 4693, "pt": "Text=\"Cirurgia Econômica\""}
+{"sid": 4694, "pt": "Text=\"Ideais Estéticos\""}
+{"sid": 4695, "pt": "Text=\"Curatudo\""}
+{"sid": 4696, "pt": "Text=\"Dentista Dândi\""}
+{"sid": 4697, "pt": "Text=\"Dentista Sem Dor\""}
+{"sid": 4698, "pt": "Text=\"Chama Eterna\""}
+{"sid": 4699, "pt": "Text=\"Campos do Crepúsculo\""}
+{"sid": 4700, "pt": "Text=\"Câmaras Vitais estão sempre ativas nas salas de quebra-cabeça.\""}
+{"sid": 4701, "pt": "Text=\"\\n\\nVocê venceu o primeiro desafio, mas o próximo é mais difícil. Agora você tem todas as armas, mas precisará comprar munição.\""}
+{"sid": 4702, "pt": "Text=\"\\n\\n\\nVocê pode tentar as demais arenas na ordem que quiser. Algumas são mais difíceis que outras.\""}
+{"sid": 4703, "pt": "Text=\"\\n\\nHackear um inimigo conta como derrotá-lo nesta Sala de Desafio.\""}
+{"sid": 4704, "pt": "Text=\"\\n\\nPoxa, você gastou eletricidade demais para trazer a Irmãzinha em segurança.\\n\\nReinicie, carregue um jogo salvo ou pressione <img src=Button_A> para continuar explorando.\""}
+{"sid": 4705, "pt": "Text=\"Você só pode ter um Boneco-Alvo por vez.  Se criar outro, o atual será destruído.\""}
+{"sid": 4706, "pt": "Text=\"Pressione <img src=Button_X> para SOLTAR um objeto segurado com Telecinesia.\""}
+{"sid": 4707, "pt": "Text=\"\\n\\nEsta Câmara Vital não estará na fase final.  Carregue um jogo salvo para continuar.\""}
+{"sid": 4708, "pt": "Text=\"Se está com dificuldade para hackear, compre Tônicos para ajudar no Jardim das Coletoras.\""}
+{"sid": 4709, "pt": "Text=\"\\nA Irmãzinha quer ser salva, mas esta área está infestada de criaturas hostis! Limpe as oito arenas de combate e ela deixará você entrar.\\n\\nSem quebra-cabeças e sem Câmara Vital: é matar ou morrer!\""}
+{"sid": 4710, "pt": "Text=\"\\nA Irmãzinha está presa no alto de uma roda-gigante defeituosa!   Para trazê-la em segurança, você precisará achar jeitos de eletrificar os controles da roda-gigante.\\n\\nConsegue resolver este quebra-cabeça eletrizante?\""}
+{"sid": 4711, "pt": "Text=\"\\nSalvar a Irmãzinha significa eliminar o Paizão dela, mas como?\\n\\nSem armas nem plasmídeos ofensivos, será preciso astúcia e criatividade para resolver este quebra-cabeça.\""}
+{"sid": 4712, "pt": "Text=\"Você pode SALVAR o jogo a qualquer momento\\npelo menu de PAUSA.\""}
+{"sid": 4713, "pt": "Text=\"CM1\",TextPC=\"Use <Mapping=Fire>\\npara disparar uma ARMA ou usar um PLASMÍDEO.\""}
+{"sid": 4714, "pt": "Text=\"CM2\",TextPC=\"Use <Mapping=SwitchWeaponsOrPlasmids>\\npara alternar entre ARMAS e PLASMÍDEOS.\""}
+{"sid": 4715, "pt": "Text=\"Pressione <img src=Button_Back> para ver seu OBJETIVO e o MAPA.\\nTambém pode pedir uma DICA se estiver travado.\",TextPC=\"Pressione <Mapping=ShowContextHelp> para ver seu OBJETIVO e o MAPA.\\nTambém pode pedir uma DICA se estiver travado.\""}
+{"sid": 4716, "pt": "Text=\"Acerte a ÁGUA com um ataque ELÉTRICO para FRITAR todos que estiverem nela.\""}
+{"sid": 4717, "pt": "Text=\"Pressione <img src=Button_X> para usar um hipo de EVA.\",TextPC=\"Com um PLASMÍDEO equipado,\\npressione <Mapping=Reload> para usar um hipo de EVA.\""}
+{"sid": 4718, "pt": "Text=\"Mire na cabeça! Você causa mais dano.\""}
+{"sid": 4719, "pt": "Text=\"Pressione <img src=Button_Y> para PULAR.\",TextPC=\"Pressione <Mapping=Jump> para PULAR.\""}
+{"sid": 4720, "pt": "Text=\"Clique em <img src=Button_LS> para AGACHAR.\\nAgachado, fica mais fácil se APROXIMAR dos inimigos sem ser notado.\",TextPC=\"Pressione <Mapping=Duck> para AGACHAR.\\nAgachado, fica mais fácil se APROXIMAR dos inimigos sem ser notado.\""}
+{"sid": 4721, "pt": "Text=\"EVITE inimigos escondendo-se nas SOMBRAS.\""}
+{"sid": 4722, "pt": "Text=\"Com POUCA MUNIÇÃO, lembre-se de usar seus PLASMÍDEOS.\""}
+{"sid": 4723, "pt": "Text=\"'Enxertado' é o termo para os habitantes de Rapture cujo uso excessivo de Plasmídeos destruiu a mente.\""}
+{"sid": 4724, "pt": "Text=\"SEGURE um gatilho\\npara equipar e disparar um PLASMÍDEO ou ARMA.\",TextPC=\"Pressione <Mapping=SwitchWeaponsOrPlasmids> para alternar entre PLASMÍDEOS e ARMAS.\""}
+{"sid": 4725, "pt": "Text=\"Pressione <img src=Button_Back> para ver seu OBJETIVO atual\\nna aba Objetivos. A SETA da bússola vai guiá-lo, se possível.\",TextPC=\"Pressione <Mapping=ShowContextHelp> para ver seu OBJETIVO atual\\nna aba Objetivos. A SETA da bússola vai guiá-lo, se possível.\""}
+{"sid": 4726, "pt": "Text=\"Pressione <img src=Button_Back> e vá à aba MENSAGENS\\npara rever mensagens de rádio e diários.\",TextPC=\"Pressione <Mapping=ShowContextHelp> e vá à aba MENSAGENS\\npara rever mensagens de rádio e diários.\""}
+{"sid": 4727, "pt": "Text=\"HACKEIE uma torreta para que ela atire nos inimigos, não em você!\""}
+{"sid": 4728, "pt": "Text=\"HACKEIE uma máquina de VENDA para ter preços melhores\\ne itens especiais!\""}
+{"sid": 4729, "pt": "Text=\"HACKEIE uma CÂMERA de segurança para mandar BOTS contra os inimigos, não contra você!\""}
+{"sid": 4730, "pt": "Text=\"HACKEIE uma Estação de Saúde para reduzir o CUSTO e MACHUCAR enxertados que tentarem se curar nela!\""}
+{"sid": 4731, "pt": "Text=\"Gaste seu DINHEIRO numa máquina de VENDA para comprar MUNIÇÃO, KITS DE PRIMEIROS SOCORROS, HIPOS e outros itens.\""}
+{"sid": 4732, "pt": "Text=\"Gaste dinheiro para se CURAR em qualquer Estação de SAÚDE.\""}
+{"sid": 4733, "pt": "Text=\"O FOGO pode SE ESPALHAR para objetos e inimigos próximos.\""}
+{"sid": 4734, "pt": "Text=\"Munição ANTIPESSOAL causa\\nDANO EXTRA em Enxertados.\""}
+{"sid": 4735, "pt": "Text=\"Munição PERFURANTE causa dano extra em PAIZÕES, TORRETAS, CÂMERAS e BOTS DE SEGURANÇA.\""}
+{"sid": 4736, "pt": "Text=\"Enxertados feridos podem se CURAR numa Estação de Saúde.\""}
+{"sid": 4737, "pt": "Text=\"Inimigos CONGELADOS podem ser ESTILHAÇADOS se você os ferir antes que DESCONGELEM.\""}
+{"sid": 4738, "pt": "Text=\"Se você ESTILHAÇAR um inimigo CONGELADO, não sobra corpo para SAQUEAR.\""}
+{"sid": 4739, "pt": "Text=\"Use TELECINESIA para arremessar botijões de gás\\ne outros OBJETOS EXPLOSIVOS nos inimigos.\""}
+{"sid": 4740, "pt": "Text=\"Com POUCA MUNIÇÃO, você sempre pode usar TELECINESIA para arremessar objetos nos inimigos.\""}
+{"sid": 4741, "pt": "Text=\"Muitos TÔNICOS GENÉTICOS estão espalhados por Rapture\\ne podem ser pegos de graça.\""}
+{"sid": 4742, "pt": "Text=\"Depois de desligar um Alarme de Segurança, você pode hackear os Bots de Segurança desativados para que fiquem do seu lado.\""}
+{"sid": 4743, "pt": "Text=\"Não atire nas CÂMERAS de segurança: faça-as trabalhar para você com o plasmídeo ALVO DA SEGURANÇA\\nou HACKEANDO-as.\""}
+{"sid": 4744, "pt": "Text=\"Fotografe e PESQUISE inimigos difíceis\\npara ganhar BÔNUS DE COMBATE contra eles.\""}
+{"sid": 4745, "pt": "Text=\"Boas FOTOS rendem mais pontos de PESQUISA.\\nUma boa foto tem o alvo CENTRALIZADO\\ne totalmente VISÍVEL.\""}
+{"sid": 4746, "pt": "Text=\"Aprimore suas armas\\nnuma estação PODER PARA O POVO.\""}
+{"sid": 4747, "pt": "Text=\"CONGELE algo que possa ser HACKEADO para deixar o fluido mais lento e o HACKEAMENTO MAIS FÁCIL.\""}
+{"sid": 4748, "pt": "Text=\"Destrua uma Estação de SAÚDE\\ne ganhe um Kit de Saúde grátis!\""}
+{"sid": 4749, "pt": "Text=\"Você pode passar pelas suas MINAS DE PROXIMIDADE\\nsem detoná-las.\""}
+{"sid": 4750, "pt": "Text=\"Você pode enxertar VÁRIAS VERSÕES do mesmo\\ntônico genético para EFEITOS AMPLIADOS.\""}
+{"sid": 4751, "pt": "Text=\"Fotos de perto dos inimigos rendem mais PONTOS DE PESQUISA. Fotos de inimigos em combate\\nrendem pontos extras.\""}
+{"sid": 4752, "pt": "Text=\"Tirar Fotos de Pesquisa pode dar\\nbônus de dano permanentes, Tônicos genéticos únicos\\ne outras recompensas.\""}
+{"sid": 4753, "pt": "Text=\"Alguns inimigos são IMUNES a certos ataques. Use o ataque certo contra cada inimigo.\""}
+{"sid": 4754, "pt": "Text=\"Você pode mudar a DIFICULDADE do jogo\\na qualquer momento nas OPÇÕES.\""}
+{"sid": 4755, "pt": "Text=\"Use Estações Tu Inventa para criar\\nMUNIÇÃO ESPECIAL e novos TÔNICOS.\""}
+{"sid": 4756, "pt": "Text=\"HACKEIE uma Tu Inventa para reduzir o número\\nde componentes necessários para inventar itens!\""}
+{"sid": 4757, "pt": "Text=\"Use ENFURECER só em um grupo de inimigos.\\nUm inimigo sozinho vai atacar você!\""}
+{"sid": 4758, "pt": "Text=\"Você pode usar TELECINESIA para PEGAR BOLAS DE FOGO\\ne arremessá-las de volta.\""}
+{"sid": 4759, "pt": "Text=\"Você pode equipar VÁRIOS do mesmo TÔNICO GENÉTICO.\""}
+{"sid": 4760, "pt": "Text=\"VIROTES-ARMADILHA podem ser desarmados com TELECINESIA\\nou detonados com explosivos.\""}
+{"sid": 4761, "pt": "Text=\"Você pode desativar as mensagens de TREINAMENTO\\nnas OPÇÕES.\""}
+{"sid": 4762, "pt": "Text=\"Se seus plasmídeos perderem eficácia contra inimigos mais duros, ache as versões melhoradas deles.\""}
+{"sid": 4763, "pt": "Text=\"Clique em <img src=Button_RS> para dar zoom com\\na Pistola, a Metralhadora e a Besta.\",TextPC=\"Pressione <Mapping=ZoomCycle> para dar zoom com\\na Pistola, a Metralhadora e a Besta.\""}
+{"sid": 4764, "pt": "Text=\"''Uma cidade no fundo do mar, uma promessa a sempre\\nguardar... então, ergue-te! Ergue-te! Ergue-te!''\\n- Letra de Ergue-te, Rapture, ergue-te!, de Sander Cohen\""}
+{"sid": 4765, "pt": "Text=\"''Uma arma em cada lar, paz em cada rua.''\\n- Frank Fontaine na instalação da primeira\\nmáquina Poder para o Povo, 22/1/57\""}
+{"sid": 4766, "pt": "Text=\"''Construir Rapture no fundo do mar não era impossível. Impossível era construí-la em qualquer outro lugar.''\\n- Andrew Ryan \""}
+{"sid": 4767, "pt": "Text=\"''Esta cidade não é feita de concreto e aço...\\nela é feita de ideias!''\\n- Anton Kinkaide, Fundador, Metrô de Rapture\""}
+{"sid": 4768, "pt": "Text=\"''Uma estrela, mamãe! O Sr. Ryan disse\\nque vai fazer de mim uma estrela!''\\n- Mary-Catherine (Jasmine) Jolene\""}
+{"sid": 4769, "pt": "Text=\"''O ADÃO é a tela da modificação genética...\\nmas os plasmídeos são a tinta.''\\n- Dr. Suchong\""}
+{"sid": 4770, "pt": "Text=\"''O comércio é o sangue vital da Cidade. Se não tomarmos cuidado, o governo se tornará o câncer.''\\n- Andrew Ryan\""}
+{"sid": 4771, "pt": "Text=\"''Querida, você PRECISA ir ver o Steinman...\\ntodo mundo vai ao Steinman!''\\n- Marianne Dellahunt, Moradora, Suítes Mercúrio\""}
+{"sid": 4772, "pt": "Text=\"''Será que a gente escorcha os trouxas um pouquinho? Talvez.\\nMas pra onde mais eles vão?''\\n- Lloyd Webster, Presidente, Máquinas de Venda Circo das Pechinchas\""}
+{"sid": 4773, "pt": "Text=\"''Em Washington dá para ver por toda parte:\\nos Parasitas e os Stalinzinhos sugando a vida\\nde uma nação outrora grandiosa.'' - Andrew Ryan\""}
+{"sid": 4774, "pt": "Text=\"''Parece que nem reconheço mais Rapture. Dizem que estão levando gente na Praça Apolo...''\\n- Diane McClintock\""}
+{"sid": 4775, "pt": "Text=\"''Vazamentos. Lunáticos. Rebelião. E agora fantasmas sangrando. Não é grandiosa a vida em Rapture?''\\n- Bill McDonagh\""}
+{"sid": 4776, "pt": "Text=\"''Eu? Me trouxeram pra esta utopia pra fritar hambúrgueres. Até super-homens têm que comer, né?''\\n- Albert Milonakis\""}
+{"sid": 4777, "pt": "Text=\"''Minha cidade foi traída pelos fracos...''\\n- Andrew Ryan\""}
+{"sid": 4778, "pt": "Text=\"''Agora o bicho vai pegar. Ou Ryan derruba Fontaine, ou Fontaine derruba Ryan.''\\n- Chefe de Segurança Sullivan\""}
+{"sid": 4779, "pt": "Text=\"''Esse Fontaine... é um vigarista... mas tem o ADÃO, e isso faz dele o chefão.''\\n- Bill McDonagh\""}
+{"sid": 4780, "pt": "Text=\"''Ryan desmantela esquema de contrabando...\\nFontaine e capangas morrem em tiroteio em chamas!''\\n- Manchete, Rapture Standard, 12/9/58\""}
+{"sid": 4781, "pt": "Text=\"''Sander Cohen é duas partes de puxa-saco\\ne dez de picareta. E isso sendo generoso.''\\n- Anna Culpepper\""}
+{"sid": 4782, "pt": "Text=\"''Claro, os rapazes dos laboratórios de Ryan podem fazer isso à prova de hack. Mas isso não quer dizer que a gente não vai hackear.''\\n- Pablo Navarro\""}
+{"sid": 4783, "pt": "Text=\"''Antes do ADÃO, dava para domesticar uma criança\\ntanto quanto uma jiboia...''\\n- Dr. Suchong\""}
+{"sid": 4784, "pt": "Text=\"''Lançamos as fundações de Rapture ao fim da\\núltima guerra... mas antes da terrível guerra\\nfinal que está por vir...'' - Andrew Ryan\""}
+{"sid": 4785, "pt": "Text=\"''O que fariam o Urso Russo e a Águia Americana se descobrissem nosso paraíso? Nosso sigilo\\né o nosso escudo!'' - Andrew Ryan\""}
+{"sid": 4786, "pt": "Text=\"''Por que crianças demoram tanto para crescer? Comem e bebem como porco e não dão nada em troca. Preciso achar jeito de acelerar o processo...'' - Dr. Suchong\""}
+{"sid": 4787, "pt": "Text=\"''Quem esquece a primeira vista da cidade?  Incrível o que um homem cria quando tira o governo\\ne Deus das costas.'' - Bill McDonagh\""}
+{"sid": 4788, "pt": "Text=\"''Por que não passar as férias em Arcádia?\\nDiversão para a família toda!''\\n- Anúncio no Rapture Standard, 1/9/53.\""}
+{"sid": 4789, "pt": "Text=\"''Para que adorar uma bandeira ou um Deus, se podemos adorar\\no que há de melhor em nós: nossa vontade de ser grandes.''\\n- Andrew Ryan \""}
+{"sid": 4790, "pt": "Text=\"''É, Rapture está cheia de almofadinhas e outros engomadinhos. Mas se derem boa gorjeta, fico feliz de andar com eles.'' - Albert Milonakis\""}
+{"sid": 4791, "pt": "Text=\"''Sabia que nove entre dez damas\\npreferem o homem atlético?''\\n- Anúncio, Tônico genético SportBoost\""}
+{"sid": 4792, "pt": "Text=\"CM1\""}
+{"sid": 4793, "pt": "Text=\"CM2\""}
+{"sid": 4794, "pt": "Text=\"Se estiver com dificuldade numa arena, tente outra.\""}
+{"sid": 4795, "pt": "Text=\"Se suas armas não resolvem, tente usar plasmídeos.\""}
+{"sid": 4796, "pt": "Text=\"Se seus plasmídeos não resolvem, tente usar armas.\""}
+{"sid": 4797, "pt": "Text=\"Salve o jogo com frequência, em espaços diferentes.\""}
+{"sid": 4798, "pt": "Text=\"Se sua estratégia atual não funciona, tente outra.\""}
+{"sid": 4799, "pt": "Text=\"Há muitas formas de vencer cada arena.\""}
+{"sid": 4800, "pt": "Text=\"Se está com dificuldade para hackear, tente comprar tônicos de engenharia.\""}
+{"sid": 4801, "pt": "Text=\"A Câmera de Pesquisa pode facilitar muitas lutas.\""}
+{"sid": 4802, "pt": "Text=\"Reconhecer uma arena de cima pode sugerir táticas úteis.\""}
+{"sid": 4803, "pt": "Text=\"Lembre-se de aprimorar suas armas.\""}
+{"sid": 4804, "pt": "Text=\"Às vezes, colocar os inimigos uns contra os outros é a melhor estratégia.\""}
+{"sid": 4805, "pt": "Text=\"Ao chegar perto da última arena, gaste todos os seus recursos. Não adianta mais guardá-los!\""}
+{"sid": 4806, "pt": "\"Virote-armadilha (armado)\""}
+{"sid": 4807, "pt": "\"Virote-armadilha (desarmado)\""}
+{"sid": 4808, "pt": "\"Com o plasmídeo Especialista em Máquinas de Venda alterando sua assinatura EM, você engana os circuitos de preço de qualquer máquina de venda. Conhecido por nossos clientes como \"Circus Maximus,\" o Especialista em Máquinas de Venda se paga num instante!\""}
+{"sid": 4809, "pt": "\"Reduz os PREÇOS em máquinas de VENDA.\""}
+{"sid": 4810, "pt": "\"Especialista em Máquinas de Venda\""}
+{"sid": 4811, "pt": "\"Especialista em Máquinas de Venda: preços reduzidos em 8%\""}
+{"sid": 4812, "pt": "\"Especialista em Máquinas de Venda v2: preços reduzidos em 12%\""}
+{"sid": 4813, "pt": "\"(SÓ COM HACK) \""}
+{"sid": 4814, "pt": "\"RESULTADO DE HACK BEM-SUCEDIDO:  mais itens disponíveis e todos os preços reduzidos.\""}
+{"sid": 4815, "pt": "\"Estação de venda\""}
+{"sid": 4816, "pt": "\"O campo 'FriendlyName' precisa ser configurado em Weapons.ini para esta arma\""}
+{"sid": 4817, "pt": "\"Hackear esta estação com sucesso deixará todos os aprimoramentos mais baratos.\""}
+{"sid": 4818, "pt": "\"Estação de aprimoramento de armas\""}
+{"sid": 4819, "pt": "\"Estação de aprimoramento de armas fechada\""}
+{"sid": 4820, "pt": "\"Destranque um ESPAÇO DE TÔNICO DE COMBATE.\\n\\nTônicos de combate ajudam a causar e resistir a dano, e mais Espaços permitem usar mais deles.\""}
+{"sid": 4821, "pt": "\"Espaço de tônico de combate\""}
+{"sid": 4822, "pt": "\" \""}
+{"sid": 4823, "pt": "Executar!"}
+{"sid": 4824, "pt": "Configuração inicial do Unreal Engine"}
+{"sid": 4825, "pt": "Modo de segurança do Unreal Engine"}
+{"sid": 4826, "pt": "Modo de recuperação do Unreal Engine"}
+{"sid": 4827, "pt": "http://unreal.epicgames.com/versions.htm"}
+{"sid": 4828, "pt": "Detectando dispositivos de vídeo 3D, aguarde..."}
+{"sid": 4829, "pt": "Com base na velocidade, na memória e na placa de vídeo do seu computador, o Unreal Engine escolheu as seguintes opções de detalhe para otimizar o desempenho."}
+{"sid": 4830, "pt": "Você pode alterar essas opções depois, na janela \"Preferências\" do jogo, se quiser."}
+{"sid": 4831, "pt": "O Unreal Engine está iniciando pela primeira vez.  Se tiver problemas, leia as notas de versão na seção \"Programs / Unreal Tournament\" do menu \"Iniciar\" do Windows."}
+{"sid": 4832, "pt": "Da última vez que o Unreal Engine foi executado, ele não foi encerrado corretamente.  Se o encerramento foi causado por um problema, você pode usar as opções abaixo para recuperar."}
+{"sid": 4833, "pt": "Opções do modo de segurança do Unreal Engine: se estiver tendo problemas, use as opções abaixo para recuperar."}
+{"sid": 4834, "pt": "Executar o Unreal Engine"}
+{"sid": 4835, "pt": "Executar o Unreal Engine em modo de segurança - para solução de problemas"}
+{"sid": 4836, "pt": "Visite nosso site para dicas de solução de problemas"}
+{"sid": 4837, "pt": "Opções do modo de segurança, para diagnosticar problemas"}
+{"sid": 4838, "pt": "Desativar todo o som"}
+{"sid": 4839, "pt": "Executar na resolução padrão 640x480"}
+{"sid": 4840, "pt": "Redefinir todas as opções de configuração para o padrão"}
+{"sid": 4841, "pt": "Desativar as extensões de processador Pentium III/3DNow"}
+{"sid": 4842, "pt": "Desativar suporte a joystick"}
+{"sid": 4843, "pt": "\"Servidor web\""}
+{"sid": 4844, "pt": "Erro crítico"}
+{"sid": 4845, "pt": "%s (falha ao carregar)"}
+{"sid": 4846, "pt": "Erro de gravação de arquivo"}
+{"sid": 4847, "pt": "O Bioshock precisa de permissão para gravar na pasta do Bioshock.exe. Execute o Bioshock em uma conta de usuário com as permissões adequadas."}
+{"sid": 4848, "pt": "Bioshock já em execução"}
+{"sid": 4849, "pt": "O Bioshock já está em execução neste computador sob outro usuário do Windows."}
+{"sid": 4850, "pt": "Recursos do sistema insuficientes"}
+{"sid": 4851, "pt": "Este computador atende ou supera os requisitos mínimos do jogo."}
+{"sid": 4852, "pt": "Os requisitos mínimos do sistema estão na embalagem e no manual do jogo."}
+{"sid": 4853, "pt": "Este jogo não é compatível com o sistema operacional instalado neste computador."}
+{"sid": 4854, "pt": "Este computador tem apenas %d MB de memória do sistema. O jogo exige pelo menos %d MB de memória do sistema."}
+{"sid": 4855, "pt": "Este jogo exige DirectX 9.0c ou posterior. Para jogar, instale o DirectX 9.0c ou posterior (veja as Notas de versão para saber como obtê-lo)."}
+{"sid": 4856, "pt": "A placa de vídeo deste computador não oferece suporte a Transformação e Iluminação por Hardware. Este jogo exige esse suporte."}
+{"sid": 4857, "pt": "A placa de vídeo deste computador tem memória de vídeo insuficiente. Este jogo exige uma placa gráfica com pelo menos %d MB de memória de vídeo."}
+{"sid": 4858, "pt": "A placa de vídeo deste computador não atende aos requisitos mínimos de vídeo do jogo."}
+{"sid": 4859, "pt": "Jogar neste hardware é TOTALMENTE NÃO SUPORTADO, INSTÁVEL E NÃO RECOMENDADO. Deseja continuar mesmo assim?"}
+{"sid": 4860, "pt": "Nenhum dispositivo de som encontrado. Este jogo exige uma placa de som compatível."}
+{"sid": 4861, "pt": "O controle para Windows foi desconectado e será desativado."}
+{"sid": 4862, "pt": "..."}
+{"sid": 4863, "pt": "Usar"}
+{"sid": 4864, "pt": "Limpar"}
+{"sid": 4865, "pt": "Cor"}
+{"sid": 4866, "pt": "Escolher"}
+{"sid": 4867, "pt": "Buscar"}
+{"sid": 4868, "pt": "Adicionar"}
+{"sid": 4869, "pt": "Vazio"}
+{"sid": 4870, "pt": "Restaurar padrões"}
+{"sid": 4871, "pt": "< &Voltar"}
+{"sid": 4872, "pt": "&Avançar >"}
+{"sid": 4873, "pt": "&Concluir"}
+{"sid": 4874, "pt": "&Instalar"}
+{"sid": 4875, "pt": "&Sim"}
+{"sid": 4876, "pt": "&Não"}
+{"sid": 4877, "pt": "&Concordo"}
+{"sid": 4878, "pt": "Idioma:"}
+{"sid": 4879, "pt": "Seleção de idioma"}
+{"sid": 4880, "pt": "Janela de registro de %s"}
+{"sid": 4881, "pt": "Nada selecionado"}
+{"sid": 4882, "pt": "Propriedades de %s"}
+{"sid": 4883, "pt": "Propriedades de %s (%i selecionados)"}
+{"sid": 4884, "pt": "Insira o CD-ROM do Bioshock na unidade e pressione OK para continuar, ou Cancelar para sair."}
+{"sid": 4885, "pt": "CD necessário na inicialização"}
+{"sid": 4886, "pt": "Opções avançadas"}
+{"sid": 4887, "pt": "Baixo"}
+{"sid": 4888, "pt": "Alto"}
+{"sid": 4889, "pt": "Novo"}
+{"sid": 4890, "pt": "(Salvamento automático)"}
+{"sid": 4891, "pt": "(Salvamento rápido)"}
+{"sid": 4892, "pt": "Novo save"}
+{"sid": 4893, "pt": "Jogo salvo."}
+{"sid": 4894, "pt": "Falha ao carregar o jogo salvo. O conteúdo para download exigido por este jogo não foi encontrado. Restaure o conteúdo para download e carregue o jogo pelo menu principal."}
+{"sid": 4895, "pt": "Falha ao carregar o jogo salvo."}
+{"sid": 4896, "pt": "Falha ao obter a lista de jogos salvos."}
+{"sid": 4897, "pt": "Aguarde..."}
+{"sid": 4898, "pt": "Carregando..."}
+{"sid": 4899, "pt": "Salvando..."}
+{"sid": 4900, "pt": "Este conteúdo está indisponível no momento e será instalado em breve. Tente novamente mais tarde."}
+{"sid": 4901, "pt": "Aguarde enquanto o jogo é instalado."}
+{"sid": 4902, "pt": "Jan"}
+{"sid": 4903, "pt": "Fev"}
+{"sid": 4904, "pt": "Mar"}
+{"sid": 4905, "pt": "Abr"}
+{"sid": 4906, "pt": "Mai"}
+{"sid": 4907, "pt": "Jun"}
+{"sid": 4908, "pt": "Jul"}
+{"sid": 4909, "pt": "Ago"}
+{"sid": 4910, "pt": "Set"}
+{"sid": 4911, "pt": "Out"}
+{"sid": 4912, "pt": "Nov"}
+{"sid": 4913, "pt": "Dez"}
+{"sid": 4914, "pt": "AM"}
+{"sid": 4915, "pt": "PM"}
+{"sid": 4916, "pt": "[MONTH] [DAY] [YEAR] [HOUR]:[MINUTE]:[SECOND] [AMPM]"}
+{"sid": 4917, "pt": "É necessário entrar com um perfil neste título. Faça login."}
+{"sid": 4918, "pt": "Sim, entrar"}
+{"sid": 4919, "pt": "Não, não entrar"}
+{"sid": 4920, "pt": "Sem perfil"}
+{"sid": 4921, "pt": "Nenhum dispositivo de armazenamento selecionado. Os dados do jogo não serão salvos."}
+{"sid": 4922, "pt": "Sem dispositivo de armazenamento"}
+{"sid": 4923, "pt": "Salvando conteúdo. Não desligue o computador."}
+{"sid": 4924, "pt": "Salvando conteúdo. Não desligue o console."}
+{"sid": 4925, "pt": "Salvando conteúdo. Não desligue o sistema PlayStation®4 durante o salvamento."}
+{"sid": 4926, "pt": "Não foi possível salvar o progresso porque não há espaço suficiente no disco rígido.  Libere espaço no disco rígido atual ou escolha outro para salvar."}
+{"sid": 4927, "pt": "Sem espaço"}
+{"sid": 4928, "pt": "Nenhum dispositivo de entrada conectado.  Conecte um dispositivo de entrada para continuar."}
+{"sid": 4929, "pt": "Sem dispositivo de entrada"}
+{"sid": 4930, "pt": "Falha ao salvar"}
+{"sid": 4931, "pt": "Falha ao salvar o jogo."}
+{"sid": 4932, "pt": "Falha ao salvar as configurações do usuário. Verifique se o dispositivo de armazenamento atual não está cheio."}
+{"sid": 4933, "pt": "O dispositivo de armazenamento em uso foi removido e você voltará à tela INICIAL."}
+{"sid": 4934, "pt": "Falha ao carregar o jogo"}
+{"sid": 4935, "pt": "Não foi possível salvar o progresso porque não há espaço suficiente no dispositivo de armazenamento.  Escolha outro dispositivo ou o progresso não será salvo."}
+{"sid": 4936, "pt": "Escolha um dispositivo de armazenamento.  Sem ele, o progresso não será salvo."}
+{"sid": 4937, "pt": "Não foi possível salvar o progresso porque nenhum perfil está selecionado."}
+{"sid": 4938, "pt": "Não foi possível salvar o progresso porque nenhum dispositivo de armazenamento está selecionado.  O progresso futuro não será salvo até que um seja selecionado."}
+{"sid": 4939, "pt": "Perfil alterado"}
+{"sid": 4940, "pt": "O jogo voltará à tela INICIAL porque o perfil ativo saiu da conta."}
+{"sid": 4941, "pt": "Não foi possível salvar o progresso porque não há espaço suficiente nos Dados Salvos do Aplicativo. Exclua os Dados Salvos do Aplicativo para criar mais saves."}
+{"sid": 4942, "pt": "Não foi possível salvar o progresso porque não há espaço de armazenamento local disponível. Exclua saves ou libere espaço para criar mais saves."}
+{"sid": 4943, "pt": "Não foi possível salvar o progresso porque você excedeu seu espaço de armazenamento conectado. Exclua saves para criar mais saves."}
+{"sid": 4944, "pt": "Sua lista de jogos salvos ainda está carregando. Aguarde e tente de novo."}
+{"sid": 4945, "pt": "Configuração inicial"}
+{"sid": 4946, "pt": "O Bioshock detectou que você tem %i megabytes de memória disponíveis. Para melhorar o desempenho, as opções \"Texturas de baixo detalhe\" e \"Baixa qualidade de som\" foram ativadas.  Você pode mudar isso no menu \"Configurações de desempenho\"."}
+{"sid": 4947, "pt": "O Bioshock detectou que você usa um PC sem MMX. Por isso, a taxa de reprodução do som foi ajustada para usar o mínimo de CPU. Você pode mudar isso no menu \"Opções avançadas / Áudio\"."}
+{"sid": 4948, "pt": "O Bioshock está iniciando com novas configurações. Se tiver problemas, leia a seção de solução de problemas das Notas de versão no menu \"Iniciar\"."}
+{"sid": 4949, "pt": "Pasta de instalação"}
+{"sid": 4950, "pt": "Escolha a pasta de instalação."}
+{"sid": 4951, "pt": "&Caminho:"}
+{"sid": 4952, "pt": "&Diretórios:"}
+{"sid": 4953, "pt": "&Unidades:"}
+{"sid": 4954, "pt": "&Rede"}
+{"sid": 4955, "pt": "&Senha:"}
+{"sid": 4956, "pt": "Digite seu nome e senha."}
+{"sid": 4957, "pt": "&Nome:"}
+{"sid": 4958, "pt": "Menu"}
+{"sid": 4959, "pt": "Console do &BioshockServer"}
+{"sid": 4960, "pt": "Opções &avançadas"}
+{"sid": 4961, "pt": "&Sair do BioshockServer"}
+{"sid": 4962, "pt": "&Arquivo"}
+{"sid": 4963, "pt": "&Sair"}
+{"sid": 4964, "pt": "Copiar"}
+{"sid": 4965, "pt": "Enviar relatório de bug"}
+{"sid": 4966, "pt": "http://www.irrationalgames.com"}
+{"sid": 4967, "pt": "falha na inicialização do hardware 3D"}
+{"sid": 4968, "pt": "O DirectDraw não conseguiu definir o modo de vídeo solicitado"}
+{"sid": 4969, "pt": "Mapa em perspectiva"}
+{"sid": 4970, "pt": "Mapa superior"}
+{"sid": 4971, "pt": "Mapa XZ"}
+{"sid": 4972, "pt": "Mapa YZ"}
+{"sid": 4973, "pt": "Janela de visualização"}
+{"sid": 4974, "pt": "Cor de &16 bits"}
+{"sid": 4975, "pt": "Cor de &32 bits"}
+{"sid": 4976, "pt": "\"Gerenciador padrão do Windows\""}
+{"sid": 5021, "pt": "Title=\"Pavilhão Médico\",MapName=\"1-Medical\",StartLocationLabel=\"Backtrack_MedicalStart\""}
+{"sid": 5022, "pt": "Title=\"Fartura de Netuno\",MapName=\"2-Fisheries\",StartLocationLabel=\"PlayerStart1\""}
+{"sid": 5023, "pt": "Title=\"Arcádia\",MapName=\"3-Arcadia\",StartLocationLabel=\"ArcBathyEndPS\""}
+{"sid": 5024, "pt": "Title=\"Forte Folia\",MapName=\"4-Recreation\",StartLocationLabel=\"PlayerStart0\""}
+{"sid": 5025, "pt": "Title=\"Hefesto\",MapName=\"5-Hephaestus\",StartLocationLabel=\"EngBathyStartPS\""}
+{"sid": 5026, "pt": "Title=\"Praça Apolo\",MapName=\"6-Slums\",StartLocationLabel=\"PlayerStart_FromDeck7Bathy\""}
+{"sid": 5027, "pt": "Title=\"Ponta Prometeu\",MapName=\"7-Science\",StartLocationLabel=\"FromResidential\""}
+{"sid": 5028, "pt": "Title=\"Central de conteúdo para download\",MapName=\"DownloadHub\",StartLocationLabel=\"PlayerStart0\""}
+{"sid": 5035, "pt": "\"Munição anterior\""}
+{"sid": 5036, "pt": "\"Próxima munição\""}
+{"sid": 5037, "pt": "\"Agachar\""}
+{"sid": 5038, "pt": "\"Equipar plasmídeo 1\""}
+{"sid": 5039, "pt": "\"Equipar plasmídeo 2\""}
+{"sid": 5040, "pt": "\"Equipar plasmídeo 3\""}
+{"sid": 5041, "pt": "\"Equipar plasmídeo 4\""}
+{"sid": 5042, "pt": "\"Equipar plasmídeo 5\""}
+{"sid": 5043, "pt": "\"Equipar plasmídeo 6\""}
+{"sid": 5044, "pt": "\"Equipar arma 1\""}
+{"sid": 5045, "pt": "\"Equipar arma 2\""}
+{"sid": 5046, "pt": "\"Equipar arma 3\""}
+{"sid": 5047, "pt": "\"Equipar arma 4\""}
+{"sid": 5048, "pt": "\"Equipar arma 5\""}
+{"sid": 5049, "pt": "\"Equipar arma 6\""}
+{"sid": 5050, "pt": "\"Equipar arma 7\""}
+{"sid": 5051, "pt": "\"Equipar arma 8\""}
+{"sid": 5052, "pt": "\"Disparar\""}
+{"sid": 5053, "pt": "\"Hackear\""}
+{"sid": 5054, "pt": "\"Colher Coletora\""}
+{"sid": 5055, "pt": "\"Dicas\""}
+{"sid": 5056, "pt": "\"Pular\""}
+{"sid": 5057, "pt": "\"Olhar para baixo\""}
+{"sid": 5058, "pt": "\"Olhar para cima\""}
+{"sid": 5059, "pt": "\"Virar à esquerda\""}
+{"sid": 5060, "pt": "\"Virar à direita\""}
+{"sid": 5061, "pt": "\"Mapa / Objetivos / Mensagens / Ajuda\""}
+{"sid": 5062, "pt": "\"Seleção de armas e plasmídeos\""}
+{"sid": 5063, "pt": "\"Primeiros socorros\""}
+{"sid": 5064, "pt": "\"Mover para trás\""}
+{"sid": 5065, "pt": "\"Mover para frente\""}
+{"sid": 5066, "pt": "\"Próxima arma/plasmídeo\""}
+{"sid": 5067, "pt": "\"Ouvir o diário não lido mais recente\""}
+{"sid": 5068, "pt": "\"Arma/plasmídeo anterior\""}
+{"sid": 5069, "pt": "\"Carregamento rápido\""}
+{"sid": 5070, "pt": "\"Salvamento rápido\""}
+{"sid": 5071, "pt": "\"Recarregar\""}
+{"sid": 5072, "pt": "\"Salvar Coletora\""}
+{"sid": 5073, "pt": "\"Pausar jogo\""}
+{"sid": 5074, "pt": "\"Deslocar para a esquerda\""}
+{"sid": 5075, "pt": "\"Deslocar para a direita\""}
+{"sid": 5076, "pt": "\"Trocar para plasmídeo e disparar\""}
+{"sid": 5077, "pt": "\"Trocar para a arma e disparar\""}
+{"sid": 5078, "pt": "\"Alternar entre armas e plasmídeos\""}
+{"sid": 5079, "pt": "\"Usar\""}
+{"sid": 5080, "pt": "\"Caminhar\""}
+{"sid": 5081, "pt": "\"Alternar zoom\""}
+{"sid": 5414, "pt": "\"Terminar a Bomba EMP de Kyburz\""}
+{"sid": 5415, "pt": "\"Kyburz estava trabalhando num dispositivo que sobrecarregaria o núcleo harmônico central de Hefesto.  Infelizmente, ele não o terminou antes de desaparecer.  Você terá que concluir o trabalho dele.  Leve todos os componentes necessários à área das Oficinas onde está o invólucro.  Coloque-os no invólucro da bomba para completá-la.\""}
+{"sid": 5416, "pt": "\"Concluído\""}
+{"sid": 5417, "pt": "(HintName=AssembleBomb_Hint01, Text=\"Kyburz nunca terminou a Bomba EMP, então você terá que achar os três componentes que faltam, levá-los de volta e montar a bomba você mesmo.\")"}
+{"sid": 5418, "pt": "\"Ache 5 dólares.\""}
+{"sid": 5419, "pt": "\"Você não pode sair do Kashmir pelo buraco na parede do banheiro.  Se achar 5 dólares, poderá comprar a entrada no reservado.\""}
+{"sid": 5420, "pt": "\"Boas-vindas\""}
+{"sid": 5421, "pt": "\"Torne-se um Paizão.\""}
+{"sid": 5422, "pt": "\"Fontaine se escondeu no Campo de Treinamento dos Paizões. Você precisará se tornar um Paizão para persegui-lo.  Procure nos laboratórios próximos o que vai precisar.\""}
+{"sid": 5423, "pt": "\"Leve a amostra de rosa a Langford.\""}
+{"sid": 5424, "pt": "\"Você obteve a amostra de rosa para Langford.  Leve-a de volta aos laboratórios dela, perto das Colinas Onduladas.\""}
+{"sid": 5425, "pt": "\"Ponha a rosa no Pneumo.\""}
+{"sid": 5426, "pt": "\"Você obteve a amostra de rosa para Langford.  Precisa enviá-la a ela pelo pneumo fora da porta dela.\""}
+{"sid": 5427, "pt": "(Opcional) Ache todas as Rosas escondidas"}
+{"sid": 5428, "pt": "\"Há oito Rosas escondidas. Consegue achar todas?\""}
+{"sid": 5429, "pt": "(Objetivo opcional) Rosa encontrada"}
+{"sid": 5430, "pt": "\"Salve a Irmãzinha\""}
+{"sid": 5431, "pt": "\"A Irmãzinha tem medo de todas as coisas perigosas daqui. Limpe as oito arenas e ela deixará você entrar.\""}
+{"sid": 5432, "pt": "\"Irmãzinha salva\""}
+{"sid": 5433, "pt": "\"Use o elevador no Hub para chegar à Irmãzinha.\""}
+{"sid": 5434, "pt": "\"Agora que as coisas assustadoras foram derrotadas, a Irmãzinha destrancou o elevador no Hub Central.\""}
+{"sid": 5435, "pt": "\"Há quatro Rosas escondidas. Consegue achar todas?\""}
+{"sid": 5436, "pt": "\"Sem armas nem plasmídeos ofensivos, você precisa matar o Paizão e salvar a Irmãzinha dele.\""}
+{"sid": 5437, "pt": "\"Escape desta sala\""}
+{"sid": 5438, "pt": "\"Ache um jeito de sair desta sala.\""}
+{"sid": 5439, "pt": "\"Porta aberta\""}
+{"sid": 5440, "pt": "(Opcional) Ache todas as Rosas escondidas"}
+{"sid": 5441, "pt": "\"Há dez Rosas escondidas.  Consegue achar todas?\""}
+{"sid": 5442, "pt": "\"Eletrifique os controles da roda-gigante\""}
+{"sid": 5443, "pt": "\"Você deve eletrificar os controles da roda-gigante seis vezes para girá-la até a cabine da Irmãzinha chegar ao chão.\""}
+{"sid": 5444, "pt": "\"Roda-gigante girada\""}
+{"sid": 5445, "pt": "\"Ajude a Irmãzinha a descer!\""}
+{"sid": 5446, "pt": "\"Ache um jeito de ajudar a Irmãzinha a descer da roda-gigante.\""}
+{"sid": 5447, "pt": "\"A Irmãzinha está em segurança no chão.  Vá salvá-la!\""}
+{"sid": 5448, "pt": "\"Invente o Vetor Lázaro.\""}
+{"sid": 5449, "pt": "\"Langford descobriu um jeito de usar engenharia genética para reviver plantas mortas.  O chamado \"Vetor Lázaro\" dela deve reverter os efeitos do herbicida de Ryan.  Para criar o Vetor Lázaro, você precisará de 7 unidades de Água destilada, Solução de clorofila e Amostras de enzima.  Com tudo em mãos, leve os ingredientes a uma máquina Tu Inventa e faça o Vetor Lázaro!\""}
+{"sid": 5450, "pt": "\"Crie o Vetor Lázaro.\""}
+{"sid": 5451, "pt": "\"Você obteve todos os ingredientes necessários!  Agora vá a uma máquina Tu Inventa e faça o Vetor Lázaro.\""}
+{"sid": 5452, "pt": "(HintName=CraftMPRUpdateA_Hint01, Text=\"Há uma máquina Tu Inventa no escritório de Langford e em muitos outros lugares de Arcádia.\")"}
+{"sid": 5453, "pt": "\"Fartura de Netuno: obtenha ADÃO das Irmãzinhas\""}
+{"sid": 5454, "pt": "\"As Irmãzinhas são a única fonte do ADÃO de que você precisa para se aprimorar. Você pode escolher salvá-las ou colhê-las, mas deve lidar com o máximo que puder para sobreviver.\""}
+{"sid": 5455, "pt": "\"ADÃO de uma Irmãzinha\""}
+{"sid": 5456, "pt": "\"Fartura de Netuno: ache todos os Tônicos genéticos\""}
+{"sid": 5457, "pt": "\"Ache todos os Tônicos genéticos de Fartura de Netuno.\""}
+{"sid": 5458, "pt": "\"Tônico genético encontrado\""}
+{"sid": 5459, "pt": "\"Hefesto: obtenha ADÃO das Irmãzinhas\""}
+{"sid": 5460, "pt": "\"Hefesto: ache todos os Tônicos genéticos\""}
+{"sid": 5461, "pt": "\"Ache todos os Tônicos genéticos de Hefesto.\""}
+{"sid": 5462, "pt": "\"Alturas do Olimpo: obtenha ADÃO das Irmãzinhas\""}
+{"sid": 5463, "pt": "\"Alturas do Olimpo: ache todos os Tônicos genéticos\""}
+{"sid": 5464, "pt": "\"Ache todos os Tônicos genéticos de Alturas do Olimpo.\""}
+{"sid": 5465, "pt": "\"Drene o ADÃO de Fontaine!\""}
+{"sid": 5466, "pt": "\"Fontaine se infundiu com uma dose enorme de ADÃO. Sua única esperança de matá-lo é drenar o ADÃO dele.  Quando ele estiver no dispositivo indutor de ADÃO, você pode drenar o ADÃO dele.  Ele só voltará ao indutor quando estiver fisicamente enfraquecido.\""}
+{"sid": 5467, "pt": "\"Resista às forças de Ryan.\""}
+{"sid": 5468, "pt": "\"Resista às forças de Ryan até o controle de nebulização ficar pronto.\""}
+{"sid": 5469, "pt": "\"Volte à Pesqueira Fontaine.\""}
+{"sid": 5470, "pt": "\"Volte à Pesqueira Fontaine, no Cais Inferior, e entregue a pesquisa sobre enxertados a Peach.  Peach promete deixar você entrar para achar a baía dos submarinos escondida e conhecer Atlas.\""}
+{"sid": 5471, "pt": "(HintName=DeliverPhotos_Hint01, Text=\"Volte à Pesqueira Fontaine, no Cais Inferior. Bata à porta lá dentro e Peaches deixará você entrar\")"}
+{"sid": 5472, "pt": "\"Destrua os entulhos.\""}
+{"sid": 5473, "pt": "\"Use algo explosivo para destruir os entulhos entre você e a sala cirúrgica de Steinman.\""}
+{"sid": 5474, "pt": "HintName=DestroySteinmanDebris_Hint00, Text=\"\""}
+{"sid": 5475, "pt": "HintName=DestroySteinmanDebris_Hint01, Text=\"Use telecinesia para pegar granadas e jogá-las nos entulhos que bloqueiam a entrada da ala cirúrgica.\""}
+{"sid": 5476, "pt": "\"Pegue o elevador para enfrentar Fontaine!\""}
+{"sid": 5477, "pt": "\"O elevador no fim do Campo de Provas leva você a Fontaine. Prepare-se antes de partir, pois não haverá volta nessa luta!\""}
+{"sid": 5478, "pt": "\"Fuja!\""}
+{"sid": 5479, "pt": "\"Ryan está morto... mas Atlas/Fontaine traiu você! Ache um jeito de sair daí, e rápido!  Talvez as Irmãzinhas possam ajudar...\""}
+{"sid": 5480, "pt": "(HintName=Escape_Hint01, Text=\"Ache uma saída do escritório de Ryan! As Irmãzinhas podem ajudar você a fugir.\")"}
+{"sid": 5481, "pt": "\"Fuja do túnel.\""}
+{"sid": 5482, "pt": "\"Corra!  O túnel vai desabar.  Saia daí, rápido!\""}
+{"sid": 5483, "pt": "\"Escolte a Irmãzinha\""}
+{"sid": 5484, "pt": "\"Só uma Irmãzinha pode destrancar as portas do Campo de Provas para você chegar a Fontaine. Mantenha-a viva o quanto puder. Se ela morrer, chame outra Irmãzinha em qualquer ventilação brilhante batendo nela com a chave inglesa.\""}
+{"sid": 5485, "pt": "\"Ache Sander Cohen.\""}
+{"sid": 5486, "pt": "\"Um artista chamado Sander Cohen prendeu você em Forte Folia, cortando o acesso à Batisfera para Hefesto. Ache-o e convença-o a deixar você ir.\""}
+{"sid": 5487, "pt": "(HintName=FindCohen_Hint01, Text=\"Cohen mandou alguns Enxertados para testar você. Se você os matar, ele ficará interessado o bastante para falar com você.\")"}
+{"sid": 5488, "pt": "\"Revire as oficinas.\""}
+{"sid": 5489, "pt": "\"Revire as OFICINAS atrás de qualquer informação que ajude a descobrir como sobrecarregar o núcleo.\""}
+{"sid": 5490, "pt": "(HintName=FindEMPBomb_Hint01, Text=\"Alguém aqui deve saber mais sobre sobrecarregar o núcleo, mas teria precisado evitar ser descoberto. Procure um vão escondido ou uma porta secreta no nível inferior.\")"}
+{"sid": 5491, "pt": "\"Ache o dispositivo de Kyburz.\""}
+{"sid": 5492, "pt": "\"Você suspeita que Kyburz e as OFICINAS guardam a chave para Ryan.  Kyburz mencionou que um \"dispositivo\" estava quase pronto.  Provavelmente está escondido de olhares curiosos.  Ache-o.\""}
+{"sid": 5493, "pt": "(HintName=FindEMPBombUpdate_Hint01, Text=\"Kyburz escondia um dispositivo que sobrecarregaria o núcleo. Procure um vão escondido ou uma porta secreta no nível inferior, na área depois do escritório dele.\")"}
+{"sid": 5494, "pt": "\"Ache Fontaine!\""}
+{"sid": 5495, "pt": "\"Você neutralizou os efeitos do interruptor de morte e não está mais sob o controle de Fontaine.  Hora de achá-lo e acertar as contas cara a cara.\""}
+{"sid": 5496, "pt": "(HintName=FindFontaine_Hint01, Text=\"Fontaine espera você em Ponta Prometeu. Você terá que pegar o Metrô de Rapture.\")"}
+{"sid": 5497, "pt": "\"Ache dois quartos de lata de gel iônico.\""}
+{"sid": 5498, "pt": "\"A bomba precisa de dois quartos de lata de gel iônico para fornecer a carga elétrica.  Você acha gel iônico por toda Hefesto.\""}
+{"sid": 5499, "pt": "(HintName=FindIonicGel_Hint01, Text=\"A Bomba EMP precisa de meia lata de gel iônico, que se encontra em quartos de lata por toda Hefesto. Você precisará de dois. Fique de olho nas latas nas principais áreas de Hefesto.\")"}
+{"sid": 5500, "pt": "\"Ache Julie Langford.\""}
+{"sid": 5501, "pt": "\"Ryan matou todas as plantas de Arcádia na tentativa de sufocar você.  Isso também selou todas as saídas de Arcádia. Atlas acredita que a única pessoa que pode detê-lo é uma botânica chamada Julie Langford.  Ache Langford nos laboratórios dela, logo depois das Colinas Onduladas.\""}
+{"sid": 5502, "pt": "(HintName=FindLangford_Hint01, Text=\"Os laboratórios de Langford ficam do outro lado das Colinas Onduladas.  Procure o letreiro grande com o nome dela.\")"}
+{"sid": 5503, "pt": "\"Revire o escritório de Langford.\""}
+{"sid": 5504, "pt": "\"Ryan matou Langford sem piedade, mas ela deixou uma pista enigmática.  Revire o escritório de Langford atrás de notas de pesquisa que esclareçam como reviver as plantas.\""}
+{"sid": 5505, "pt": "(HintName=FindMPRFormula_Hint01, Text=\"Há um cofre de parede atrás do quadro no escritório de Langford.  O código é 9457.\")"}
+{"sid": 5506, "pt": "\"Ache uma Carga de nitroglicerina.\""}
+{"sid": 5507, "pt": "\"O dispositivo precisa de uma Carga de nitroglicerina.  Kyburz a mantém trancada no escritório dele.\""}
+{"sid": 5508, "pt": "HintName=FindNitroglycerin_Hint01, Text=\"A Bomba EMP precisa de uma carga de nitroglicerina. Você terá que arrombar o escritório de Kyburz para pegá-la. Pode hackear a fechadura da porta ou procurar o código pela área das Oficinas.\""}
+{"sid": 5509, "pt": "HintName=FindNitroglycerin_Hint02, Text=\"A Bomba EMP precisa de uma carga de nitroglicerina. Você a encontra num armário dentro do escritório de Kyburz. Para abrir o armário, procure um botão na mesa próxima.\""}
+{"sid": 5510, "pt": "\"Ache a baía dos submarinos.\""}
+{"sid": 5511, "pt": "\"Ache a passagem secreta que leva à baía dos submarinos escondida e, depois, localize o submarino com a Família de Atlas. O acesso à baía dos submarinos está escondido na Pesqueira Fontaine.\""}
+{"sid": 5512, "pt": "(HintName=FindPassage_Hint01, Text=\"A passagem para a baía dos submarinos escondida fica no porão da Pesqueira Fontaine. Use seu plasmídeo Incinerar para derreter o gelo que bloqueia a entrada do freezer à direita e, depois, derreta o gelo dentro do freezer para revelar a passagem escondida.\")"}
+{"sid": 5513, "pt": "\"Cheiro: ache 3 Amostras de feromônio de Paizão.\""}
+{"sid": 5514, "pt": "\"Para ter cheiro de Paizão, você precisará achar três Amostras de feromônio de Paizão. Elas estão no Instituto Educacional Pequenas Maravilhas.\""}
+{"sid": 5515, "pt": "\"Amostra de feromônio encontrada\""}
+{"sid": 5516, "pt": "(HintName=FindPheromoneSamples_00, Text=\"As Amostras de feromônio estão em frasquinhos vermelhos no Instituto Educacional Pequenas Maravilhas.\")"}
+{"sid": 5517, "pt": "\"Ache 4 Feixes de fios R-34.\""}
+{"sid": 5518, "pt": "\"O dispositivo precisa de quatro Feixes de fios R-34. Ache-os.\""}
+{"sid": 5519, "pt": "\"Ache 4 Feixes de fios R-34\""}
+{"sid": 5520, "pt": "(HintName=FindR34Wires_Hint01, Text=\"A Bomba EMP precisa de quatro feixes de fios R-34. Eles estão no saque de Paizões mortos. Você terá que achar e matar alguns, ou voltar a seus cadáveres. Paizões vivos andam pelo núcleo, no Monitoramento de Perda de Calor e nas Oficinas. Os mortos ficam perto da entrada do Escritório de Andrew Ryan ou perto da Bomba EMP.\")"}
+{"sid": 5521, "pt": "\"O dispositivo precisa de 4 Feixes de fios R-34.  Infelizmente, a única fonte de R-34 são os trajes usados pelos Paizões.\""}
+{"sid": 5522, "pt": "(HintName=FindR34WiresUpdate_Hint01, Text=\"A Bomba EMP precisa de quatro Feixes de fios R-34. Eles estão no saque de Paizões mortos. Você terá que achar e matar alguns, ou voltar a seus cadáveres. Paizões vivos andam pelo núcleo, no Monitoramento de Perda de Calor e nas Oficinas. Os mortos ficam perto da entrada do Escritório de Andrew Ryan ou perto da Bomba EMP.\")"}
+{"sid": 5523, "pt": "\"Ache Telecinesia.\""}
+{"sid": 5524, "pt": "\"Atlas acha que a Telecinesia é o que você precisa para destruir o bloqueio.  Uns anúncios na parede sugerem que o plasmídeo pode estar num lugar chamado Dentista Dândi.\""}
+{"sid": 5525, "pt": "HintName=FindTelekinesis_Hint00, Text=\"\""}
+{"sid": 5526, "pt": "HintName=FindTelekinesis_Hint01, Text=\"A Telecinesia está nos serviços dentários, bloqueados por gelo. Ache o plasmídeo Incinerar no Crematório Chama Eterna para derreter o bloqueio.\""}
+{"sid": 5527, "pt": "HintName=FindTelekinesis_Hint02, Text=\"Use seu plasmídeo Incinerar para derreter o gelo que bloqueia os serviços dentários.\""}
+{"sid": 5528, "pt": "HintName=FindTelekinesis_Hint03, Text=\"Há um plasmídeo de telecinesia no Dentista Dândi, na área dos serviços dentários.\""}
+{"sid": 5529, "pt": "\"Ache uma arma.\""}
+{"sid": 5530, "pt": "\"Sem arma, você está vulnerável.  Olhe ao redor e veja se acha algo.\""}
+{"sid": 5531, "pt": "\"Obtenha 7 soluções de clorofila.\""}
+{"sid": 5532, "pt": "\"A fórmula do Vetor Lázaro pede 7 unidades de solução de clorofila.  Explore Arcádia e o Mercado dos Fazendeiros para obter o bastante e criar o Vetor.\""}
+{"sid": 5533, "pt": "\"Clorofila encontrada\""}
+{"sid": 5534, "pt": "(HintName=GatherChloro_Hint01, Text=\"Um grupo de enxertados teleportadores, os Saturninos, roubou a solução de clorofila de Langford.  Ache clorofila descobrindo os esconderijos deles nas Colinas Onduladas e saqueando seus cadáveres.\")"}
+{"sid": 5535, "pt": "\"A fórmula do Vetor Lázaro pede 7 unidades de solução de clorofila.  Explore Arcádia e o Mercado dos Fazendeiros para obter o bastante e criar o Vetor.  Uma gravação de Langford revelou que os Saturninos, um culto de enxertados teleportadores, roubaram o estoque de clorofila dela e talvez ainda o carreguem.\""}
+{"sid": 5536, "pt": "(HintName=GatherChloroUpdateA_Hint01, Text=\"Um grupo de enxertados teleportadores, os Saturninos, roubou a solução de clorofila de Langford.  Ache clorofila descobrindo os esconderijos deles nas Colinas Onduladas e saqueando seus cadáveres.\")"}
+{"sid": 5537, "pt": "\"Obtenha 7 amostras de enzima.\""}
+{"sid": 5538, "pt": "\"A fórmula do Vetor Lázaro pede 7 amostras de uma enzima especial.  Explore Arcádia e o Mercado dos Fazendeiros para obter o bastante e criar o Vetor.\""}
+{"sid": 5539, "pt": "\"Amostra de enzima encontrada\""}
+{"sid": 5540, "pt": "(HintName=GatherEnzymes_Hint01, Text=\"As amostras de enzima são produzidas pelas abelhas do Apiário Asa de Prata, depois do Mercado dos Fazendeiros.  Vá até lá e revire as colmeias.\")"}
+{"sid": 5541, "pt": "\"A fórmula do Vetor Lázaro pede 7 amostras de uma enzima especial.  Explore Arcádia e o Mercado dos Fazendeiros para obter o bastante e criar o Vetor.  As abelhas do Apiário Asa de Prata, no Mercado dos Fazendeiros, são uma fonte natural dessas enzimas.\""}
+{"sid": 5542, "pt": "(HintName=GatherEnzymes_Hint01, Text=\"As amostras de enzima são produzidas pelas abelhas do Apiário Asa de Prata.  Vá até lá e revire as colmeias.\")"}
+{"sid": 5543, "pt": "\"Obtenha 7 unidades de água destilada.\""}
+{"sid": 5544, "pt": "\"A fórmula do Vetor Lázaro pede 7 unidades de Água destilada.  Explore Arcádia e o Mercado dos Fazendeiros para obter o bastante e criar o Vetor.\""}
+{"sid": 5545, "pt": "\"Água destilada encontrada\""}
+{"sid": 5546, "pt": "(HintName=GatherWater_Hint01, Text=\"A água destilada está na Vinícola Worley, depois do Mercado dos Fazendeiros.  Vá até lá e revire as adegas.\")"}
+{"sid": 5547, "pt": "\"A fórmula do Vetor Lázaro pede 7 unidades de Água destilada.  Explore Arcádia e o Mercado dos Fazendeiros para obter o bastante e criar o Vetor.  Uma gravação de diário sugere que dá para achar um pouco na Vinícola Worley, no Mercado dos Fazendeiros.\""}
+{"sid": 5548, "pt": "(HintName=GatherWaterUpdateA_Hint01, Text=\"A água destilada está na Vinícola Worley.  Vá até lá e revire as adegas.\")"}
+{"sid": 5549, "pt": "\"Pegue o remédio do Lote 192.\""}
+{"sid": 5550, "pt": "\"Suchong desenvolveu um antídoto para o interruptor de morte que Fontaine usa para destruir você.  Ele o chamou de Lote 192 experimental.  Tenenbaum indicou dois lugares possíveis para achá-lo.  Suchong desenvolveu a droga no laboratório dele nas Suítes Ártemis, perto da Praça Apolo, mas Tenenbaum roubou uma amostra e a escondeu no apartamento do 2º andar dela nas Suítes Mercúrio.\""}
+{"sid": 5551, "pt": "(HintName=Get1stDose_Hint01, Text=\"O Lote 192 ajudará você a romper o controle mental de Fontaine. Tenenbaum guarda uma amostra no apartamento do segundo andar dela nas Suítes Mercúrio. Mas a porta da frente está trancada, então você terá que achar outra entrada. Tente o terceiro andar.\")"}
+{"sid": 5552, "pt": "\"Suchong desenvolveu um antídoto para o interruptor de morte que Fontaine usa para destruir você. A droga Lote 192 pode estar em dois lugares. Você sabe que Suchong desenvolveu a droga no laboratório dele nas Suítes Ártemis, perto da Praça Apolo.  A amostra de Tenenbaum sumiu.  Ela acredita que Fontaine a roubou e provavelmente a guarda na cobertura dele nas Suítes Mercúrio.\""}
+{"sid": 5553, "pt": "(HintName=Get1stDoseUpdated_Hint01, Text=\"A amostra mais próxima do Lote 192 está no alto das Suítes Mercúrio, na cobertura de Fontaine. O código do elevador está no diário do Paparazzi, no terceiro andar.\")"}
+{"sid": 5554, "pt": "\"Pegue uma segunda dose do Lote 192.\""}
+{"sid": 5555, "pt": "\"Você tomou o composto, mas teve efeitos colaterais.  Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está no laboratório de Suchong, nas Suítes Ártemis, perto da Praça Apolo.\""}
+{"sid": 5556, "pt": "(HintName=Get2ndDoseAtLab_Hint01, Text=\"A segunda amostra do Lote 192 está no laboratório de Suchong, no segundo andar das Suítes Ártemis. Passe pela antepara fora do Bistrô das Alturas do Olimpo e siga a rua até a Praça Apolo. De lá, siga as placas até as Suítes Ártemis.\")"}
+{"sid": 5557, "pt": "\"Você tomou o composto, mas teve efeitos colaterais.  Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está no apartamento do 2º andar de Tenenbaum nas Suítes Mercúrio.\""}
+{"sid": 5558, "pt": "(HintName=Get2ndDoseAtTen_Hint01, Text=\"A segunda amostra do Lote 192 está no apartamento de Tenenbaum, nas Suítes Mercúrio. Passe pela antepara até as Alturas do Olimpo e siga as placas até as Suítes Mercúrio. Mas a porta da frente de Tenenbaum está trancada, então ache outra entrada. Tente o terceiro andar.\")"}
+{"sid": 5559, "pt": "\"Você tomou o composto, mas teve efeitos colaterais. Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está na cobertura de Fontaine nas Suítes Mercúrio.\""}
+{"sid": 5560, "pt": "(HintName=Get2ndDoseAtTenUpdated_Hint01, Text=\"A próxima amostra do Lote 192 está no alto das Suítes Mercúrio, na cobertura de Fontaine. O código do elevador está no diário do Paparazzi, no terceiro andar.\")"}
+{"sid": 5561, "pt": "\"Chame uma Irmãzinha.\""}
+{"sid": 5562, "pt": "\"Para perseguir Fontaine pelo Campo de Provas, você precisa levar uma Irmãzinha. Chame uma na ventilação brilhante próxima, batendo nela com a chave inglesa.\""}
+{"sid": 5563, "pt": "(HintName=GetAGatherer_00, Text=\"Bata na ventilação brilhante com a chave inglesa.\")"}
+{"sid": 5564, "pt": "\"Aparência: ache um traje de Paizão.\""}
+{"sid": 5565, "pt": "\"Para parecer um Paizão, você precisa de um Traje sem uso. Procure em Escoltas Blindadas Failsafe.\""}
+{"sid": 5566, "pt": "\"Peça do traje encontrada\""}
+{"sid": 5567, "pt": "(HintName=GetBodysuit_00, Text=\"Os Trajes de Paizão ficam na região de Montagem de Trajes de Escoltas Blindadas Failsafe.\")"}
+{"sid": 5568, "pt": "\"Aparência: ache as Botas de Paizão.\""}
+{"sid": 5569, "pt": "\"Para parecer um Paizão, você precisa de um par de Botas sem uso. Procure em Escoltas Blindadas Failsafe.\""}
+{"sid": 5570, "pt": "HintName=GetBoots_00, Text=\"As botas de Paizão ficam em Conversão de Candidatos, dentro de Escoltas Blindadas Failsafe.\""}
+{"sid": 5571, "pt": "HintName=GetBoots_01, Text=\"As Botas de Paizão não estão onde deviam. Procure uma pista de onde estão.\""}
+{"sid": 5572, "pt": "\"Aparência: ache as Botas de Paizão na biblioteca.\""}
+{"sid": 5573, "pt": "\"Para parecer um Paizão, você precisa de um par de Botas sem uso. Algumas Botas de Paizão foram enviadas por engano à biblioteca Memorial Mendel.\""}
+{"sid": 5574, "pt": "(HintName=GetBoots2_00, Text=\"Algumas Botas de Paizão foram enviadas por engano à biblioteca Memorial Mendel.\")"}
+{"sid": 5575, "pt": "\"Pegue a ferramenta de coleta de ADÃO\""}
+{"sid": 5576, "pt": "\"Você precisará da Ferramenta de coleta de ADÃO que a Irmãzinha deu para derrotar Fontaine. Pegue-a.\""}
+{"sid": 5577, "pt": "\"Aparência: ache um Capacete de Paizão.\""}
+{"sid": 5578, "pt": "\"Para parecer um Paizão, você precisa de um Capacete sem uso. Procure em Escoltas Blindadas Failsafe.\""}
+{"sid": 5579, "pt": "(HintName=GetHelmet_00, Text=\"Os Capacetes de Paizão ficam em Admissão de Candidatos, dentro de Escoltas Blindadas Failsafe.\")"}
+{"sid": 5580, "pt": "\"Pegue o rádio.\""}
+{"sid": 5581, "pt": "\"Alguém no rádio pede que você o pegue para poder se comunicar com você.  Pegue o rádio.\""}
+{"sid": 5582, "pt": "\"Colete uma amostra de rosa.\""}
+{"sid": 5583, "pt": "\"A mestra botânica Julie Langford tem um jeito de restaurar as árvores e pediu que você ache uma amostra de Rosa gallica.  Vá às Grutas da Cachoeira e colete uma amostra para ela.\""}
+{"sid": 5584, "pt": "(HintName=GetRoseForLangford_Hint01, Text=\"As Grutas da Cachoeira ficam depois dos Vales da Arcádia.  Siga as placas a partir de lá.\")"}
+{"sid": 5585, "pt": "\"Ache a câmera de pesquisa.\""}
+{"sid": 5586, "pt": "\"Peach Wilkins quer que você ache a Câmera de Pesquisa no escritório do Mestre do Cais, no Cais Superior.  Atlas não confia em Peach, mas ele é sua única entrada na pesqueira... e no submarino de fuga com a família de Atlas.\""}
+{"sid": 5587, "pt": "(HintName=GetTheCamera_Hint01, Text=\"Você acha a Câmera de Pesquisa num cômodo dos fundos do escritório do Mestre do Cais. É preciso atravessar o Cais Superior para chegar lá. Dentro do escritório do Mestre do Cais, passe por um vão de acesso no fundo da sala antes de chegar à Câmera de Pesquisa.\")"}
+{"sid": 5588, "pt": "\"Vá para um terreno mais alto.\""}
+{"sid": 5589, "pt": "\"Um sobrevivente da cidade chamado Atlas contatou você pelo rádio. Ele aconselhou que você vá para um terreno mais alto. Seria sábio ouvir.\""}
+{"sid": 5590, "pt": "HintName=GettoHigherGround_Hint01, Text=\"Ache uma chave inglesa para quebrar os entulhos que bloqueiam a porta e depois agache para passar por baixo dela.\""}
+{"sid": 5591, "pt": "HintName=GettoHigherGround_Hint02, Text=\"Procure no andar de cima um plasmídeo para forçar o controle em curto da porta.\""}
+{"sid": 5592, "pt": "HintName=GettoHigherGround_Hint03, Text=\"Dê um choque no controle em curto da porta com seu plasmídeo Raio Elétrico.\""}
+{"sid": 5593, "pt": "HintName=GettoHigherGround_Hint04, Text=\"Siga em frente até achar um elevador que leve você a um terreno mais alto.\""}
+{"sid": 5594, "pt": "\"Entregue suas armas\""}
+{"sid": 5595, "pt": "\"Calma lá. Peach não deixa você entrar na Pesqueira Fontaine até entregar as armas. Coloque-as no tubo pneumático na entrada da Pesqueira Fontaine e Peach deixará você passar.\""}
+{"sid": 5596, "pt": "(HintName=GiveWeapons_Hint01, Text=\"Use o tubo pneumático na sala de entrada da Pesqueira Fontaine\")"}
+{"sid": 5597, "pt": "\"Vá a Ponta Prometeu.\""}
+{"sid": 5598, "pt": "\"Fontaine está em Ponta Prometeu. Vá até lá pela Estação de Metrô fora dos Aposentos Héstia.\""}
+{"sid": 5599, "pt": "(HintName=GoToBathysphere_Hint01, Text=\"A Estação de Metrô mais próxima fica perto da Praça Apolo. Está na rua fora do Lar Fontaine para os Pobres.\")"}
+{"sid": 5600, "pt": "\"Vá ao Escritório de Andrew Ryan.\""}
+{"sid": 5601, "pt": "\"Andrew Ryan é a chave para sair de Rapture.  Ele está entocado no escritório dele, aqui em Hefesto.\""}
+{"sid": 5602, "pt": "HintName=GoToCentralControl_Hint01, Text=\"Ryan se esconde no escritório dele em Hefesto. Siga as placas até o Escritório de Andrew Ryan e procure um grande disjuntor.\""}
+{"sid": 5603, "pt": "HintName=GoToCentralControl_Hint02, Text=\"Você não conseguirá chegar a Ryan até causar uma sobrecarga no Núcleo de Hefesto. Volte então ao disjuntor.\""}
+{"sid": 5604, "pt": "\"Fuja da doca.\""}
+{"sid": 5605, "pt": "\"O submarino, e a família de Atlas, foi destruído por Ryan. Ache um jeito de sair da baía e siga para Arcádia para se reagrupar.\""}
+{"sid": 5606, "pt": "(HintName=GoToDeck3_Hint01, Text=\"Siga as placas até Arcádia e saia da fase pela sala da antepara.\")"}
+{"sid": 5607, "pt": "\"Vá à Estação de Metrô.\""}
+{"sid": 5608, "pt": "\"A única saída da cidade agora é Ryan.  Você precisa pegar uma batisfera para chegar até ele.  A Estação de Metrô da batisfera em Arcádia fica nas Colinas Onduladas.\""}
+{"sid": 5609, "pt": "(HintName=GoToDeck4_Hint01, Text=\"Siga as placas até a Estação de Metrô nas Colinas Onduladas.\")"}
+{"sid": 5610, "pt": "\"Vá a Hefesto.\""}
+{"sid": 5611, "pt": "\"Ryan está em Hefesto.  Use a batisfera em Forte Folia para chegar até ele.\""}
+{"sid": 5612, "pt": "(HintName=GoToDeck5_Hint01, Text=\"Passe pela porta grande sob a placa de Hefesto e pegue a Batisfera até Ryan.\")"}
+{"sid": 5613, "pt": "\"Vá ao Salão da Frota.\""}
+{"sid": 5614, "pt": "\"Sander Cohen se prepara para divertir você, no Teatro do Salão da Frota. Vá até lá e investigue.\""}
+{"sid": 5615, "pt": "(HintName=GoToFleetHall_Hint01, Text=\"Cohen parece querer que você entre no teatro do Salão da Frota, ao lado do Átrio, no andar de cima.\")"}
+{"sid": 5616, "pt": "\"Vá à Pesqueira Fontaine.\""}
+{"sid": 5617, "pt": "\"A família de Atlas está entocada num submarino, esperando desesperadamente por resgate.  Você precisa entrar na Pesqueira Fontaine para achar o acesso ao submarino.  A Pesqueira Fontaine fica no Cais Inferior.\""}
+{"sid": 5618, "pt": "(HintName=GoToFontaineFisheries_Hint01, Text=\"Siga as placas até a Pesqueira Fontaine.\")"}
+{"sid": 5619, "pt": "\"Investigue a área.\""}
+{"sid": 5620, "pt": "\"Andrew Ryan se trancou no escritório e você terá que achar um jeito de entrar. Veja se acha pistas de como romper o lacre da porta.  Talvez uma das vítimas de Ryan tenha tido um plano parecido.\""}
+{"sid": 5621, "pt": "(HintName=GoToHeatLoss_Hint01, Text=\"Procure no corredor fora do Escritório de Andrew Ryan uma pista para entrar. Talvez um dos troféus de Ryan tenha percebido algo.\")"}
+{"sid": 5622, "pt": "\"Vá ao Mercado dos Fazendeiros.\""}
+{"sid": 5623, "pt": "\"O Mercado dos Fazendeiros tem componentes de que você precisa para criar o Vetor Lázaro.  O cofre de Langford tinha uma chave dos portões da frente, então você já pode ir até lá.  A entrada do Mercado fica logo depois da Fazenda de Árvores.\""}
+{"sid": 5624, "pt": "(HintName=GoToMarket_Hint01, Text=\"A antepara para o Mercado dos Fazendeiros fica logo depois da Fazenda de Árvores.  Siga as placas pelos Vales da Arcádia.\")"}
+{"sid": 5625, "pt": "\"Vá ao Pavilhão Médico!\""}
+{"sid": 5626, "pt": "\"Andrew Ryan bloqueou seu caminho até Porto Netuno. Atlas disse que há outro caminho para Porto Netuno pelo Pavilhão Médico. Vá já!\""}
+{"sid": 5627, "pt": "(HintName=GoToMedical_Hint01, Text=\"Siga pelo corredor marcado Pavilhão Médico, em frente à saída de Fartura de Netuno.\")"}
+{"sid": 5628, "pt": "\"Vá ao submarino.\""}
+{"sid": 5629, "pt": "\"Atlas está sob ataque!  Desça até o submarino e salve-o!\""}
+{"sid": 5630, "pt": "(HintName=GoToTheSub_Hint01, Text=\"Para chegar ao submarino, saia da sala de controle pela saída da esquerda e siga o caminho para baixo. Abra caminho à força e não deixe os enxertados atacantes empurrarem você de volta\")"}
+{"sid": 5631, "pt": "\"Vá ao banheiro masculino.\""}
+{"sid": 5632, "pt": "\"Um memorando gravado ao dono do Kashmir diz que há um buraco na parede do banheiro masculino.  Talvez dê para usar essa passagem para chegar a Fartura de Netuno.\""}
+{"sid": 5633, "pt": "\"Vá às Oficinas Kyburz.\""}
+{"sid": 5634, "pt": "\"Pablo indicou a Anya as OFICINAS Kyburz.  Siga o rastro dela até lá.\""}
+{"sid": 5635, "pt": "(HintName=GoToWorkshops_Hint01, Text=\"Atravesse a área do Núcleo de Hefesto e siga as placas até as Oficinas.\")"}
+{"sid": 5636, "pt": "\"Revire o Monitoramento de Perda de Calor.\""}
+{"sid": 5637, "pt": "\"Anya Andersdotter tentava sobrecarregar o núcleo, mas parece ter sido pega.  Siga o rastro dela até o MONITORAMENTO DE PERDA DE CALOR e procure mais informações.\""}
+{"sid": 5638, "pt": "(HintName=HeatLossMonitoring_Hint01, Text=\"Atravesse a área do Núcleo de Hefesto e siga as placas até o Monitoramento de Perda de Calor. Alguém pode ter deixado um diário interessante. Procure no nível inferior.\")"}
+{"sid": 5639, "pt": "\"Ponha o gel iônico na Bomba EMP.\""}
+{"sid": 5640, "pt": "\"Você achou dois quartos de lata de gel iônico. Leve-os ao invólucro da Bomba EMP na área de trabalho escondida nas Oficinas Kyburz.  Lá, adicione esse componente ao dispositivo.\""}
+{"sid": 5641, "pt": "(HintName=InstallIonicGel_Hint01, Text=\"A Bomba EMP precisa de meia lata de gel iônico. Agora que você a tem, só falta instalá-la no Invólucro da Bomba EMP.\")"}
+{"sid": 5642, "pt": "\"Ponha a nitroglicerina na Bomba EMP.\""}
+{"sid": 5643, "pt": "\"Você achou a Carga de nitroglicerina. Leve-a de volta ao dispositivo e adicione esse componente.\""}
+{"sid": 5644, "pt": "(HintName=InstallNitroglycerin_Hint01, Text=\"A Bomba EMP precisa de uma carga de nitroglicerina. Agora que você a tem, só falta instalá-la no Invólucro da Bomba EMP.\")"}
+{"sid": 5645, "pt": "\"Ponha os R-34 na Bomba EMP.\""}
+{"sid": 5646, "pt": "\"Você obteve todos os Feixes de fios R-34 de que precisa. Leve-os de volta ao dispositivo e adicione esse componente.\""}
+{"sid": 5647, "pt": "(HintName=InstallR34Wires_Hint01, Text=\"Você tem todos os R-34 de que precisa. Volte à Bomba EMP incompleta nas Oficinas e instale-os no Invólucro.\")"}
+{"sid": 5648, "pt": "\"Siga em frente.\""}
+{"sid": 5649, "pt": "\"O homem no rádio mandou você sair da batisfera e seguir em frente.  Parece que ele tem um plano para lidar com aquela coisa que matou Johnny.\""}
+{"sid": 5650, "pt": "\"Mate Silas Cobb.\""}
+{"sid": 5651, "pt": "\"Cohen quer que você ache e mate Silas Cobb para a obra-prima dele. Cobb costumava frequentar uma loja chamada Discos Rapture, na Praça Poseidon.  Provavelmente você vai ouvir o brutamontes antes de vê-lo.\""}
+{"sid": 5652, "pt": "(HintName=KillCobb_Hint01, Text=\"Cobb costumava frequentar uma loja chamada Discos Rapture, no andar de cima da Praça Poseidon.\")"}
+{"sid": 5653, "pt": "\"Fotografe o cadáver de Cobb.\""}
+{"sid": 5654, "pt": "\"Fotografe o cadáver de Cobb para que seja afixado na obra-prima.\""}
+{"sid": 5655, "pt": "(HintName=KillCobbUpdateA_Hint01, Text=\"Agora que Cobb está morto, use sua Câmera de Pesquisa para fotografar o cadáver dele.\")"}
+{"sid": 5656, "pt": "\"Afixe a foto de Cobb.\""}
+{"sid": 5657, "pt": "\"Agora que você fotografou o cadáver de Cobb, volte ao Átrio para afixar a foto na obra-prima de Cohen.\""}
+{"sid": 5658, "pt": "(HintName=KillCobbUpdateB_Hint01, Text=\"Volte ao Átrio e coloque sua foto de Cobb numa moldura vazia da Obra-prima.\")"}
+{"sid": 5659, "pt": "\"Mate Martin Finnegan.\""}
+{"sid": 5660, "pt": "\"Cohen quer que você ache e mate Martin Finnegan para a obra-prima dele. Finnegan foi trancado numa seção congelada da Praça Poseidon.\""}
+{"sid": 5661, "pt": "(HintName=KillFinnegan_Hint01, Text=\"Finnegan foi trancado num túnel congelado a caminho da Praça Poseidon. Procure-o e mate-o.\")"}
+{"sid": 5662, "pt": "\"Fotografe o cadáver de Finnegan.\""}
+{"sid": 5663, "pt": "\"Fotografe o cadáver de Finnegan para que seja afixado na obra-prima.\""}
+{"sid": 5664, "pt": "(HintName=KillFinneganUpdateA_Hint01, Text=\"Agora que Finnegan está morto, use sua Câmera de Pesquisa para fotografar o cadáver dele.\")"}
+{"sid": 5665, "pt": "\"Afixe a foto de Finnegan\""}
+{"sid": 5666, "pt": "\"Agora que você fotografou o cadáver de Finnegan, volte ao átrio para afixar a foto na obra-prima de Cohen.\""}
+{"sid": 5667, "pt": "(HintName=KillFinneganUpdateB_Hint01, Text=\"Volte ao Átrio e coloque sua foto de Finnegan numa moldura vazia da Obra-prima.\")"}
+{"sid": 5668, "pt": "\"Mate Hector Rodriguez.\""}
+{"sid": 5669, "pt": "\"Cohen quer que você ache e mate Hector Rodriguez para a obra-prima dele. Rodriguez era frequentador do Jardim de Eva, na Praça Poseidon.  Também era lendariamente chegado numa bebida boa (ou nem tão boa).\""}
+{"sid": 5670, "pt": "(HintName=KillRodriguez_Hint01, Text=\"Rodriguez era frequentador do Jardim de Eva, na Praça Poseidon.\")"}
+{"sid": 5671, "pt": "\"Ao ver você, Rodriguez entrou em pânico e fugiu do Jardim de Eva. Persiga-o e mate-o.\""}
+{"sid": 5672, "pt": "(HintName=KillRodriguezA_Hint01, Text=\"Rodriguez corre por Forte Folia em pânico cego. Siga a Seta de Missão para achá-lo e matá-lo.\")"}
+{"sid": 5673, "pt": "\"Fotografe o cadáver de Rodriguez.\""}
+{"sid": 5674, "pt": "\"Fotografe o cadáver de Rodriguez para que seja afixado na obra-prima.\""}
+{"sid": 5675, "pt": "(HintName=KillRodriguezUpdateA_Hint01, Text=\"Agora que Rodriguez está morto, use sua Câmera de Pesquisa para fotografar o cadáver dele.\")"}
+{"sid": 5676, "pt": "\"Afixe a foto de Rodriguez.\""}
+{"sid": 5677, "pt": "\"Agora que você fotografou o cadáver de Rodriguez, volte ao átrio para afixar a foto na obra-prima de Cohen.\""}
+{"sid": 5678, "pt": "(HintName=KillRodriguezUpdateB_Hint01, Text=\"Volte ao Átrio e coloque sua foto de Rodriguez numa moldura vazia da Obra-prima.\")"}
+{"sid": 5679, "pt": "\"Mate Andrew Ryan.\""}
+{"sid": 5680, "pt": "\"Você entrou no Escritório de Andrew Ryan.  Ele está por aqui em algum lugar.  Ache-o e mate-o.\""}
+{"sid": 5681, "pt": "(HintName=KillRyan_Hint01, Text=\"Ryan está no escritório dele. Um túnel de manutenção no andar de cima dá acesso. Lá dentro, só resta matá-lo.\")"}
+{"sid": 5682, "pt": "\"Saia de Forte Folia.\""}
+{"sid": 5683, "pt": "\"Com a obra-prima pronta, Cohen deixou você sair de Forte Folia.  Pegue a batisfera até Hefesto: é hora de enfrentar Ryan.\""}
+{"sid": 5684, "pt": "(HintName=LeaveRec_Hint01, Text=\"A batisfera para Hefesto voltou. Siga para a estação do Metrô de Rapture e use a esfera para sair de Forte Folia.\")"}
+{"sid": 5685, "pt": "\"Entre no Pavilhão Médico.\""}
+{"sid": 5686, "pt": "\"O Pavilhão Médico está trancado e impede o acesso a Steinman.  Deve haver um painel de controle de manutenção no andar de cima que abre o portão.\""}
+{"sid": 5687, "pt": "\"Use a rota do Acesso de Emergência\""}
+{"sid": 5688, "pt": "\"Há uma Rota de Acesso de Emergência perto da entrada do Pavilhão Médico.  Use esta batisfera de emergência para chegar a Fartura de Netuno.\""}
+{"sid": 5689, "pt": "HintName=LiftQuarantineA_Hint00, Text=\"\""}
+{"sid": 5690, "pt": "HintName=LiftQuarantineA_Hint01, Text=\"Você precisa hackear o bot de segurança que bloqueia a porta.\""}
+{"sid": 5691, "pt": "HintName=LiftQuarantineA_Hint02, Text=\"Use o Controle de Acesso de Emergência no nível superior da área de Acesso de Emergência para destrancar a batisfera.\""}
+{"sid": 5692, "pt": "\"Abra o Acesso de Emergência\""}
+{"sid": 5693, "pt": "\"Agora que você tem a chave de Steinman, volte à área de Acesso de Emergência.  Use a chave no painel de Acesso de Emergência.\""}
+{"sid": 5694, "pt": "\"Ouça o homem no rádio.\""}
+{"sid": 5695, "pt": "\"O homem no rádio parece querer ajudar.  Melhor ouvir o que ele diz.\""}
+{"sid": 5696, "pt": "\"Conheça Langford.\""}
+{"sid": 5697, "pt": "\"Julie Langford tem um plano para consertar o estrago feito em Arcádia, e precisa da sua ajuda.  Vá encontrá-la no escritório dela, nos fundos do complexo de laboratórios.\""}
+{"sid": 5698, "pt": "(HintName=MeetLangford_Hint01, Text=\"O escritório de Julie Langford fica no alto da escada do complexo de laboratórios dela.\")"}
+{"sid": 5699, "pt": "\"Vá a Fartura de Netuno.\""}
+{"sid": 5700, "pt": "\"Atlas precisa da sua ajuda para chegar à esposa e ao filho. A família dele está numa seção de Rapture chamada \"Fartura de Netuno\".  Ache o caminho até lá!\""}
+{"sid": 5701, "pt": "HintName=MeetSurvivorsDeck1_Hint01, Text=\"Ache um caminho pelos fundos do restaurante Kashmir. Tente procurar no banheiro masculino.\""}
+{"sid": 5702, "pt": "HintName=MeetSurvivorsDeck1_Hint02, Text=\"Junte dinheiro para destrancar o reservado do banheiro masculino.\""}
+{"sid": 5703, "pt": "HintName=MeetSurvivorsDeck1_Hint03, Text=\"Passe pelo reservado e desça até o teatro, depois use uma arma para atirar na tranca.\""}
+{"sid": 5704, "pt": "HintName=MeetSurvivorsDeck1_Hint04, Text=\"Desça até a batisfera para Fartura de Netuno.\""}
+{"sid": 5705, "pt": "\"Abra a escotilha.\""}
+{"sid": 5706, "pt": "\"Atlas espera que você destranque a escotilha que dará a ele acesso à baía dos submarinos pela entrada dos fundos.  Opere os controles para deixá-lo entrar.\""}
+{"sid": 5707, "pt": "(HintName=OpenSubDoors_Hint01, Text=\"Para chegar ao painel de controle, você terá que rastejar e escalar pelas passagens rochosas que levam à sala de controle, que dá vista para a baía dos submarinos\")"}
+{"sid": 5708, "pt": "\"Sobrecarregue o Núcleo.\""}
+{"sid": 5709, "pt": "\"A porta de Ryan está trancada eletromagneticamente.  O Núcleo Harmônico nº 3 é o gerador que alimenta as trancas.  Você precisa sobrecarregar esse gerador de algum jeito.\""}
+{"sid": 5710, "pt": "(HintName=OverloadGenerator_Hint01, Text=\"Sobrecarregar o núcleo exige primeiro algum tipo de dispositivo e depois acesso direto ao núcleo. Com os dois, você pode causar uma sobrecarga de energia que explodirá as trancas da porta do Escritório de Andrew Ryan.\")"}
+{"sid": 5711, "pt": "\"Abra a porta.\""}
+{"sid": 5712, "pt": "\"Deve haver um jeito de forçar o interruptor para abrir à força a porta com defeito.  Ache-o!\""}
+{"sid": 5713, "pt": "\"Pegue o dispositivo.\""}
+{"sid": 5714, "pt": "\"Você terminou de montar o dispositivo.  Pegue-o.\""}
+{"sid": 5715, "pt": "(HintName=PickupBomb_Hint01, Text=\"Você terminou de montar a Bomba EMP. Não esqueça de levá-la!\")"}
+{"sid": 5716, "pt": "\"Coloque o dispositivo no Núcleo.\""}
+{"sid": 5717, "pt": "\"Você terminou de montar o dispositivo.  Leve-o ao NÚCLEO HARMÔNICO no centro de Hefesto, que alimenta os selos magnéticos da porta de Ryan.  O Núcleo é acessível por uma passarela alcançada pelo CONTROLE GEOTÉRMICO inferior.\""}
+{"sid": 5718, "pt": "(HintName=PlaceBomb_Hint01, Text=\"O dispositivo que você construiu tem poder para sobrecarregar o núcleo. Para chegar ao núcleo, siga as placas até o Controle Geotérmico e pegue o elevador para o nível inferior. Dali dá para chegar ao núcleo.\")"}
+{"sid": 5719, "pt": "\"Tenha cheiro de Paizão.\""}
+{"sid": 5720, "pt": "\"Dentro do Instituto Educacional Pequenas Maravilhas você acha o meio de fazer seu cheiro ficar como o de um Paizão.\""}
+{"sid": 5721, "pt": "(HintName=ProtectorSmell_00, Text=\"Dentro do Instituto Educacional Pequenas Maravilhas você acha o meio de fazer seu cheiro ficar como o de um Paizão.\")"}
+{"sid": 5722, "pt": "\"Fale como um Paizão.\""}
+{"sid": 5723, "pt": "\"Dentro da Eugenia Otimizada você acha o meio de fazer sua voz soar como a de um Paizão.\""}
+{"sid": 5724, "pt": "(HintName=ProtectorSpeech_00, Text=\"Dentro da Eugenia Otimizada você acha o meio de fazer sua voz soar como a de um Paizão.\")"}
+{"sid": 5725, "pt": "\"Pareça um Paizão.\""}
+{"sid": 5726, "pt": "\"Dentro de Escoltas Blindadas Failsafe você acha o meio de fazer sua aparência ficar como a de um Paizão.\""}
+{"sid": 5727, "pt": "(HintName=ProtectorSuit_00, Text=\"Dentro de Escoltas Blindadas Failsafe você acha o meio de fazer sua aparência ficar como a de um Paizão.\")"}
+{"sid": 5728, "pt": "\"Fontaine fugiu quando você se aproximou. Persiga-o!\""}
+{"sid": 5729, "pt": "\"Pegue a chave com Steinman.\""}
+{"sid": 5730, "pt": "\"A Batisfera de Acesso de Emergência só pode ser alcançada com uma chave especial.  Atlas informou que o Dr. Steinman tem a chave.  Steinman trabalha na \"Ideais Estéticos\", na ala cirúrgica do Pavilhão Médico.  Ache-o e pegue a chave do Acesso de Emergência.\""}
+{"sid": 5731, "pt": "HintName=QuarantineKey_Hint00, Text=\"\""}
+{"sid": 5732, "pt": "HintName=QuarantineKey_Hint01, Text=\"Você precisa entrar no pavilhão médico principal. Há um interruptor elétrico para abrir o portão na área de Acesso de Emergência\""}
+{"sid": 5733, "pt": "HintName=QuarantineKey_Hint02, Text=\"O Dr. Steinman está na ala cirúrgica, no extremo do pavilhão médico.\""}
+{"sid": 5734, "pt": "HintName=QuarantineKey_Hint03, Text=\"O Dr. Steinman está no fim da ala cirúrgica.\""}
+{"sid": 5735, "pt": "\"Desvie o fluxo de magma.\""}
+{"sid": 5736, "pt": "\"Para escoar a inundação, gire a Válvula de Desvio até o travamento encaixar por completo.  Isso desviará o magma para os níveis inferiores e deve evaporar a água.\""}
+{"sid": 5737, "pt": "(HintName=RedirectSteam_Hint01, Text=\"Você precisa escoar a inundação em Geotérmico para o elevador voltar a funcionar. Mantenha pressionado o botão USAR na Válvula de Desvio para despejar magma na água e evaporá-la.\")"}
+{"sid": 5738, "pt": "\"Libere o Vetor Lázaro.\""}
+{"sid": 5739, "pt": "\"O Vetor Lázaro está circulando pelo sistema de irrigação de Arcádia.  Quando a luz do Painel de Controle da Irrigação ficar verde, você poderá liberar o Vetor Lázaro para restaurar as plantas e o suprimento de ar de Arcádia.\""}
+{"sid": 5740, "pt": "\"Circulação do Vetor Lázaro: 1/3 concluída.\""}
+{"sid": 5741, "pt": "\"O Vetor Lázaro está circulando pelo sistema de irrigação de Arcádia.\""}
+{"sid": 5742, "pt": "\"Circulação do Vetor Lázaro: 2/3 concluída.\""}
+{"sid": 5743, "pt": "\"O Vetor Lázaro terminou de circular pelo sistema de irrigação de Arcádia.  Acione o interruptor do Painel de Controle da Irrigação para restaurar as plantas e o suprimento de ar de Arcádia.\""}
+{"sid": 5744, "pt": "\"Remova os entulhos.\""}
+{"sid": 5745, "pt": "\"Há entulhos bloqueando a porta e impedindo sua fuga.  Use a chave inglesa para limpar o obstáculo.\""}
+{"sid": 5746, "pt": "\"Ache a obra-prima de Cohen.\""}
+{"sid": 5747, "pt": "\"Ache a obra-prima de Cohen no Átrio e coloque sua foto numa das molduras.\""}
+{"sid": 5748, "pt": "(HintName=ReplaceFirstPhoto_Hint01, Text=\"Volte ao Átrio. Aproxime-se da obra-prima de Cohen no pequeno palco e ative uma das molduras para afixar sua foto.\")"}
+{"sid": 5749, "pt": "\"Termine a obra-prima de Cohen.\""}
+{"sid": 5750, "pt": "\"Cohen recrutou você para terminar a chamada obra-prima em que ele trabalha.  Ele quer que você imortalize os 3 antigos discípulos dele nela, usando sua câmera.\""}
+{"sid": 5751, "pt": "\"Fotografe 3 enxertados aranha.\""}
+{"sid": 5752, "pt": "\"Use a câmera de pesquisa para fotografar 3 enxertados aranha (os que rastejam pelos tetos). Se fizer isso por Peach, ele deixará você entrar na Pesqueira Fontaine para localizar o submarino escondido.\""}
+{"sid": 5753, "pt": "\"Fotos tiradas\""}
+{"sid": 5754, "pt": "(HintName=ResearchSplicers_Hint01, Text=\"Há 3 enxertados aranha a fotografar. O primeiro está no Cais Superior, sob o escritório do Mestre do Cais. O segundo está na Taverna Fighting McDonagh, quarto 5 do hotel. O terceiro está na Subestação Jet Postal\")"}
+{"sid": 5755, "pt": "\"Volte a Arcádia.\""}
+{"sid": 5756, "pt": "\"Você criou o Vetor Lázaro.  Para fazê-lo circular, primeiro volte a Arcádia e depois siga até os laboratórios de Langford.\""}
+{"sid": 5757, "pt": "\"Destrua as trancas magnéticas de Ryan.\""}
+{"sid": 5758, "pt": "\"Você sobrecarregou o núcleo harmônico que alimenta as trancas magnéticas da porta do Escritório de Andrew Ryan.  Acione o disjuntor diante da porta para destruí-las com uma descarga enorme de energia.\""}
+{"sid": 5759, "pt": "(HintName=ReturnToRyan_Hint01, Text=\"Siga as placas de volta ao salão de troféus fora do Escritório de Andrew Ryan. Acionar o disjuntor deve causar uma sobrecarga forte o bastante para arrancar as trancas da porta de Ryan.\")"}
+{"sid": 5760, "pt": "\"Limpe os entulhos com granadas inimigas.\""}
+{"sid": 5761, "pt": "\"Para destruir os entulhos, Atlas mandou usar Telecinesia para lançar as granadas inimigas neles.  Volte à seção cirúrgica e destrua os entulhos.\""}
+{"sid": 5762, "pt": "\"Volte ao Campo de Provas.\""}
+{"sid": 5763, "pt": "\"Agora que você é um Paizão, pode perseguir Fontaine pelo Campo de Provas.\""}
+{"sid": 5764, "pt": "(HintName=ReturnToTesting_00, Text=\"Volte à porta por onde Fontaine escapou.\")"}
+{"sid": 5765, "pt": "(HintName=RunToSubmarine_Hint01, Text=\"Para chegar ao submarino, saia da sala de controle pela saída da esquerda e siga o caminho para baixo. Abra caminho à força e não deixe os enxertados atacantes empurrarem você de volta\")"}
+{"sid": 5766, "pt": "\"Salve-se de Fontaine.\""}
+{"sid": 5767, "pt": "\"Fontaine quer você morto. Tenenbaum livrou você de boa parte do controle mental dele, mas ele ainda influencia você de jeitos muito desagradáveis. Você precisa achar um jeito de se livrar do controle mental antes que seja tarde.\""}
+{"sid": 5768, "pt": "\"Sele a porta dos Laboratórios Langford.\""}
+{"sid": 5769, "pt": "\"Ryan mandou seus capangas impedirem você de fazer circular o Vetor Lázaro.  Sele a porta da seção de laboratórios para ganhar tempo contra eles.\""}
+{"sid": 5770, "pt": "(HintName=SealAmbushDoor_Hint01, Text=\"A porta que você precisa selar é a que Langford abriu para você quando entrou nos laboratórios.\")"}
+{"sid": 5771, "pt": "\"Reviste o cadáver de um Paizão.\""}
+{"sid": 5772, "pt": "\"Tenenbaum pediu que você reviste o corpo de um Paizão.\""}
+{"sid": 5773, "pt": "(HintName=SearchProtector_00, Text=\"Há um Paizão morto perto da porta do Campo de Provas.\")"}
+{"sid": 5774, "pt": "\"Reviste o apartamento de Suchong.\""}
+{"sid": 5775, "pt": "\"Suchong projetou sua mente.  Vá ao apartamento de Suchong nas Suítes Mercúrio e ache informações para anular a influência de Fontaine.\""}
+{"sid": 5776, "pt": "(HintName=SearchSuChong_Hint01, Text=\"Vá ao apartamento de Suchong no térreo das Suítes Mercúrio e procure um diário.\")"}
+{"sid": 5777, "pt": "\"Atire na tranca.\""}
+{"sid": 5778, "pt": "\"Use a pistola para arrancar a tranca do portão a tiros.\""}
+{"sid": 5779, "pt": "\"Derrote os enxertados de Cohen.\""}
+{"sid": 5780, "pt": "\"Cohen está convencido de que você duvida do gênio artístico dele e manda enxertados para matar você. Lute contra eles!\""}
+{"sid": 5781, "pt": "(HintName=SurviveOutburst_Hint01, Text=\"Mate todos os enxertados que Cohen mandou atrás de você. Eles usam máscaras de coelho.\")"}
+{"sid": 5782, "pt": "\"Fotografe o pianista morto.\""}
+{"sid": 5783, "pt": "\"Cohen quer que você fotografe o cadáver de Fitzpatrick, o pianista morto.\""}
+{"sid": 5784, "pt": "(HintName=TakeFirstPhoto_Hint01, Text=\"Suba no palco do Teatro do Salão da Frota e use sua Câmera de Pesquisa para fotografar o cadáver de Kyle Fitzpatrick.\")"}
+{"sid": 5785, "pt": "\"Abra o reservado do banheiro.\""}
+{"sid": 5786, "pt": "\"Agora que você tem o dinheiro para usar o banheiro pago, volte ao banheiro masculino.  Você pode pagar a passagem pelo reservado e sair do restaurante Kashmir.\""}
+{"sid": 5787, "pt": "\"Faça circular o Vetor Lázaro.\""}
+{"sid": 5788, "pt": "\"Você criou o Vetor Lázaro com sucesso.  Agora precisa colocá-lo na máquina de nebulização do escritório de Langford, que o fará circular pelo sistema de irrigação de Arcádia.\""}
+{"sid": 5789, "pt": "\"Use um Banco Genético.\""}
+{"sid": 5790, "pt": "\"O Lote 192 teve efeitos colaterais inesperados em seus enxertos. Ache um Banco Genético por perto e veja o estrago.\""}
+{"sid": 5791, "pt": "(HintName=UsePlasmidMachine_Hint01, Text=\"Use um banco genético para ver o que o Lote 192 fez com você. Os Bancos Genéticos estão marcados no seu mapa.\")"}
+{"sid": 5792, "pt": "\"Voz: use a Máquina de Modificação de Laringe.\""}
+{"sid": 5793, "pt": "\"Há uma Máquina de Modificação de Laringe em Testes em Cobaias Vivas que pode mudar sua voz para a de um Paizão.\""}
+{"sid": 5794, "pt": "(HintName=UseVoiceboxMachine_00, Text=\"Testes em Cobaias Vivas é o primeiro laboratório à direita dentro da Eugenia Otimizada, ao entrar pela entrada da direita a partir do Salão Principal.\")"}
+{"sid": 6085, "pt": "\"Taxa de consumo do lança-químicos\""}
+{"sid": 6086, "pt": "\"Um bocal afunilado reduz a taxa de consumo de munição do lança-químicos.\""}
+{"sid": 6087, "pt": "\"A taxa de consumo do lança-químicos já foi aprimorada.\""}
+{"sid": 6088, "pt": "\"Alcance do lança-químicos\""}
+{"sid": 6089, "pt": "\"Uma mangueira calibrada por pressão aumenta o alcance do lança-químicos.\""}
+{"sid": 6090, "pt": "\"O alcance do lança-químicos já foi aprimorado.\""}
+{"sid": 6091, "pt": "\"Chance de quebra da besta\""}
+{"sid": 6092, "pt": "\"Um ajustador automático de tensão reduz muito a chance de os virotes quebrarem no impacto.\""}
+{"sid": 6093, "pt": "\"A chance de quebra dos virotes da besta já foi aprimorada.\""}
+{"sid": 6094, "pt": "\"Aumento de dano da besta\""}
+{"sid": 6095, "pt": "\"Um arco de alta tração aumenta o dano dos virotes da besta.\""}
+{"sid": 6096, "pt": "\"O dano dos virotes da besta já foi aprimorado.\""}
+{"sid": 6097, "pt": "\"Aumento de dano do lança-granadas\""}
+{"sid": 6098, "pt": "\"Injetores incendiários aumentam o dano do lança-granadas.\""}
+{"sid": 6099, "pt": "\"Dano do lança-granadas já aprimorado.\""}
+{"sid": 6100, "pt": "\"Imunidade a dano do lança-granadas\""}
+{"sid": 6101, "pt": "\"Cargas moldadas autogeradas deixam você imune ao dano das suas próprias granadas.\""}
+{"sid": 6102, "pt": "\"A imunidade a dano do lança-granadas já foi aplicada.\""}
+{"sid": 6103, "pt": "\"Aumento de dano da metralhadora\""}
+{"sid": 6104, "pt": "\"Uma estrutura de aceleração aumenta o dano da metralhadora.\""}
+{"sid": 6105, "pt": "\"O dano da metralhadora já foi aprimorado.\""}
+{"sid": 6106, "pt": "\"Redução do coice da metralhadora\""}
+{"sid": 6107, "pt": "\"Um cilindro estabilizador reduz o coice da metralhadora.\""}
+{"sid": 6108, "pt": "\"O coice da metralhadora já foi aprimorado.\""}
+{"sid": 6109, "pt": "\"Aumento de dano da pistola\""}
+{"sid": 6110, "pt": "\"Um acelerador de munição aumenta o dano da pistola.\""}
+{"sid": 6111, "pt": "\"O dano da pistola já foi aprimorado.\""}
+{"sid": 6112, "pt": "\"Tamanho do carregador da pistola\""}
+{"sid": 6113, "pt": "\"Um carregador autocarregável quadruplica na prática o tamanho do carregador da pistola.\""}
+{"sid": 6114, "pt": "\"O tamanho do carregador da pistola já foi aprimorado.\""}
+{"sid": 6115, "pt": "\"Aumento de dano da espingarda\""}
+{"sid": 6116, "pt": "\"Um mecanismo de disparo a gás aumenta o dano da espingarda\""}
+{"sid": 6117, "pt": "\"Dano da espingarda já aprimorado\""}
+{"sid": 6118, "pt": "\"Cadência de tiro da espingarda\""}
+{"sid": 6119, "pt": "\"Um acelerador de engrenagens de aço aumenta a cadência de tiro da espingarda\""}
+{"sid": 6120, "pt": "\"Cadência de tiro da espingarda já aprimorada\""}

@@ -1,0 +1,713 @@
+{"sid": 4977, "pt": "\"Caixa de granadas\""}
+{"sid": 4978, "pt": "\"Revistar\""}
+{"sid": 4979, "pt": "\"Raio\""}
+{"sid": 4980, "pt": "\"Mover\""}
+{"sid": 4981, "pt": "\"Engrenagem\""}
+{"sid": 4982, "pt": "\"Objeto desconhecido\""}
+{"sid": 4983, "pt": "\"USAR\""}
+{"sid": 4984, "pt": "\"Ferramenta de coleta de ADÃO\""}
+{"sid": 4985, "pt": "\"PEGAR\""}
+{"sid": 4986, "pt": "\"Porta do duto\""}
+{"sid": 4987, "pt": "\"Válvula de liberação de magma\""}
+{"sid": 4988, "pt": "\"GIRAR (SEGURAR)\""}
+{"sid": 4989, "pt": "\"Porta do armário\""}
+{"sid": 4990, "pt": "\"Abrir\""}
+{"sid": 4991, "pt": "\"Porta quebrada\""}
+{"sid": 4992, "pt": "\"Controle de acesso de emergência\""}
+{"sid": 4993, "pt": "\"Interruptor de desvio elétrico\""}
+{"sid": 4994, "pt": "\"Rosinha morta\""}
+{"sid": 4995, "pt": "\"Empurrar\""}
+{"sid": 4996, "pt": "\"Guincho da comporta do esgoto\""}
+{"sid": 4997, "pt": "\"Caça-níqueis\""}
+{"sid": 4998, "pt": "\"Válvula de segurança\""}
+{"sid": 4999, "pt": "\"GIRAR\""}
+{"sid": 5000, "pt": "\"Ventilação\""}
+{"sid": 5001, "pt": "\"Pressione <img src=Button_A> para abrir\""}
+{"sid": 5002, "pt": "\"Obter valor da mensagem\""}
+{"sid": 5003, "pt": "\"Controle da porta\""}
+{"sid": 5004, "pt": "\"BioShock Nível 1 - Boas-vindas/Pavilhão Médico\""}
+{"sid": 5005, "pt": "(,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,)"}
+{"sid": 5006, "pt": "Description=\"Saguão do Pavilhão Médico\""}
+{"sid": 5007, "pt": "Description=\"Saguão Cirúrgico\""}
+{"sid": 5008, "pt": "Description=\"Acesso de Emergência\""}
+{"sid": 5009, "pt": "Description=\"Dentista Dândi\""}
+{"sid": 5010, "pt": "Description=\"Dentista Sem Dor\""}
+{"sid": 5011, "pt": "Description=\"Dentista Dentão\""}
+{"sid": 5012, "pt": "Description=\"Cirurgia Econômica\""}
+{"sid": 5013, "pt": "Description=\"Ideais Estéticos\""}
+{"sid": 5014, "pt": "Description=\"Funerária Campos do Crepúsculo\""}
+{"sid": 5015, "pt": "Description=\"Curatudo\""}
+{"sid": 5016, "pt": "Description=\"Crematório Chama Eterna\""}
+{"sid": 5017, "pt": "\"Pavilhão Médico\""}
+{"sid": 5018, "pt": "\"Interruptor do lançador de bolas\""}
+{"sid": 5019, "pt": "\"Presente\""}
+{"sid": 5020, "pt": "\"REVISTAR\""}
+{"sid": 5029, "pt": "\"Indústrias Ryan\""}
+{"sid": 5030, "pt": "\"Rapture\""}
+{"sid": 5031, "pt": "\"AJUDE-OS\""}
+{"sid": 5032, "pt": "\"NÓS ASCENDEMOS - RAPTURE\""}
+{"sid": 5033, "pt": "\"Horários\""}
+{"sid": 5034, "pt": "\"Cancelado\""}
+{"sid": 5082, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: a porta lateral de acesso será aberta.\""}
+{"sid": 5083, "pt": "\"Abrir porta lateral\""}
+{"sid": 5084, "pt": "\"Segurança\""}
+{"sid": 5085, "pt": "\"Chardonnay Zimmermann\""}
+{"sid": 5086, "pt": "\"Chardonnay Zimmermann\""}
+{"sid": 5087, "pt": "\"Perigo\""}
+{"sid": 5088, "pt": "\"Zona fria\""}
+{"sid": 5089, "pt": "\"Zona quente\""}
+{"sid": 5090, "pt": "\"Placa de pressão ativada\""}
+{"sid": 5091, "pt": "\"Campo de tiro de Rapture\""}
+{"sid": 5092, "pt": "\"Perigo!\""}
+{"sid": 5093, "pt": "\"Câmara frigorífica\""}
+{"sid": 5094, "pt": "\"Sala do zelador\""}
+{"sid": 5095, "pt": "\"Somente funcionários\""}
+{"sid": 5096, "pt": "\"Cavalheiros\""}
+{"sid": 5097, "pt": "\"Damas\""}
+{"sid": 5098, "pt": "\"20\""}
+{"sid": 5099, "pt": "\"Grande Feira\""}
+{"sid": 5100, "pt": "\"Controle Central de Rapture\""}
+{"sid": 5101, "pt": "\"Banheiros\""}
+{"sid": 5102, "pt": "\"Pianos Champion\""}
+{"sid": 5103, "pt": "\"Escritório de Andrew Ryan\""}
+{"sid": 5104, "pt": "\"PERIGO! VAPOR A ALTA PRESSÃO\""}
+{"sid": 5105, "pt": "\"Controle Central de Rapture\""}
+{"sid": 5106, "pt": "\"Núcleo de Hefesto\""}
+{"sid": 5107, "pt": "\"Controle Geotérmico\""}
+{"sid": 5108, "pt": "\"Monitoramento de Perda de Calor\""}
+{"sid": 5109, "pt": "\"Oficinas\""}
+{"sid": 5110, "pt": "\"Chuveiro e lava-olhos de emergência\""}
+{"sid": 5111, "pt": "\"A segurança é responsabilidade de todos!\""}
+{"sid": 5112, "pt": "\"Dia da Austrália\""}
+{"sid": 5113, "pt": "\"Guarde suas ferramentas\""}
+{"sid": 5114, "pt": "\"Aviso! Maquinário perigoso\""}
+{"sid": 5115, "pt": "\"Atenção! Maquinário perigoso\""}
+{"sid": 5116, "pt": "\"Sem título\""}
+{"sid": 5117, "pt": "()"}
+{"sid": 5118, "pt": "\"Cais 4\""}
+{"sid": 5119, "pt": "\"Cais 5\""}
+{"sid": 5120, "pt": "\"Cais 6\""}
+{"sid": 5121, "pt": "\"É isso que acontece\""}
+{"sid": 5122, "pt": "\"Prova\""}
+{"sid": 5123, "pt": "\"Comida de gato Pussy Cat\""}
+{"sid": 5124, "pt": "\"Comida de cachorro Best Friend\""}
+{"sid": 5125, "pt": "\"Milho Arcádia\""}
+{"sid": 5126, "pt": "\"Aviso! Sistemas de alarme de Rapture\""}
+{"sid": 5127, "pt": "\"A segurança é responsabilidade de todos\""}
+{"sid": 5128, "pt": "\"Enxertados\""}
+{"sid": 5129, "pt": "\"Taverna Fighting McDonagh\""}
+{"sid": 5130, "pt": "\"Lotz e Filhos\""}
+{"sid": 5131, "pt": "\"Fontaine\""}
+{"sid": 5132, "pt": "\"Pesqueira Fontaine\""}
+{"sid": 5133, "pt": "\"Pescados Lotz e Filhos\""}
+{"sid": 5134, "pt": "\"Caranguejos McCraken\""}
+{"sid": 5135, "pt": "\"Frutos do mar\""}
+{"sid": 5136, "pt": "\"Contrabandista\""}
+{"sid": 5137, "pt": "\"Escritório do Mestre do Cais\""}
+{"sid": 5138, "pt": "\"Fechado por ordem do mestre do cais\""}
+{"sid": 5139, "pt": "\"Mestre do Cais\""}
+{"sid": 5140, "pt": "\"Jet Postal\""}
+{"sid": 5141, "pt": "\"Cais Inferior\""}
+{"sid": 5142, "pt": "\"13ª Musa\""}
+{"sid": 5143, "pt": "\"Taverna Fighting McDonagh\""}
+{"sid": 5144, "pt": "\"Cais Superior\""}
+{"sid": 5145, "pt": "\"Recompensa por informações sobre contrabandistas\""}
+{"sid": 5146, "pt": "\"Batisfera\""}
+{"sid": 5147, "pt": "\"Aaaaah... urgh... urgh.\""}
+{"sid": 5148, "pt": "\"Peixe\""}
+{"sid": 5149, "pt": "\"COMER\""}
+{"sid": 5150, "pt": "\"Alavanca da batisfera\""}
+{"sid": 5151, "pt": "\"ACIONAR\""}
+{"sid": 5152, "pt": "\"Vodca\""}
+{"sid": 5153, "pt": "\"Parada de emergência\""}
+{"sid": 5154, "pt": "\"Rádio\""}
+{"sid": 5155, "pt": "\"Uísque\""}
+{"sid": 5156, "pt": "\"Vinho\""}
+{"sid": 5157, "pt": "\"Estado do duto das coletoras\""}
+{"sid": 5158, "pt": "\"Direção do fluxo do Campo de Provas\""}
+{"sid": 5159, "pt": "\"Teste em andamento - proibido entrar\""}
+{"sid": 5160, "pt": "\"Saída permitida - entrada\""}
+{"sid": 5161, "pt": "\"Vazio\""}
+{"sid": 5162, "pt": "\"Revistado\""}
+{"sid": 5163, "pt": "\"Caixote de armazenamento\""}
+{"sid": 5164, "pt": "\"A visão de um homem\\nA salvação de todos\""}
+{"sid": 5165, "pt": "\"Traidor genético\""}
+{"sid": 5166, "pt": "\"Posto de primeiros socorros\""}
+{"sid": 5167, "pt": "\"A Grande Corrente\""}
+{"sid": 5168, "pt": "\"ADÃO acaba com qualquer desculpa para não ser bela\""}
+{"sid": 5169, "pt": "\"ADÃO acaba com qualquer desculpa\""}
+{"sid": 5170, "pt": "\"Atlas está de olho em você\""}
+{"sid": 5171, "pt": "\"Puta!\""}
+{"sid": 5172, "pt": "\"Puta!\""}
+{"sid": 5173, "pt": "\"Era F\""}
+{"sid": 5174, "pt": "\"O show tem que continuar\""}
+{"sid": 5175, "pt": "\"Enxertado\""}
+{"sid": 5176, "pt": "\"Não se aproxime\""}
+{"sid": 5177, "pt": "\"Ladrão\""}
+{"sid": 5178, "pt": "\"Você não deveria ter vindo\""}
+{"sid": 5179, "pt": "\"FELIZ ANO NOVO\""}
+{"sid": 5180, "pt": "\"FELIZ ANO NOVO 1961\""}
+{"sid": 5181, "pt": "\"Traje de Paizão\""}
+{"sid": 5182, "pt": "\"Caixote\""}
+{"sid": 5183, "pt": "\"Cerveja 123\""}
+{"sid": 5184, "pt": "\"Cerveja 111 Horse Ale\""}
+{"sid": 5185, "pt": "\"Taverna 13ª Musa\""}
+{"sid": 5186, "pt": "\"13ª Musa\""}
+{"sid": 5187, "pt": "\"Brinde da Cidade\""}
+{"sid": 5188, "pt": "\"Cigarros Anchor\""}
+{"sid": 5189, "pt": "\"Plasmídeos grátis no Dentista Dândi!\""}
+{"sid": 5190, "pt": "\"Futurísticos Fontaine\""}
+{"sid": 5191, "pt": "\"Evolução numa garrafa!\""}
+{"sid": 5192, "pt": "\"Acesso de Emergência\""}
+{"sid": 5193, "pt": "\"Somente pessoal autorizado\""}
+{"sid": 5194, "pt": "\"Saída\""}
+{"sid": 5195, "pt": "\"Visite o Jardim das Coletoras\""}
+{"sid": 5196, "pt": "\"Orfanato de Fontaine\""}
+{"sid": 5197, "pt": "\"Atenção! Deixem as identificações à mão.\""}
+{"sid": 5198, "pt": "\"Baile lá embaixo\""}
+{"sid": 5199, "pt": "\"Orfanato das Irmãzinhas\""}
+{"sid": 5200, "pt": "\"Plasmídeos\""}
+{"sid": 5201, "pt": "\"Tubo pneumático\""}
+{"sid": 5202, "pt": "\"Lar Fontaine para os Pobres\""}
+{"sid": 5203, "pt": "\"Aberto de Rapture - Patrocínio de Telecinesia\""}
+{"sid": 5204, "pt": "\"Metrô de Rapture\""}
+{"sid": 5205, "pt": "\"Liquidação total, estamos fechando!\""}
+{"sid": 5206, "pt": "\"Engraxamos sapatos!\""}
+{"sid": 5207, "pt": "\"Atenção! Piso molhado!\""}
+{"sid": 5208, "pt": "\"Aviso! Protegido por sistema de segurança\""}
+{"sid": 5209, "pt": "\"Batisfera para Forte Folia\""}
+{"sid": 5210, "pt": "\"Batisfera para Ponta Prometeu\""}
+{"sid": 5211, "pt": "\"Manutenção de batisferas\""}
+{"sid": 5212, "pt": "\"Alojamentos da equipe\""}
+{"sid": 5213, "pt": "\"Núcleo inferior\""}
+{"sid": 5214, "pt": "\"Sala do supervisor Kyburz\""}
+{"sid": 5215, "pt": "\"Núcleo superior\""}
+{"sid": 5216, "pt": "\"Controle de ventilação\""}
+{"sid": 5217, "pt": "\"Coração da Floresta\""}
+{"sid": 5218, "pt": "\"Colinas Onduladas\""}
+{"sid": 5219, "pt": "\"Jardim de Chá\""}
+{"sid": 5220, "pt": "\"Jardins aquáticos\""}
+{"sid": 5221, "pt": "\"Grutas da Cachoeira\""}
+{"sid": 5222, "pt": "\"Para o Pavilhão Médico\""}
+{"sid": 5223, "pt": "\"Pavilhão Médico\""}
+{"sid": 5224, "pt": "\"Para Netuno\""}
+{"sid": 5225, "pt": "\"Para a Cirurgia\""}
+{"sid": 5226, "pt": "\"Por aqui\""}
+{"sid": 5227, "pt": "\"Clínica gratuita\""}
+{"sid": 5228, "pt": "\"Autópsia\""}
+{"sid": 5229, "pt": "\"Laboratório\""}
+{"sid": 5230, "pt": "\"Salão\""}
+{"sid": 5231, "pt": "\"Suprimentos\""}
+{"sid": 5232, "pt": "\"Dra. B. Tenenbaum\""}
+{"sid": 5233, "pt": "\"Bem-vindos a Rapture - A oportunidade os aguarda\""}
+{"sid": 5234, "pt": "\"Eclusa ativa\""}
+{"sid": 5235, "pt": "\"Um homem constrói.\\nUm parasita exige sua parte.\""}
+{"sid": 5236, "pt": "\"Temos direito ao suor\\nda nossa própria testa.\""}
+{"sid": 5237, "pt": "\"O altruísmo é a origem\\nde todos os males.\""}
+{"sid": 5238, "pt": "\"Os grandes não serão\\nsubjugados pelos pequenos.\""}
+{"sid": 5239, "pt": "\"O artista não deve\\ntemer o censor.\""}
+{"sid": 5240, "pt": "\"Propaganda\""}
+{"sid": 5241, "pt": "\"A Grande Corrente\\nguia a nossa mão.\""}
+{"sid": 5242, "pt": "\"A Grande Corrente\\nda Indústria\\nnos prende e nos une.\""}
+{"sid": 5243, "pt": "\"Nem deuses nem reis.\\nSó o homem.\""}
+{"sid": 5244, "pt": "\"Bloqueio de segurança\""}
+{"sid": 5245, "pt": "\"Boletim de hoje\""}
+{"sid": 5246, "pt": "\"Ladrões serão baleados na hora\""}
+{"sid": 5247, "pt": "\"Frutas Fontaine\""}
+{"sid": 5248, "pt": "\"Teatro Ribalta\""}
+{"sid": 5249, "pt": "\"Gardner AAA Deluxe Modern\""}
+{"sid": 5250, "pt": "\"Restaurante Kashmir\""}
+{"sid": 5251, "pt": "\"Mercado dos Fazendeiros\""}
+{"sid": 5252, "pt": "\"Baile de máscaras 1959\""}
+{"sid": 5253, "pt": "\"Tarifa por hora: 50 A\""}
+{"sid": 5254, "pt": "\"Quartos disponíveis\""}
+{"sid": 5255, "pt": "\"Atenção. O estabelecimento ficará fechado até o fim do toque de recolher.\""}
+{"sid": 5256, "pt": "\"Aberto\""}
+{"sid": 5257, "pt": "\"Cerveja Poseidon Pilsner\""}
+{"sid": 5258, "pt": "\"Cerveja Ryan Club Ale\""}
+{"sid": 5259, "pt": "\"Cavalo-Marinho\""}
+{"sid": 5260, "pt": "\"Baliza de segurança - Acenda-as!\""}
+{"sid": 5261, "pt": "\"Metrô\""}
+{"sid": 5262, "pt": "\"Aviso de comparecimento\""}
+{"sid": 5263, "pt": "\"Crematório\""}
+{"sid": 5264, "pt": "\"Serviços odontológicos\""}
+{"sid": 5265, "pt": "\"Serviços funerários\""}
+{"sid": 5266, "pt": "\"Atendimento ambulatorial\""}
+{"sid": 5267, "pt": "\"Salão Sophia - Moda de alta costura\""}
+{"sid": 5268, "pt": "\"Telecinesia - A mente sobre a matéria!\""}
+{"sid": 5269, "pt": "\"Teletransporte - Desloque-se na hora!\""}
+{"sid": 5270, "pt": "\"Escolha seu plasmídeo e evolua!\""}
+{"sid": 5271, "pt": "\"Adega\""}
+{"sid": 5272, "pt": "\"Cerveja Wissmuller\""}
+{"sid": 5273, "pt": "\"Rapture longa distância!\""}
+{"sid": 5274, "pt": "\"Mercado\""}
+{"sid": 5275, "pt": "\"Fechado até o fim do toque de recolher.\""}
+{"sid": 5276, "pt": "\"Peras Top Card\""}
+{"sid": 5277, "pt": "\"Batata-doce Champ\""}
+{"sid": 5278, "pt": "\"Maçãs Topaz\""}
+{"sid": 5279, "pt": "\"Laranjas Belt\""}
+{"sid": 5280, "pt": "\"Frutas vermelhas Morning\""}
+{"sid": 5281, "pt": "\"Maçãs First Class\""}
+{"sid": 5282, "pt": "\"Maçãs Lady Venus\""}
+{"sid": 5283, "pt": "\"Frutas Good News\""}
+{"sid": 5284, "pt": "\"Frutas Porky Brand\""}
+{"sid": 5285, "pt": "\"Nebulizador\""}
+{"sid": 5286, "pt": "\"Risco biológico\""}
+{"sid": 5287, "pt": "\"Depósito\""}
+{"sid": 5288, "pt": "\"Viveiro: flora modificada\""}
+{"sid": 5289, "pt": "\"Viveiro: flora natural\""}
+{"sid": 5290, "pt": "\"Aviso! Material genético modificado\""}
+{"sid": 5291, "pt": "\"Mirante das Colinas Onduladas\""}
+{"sid": 5292, "pt": "\"Estação de bombeamento da roda-d'água\""}
+{"sid": 5293, "pt": "\"Controle de fumaça\""}
+{"sid": 5294, "pt": "\"Fazenda de Árvores\""}
+{"sid": 5295, "pt": "\"Colinas Onduladas\""}
+{"sid": 5296, "pt": "\"Para o Mercado\""}
+{"sid": 5297, "pt": "\"Mercado\""}
+{"sid": 5298, "pt": "\"Fechamento do acesso ao laboratório\""}
+{"sid": 5299, "pt": "\"Acesso ao canal\""}
+{"sid": 5300, "pt": "\"Mercado dos Fazendeiros\""}
+{"sid": 5301, "pt": "\"Fertilizante\""}
+{"sid": 5302, "pt": "\"Arcádia - Um lugar para escapar\""}
+{"sid": 5303, "pt": "\"Arcádia - O local de férias de Rapture\""}
+{"sid": 5304, "pt": "\"Arcádia - A área de lazer de Rapture\""}
+{"sid": 5305, "pt": "\"Arcádia - Um lugar para escapar\""}
+{"sid": 5306, "pt": "\"Arcádia - Maravilha silvestre\""}
+{"sid": 5307, "pt": "\"Cuidado com as abelhas!\""}
+{"sid": 5308, "pt": "\"Laboratório de pesquisa da\\nprofessora Julie Langford\""}
+{"sid": 5309, "pt": "\"Laboratório de pesquisa da professora Julie Langford\""}
+{"sid": 5310, "pt": "\"Estação da Batisfera\""}
+{"sid": 5311, "pt": "\"Vales da Arcádia\""}
+{"sid": 5312, "pt": "\"Ponta Prometeu\""}
+{"sid": 5313, "pt": "\"Estação de bombeamento\""}
+{"sid": 5314, "pt": "\"Colinas Onduladas\""}
+{"sid": 5315, "pt": "\"Arcádia\""}
+{"sid": 5316, "pt": "\"Apiário Asa de Prata\""}
+{"sid": 5317, "pt": "\"Vinícola Worley\""}
+{"sid": 5318, "pt": "\"Colinas Onduladas\""}
+{"sid": 5319, "pt": "\"Fazenda de Árvores\""}
+{"sid": 5320, "pt": "\"Cassino Fortuna do Faraó\""}
+{"sid": 5321, "pt": "\"Jardim de Eva\""}
+{"sid": 5322, "pt": "\"Ryan's Raiders contra o Time Fontaine\""}
+{"sid": 5323, "pt": "\"Arte\""}
+{"sid": 5324, "pt": "\"Indústria\""}
+{"sid": 5325, "pt": "\"Ciência\""}
+{"sid": 5326, "pt": "\"'Em que país há lugar\\npara gente como eu?'\\nAndrew Ryan\""}
+{"sid": 5327, "pt": "\"Comida\""}
+{"sid": 5328, "pt": "\"Apiário Asa de Prata\""}
+{"sid": 5329, "pt": "\"Terminal Tu Inventa\""}
+{"sid": 5330, "pt": "\"Banco Genético\""}
+{"sid": 5331, "pt": "\"Desligamento de bots\""}
+{"sid": 5332, "pt": "\"Circo das Pechinchas\""}
+{"sid": 5333, "pt": "\"Poder para o Povo - Futurísticos Fontaine\""}
+{"sid": 5334, "pt": "\"Fechado\""}
+{"sid": 5335, "pt": "\"Atendimento médico de luxo - Grupo Médico Rapture\""}
+{"sid": 5336, "pt": "\"Atendimento médico de luxo - Grupo Médico Rapture - 2\""}
+{"sid": 5337, "pt": "\"Atendimento médico de luxo - Grupo Médico Rapture - 3\""}
+{"sid": 5338, "pt": "\"Segurança - Acesso de emergência\""}
+{"sid": 5339, "pt": "\"Quarentena\""}
+{"sid": 5340, "pt": "\"Primeiro, não causar dano\""}
+{"sid": 5341, "pt": "\"Dentista Dândi\""}
+{"sid": 5342, "pt": "\"Grupo Enwell de Vida e Saúde\""}
+{"sid": 5343, "pt": "\"Devolução de chaves\""}
+{"sid": 5344, "pt": "\"Serviços funerários\""}
+{"sid": 5345, "pt": "\"Ambulatório\""}
+{"sid": 5346, "pt": "\"Cirurgia\""}
+{"sid": 5347, "pt": "\"Odontologia\""}
+{"sid": 5348, "pt": "\"Sala de pacientes\""}
+{"sid": 5349, "pt": "\"A Câmara Vital\""}
+{"sid": 5350, "pt": "\"Câmara Vital\""}
+{"sid": 5351, "pt": "\"Inventário de segurança\""}
+{"sid": 5352, "pt": "\"Um imperativo moral!\""}
+{"sid": 5353, "pt": "\"Cirurgia Econômica\""}
+{"sid": 5354, "pt": "\"Seguro! Rápido! Em conta!\""}
+{"sid": 5355, "pt": "\"ThriftyCare\""}
+{"sid": 5356, "pt": "\"Salas de observação\""}
+{"sid": 5357, "pt": "\"Ideais Estéticos do Dr. Steinman\""}
+{"sid": 5358, "pt": "\"Fechado por quarentena\""}
+{"sid": 5359, "pt": "\"Dentista Dentão\""}
+{"sid": 5360, "pt": "\"Fechado até amanhã.\""}
+{"sid": 5361, "pt": "\"Cortesia da casa para nossos clientes\""}
+{"sid": 5362, "pt": "\"Reparo de elevadores\""}
+{"sid": 5363, "pt": "\"Chama Eterna\""}
+{"sid": 5364, "pt": "\"Eugenia para Todos\""}
+{"sid": 5365, "pt": "\"Sem energia? Reabasteça com EVA!\""}
+{"sid": 5366, "pt": "\"Funerária Campos do Crepúsculo\""}
+{"sid": 5367, "pt": "\"In memoriam\""}
+{"sid": 5368, "pt": "\"Serviços médicos Curatudo\""}
+{"sid": 5369, "pt": "\"Fartura de Netuno\""}
+{"sid": 5370, "pt": "\"Dentista Sem Dor\""}
+{"sid": 5371, "pt": "\"Desculpem a poeira\""}
+{"sid": 5372, "pt": "\"Plasmi-Rápida\""}
+{"sid": 5373, "pt": "\"Melhorias cosméticas do Dr. Steinman\""}
+{"sid": 5374, "pt": "\"Cirurgia Econômica\""}
+{"sid": 5375, "pt": "\"Vitastat - Qualidade insuperável\""}
+{"sid": 5376, "pt": "\"Perfeição\""}
+{"sid": 5377, "pt": "\"Sem título\""}
+{"sid": 5378, "pt": "\"Museu\""}
+{"sid": 5379, "pt": "\"Sem título\""}
+{"sid": 5380, "pt": "\"indeterminado\""}
+{"sid": 5381, "pt": "\"Novo objetivo\""}
+{"sid": 5382, "pt": "\"Você não tem ADÃO.\""}
+{"sid": 5383, "pt": "\"Objetivo atualizado\""}
+{"sid": 5384, "pt": "\"Cadáver\""}
+{"sid": 5385, "pt": "\"Caixa de fusíveis\""}
+{"sid": 5386, "pt": "\"TROCAR FUSÍVEL\""}
+{"sid": 5387, "pt": "\"Criador eficiente: exige 50% menos componentes.\""}
+{"sid": 5388, "pt": "\"Inventor prolífico: itens fabricados em dobro.\""}
+{"sid": 5389, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: as invenções exigem menos componentes.\""}
+{"sid": 5390, "pt": "\"INVENTAR ITENS\""}
+{"sid": 5391, "pt": "\"Você já usou esta máquina. Ela não pode ser usada de novo.\""}
+{"sid": 5392, "pt": "\"Dinheiro insuficiente\""}
+{"sid": 5393, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: as invenções exigem menos componentes.\""}
+{"sid": 5394, "pt": "\"Especialista em Máquinas de Venda: preços 8% menores.\""}
+{"sid": 5395, "pt": "\"Especialista em Máquinas de Venda v2: preços 12% menores.\""}
+{"sid": 5396, "pt": "\"(SÓ HACKEAMENTO)\""}
+{"sid": 5397, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: mais itens disponíveis e todos os preços reduzidos.\""}
+{"sid": 5398, "pt": "\"Jardim das Coletoras\""}
+{"sid": 5399, "pt": "\"COMPRAR MELHORIAS GENÉTICAS\""}
+{"sid": 5400, "pt": "\"A saúde já está no máximo\""}
+{"sid": 5401, "pt": "\"Fora de serviço\""}
+{"sid": 5402, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: custo reduzido e inimigos que a usarem sofrerão dano.\""}
+{"sid": 5403, "pt": "\"Estação de Saúde\""}
+{"sid": 5404, "pt": "\"CURAR\""}
+{"sid": 5405, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: custo reduzido e inimigos que a usarem sofrerão dano.\""}
+{"sid": 5406, "pt": "\"Hackeamento bem-sucedido\""}
+{"sid": 5407, "pt": "\"TROCAR MELHORIAS GENÉTICAS\""}
+{"sid": 5408, "pt": "\"Máquina de venda\""}
+{"sid": 5409, "pt": "\"COMPRAR ITENS\""}
+{"sid": 5410, "pt": "(\"This is a test entry for a formula.  This is only a test entry for a formula.\",\"\",\"Any other assumed use of this entry is for formula testing purposes only.\",\"Note: Plagerism of test formulae carries a penalty of $10,000,000\",\"(Please plagerise this.)\")"}
+{"sid": 5411, "pt": "Test Formula A"}
+{"sid": 5412, "pt": "(\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\")"}
+{"sid": 5413, "pt": "Test Formula B"}
+{"sid": 5795, "pt": "\"Boa-ventura\""}
+{"sid": 5796, "pt": "\"Epstein, o Swami\""}
+{"sid": 5797, "pt": "\"Este era meu filho.\""}
+{"sid": 5798, "pt": "\"Apartamentos Glória de Atenas\""}
+{"sid": 5799, "pt": "\"Para o átrio, por aqui\""}
+{"sid": 5800, "pt": "\"Coleção Cohen\""}
+{"sid": 5801, "pt": "\"Sander Cohen: Por que perguntar?\""}
+{"sid": 5802, "pt": "\"Bicicletas Gagnant\""}
+{"sid": 5803, "pt": "\"Jasmine Jolene\""}
+{"sid": 5804, "pt": "\"Tabacaria e bebidas\""}
+{"sid": 5805, "pt": "\"Rádio Rapture\""}
+{"sid": 5806, "pt": "\"Na Praça Poseidon\""}
+{"sid": 5807, "pt": "\"Átrio\""}
+{"sid": 5808, "pt": "\"Praça Poseidon\""}
+{"sid": 5809, "pt": "\"Discos\""}
+{"sid": 5810, "pt": "\"Tabacaria Robertson\""}
+{"sid": 5811, "pt": "\"Sinclair Superior\""}
+{"sid": 5812, "pt": "\"Prêmios em dinheiro!\""}
+{"sid": 5813, "pt": "\"Sistema de alto-falantes\""}
+{"sid": 5814, "pt": "\"Funerária econômica Fins Acessíveis\""}
+{"sid": 5815, "pt": "\"Alta costura Bella Mia\""}
+{"sid": 5816, "pt": "\"O melhor em Licores - Vinhos - Cervejas\""}
+{"sid": 5817, "pt": "\"Coma no Happy Noodle!\""}
+{"sid": 5818, "pt": "\"Anna Culpepper apresenta a Ave Canora de Ryan\""}
+{"sid": 5819, "pt": "\"Dentaduras Dândi\""}
+{"sid": 5820, "pt": "\"Para aquele presente especial!\""}
+{"sid": 5821, "pt": "\"Bar de coquetéis\""}
+{"sid": 5822, "pt": "\"Mais itens lá embaixo!\""}
+{"sid": 5823, "pt": "\"Cigarros Nico Time\""}
+{"sid": 5824, "pt": "\"Um espetáculo e tanto - Toda noite\""}
+{"sid": 5825, "pt": "\"Espetáculo todas as noites\""}
+{"sid": 5826, "pt": "\"Café Old Tar\""}
+{"sid": 5827, "pt": "\"Cigarros Oxford Club\""}
+{"sid": 5828, "pt": "\"Discos Rapture\""}
+{"sid": 5829, "pt": "\"Sir-Presa - Jogos de azar\""}
+{"sid": 5830, "pt": "\"Ave Canora\""}
+{"sid": 5831, "pt": "\"Charutos Habana Especial\""}
+{"sid": 5832, "pt": "\"Charutos Camellia\""}
+{"sid": 5833, "pt": "\"Salão Sophia Alta costura\""}
+{"sid": 5834, "pt": "\"Farmácia A.D. DePaul\""}
+{"sid": 5835, "pt": "\"Bem limpo\""}
+{"sid": 5836, "pt": "\"Armazenagem e transporte de carga Wells\""}
+{"sid": 5837, "pt": "\"Ingresso\""}
+{"sid": 5838, "pt": "\"Atlas vive\""}
+{"sid": 5839, "pt": "\"Bistrô da Praça Central\""}
+{"sid": 5840, "pt": "\"Lar Fontaine para os Pobres\""}
+{"sid": 5841, "pt": "\"Suítes Ártemis\""}
+{"sid": 5842, "pt": "\"Irmãzinhas - As crianças do futuro\""}
+{"sid": 5843, "pt": "\"Good As New - Casa de penhores\""}
+{"sid": 5844, "pt": "\"Gueto\""}
+{"sid": 5845, "pt": "\"Praça Apolo\""}
+{"sid": 5846, "pt": "\"Glória de Atenas\""}
+{"sid": 5847, "pt": "\"Aposentos Héstia\""}
+{"sid": 5848, "pt": "\"Suítes Mercúrio\""}
+{"sid": 5849, "pt": "\"Alturas do Olimpo\""}
+{"sid": 5850, "pt": "\"Rua Placement\""}
+{"sid": 5851, "pt": "\"Indústrias Ryan\""}
+{"sid": 5852, "pt": "\"Faria a gentileza?\""}
+{"sid": 5853, "pt": "\"Resultados da autópsia da coletora\""}
+{"sid": 5854, "pt": "\"Campo de Provas das escoltas blindadas\""}
+{"sid": 5855, "pt": "\"Conversão de Candidatos\""}
+{"sid": 5856, "pt": "\"Admissão de Candidatos\""}
+{"sid": 5857, "pt": "\"Escoltas Blindadas Failsafe\""}
+{"sid": 5858, "pt": "\"Futurísticos Fontaine: Pesquisa genética\""}
+{"sid": 5859, "pt": "\"Toda menina boazinha coleta\""}
+{"sid": 5860, "pt": "\"Nunca se afaste dos amigos\""}
+{"sid": 5861, "pt": "\"Esconderijo\""}
+{"sid": 5862, "pt": "\"Anjo\""}
+{"sid": 5863, "pt": "\"Biblioteca de modificações genéticas\""}
+{"sid": 5864, "pt": "\"Campo de Provas dos guardiões\""}
+{"sid": 5865, "pt": "\"Biblioteca\""}
+{"sid": 5866, "pt": "\"Instituto Educacional Pequenas Maravilhas\""}
+{"sid": 5867, "pt": "\"Salão principal\""}
+{"sid": 5868, "pt": "\"Biblioteca Memorial Mendel\""}
+{"sid": 5869, "pt": "\"Eugenia Otimizada\""}
+{"sid": 5870, "pt": "\"Escoltas Blindadas Failsafe\""}
+{"sid": 5871, "pt": "\"Descontaminação concluída\""}
+{"sid": 5872, "pt": "\"Descontaminação em curso\""}
+{"sid": 5873, "pt": "\"Sala de interrogatório\""}
+{"sid": 5874, "pt": "\"Cobaia 1\""}
+{"sid": 5875, "pt": "\"Cobaia 2\""}
+{"sid": 5876, "pt": "\"Cobaia 3\""}
+{"sid": 5877, "pt": "\"Testes de armamento\""}
+{"sid": 5878, "pt": "\"Análise Eugênica\""}
+{"sid": 5879, "pt": "\"Testes de materiais\""}
+{"sid": 5880, "pt": "\"Gerador de reserva\""}
+{"sid": 5881, "pt": "\"Estação da Batisfera\""}
+{"sid": 5882, "pt": "\"Departamento de pesquisa de coletoras\""}
+{"sid": 5883, "pt": "\"Departamento de pesquisa de guardiões\""}
+{"sid": 5884, "pt": "\"Anexo da biblioteca\""}
+{"sid": 5885, "pt": "\"Sala de controle de cobaias vivas\""}
+{"sid": 5886, "pt": "\"Biblioteca de Pesquisa Memorial Mendel\""}
+{"sid": 5887, "pt": "\"Departamento de pesquisa de plasmídeos\""}
+{"sid": 5888, "pt": "\"Sala de controle de segurança\""}
+{"sid": 5889, "pt": "\"Depósito\""}
+{"sid": 5890, "pt": "\"Montagem de trajes\""}
+{"sid": 5891, "pt": "\"Armazenamento temporário de resíduos\""}
+{"sid": 5892, "pt": "\"Depósito de Cobaias\""}
+{"sid": 5893, "pt": "\"Depósito de armas\""}
+{"sid": 5894, "pt": "\"Conversão de guardiões A\""}
+{"sid": 5895, "pt": "\"Conversão de guardiões B\""}
+{"sid": 5896, "pt": "\"Análise genética\""}
+{"sid": 5897, "pt": "\"Testes em Cobaias Vivas\""}
+{"sid": 5898, "pt": "\"Prototipagem de Plasmídeos\""}
+{"sid": 5899, "pt": "\"Você não pode sair enquanto houver um alarme de segurança ativo.\""}
+{"sid": 5900, "pt": "\"Nome padrão da ArmaIA\""}
+{"sid": 5901, "pt": "\"PEGAR\""}
+{"sid": 5902, "pt": "\"Clava corpo a corpo de Brutamontes\""}
+{"sid": 5903, "pt": "\"Fontaine\""}
+{"sid": 5904, "pt": "\"Absorver ADÃO\""}
+{"sid": 5905, "pt": "\"Clava elétrica corpo a corpo de Brutamontes\""}
+{"sid": 5906, "pt": "\"Resgatar\""}
+{"sid": 5907, "pt": "\"CHAMAR IRMÃZINHA\""}
+{"sid": 5908, "pt": "\"Granada\""}
+{"sid": 5909, "pt": "\"Coquetel molotov\""}
+{"sid": 5910, "pt": "\"Granada de fumaça\""}
+{"sid": 5911, "pt": "\"Bot de Segurança (inativo)\""}
+{"sid": 5912, "pt": "\"Bot de Segurança (desativado)\""}
+{"sid": 5913, "pt": "\"Bot de Segurança\""}
+{"sid": 5914, "pt": "\"DESMONTAR\""}
+{"sid": 5915, "pt": "\"Metralhadora\""}
+{"sid": 5916, "pt": "\"Pistola\""}
+{"sid": 5917, "pt": "\"Pistola de rebites\""}
+{"sid": 5918, "pt": "\"Defina em AI.ini do Bot de Segurança (inativo)\""}
+{"sid": 5919, "pt": "\"Defina em AI.ini do Bot de Segurança (desativado)\""}
+{"sid": 5920, "pt": "\"Desativar\""}
+{"sid": 5921, "pt": "\"Reativar\""}
+{"sid": 5922, "pt": "\"Bots de segurança hackeados serão seus aliados e atacarão seus inimigos.\""}
+{"sid": 5923, "pt": "\"Bot destruído\""}
+{"sid": 5924, "pt": "\"Câmera destruída\""}
+{"sid": 5925, "pt": "\"Nome amigável não configurado no AI.ini para esta IA.\""}
+{"sid": 5926, "pt": "\"REUNIR VIROTES\""}
+{"sid": 5927, "pt": "\"Torretas hackeadas serão suas aliadas e atacarão seus inimigos.\""}
+{"sid": 5928, "pt": "\"Torreta destruída\""}
+{"sid": 5929, "pt": "\"Granadas teleguiadas\""}
+{"sid": 5930, "pt": "\"Gorila\""}
+{"sid": 5931, "pt": "\"Gorila de elite\""}
+{"sid": 5932, "pt": "\"Enxertado Brutamontes\""}
+{"sid": 5933, "pt": "\"Irmãzinha\""}
+{"sid": 5934, "pt": "\"Enxertado Nitro\""}
+{"sid": 5935, "pt": "\"Enxertado Cabeça de Chumbo\""}
+{"sid": 5936, "pt": "\"Rosinha\""}
+{"sid": 5937, "pt": "\"Rosinha de elite\""}
+{"sid": 5938, "pt": "\"ProFUMLento\""}
+{"sid": 5939, "pt": "\"Irmãzinhas\""}
+{"sid": 5940, "pt": "\"Boneco-Alvo\""}
+{"sid": 5941, "pt": "\"Bot de Segurança modelo 2 (inativo)\""}
+{"sid": 5942, "pt": "\"Bot de Segurança modelo 2 (desativado)\""}
+{"sid": 5943, "pt": "\"Bot de Segurança modelo 2\""}
+{"sid": 5944, "pt": "\"Torreta\""}
+{"sid": 5945, "pt": "\"Torreta\""}
+{"sid": 5946, "pt": "\"Bot de Segurança (desativado)\""}
+{"sid": 5947, "pt": "\"Torreta\""}
+{"sid": 5948, "pt": "\"Câmeras hackeadas trabalham para você, descobrem inimigos e enviam bots de segurança atrás deles.\""}
+{"sid": 5949, "pt": "\"Câmera de Segurança\""}
+{"sid": 5950, "pt": "\"Câmera destruída\""}
+{"sid": 5951, "pt": "\"Lança-químicos\""}
+{"sid": 5952, "pt": "\"Besta\""}
+{"sid": 5953, "pt": "\"Lança-granadas\""}
+{"sid": 5954, "pt": "\"Você não pode carregar mais unidades deste item: %s.\""}
+{"sid": 5955, "pt": "\"Metralhadora\""}
+{"sid": 5956, "pt": "\"Câmera de Pesquisa\""}
+{"sid": 5957, "pt": "\"Destino alcançado.\""}
+{"sid": 5958, "pt": "\"Não há informações disponíveis sobre a localização deste objetivo.\""}
+{"sid": 5959, "pt": "\"A localização deste objetivo está em outro nível.\""}
+{"sid": 5960, "pt": "\"Você ficou sem ESPAÇOS e precisará substituir um PLASMÍDEO.\\n\\nVocê pode comprar mais espaços em um JARDIM DAS COLETORAS.\\n\\nVocê pode reequipar os plasmídeos substituídos em um BANCO GENÉTICO.\""}
+{"sid": 5961, "pt": "\"Você pegou seu primeiro TÔNICO FÍSICO!\\n\\nOs tônicos físicos deixam você mais forte ou mais poderoso. Eles são equipados independentemente dos plasmídeos e de outros tipos de tônicos.\""}
+{"sid": 5962, "pt": "\"Você pegou seu primeiro TÔNICO DE ENGENHARIA!\\n\\nOs tônicos de engenharia ajudam você a hackear ou usar máquinas melhor. Eles são equipados independentemente dos plasmídeos e de outros tipos de tônicos.\""}
+{"sid": 5963, "pt": "\"Você escolheu um TÔNICO DE COMBATE!\\n\\nOs tônicos de combate permitem causar mais dano e resistir melhor a ele. Eles são equipados independentemente dos plasmídeos e de outros tipos de tônicos.\""}
+{"sid": 5964, "pt": "\"Escolha um plasmídeo para colocar no seu novo espaço.\""}
+{"sid": 5965, "pt": "\"Escolha um tônico físico para colocar no seu novo espaço.\""}
+{"sid": 5966, "pt": "\"Escolha um tônico de engenharia para colocar no seu novo espaço.\""}
+{"sid": 5967, "pt": "\"Escolha um tônico de combate para colocar no seu novo espaço.\""}
+{"sid": 5968, "pt": "\"SUBSTITUIR\""}
+{"sid": 5969, "pt": "\"COLOCAR\""}
+{"sid": 5970, "pt": "\"OK\""}
+{"sid": 5971, "pt": "\"ESCOLHER PLASMÍDEO A SUBSTITUIR\""}
+{"sid": 5972, "pt": "\"ESCOLHER PLASMÍDEO DO BANCO GENÉTICO\""}
+{"sid": 5973, "pt": "\"ESCOLHER TÔNICO A SUBSTITUIR\""}
+{"sid": 5974, "pt": "\"ESCOLHER TÔNICO DO BANCO GENÉTICO\""}
+{"sid": 5975, "pt": "\"%s substituído por %s.\""}
+{"sid": 5976, "pt": "\"A máquina SOBRECARREGOU.\""}
+{"sid": 5977, "pt": "\"A máquina entrou em curto.\""}
+{"sid": 5978, "pt": "\"Bots ativados pelo disparo do alarme de segurança.\""}
+{"sid": 5979, "pt": "\"Nenhum hackeamento tentado.\""}
+{"sid": 5980, "pt": "\"Hackeamento bem-sucedido\""}
+{"sid": 5981, "pt": "\"Sua velocidade é bioShockante!\""}
+{"sid": 5982, "pt": "\"Uma Irmãzinha é mais rápida que você!\""}
+{"sid": 5983, "pt": "\"Nenhum alvo à vista. Foto não tirada.\""}
+{"sid": 5984, "pt": "\"O alvo estava quase todo fora do quadro. Foto não tirada.\""}
+{"sid": 5985, "pt": "\"O alvo é aliado. Foto não tirada.\""}
+{"sid": 5986, "pt": "\"Pontuação baixa demais. Foto não tirada.\""}
+{"sid": 5987, "pt": "\"Pesquisa do alvo concluída. Foto não tirada.\""}
+{"sid": 5988, "pt": "FriendlyName=\"Enxertado Brutamontes\""}
+{"sid": 5989, "pt": "FriendlyName=\"Enxertado Cabeça de Chumbo\""}
+{"sid": 5990, "pt": "FriendlyName=\"Enxertado Nitro\""}
+{"sid": 5991, "pt": "FriendlyName=\"Enxertado Aranha\""}
+{"sid": 5992, "pt": "FriendlyName=\"Enxertado Houdini\""}
+{"sid": 5993, "pt": "FriendlyName=\"Gorila\""}
+{"sid": 5994, "pt": "FriendlyName=\"Rosinha\""}
+{"sid": 5995, "pt": "FriendlyName=\"Bot de Segurança\""}
+{"sid": 5996, "pt": "FriendlyName=\"Irmãzinha\""}
+{"sid": 5997, "pt": "FriendlyName=\"Torreta\""}
+{"sid": 5998, "pt": "FriendlyName=\"Câmera de Segurança\""}
+{"sid": 5999, "pt": "Text=\"Bônus de pesquisa de ENXERTADO BRUTAMONTES:\\n\\nDano aumentado +.\\n\\nOs enxertados brutamontes são vulneráveis a munição antipessoal.\",ExtendedText=\"Texto ampliado de agressor corpo a corpo para Nível 1\""}
+{"sid": 6000, "pt": "Text=\"Bônus de pesquisa de ENXERTADO BRUTAMONTES:\\n\\nTônico de combate adquirido: SportBoost.\",ExtendedText=\"Texto ampliado de agressor corpo a corpo para Nível 2\""}
+{"sid": 6001, "pt": "Text=\"Bônus de pesquisa de ENXERTADO BRUTAMONTES:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de agressor corpo a corpo para Nível 3\""}
+{"sid": 6002, "pt": "Text=\"Bônus de pesquisa de ENXERTADO BRUTAMONTES:\\n\\nTônico de combate adquirido: SportBoost 2.\",ExtendedText=\"Texto ampliado de agressor corpo a corpo para Nível 4\""}
+{"sid": 6003, "pt": "Text=\"Bônus de pesquisa de ENXERTADO BRUTAMONTES:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de agressor corpo a corpo para Nível 5\""}
+{"sid": 6004, "pt": "Text=\"Bônus de pesquisa de ENXERTADO CABEÇA DE CHUMBO:\\n\\nDano aumentado +\\nOs enxertados cabeça de chumbo são vulneráveis a munição antipessoal.\",ExtendedText=\"Texto ampliado de mutante da metralhadora para Nível 1\""}
+{"sid": 6005, "pt": "Text=\"Bônus de pesquisa de ENXERTADO CABEÇA DE CHUMBO:\\n\\nTônico físico adquirido: Ectoparasita\",ExtendedText=\"Texto ampliado de agressor corpo a corpo para Nível 2\""}
+{"sid": 6006, "pt": "Text=\"Bônus de pesquisa de ENXERTADO CABEÇA DE CHUMBO:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de mutante da metralhadora para Nível 3\""}
+{"sid": 6007, "pt": "Text=\"Bônus de pesquisa de ENXERTADO CABEÇA DE CHUMBO:\\n\\nTônico de combate adquirido: Descarga Estática 2.\",ExtendedText=\"Texto ampliado de mutante da metralhadora para Nível 4\""}
+{"sid": 6008, "pt": "Text=\"Bônus de pesquisa de ENXERTADO CABEÇA DE CHUMBO:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de mutante da metralhadora para Nível 5\""}
+{"sid": 6009, "pt": "Text=\"Bônus de pesquisa de ENXERTADO NITRO:\\n\\nDano aumentado +\\nOs enxertados nitro são vulneráveis a munição antipessoal.\",ExtendedText=\"Texto ampliado de granadeiro para Nível 1\""}
+{"sid": 6010, "pt": "Text=\"Bônus de pesquisa de ENXERTADO NITRO:\\n\\n15% de chance permanente de qualquer granada inimiga não explodir.\",ExtendedText=\"Texto ampliado de granadeiro para Nível 2\""}
+{"sid": 6011, "pt": "Text=\"Bônus de pesquisa de ENXERTADO NITRO:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de granadeiro para Nível 3\""}
+{"sid": 6012, "pt": "Text=\"Bônus de pesquisa de ENXERTADO NITRO:\\n\\n35% de chance permanente de qualquer granada inimiga não explodir.\",ExtendedText=\"Texto ampliado de granadeiro para Nível 4\""}
+{"sid": 6013, "pt": "Text=\"Bônus de pesquisa de ENXERTADO NITRO:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de granadeiro para Nível 5\""}
+{"sid": 6014, "pt": "Text=\"Bônus de pesquisa de ENXERTADO ARANHA:\\n\\nDano aumentado +\\nOs enxertados aranha são vulneráveis a munição antipessoal.\",ExtendedText=\"Texto ampliado de rastejador de teto para Nível 1\""}
+{"sid": 6015, "pt": "Text=\"Bônus de pesquisa de ENXERTADO ARANHA:\\n\\nOs órgãos dos enxertados aranha podem ser usados como kits de primeiros socorros.\",ExtendedText=\"Texto ampliado de rastejador de teto para Nível 2\""}
+{"sid": 6016, "pt": "Text=\"Bônus de pesquisa de ENXERTADO ARANHA:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de rastejador de teto para Nível 3\""}
+{"sid": 6017, "pt": "Text=\"Bônus de pesquisa de ENXERTADO ARANHA:\\n\\nPlasmídeo adquirido: Nutrição Extra 3.\",ExtendedText=\"Texto ampliado de rastejador de teto para Nível 4\""}
+{"sid": 6018, "pt": "Text=\"Bônus de pesquisa de ENXERTADO ARANHA:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de rastejador de teto para Nível 5\""}
+{"sid": 6019, "pt": "Text=\"Bônus de pesquisa de ENXERTADO HOUDINI:\\n\\nDano aumentado +\\nOs enxertados houdini são vulneráveis a munição antipessoal.\",ExtendedText=\"Texto ampliado de assassino para Nível 1\""}
+{"sid": 6020, "pt": "Text=\"Bônus de pesquisa de ENXERTADO HOUDINI:\\n\\nTônico físico adquirido: Camuflagem Natural.\",ExtendedText=\"Texto ampliado de assassino para Nível 2\""}
+{"sid": 6021, "pt": "Text=\"Bônus de pesquisa de ENXERTADO HOUDINI:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de assassino para Nível 3\""}
+{"sid": 6022, "pt": "Text=\"Bônus de pesquisa de ENXERTADO HOUDINI:\\n\\nÉ mais fácil prever onde um enxertado houdini vai aparecer ao se teletransportar.\",ExtendedText=\"Texto ampliado de assassino para Nível 4\""}
+{"sid": 6023, "pt": "Text=\"Bônus de pesquisa de ENXERTADO HOUDINI:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de assassino para Nível 5\""}
+{"sid": 6024, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nDano aumentado +.\\n\\nOs gorilas são vulneráveis a munição perfurante.\",ExtendedText=\"Texto ampliado de gorila para Nível 1\""}
+{"sid": 6025, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nTônico de combate adquirido: Mestre da Chave Inglesa 2.\",ExtendedText=\"Texto ampliado de gorila para Nível 2\""}
+{"sid": 6026, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de gorila para Nível 3\""}
+{"sid": 6027, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nAumento permanente de 50% do dano com a chave inglesa.\",ExtendedText=\"Texto ampliado de gorila para Nível 4\""}
+{"sid": 6028, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de gorila para Nível 5\""}
+{"sid": 6029, "pt": "Text=\"Bônus de pesquisa de ROSINHA:\\n\\nDano aumentado +.\\n\\nAs rosinhas são vulneráveis a munição perfurante.\",ExtendedText=\"Texto ampliado de rosinha para Nível 1\""}
+{"sid": 6030, "pt": "Text=\"Bônus de pesquisa de ROSINHA:\\n\\nTônico de combate adquirido: Olho de Fotógrafo 2.\",ExtendedText=\"Texto ampliado de rosinha para Nível 2\""}
+{"sid": 6031, "pt": "Text=\"Bônus de pesquisa de ROSINHA:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de rosinha para Nível 3\""}
+{"sid": 6032, "pt": "Text=\"Bônus de pesquisa de ROSINHA:\\n\\nO espólio de uma rosinha quase sempre contém grande quantidade de matérias-primas.\",ExtendedText=\"Texto ampliado de rosinha para Nível 4\""}
+{"sid": 6033, "pt": "Text=\"Bônus de pesquisa de ROSINHA:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de rosinha para Nível 5\""}
+{"sid": 6034, "pt": "Text=\"Bônus de pesquisa de BOT DE SEGURANÇA:\\n\\nDano aumentado +.\\n\\nOs bots de segurança são vulneráveis a eletricidade e a munição perfurante.\",ExtendedText=\"Texto ampliado de bot de segurança para Nível 1\""}
+{"sid": 6035, "pt": "Text=\"Bônus de pesquisa de BOT DE SEGURANÇA:\\n\\nTônico de engenharia adquirido: Especialista em Segurança 2.\",ExtendedText=\"Texto ampliado de bot de segurança para Nível 2\""}
+{"sid": 6036, "pt": "Text=\"Bônus de pesquisa de BOT DE SEGURANÇA:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de bot de segurança para Nível 3\""}
+{"sid": 6037, "pt": "Text=\"Bônus de pesquisa de BOT DE SEGURANÇA:\\n\\nSucesso garantido ao hackear bots de segurança.\",ExtendedText=\"Texto ampliado de bot de segurança para Nível 4\""}
+{"sid": 6038, "pt": "Text=\"Bônus de pesquisa de BOT DE SEGURANÇA:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de bot de segurança para Nível 5\""}
+{"sid": 6039, "pt": "Text=\"Bônus de pesquisa de IRMÃZINHA:\\n\\nPequeno aumento do máximo de saúde e de EVA.\",ExtendedText=\"Texto ampliado de coletora para Nível 1\""}
+{"sid": 6040, "pt": "Text=\"Bônus de pesquisa de IRMÃZINHA:\\n\\nPequeno aumento do máximo de saúde e de EVA.\",ExtendedText=\"Texto ampliado de coletora para Nível 2\""}
+{"sid": 6041, "pt": "Text=\"Bônus de pesquisa de IRMÃZINHA:\\n\\nPequeno aumento do máximo de saúde e de EVA.\",ExtendedText=\"Texto ampliado de coletora para Nível 3\""}
+{"sid": 6042, "pt": "Text=\"Bônus de pesquisa de IRMÃZINHA:\\n\\nPequeno aumento do máximo de saúde e de EVA.\",ExtendedText=\"Texto ampliado de coletora para Nível 4\""}
+{"sid": 6043, "pt": "Text=\"Bônus de pesquisa de IRMÃZINHA:\\n\\nPequeno aumento do máximo de saúde e de EVA.\",ExtendedText=\"Texto ampliado de coletora para Nível 5\""}
+{"sid": 6044, "pt": "Text=\"Bônus de pesquisa de TORRETA:\\n\\nDano aumentado +.\\n\\nAs torretas são vulneráveis a eletricidade e a munição perfurante.\",ExtendedText=\"Texto ampliado de torreta para Nível 1\""}
+{"sid": 6045, "pt": "Text=\"Bônus de pesquisa de TORRETA:\\n\\nVocê encontra o dobro de munição em torretas destruídas.\",ExtendedText=\"Texto ampliado de torreta para Nível 2\""}
+{"sid": 6046, "pt": "Text=\"Bônus de pesquisa de TORRETA:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de torreta para Nível 3\""}
+{"sid": 6047, "pt": "Text=\"Bônus de pesquisa de TORRETA:\\n\\nSucesso garantido ao hackear torretas.\",ExtendedText=\"Texto ampliado de torreta para Nível 4\""}
+{"sid": 6048, "pt": "Text=\"Bônus de pesquisa de TORRETA:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de torreta para Nível 5\""}
+{"sid": 6049, "pt": "Text=\"Bônus de pesquisa de CÂMERA DE SEGURANÇA:\\n\\nDano aumentado +.\\n\\nAs câmeras de segurança são vulneráveis a eletricidade e a munição perfurante.\",ExtendedText=\"Texto ampliado de câmera de segurança para Nível 1\""}
+{"sid": 6050, "pt": "Text=\"Bônus de pesquisa de CÂMERA DE SEGURANÇA:\\n\\nVocê encontra o dobro de filme em uma câmera de segurança destruída.\",ExtendedText=\"Texto ampliado de câmera de segurança para Nível 2\""}
+{"sid": 6051, "pt": "Text=\"Bônus de pesquisa de CÂMERA DE SEGURANÇA:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de câmera de segurança para Nível 3\""}
+{"sid": 6052, "pt": "Text=\"Bônus de pesquisa de CÂMERA DE SEGURANÇA:\\n\\nVelocidade do fluxo reduzida ao hackear uma câmera de segurança.\",ExtendedText=\"Texto ampliado de câmera de segurança para Nível 4\""}
+{"sid": 6053, "pt": "Text=\"Bônus de pesquisa de CÂMERA DE SEGURANÇA:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de câmera de segurança para Nível 5\""}
+{"sid": 6054, "pt": "FriendlyName=\"Contundente\""}
+{"sid": 6055, "pt": "FriendlyName=\"Calor\""}
+{"sid": 6056, "pt": "FriendlyName=\"Frio\""}
+{"sid": 6057, "pt": "FriendlyName=\"Elétrico\""}
+{"sid": 6058, "pt": "\"Resistência a:\""}
+{"sid": 6059, "pt": "\"Informações sobre o ponto fraco do inimigo obtidas.\\nVulnerável a:\""}
+{"sid": 6060, "pt": "\"Espingarda\""}
+{"sid": 6061, "pt": "\"Chave inglesa\""}
+{"sid": 6062, "pt": "\"Ajustes de HDR\""}
+{"sid": 6063, "pt": "\"Escolha um mapa...\""}
+{"sid": 6064, "pt": "\"Abrir:\""}
+{"sid": 6065, "pt": "\"Digite uma URL normal ou escolha uma do histórico. Pressione Enter para ativar.\""}
+{"sid": 6066, "pt": "\"Abrir local\""}
+{"sid": 6067, "pt": "\"Resolução\""}
+{"sid": 6068, "pt": "\"Escolha uma nova resolução para a tela.\""}
+{"sid": 6069, "pt": "\"Brilho\""}
+{"sid": 6070, "pt": "\"Ajustar o brilho da tela.\""}
+{"sid": 6071, "pt": "\"Confirmar alteração das configurações de vídeo\""}
+{"sid": 6072, "pt": "\"Tem certeza de que quer manter estas novas configurações de vídeo?\""}
+{"sid": 6073, "pt": "\"Alteração das configurações de vídeo\""}
+{"sid": 6074, "pt": "\"As configurações de vídeo anteriores foram restauradas.\""}
+{"sid": 6075, "pt": "\"Confirmar nível de detalhe das texturas\""}
+{"sid": 6076, "pt": "\"Aumentar o detalhe das texturas acima do valor padrão pode prejudicar o desempenho em alguns computadores.\\n\\nTem certeza de que quer fazer essa alteração?\""}
+{"sid": 6077, "pt": "\"Trocar driver de vídeo\""}
+{"sid": 6078, "pt": "\"Esta opção reiniciará o jogo e permitirá trocar seu driver de vídeo. Deseja continuar?\""}
+{"sid": 6079, "pt": "\"Configurações de vídeo\""}
+{"sid": 6080, "pt": "\"Console do jogo\""}
+{"sid": 6081, "pt": "\"Sim\""}
+{"sid": 6082, "pt": "\"Não\""}
+{"sid": 6083, "pt": "\"Cancelar\""}
+{"sid": 6084, "pt": "\"Fechar\""}
+{"sid": 6121, "pt": "\"Supremacia\""}
+{"sid": 6122, "pt": "\"Comércio\""}
+{"sid": 6123, "pt": "\"Criatividade\""}
+{"sid": 6124, "pt": "\"Independência\""}
+{"sid": 6125, "pt": "\"Individualismo\""}
+{"sid": 6126, "pt": "\"Liberdade\""}
+{"sid": 6127, "pt": "\"Surpresa na Hora de Dormir, de Sander Cohen\""}
+{"sid": 6128, "pt": "\"Controle\""}
+{"sid": 6129, "pt": "\"Amiguinho Feliz, de Sander Cohen\""}
+{"sid": 6130, "pt": "\"Vamos acabar com isso, deixem-nos subir!\""}
+{"sid": 6131, "pt": "\"Não somos sua propriedade!\""}
+{"sid": 6132, "pt": "\"Não somos propriedade de Ryan.\""}
+{"sid": 6133, "pt": "\"Rapture morreu.\""}
+{"sid": 6134, "pt": "\"Atenção! Todas as viagens de batisfera estão canceladas\""}
+{"sid": 6135, "pt": "\"EXIBIÇÃO - FAUNA MARINHA\\n\\nEstas criaturas marinhas, mais que um conceito descartado, são uma surpresa inesperada para os visitantes do museu e nadam ao lado do jogador durante o passeio de batisfera por Rapture na sequência de abertura de BioShock.\""}
+{"sid": 6136, "pt": "\"PEÇA - FAUNA MARINHA\\n\\nEstas criaturas marinhas, mais que um conceito descartado, são uma surpresa inesperada para os visitantes do museu e nadam ao lado do jogador durante o passeio de batisfera por Rapture na sequência de abertura de BioShock.\""}
+{"sid": 6137, "pt": "\"Boas-vindas ao Museu das Ideias Órfãs. Este é um passeio guiado pelas ideias que a Irrational Games descartou ou refez durante o design do BioShock original.\""}
+{"sid": 6138, "pt": "\"PEÇA - PRO-LEN-JO\\n\\nO nome interno da Irrational para esta variante de um protótipo de Paizão (que atacava os jogadores com um gancho imenso e disparava peças de ferro com um canhão) significava \"projétil lento/corpo a corpo fodido\". Sobreviveu o bastante para virar uma IA totalmente funcional, mas a equipe o eliminou no fim e se concentrou em aperfeiçoar os outros tipos de Paizão. Este modelo apareceu depois em BioShock 2 como o \"Rumbler\" e lançava torretas em miniatura em vez de balas de canhão.\""}
+{"sid": 6139, "pt": "\"PEÇA - PROTÓTIPO DE GORILA\\n\\nEste modelo original de Paizão tipo \"Gorila\" incluía uma furadeira de cabeça plana na ponta de cada braço. Os Paizões foram concebidos como construtores de Rapture, com armas adaptadas das ferramentas que teriam usado nessa fase de construção. Quando as coletoras viraram Irmãzinhas, uma das furadeiras dos Gorilas foi trocada por uma mão com luva para que os dois personagens pudessem interagir.\""}
+{"sid": 6140, "pt": "\"PEÇA - DESENHO DE FLORESTA\\n\\nOs artistas da Irrational tentaram imaginar como funcionaria uma cidade submarina neste desenho conceitual preliminar de Rapture. Uma das ideias previa uma floresta densa para a troca de oxigênio, mostrada aqui com uma passarela de observação ao redor. O conceito de usar árvores para a troca de oxigênio apareceu no jogo final no nível \"Arcádia\".\""}
+{"sid": 6141, "pt": "\"PEÇA - A COLETORA\\n\\nTalvez seja difícil imaginar que esta criatura, cujo trabalho era recolher ADÃO dos cadáveres de Rapture, tenha sido a primeira encarnação da ideia por trás do termo Irmãzinha. Como as coletoras não despertavam simpatia nos jogadores, a equipe experimentou conceitos com uma série de animais (incluindo o tristemente célebre \"cachorro em cadeira de rodas\") e depois um humanoide grotesco em miniatura. Por fim, o esboço de uma menina deformada deu o estalo de inspiração de onde nasceram as Irmãzinhas.\""}
+{"sid": 6142, "pt": "\"PEÇA - ENXERTADO GRANADEIRO\\n\\nEste enxertado cinza gigante foi um \"Granadeiro\" preliminar da mesma época em que foram desenvolvidos o \"Amorfo\" e o \"Gancho\". \"Era um sujeito que tomava plasmídeos para jogar granadas gigantes em você\", conta o designer-chefe Shawn Robertson. Este modelo recebeu texturas, mas nunca chegou a ser animado.\""}
+{"sid": 6143, "pt": "\"PEÇA - MODELO MÃO DE BATATA-DOCE\\n\\nEste personagem, chamado de brincadeira de \"Mão de batata-doce\" na Irrational Games, foi o grande exemplo da fase conceitual que precedeu a decisão de que os inimigos seriam humanos. \"Eu destacaria os desenhos que ficam por trás do modelo\", diz o designer-chefe Shawn Robertson. \"Dá para ver que o de cima chegou a ser criado, mas os outros dois também influenciaram o design. À medida que nos aproximávamos dos humanoides, os monstros do Scooby-Doo ficaram mais bobões e menos assustadores\".\""}
+{"sid": 6144, "pt": "\"PEÇA - DESENHO DE PROTETOR\\n\\nOs Paizões, originalmente conhecidos como Protetores, foram concebidos como operários de construção em trajes de mergulho, encarregados de defender as Coletoras de ADÃO. Usavam ferramentas de construção ou armas improvisadas que pareciam ter sido achadas no fundo do mar.\\n\\nDa esquerda para a direita, aparecem os primeiros desenhos dos Protetores que lutavam corpo a corpo, à distância e com projéteis lentos.\""}
+{"sid": 6145, "pt": "\"PEÇA - \"AMORFO\"\\n\\nO primeiro enxertado que a Irrational desenhou para BioShock, \"Amorfo\", foi usado em muitas demos iniciais e tinha funcionalidade completa no jogo em movimentos, reações a impactos e dublagem. \"Demoramos muito para perceber que não era um bom modelo\", afirma o designer-chefe Shawn Robertson. \"É provavelmente o pior aborto que a Irrational já criou\".\""}
+{"sid": 6146, "pt": "\"PEÇA - DESENHO PRELIMINAR DE ENXERTADO\\n\\nEstes são alguns dos primeiros esboços em que os inimigos de BioShock evoluíam para um conceito mais humano. Os designers combinaram essa abordagem com a ideia de que o ADÃO deformava o corpo de alguma forma ligada ao propósito do personagem, por exemplo, um braço grotesco e gigante em um inimigo que luta corpo a corpo.\""}
+{"sid": 6147, "pt": "\"PEÇA - \"MÃO MONSTRUOSA\"\\n\\nAntes de definir a ficção em torno do ADÃO, a Irrational experimentou a ideia de que fosse uma substância externa e injetável. \"Aqui dá para ver como experimentamos com ADÃO injetado mecanicamente, por isso este enxertado leva frascos no cinto\", diz o designer-chefe Shawn Robertson. Este modelo foi desenhado, mas não chegou a aparecer no jogo de forma alguma.\""}
+{"sid": 6148, "pt": "\"PEÇA - DESENHO PRELIMINAR DE ENXERTADO\\n\\nA passagem do grotesco ao humano foi um processo lento. Nos conceitos preliminares, os inimigos corpo a corpo desenvolveram braços monstruosos e a equipe tinha dificuldade para representar alguém que tomara plasmídeos para virar atirador.\""}
+{"sid": 6149, "pt": "\"PEÇA - DESENHO DO CONCEITO DE RAPTURE\\n\\nEste quadro, junto com vários outros, tentava reunir os elementos mais importantes de Rapture. Essas imagens ajudariam a definir a estética submarina, em ruínas e art déco que a equipe queria transmitir.\""}
+{"sid": 6150, "pt": "\"PEÇA - DESENHO PRELIMINAR DE PAIZÃO\\n\\nEstes são desenhos preliminares do Paizão tipo \"Rosinha\" que, assim como o \"Gorila\", foi concebido como um operário cuja missão passou a ser proteger as Coletoras.\""}
+{"sid": 6151, "pt": "\"PEÇA - GANCHO\\n\\nEsta enxertada, criada na mesma época que \"Amorfo\" e \"Granadeiro\", recebeu o nome de \"Gancho\" por causa da arma que usa. Este design evoluiu para o enxertado aranha quando se decidiu que os modelos de enxertado podiam se adaptar a qualquer comportamento. O modelo Gancho virou depois o enxertado bebê.\""}
+{"sid": 6152, "pt": "\"PEÇA - DESENHO DA FARTURA DE NETUNO\\n\\nEsta área aparece no nível da Fartura de Netuno de BioShock, mas os corpos que flutuavam no oceano foram removidos numa fase posterior do desenvolvimento, quando se viu que suas sombras distraíam demais da ação da sala.\""}
+{"sid": 6153, "pt": "\"PEÇA - ESTUDO AMBIENTAL PRELIMINAR\\n\\nO local mostrado aqui foi criado para a \"demo de visualização\" de BioShock, um pequeno nível que mostrava vários elementos-chave do jogo, como os Paizões e as Coletoras.\""}
+{"sid": 6154, "pt": "\"PEÇA - DESENHO DO SALÃO DA FROTA\\n\\nEste desenho preliminar do Salão da Frota de Sander Cohen foi criado depois que a construção dos níveis começou, quando os designers perceberam que não era fácil conceituar o espaço do teatro. Foi um dos primeiros espaços criados para BioShock e muitos dos elementos usados neste museu vêm dele.\""}
+{"sid": 6155, "pt": "\"PEÇA - DESENHO DO CONCEITO DE RAPTURE\\n\\nEsta foi a primeira imagem que captou de verdade todos os elementos visuais constitutivos de BioShock: uma ampla vista do oceano, o cenário de iluminação aquática e os elegantes elementos de design art déco. Sem esta imagem, BioShock teria sido algo totalmente diferente.\""}
+{"sid": 6156, "pt": "\"PEÇA - DESENHOS PRELIMINARES DE CRIATURAS\\n\\nAqui vemos alguns exemplos preliminares de elementos para BioShock, da época em que a Irrational ainda trabalhava em SWAT 4. As únicas ideias concretas naquele momento eram uma cidade submarina e a experimentação biológica, então os primeiros desenhos se concentraram nesses temas.\""}
+{"sid": 6157, "pt": "\"PEÇA - DESENHO PRELIMINAR DE PAIZÃO\\n\\nEste foi o quarto design de Protetor e foi criado originalmente com a \"lesma\" orgânica acoplada. Um modelo começou a ser feito, mas nunca foi concluído porque a equipe se concentrou em três e, por fim, em dois tipos de Paizão.\\n\\n\"Ainda gosto dele como Protetor\", diz o designer Robb Waters. \"Começamos a modelagem e fiz o possível para que ele entrasse, nem que fosse como modelo estático de chão, mas não deu\".\""}
+{"sid": 6158, "pt": "\"PEÇA - MODELO ELO PERDIDO\\n\\nEste personagem é, basicamente, o \"elo perdido\" entre os primeiros designs grotescos e os enxertados mais humanos que apareceram em BioShock. \"É o último modelo 'ruim' que fizemos antes de passar ao design que acabou entrando no jogo\", afirma o designer-chefe Shawn Robertson. \"Depois de experimentar com ele por um tempo, pensamos: por que não usamos humanos?\". Sempre pensei neles como monstros do Scooby-Doo, porque eram tão desumanos que não provocavam empatia nenhuma.\""}
+{"sid": 6159, "pt": "\"PEÇA - DESENHO DA BAÍA DOS SUBMARINOS\\n\\nEste esboço mostra o que mais tarde se tornaria uma baía submarina, uma área que abrigava uma cena importante para Atlas.\""}
+{"sid": 6160, "pt": "\"PEÇA - DESENHO DE PAIZÃO\\n\\nEste é um desenho preliminar que mostra um Paizão destruindo uma parede. Isso inspirou o registro de áudio da área de treinamento dos Paizões sobre um \"Paizão selvagem\". (O jogador o encontrava depois no fim do nível).\""}
+{"sid": 6161, "pt": "\"Ponta Prometeu\""}
