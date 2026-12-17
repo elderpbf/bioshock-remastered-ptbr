@@ -3,11 +3,14 @@ Download: https://github.com/elderpbf/bioshock-remastered-ptbr/releases/latest/d
 BioShock Remastered em português do Brasil
 ==========================================
 
-Tradução de fã, gratuita, sem ligação com a 2K. Traduz legendas, menus, objetivos, diários, placas e
-as legendas dos vídeos de comentário dos desenvolvedores. O áudio continua em inglês.
+Tradução de fã, gratuita, sem ligação com a 2K. Traduz legendas, menus, objetivos, diários, placas,
+pôsteres e as legendas dos vídeos: a abertura no avião, os três finais, os anúncios de plasmídeos e
+os comentários dos desenvolvedores. O áudio continua em inglês.
 
 Foi feita com o Claude (IA) a partir dos arquivos em inglês do próprio jogo. As placas e objetos que
-não têm texto em inglês nos arquivos vieram das traduções oficiais em espanhol e francês da 2K.
+não têm texto em inglês nos arquivos vieram das traduções oficiais em espanhol e francês da 2K. O
+texto completo dos pôsteres foi lido nas imagens da arte do jogo publicadas na BioShock Wiki em
+inglês. Os vídeos que o jogo não legenda em inglês foram transcritos do áudio original.
 Os arquivos da tradução são só texto do jogo. O único código é o INSTALAR.bat (com o instalar.ps1),
 que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloco de Notas e conferir.
 

@@ -123,6 +123,13 @@ def main():
                     missing.append(o["sid"])
                 parts[b] = nl.join(lines[:2]) + nl + pt.get(o["sid"], o["en"]).replace("\n", nl)
         open(os.path.join(OUT, "BinkMovies", name), "wb").write(utf16("".join(parts)))
+    # Videos English players get no subtitles for (opening, endings, plasmid ads): our own transcription,
+    # timed by 2K's Chinese subtitles, written straight in Portuguese.
+    for name, blocks in json.load(open(os.path.join(WORK, "extra_srt.json"), encoding="utf-8")).items():
+        text = "\r\n\r\n".join("%d\r\n%s --> %s\r\n%s" % (i + 1, a, b, (names_en.transform(t) if names == "en" else t).replace("\n", "\r\n"))
+                               for i, (a, b, t) in enumerate(blocks)) + "\r\n"
+        open(os.path.join(OUT, "BinkMovies", name), "wb").write(utf16(text))
+        vids[name] = blocks
     print("files:", len(entries), "videos:", len(vids), "strings translated:", len(pt),
           "units left in source language:", len(missing))
     if missing:
