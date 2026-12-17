@@ -1,6 +1,6 @@
 Download: https://github.com/elderpbf/bioshock-remastered-ptbr/releases/latest/download/BioShock-Remastered-PTBR.zip
 
-BioShock Remastered em português do Brasil
+BioShock 1 Legacy em português do Brasil em português do Brasil
 ==========================================
 
 Tradução de fã, gratuita, sem ligação com a 2K. Traduz legendas, menus, objetivos, diários, placas,
@@ -50,7 +50,7 @@ Se a Steam atualizar o jogo, ela pode trazer o inglês de volta: é só copiar d
 Aviso
 -----
 
-Use por sua conta. Testei no meu PC e não me responsabilizo por nada que aconteça no seu.
+Isso é só uma tradução feita por fã, sem fins comerciais e sem nenhuma ligação com a 2K, a Take-Two ou os desenvolvedores. BioShock, o logo e as marcas relacionadas pertencem aos seus donos. Pra usar, você precisa ter o jogo original. Use por sua conta.
 
 
 Para quem quiser melhorar
