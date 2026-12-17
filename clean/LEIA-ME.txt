@@ -40,6 +40,9 @@ Jeito manual:
    O Windows vai perguntar se quer substituir os arquivos: diga que sim.
 4. Abra o jogo.
 
+Depois de instalar, no jogo, vá em Opções e ligue "Legendas de diálogo" e "Legendas de arte"
+(esta última mostra o texto das placas e dos pôsteres). Sem elas, quase nada aparece traduzido.
+
 Para voltar ao inglês: na Steam, botão direito no jogo > Propriedades > Arquivos instalados >
 Verificar integridade dos arquivos do jogo.
 
