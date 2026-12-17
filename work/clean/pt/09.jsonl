@@ -97,7 +97,7 @@
 {"sid": 5128, "pt": "\"Enxertados\""}
 {"sid": 5129, "pt": "\"Taverna Fighting McDonagh\""}
 {"sid": 5130, "pt": "\"Lotz e Filhos: se você quer peixe, você quer Lotz!!! Companhia de Pesca Lotz, Colônia Rapture, desde 1949\""}
-{"sid": 5131, "pt": "\"Fontaine\""}
+{"sid": 5131, "pt": "\"Pesqueira Fontaine\""}
 {"sid": 5132, "pt": "\"Pesqueira Fontaine\""}
 {"sid": 5133, "pt": "\"Pescados Lotz e Filhos\""}
 {"sid": 5134, "pt": "\"Caranguejos McCracken: quer caranguejos? A McCracken tem!\""}
@@ -124,9 +124,9 @@
 {"sid": 5155, "pt": "\"Uísque\""}
 {"sid": 5156, "pt": "\"Vinho\""}
 {"sid": 5157, "pt": "\"Estado do duto das coletoras\""}
-{"sid": 5158, "pt": "\"Direção do fluxo do Campo de Provas\""}
+{"sid": 5158, "pt": "\"Campo de Provas\""}
 {"sid": 5159, "pt": "\"Teste em andamento - proibido entrar\""}
-{"sid": 5160, "pt": "\"Saída permitida - entrada\""}
+{"sid": 5160, "pt": "\"Saída liberada - pode passar\""}
 {"sid": 5161, "pt": "\"Vazio\""}
 {"sid": 5162, "pt": "\"Revistado\""}
 {"sid": 5163, "pt": "\"Caixote de armazenamento\""}
@@ -188,10 +188,10 @@
 {"sid": 5219, "pt": "\"Jardim de Chá\""}
 {"sid": 5220, "pt": "\"Jardins aquáticos\""}
 {"sid": 5221, "pt": "\"Grutas da Cachoeira\""}
-{"sid": 5222, "pt": "\"Para o Pavilhão Médico\""}
+{"sid": 5222, "pt": "\"Pavilhão Médico\""}
 {"sid": 5223, "pt": "\"Pavilhão Médico\""}
-{"sid": 5224, "pt": "\"Para Netuno\""}
-{"sid": 5225, "pt": "\"Para a Cirurgia\""}
+{"sid": 5224, "pt": "\"Netuno\""}
+{"sid": 5225, "pt": "\"Cirurgia\""}
 {"sid": 5226, "pt": "\"Por aqui\""}
 {"sid": 5227, "pt": "\"Clínica gratuita\""}
 {"sid": 5228, "pt": "\"Autópsia\""}
@@ -262,7 +262,7 @@
 {"sid": 5293, "pt": "\"Controle de fumaça\""}
 {"sid": 5294, "pt": "\"Fazenda de Árvores\""}
 {"sid": 5295, "pt": "\"Colinas Onduladas\""}
-{"sid": 5296, "pt": "\"Para o Mercado\""}
+{"sid": 5296, "pt": "\"Mercado\""}
 {"sid": 5297, "pt": "\"Mercado\""}
 {"sid": 5298, "pt": "\"Fechamento do acesso ao laboratório\""}
 {"sid": 5299, "pt": "\"Acesso ao canal\""}
@@ -299,7 +299,7 @@
 {"sid": 5330, "pt": "\"Banco Genético\""}
 {"sid": 5331, "pt": "\"Desligamento de bots\""}
 {"sid": 5332, "pt": "\"Circo das Pechinchas\""}
-{"sid": 5333, "pt": "\"Poder para o Povo - Futurísticos Fontaine\""}
+{"sid": 5333, "pt": "\"Poder para o povo - Futurísticos Fontaine\""}
 {"sid": 5334, "pt": "\"Fechado\""}
 {"sid": 5335, "pt": "\"Atendimento médico de luxo - Grupo Médico Rapture\""}
 {"sid": 5336, "pt": "\"Atendimento médico de luxo - Grupo Médico Rapture - 2\""}
@@ -330,7 +330,7 @@
 {"sid": 5361, "pt": "\"Cortesia da casa para nossos clientes\""}
 {"sid": 5362, "pt": "\"Reparo de elevadores Excelsior\""}
 {"sid": 5363, "pt": "\"Chama Eterna\""}
-{"sid": 5364, "pt": "\"Eugenia para Todos\""}
+{"sid": 5364, "pt": "\"Eugenia para todos\""}
 {"sid": 5365, "pt": "\"EVA: sem energia? Reabasteça com EVA! Só do melhor para nossos clientes exigentes!\""}
 {"sid": 5366, "pt": "\"Funerária Campos do Crepúsculo: nas horas de necessidade...\""}
 {"sid": 5367, "pt": "\"In memoriam\""}
@@ -339,7 +339,7 @@
 {"sid": 5370, "pt": "\"Dentista Sem Dor: estamos aí quando dói!\""}
 {"sid": 5371, "pt": "\"Desculpem a poeira\""}
 {"sid": 5372, "pt": "\"Plasmi-Rápida: quando a vida pesar, acione o interruptor e aproveite!\""}
-{"sid": 5373, "pt": "\"Melhorias cosméticas do Dr. Steinman: com ADAM, não há motivo para não ser belo!\""}
+{"sid": 5373, "pt": "\"Melhorias cosméticas do Dr. Steinman: com ADÃO, não há motivo para não ser bela!\""}
 {"sid": 5374, "pt": "\"Cirurgia Econômica\""}
 {"sid": 5375, "pt": "\"Vitastat: sinta-se melhor que nunca! Qualidade imbatível, agora com força extra!\""}
 {"sid": 5376, "pt": "\"Perfeição\""}
@@ -384,7 +384,7 @@
 {"sid": 5796, "pt": "\"Epstein, o Swami\""}
 {"sid": 5797, "pt": "\"Este era meu filho.\""}
 {"sid": 5798, "pt": "\"Apartamentos Glória de Atenas: luxo de sobra, 85% ocupado, apartamentos já disponíveis!\""}
-{"sid": 5799, "pt": "\"Para o átrio, por aqui\""}
+{"sid": 5799, "pt": "\"Átrio, por aqui\""}
 {"sid": 5800, "pt": "\"Coleção Cohen: visite nosso salão de exposição no segundo andar\""}
 {"sid": 5801, "pt": "\"Sander Cohen: Por que perguntar? Seu melhor álbum até hoje! Leve Sander Cohen para sua casa!\""}
 {"sid": 5802, "pt": "\"Bicicletas Gagnant: quando só o melhor serve!\""}
