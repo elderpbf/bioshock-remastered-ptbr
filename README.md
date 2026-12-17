@@ -15,14 +15,14 @@ Os arquivos da tradução são só texto do jogo. O único código é o INSTALAR
 que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloco de Notas e conferir.
 
 Feita para a versão da Steam, já com a atualização de dezembro de 2026. Na versão da Epic não foi
-testada. Não serve para o BioShock 2.
+testada. Estou planejando traduzir o BioShock 2 Legacy também.
 
 
 Duas opções
 -----------
 
-  Nomes traduzidos: Paizão, Irmãzinha, Enxertado...
-  Nomes originais:  Big Daddy, Little Sister, Splicer...
+- Nomes originais: Big Daddy, Little Sister, Splicer...
+- Nomes traduzidos: Paizão, Irmãzinha, Enxertado...
 
 O resto do texto é igual nas duas.
 
