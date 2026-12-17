@@ -1,16 +1,16 @@
 Download: https://github.com/elderpbf/bioshock-remastered-ptbr/releases/latest/download/BioShock-Remastered-PTBR.zip
 
-BioShock Remastered em português do Brasil
-==========================================
+BioShock: Legacy Edition (antigo BioShock Remastered) em português do Brasil
+============================================================================
 
 Tradução de fã, gratuita, sem ligação com a 2K. Traduz legendas, menus, objetivos, diários, placas,
-pôsteres e as legendas dos vídeos: a abertura no avião, os três finais, os anúncios de plasmídeos e
+pôsteres e as legendas dos vídeos: a abertura no avião, os três finais, os vídeos dos plasmídeos e
 os comentários dos desenvolvedores. O áudio continua em inglês.
 
 Foi feita com o Claude (IA) a partir dos arquivos em inglês do próprio jogo. As placas e objetos que
-não têm texto em inglês nos arquivos vieram das traduções oficiais em espanhol e francês da 2K. O
-texto completo dos pôsteres foi lido nas imagens da arte do jogo publicadas na BioShock Wiki em
-inglês. Os vídeos que o jogo não legenda em inglês foram transcritos do áudio original.
+não têm texto em inglês nos arquivos vieram das traduções oficiais em espanhol e francês da 2K. Em 58
+pôsteres, o texto completo foi lido nas imagens da arte do jogo publicadas na BioShock Wiki em
+inglês; nos outros, a legenda é o nome curto que a 2K deu ao pôster. Os vídeos que o jogo não legenda em inglês foram transcritos do áudio original.
 Os arquivos da tradução são só texto do jogo. O único código é o INSTALAR.bat (com o instalar.ps1),
 que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloco de Notas e conferir.
 
@@ -35,7 +35,7 @@ Steam sozinho e copia os arquivos.
 
 Jeito manual:
 
-1. Na Steam, clique com o botão direito em BioShock Remastered > Gerenciar > Ver arquivos locais.
+1. Na Steam, clique com o botão direito em BioShock: Legacy Edition > Gerenciar > Ver arquivos locais.
 2. Abra a pasta da opção que você quer (dentro deste zip).
 3. Copie a pasta ContentBaked dela para a pasta do jogo que abriu no passo 1.
    O Windows vai perguntar se quer substituir os arquivos: diga que sim.
@@ -50,6 +50,8 @@ Se a Steam atualizar o jogo, ela pode trazer o inglês de volta: é só copiar d
 Aviso
 -----
 
+Tradução de fã, sem fins comerciais e sem ligação com a 2K, a Take-Two ou os desenvolvedores.
+BioShock e as marcas relacionadas pertencem aos seus donos. Para usar, é preciso ter o jogo original.
 Use por sua conta. Testei no meu PC e não me responsabilizo por nada que aconteça no seu.
 
 
