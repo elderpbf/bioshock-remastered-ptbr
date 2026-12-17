@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "tools"))
 sys.path.insert(0, HERE)
 import lbf, narrative, names_en
 WORK = os.path.join(HERE, "..", "work", "clean")
-VARIANTS = {"pt": "Nomes traduzidos (Paizao, Enxertado)", "en": "Nomes originais (Big Daddy, Splicer)"}
+VARIANTS = {"pt": "Nomes traduzidos (Paizao, Irmazinha, Enxertado...)", "en": "Nomes originais (Big Daddy, Little Sister, Splicer...)"}
 
 
 def lore_items(names):

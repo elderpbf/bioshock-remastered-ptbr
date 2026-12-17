@@ -21,8 +21,8 @@ testada. Não serve para o BioShock 2.
 Duas opções
 -----------
 
-  Nomes traduzidos: Paizão, Irmãzinha, Enxertado, ADÃO, EVA, Forte Folia.
-  Nomes originais:  Big Daddy, Little Sister, Splicer, ADAM, EVE, Fort Frolic.
+  Nomes traduzidos: Paizão, Irmãzinha, Enxertado...
+  Nomes originais:  Big Daddy, Little Sister, Splicer...
 
 O resto do texto é igual nas duas.
 
