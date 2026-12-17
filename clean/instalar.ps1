@@ -1,4 +1,4 @@
-# Instala a tradução PT-BR do BioShock Remastered: acha o jogo na Steam e copia a pasta escolhida.
+﻿# Instala a tradução PT-BR do BioShock: Legacy Edition (pasta BioShock Remastered): acha o jogo na Steam e copia a pasta escolhida.
 # Faz só o que o LEIA-ME manda fazer à mão. Para desfazer: Steam > Verificar integridade dos arquivos.
 param([string]$Jogo)
 $ErrorActionPreference = 'Stop'
@@ -22,11 +22,11 @@ function Achar-Jogo {
 
 if (-not $Jogo) { $Jogo = Achar-Jogo }
 if (-not $Jogo) {
-    Write-Host 'Não achei o BioShock Remastered na Steam.'
+    Write-Host 'Não achei o BioShock: Legacy Edition na Steam (pasta BioShock Remastered).'
     $Jogo = Read-Host 'Cole aqui o caminho da pasta do jogo (Steam > Gerenciar > Ver arquivos locais)'
 }
 if (-not (Test-Path (Join-Path $Jogo 'ContentBaked\pc\Localizedint.lbf'))) {
-    throw "Essa pasta não parece ser a do BioShock Remastered: $Jogo"
+    throw "Essa pasta não parece ser a do BioShock: Legacy Edition: $Jogo"
 }
 if (Get-Process -Name 'BioshockHD' -ErrorAction SilentlyContinue) { throw 'Feche o jogo antes de instalar.' }
 

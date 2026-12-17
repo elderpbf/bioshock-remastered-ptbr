@@ -34,6 +34,7 @@ Steam sozinho e copia os arquivos.
 Jeito manual:
 
 1. Na Steam, clique com o botão direito em BioShock: Legacy Edition > Gerenciar > Ver arquivos locais.
+   A pasta do jogo continua se chamando BioShock Remastered.
 2. Abra a pasta da opção que você quer (dentro deste zip).
 3. Copie a pasta ContentBaked dela para a pasta do jogo que abriu no passo 1.
    O Windows vai perguntar se quer substituir os arquivos: diga que sim.
