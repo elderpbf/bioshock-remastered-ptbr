@@ -35,7 +35,7 @@ SWAPS = list(kinds()) + [
     ("Gorilas", "Bouncers"), ("Gorila", "Bouncer"), ("Rosinhas", "Rosies"), ("Rosinha", "Rosie"),
     ("GORILAS", "BOUNCERS"), ("GORILA", "BOUNCER"), ("ROSINHAS", "ROSIES"), ("ROSINHA", "ROSIE"),
     ("rosinhas", "rosies"), ("rosinha", "rosie"),
-    ("Sr. Bolhas", "Mr. Bubbles"), ("ADÃO", "ADAM"), ("EVA", "EVE"),
+    ("Sr. Bolhas", "Mr. Bubbles"), ("ADÃO", "ADAM"), ("Adão", "Adam"), ("EVA", "EVE"),
 ]
 # a literal \n or \r right before a name is a line break, not a letter of the word
 RX = re.compile(r"(?:(?<![\wÀ-ÿ])|(?<=\\n)|(?<=\\r))(" + "|".join(re.escape(a) for a, _ in SWAPS) + r")(?![\wÀ-ÿ])")
