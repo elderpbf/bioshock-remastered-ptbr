@@ -5,8 +5,26 @@ so articles and adjectives around them stay correct (o Paizão -> o Big Daddy, a
 """
 import re
 
+# Enemy kinds move the noun in English (Enxertado Aranha -> Spider Splicer), so the whole name is one swap.
+KINDS = [
+    ("Brutamontes", "Thuggish"), ("Cabeça de Chumbo", "Leadhead"), ("Aranha", "Spider"),
+    ("Houdini", "Houdini"), ("Nitro", "Nitro"), ("Granadeiro", "Grenadier"),
+]
+
+
+def kinds():
+    for pt, en in KINDS:
+        for a, b in (("Enxertado " + pt, en + " Splicer"), ("Enxertados " + pt, en + " Splicers")):
+            yield a, b
+            yield a.upper(), b.upper()
+            yield a.lower(), b.lower()
+
+
 # longest first, so plurals and compounds win over their stems
-SWAPS = [
+# lowercase "gorila" stays out: in this game it is also a hired thug
+SWAPS = list(kinds()) + [
+    ("Enxertada Baby Jane", "Baby Jane Splicer"), ("Granadeiro", "Grenadier"), ("Gorila de elite", "Elite Bouncer"), ("Rosinha de elite", "Elite Rosie"),
+    ("paizão de lata", "metal daddy"), ("irmãzinhas", "little sisters"), ("irmãzinha", "little sister"),
     ("Futurísticos Fontaine", "Fontaine Futuristics"), ("Forte Folia", "Fort Frolic"),
     ("Irmãzinhas", "Little Sisters"), ("Irmãzinha", "Little Sister"),
     ("IRMÃZINHAS", "LITTLE SISTERS"), ("IRMÃZINHA", "LITTLE SISTER"),
@@ -15,6 +33,8 @@ SWAPS = [
     ("ENXERTADOS", "SPLICERS"), ("ENXERTADAS", "SPLICERS"), ("ENXERTADO", "SPLICER"), ("ENXERTADA", "SPLICER"),
     ("enxertados", "splicers"), ("enxertadas", "splicers"), ("enxertado", "splicer"), ("enxertada", "splicer"),
     ("Gorilas", "Bouncers"), ("Gorila", "Bouncer"), ("Rosinhas", "Rosies"), ("Rosinha", "Rosie"),
+    ("GORILAS", "BOUNCERS"), ("GORILA", "BOUNCER"), ("ROSINHAS", "ROSIES"), ("ROSINHA", "ROSIE"),
+    ("rosinhas", "rosies"), ("rosinha", "rosie"),
     ("Sr. Bolhas", "Mr. Bubbles"), ("ADÃO", "ADAM"), ("EVA", "EVE"),
 ]
 # a literal \n or \r right before a name is a line break, not a letter of the word

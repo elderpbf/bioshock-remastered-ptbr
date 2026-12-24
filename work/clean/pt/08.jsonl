@@ -2,13 +2,13 @@
 {"sid": 4563, "pt": "Text=\"Sua MUNIÇÃO está baixa, mas você está rico.\\nCompre MUNIÇÃO numa máquina de VENDA.\""}
 {"sid": 4564, "pt": "Text=\"Seu FILME está acabando. Compre mais FILME\\nnuma máquina de VENDA.\""}
 {"sid": 4565, "pt": "Text=\"Alterne entre armas e plasmídeos usando <img src=Button_LB> e <img src=Button_RB>.\",TextPC=\"Alterne entre armas e plasmídeos usando <Mapping=SwitchWeaponsOrPlasmids>.\""}
-{"sid": 4566, "pt": "Text=\"A máquina que você acabou de danificar\\nestá HACKEADA e AMIGÁVEL com você.\""}
+{"sid": 4566, "pt": "Text=\"A máquina que você acabou de danificar\\nestá HACKEADA e ALIADA a você.\""}
 {"sid": 4567, "pt": "Text=\"Gaste ADÃO em novos PODERES num JARDIM DAS COLETORAS!\""}
 {"sid": 4568, "pt": "Text=\"O URSINHO DE PELÚCIA ainda não está VAZIO! Verifique de novo.\""}
 {"sid": 4569, "pt": "Text=\"IRMÃZINHAS não podem ser COLHIDAS enquanto o PAIZÃO estiver vivo.\""}
-{"sid": 4570, "pt": "Text=\"Você só pode SALVAR ou COLHER a IRMÃZINHA.\""}
-{"sid": 4571, "pt": "Text=\"\\nVocê não SALVOU nem COLHEU\\nnenhuma IRMÃZINHA neste andar.\\n\\nPrecisa do ADÃO delas para ficar\\nmais poderoso.\\n\\nNÃO saia sem pegar mais ADÃO.\""}
-{"sid": 4572, "pt": "Text=\"\\nVocê não SALVOU nem COLHEU\\ntodas as IRMÃZINHAS deste andar.\\n\\nPrecisa do ADÃO delas para ficar\\nmais poderoso.\\n\\nSerá muito DIFÍCIL sobreviver\\nsem mais ADÃO.\""}
+{"sid": 4570, "pt": "Text=\"Você só pode RESGATAR ou COLHER a IRMÃZINHA.\""}
+{"sid": 4571, "pt": "Text=\"\\nVocê não RESGATOU nem COLHEU\\nnenhuma IRMÃZINHA neste andar.\\n\\nPrecisa do ADÃO delas para ficar\\nmais poderoso.\\n\\nNÃO saia sem pegar mais ADÃO.\""}
+{"sid": 4572, "pt": "Text=\"\\nVocê não RESGATOU nem COLHEU\\ntodas as IRMÃZINHAS deste andar.\\n\\nPrecisa do ADÃO delas para ficar\\nmais poderoso.\\n\\nSerá muito DIFÍCIL sobreviver\\nsem mais ADÃO.\""}
 {"sid": 4573, "pt": "Text=\"\\n\\n\\nTenenbaum quer recompensar você.\\n\\nA recompensa estará dentro de um URSINHO\\nnum JARDIM DAS COLETORAS.\""}
 {"sid": 4574, "pt": "Text=\"Sua recompensa estará dentro de um URSINHO DE PELÚCIA num JARDIM DAS COLETORAS.\""}
 {"sid": 4575, "pt": "Text=\"\\n\\n\\nParabéns!\\n\\nVocê achou sua primeira RECOMPENSA de Tenenbaum por SALVAR IRMÃZINHAS.\""}
@@ -56,10 +56,10 @@
 {"sid": 4617, "pt": "Text=\"Gaste seu dinheiro no reservado do banheiro para seguir.\""}
 {"sid": 4618, "pt": "Text=\"Dinheiro insuficiente para abrir o reservado.\""}
 {"sid": 4619, "pt": "Text=\"Use o plasmídeo Telecinesia para pegar granadas e jogá-las na porta bloqueada.\""}
-{"sid": 4620, "pt": "Text=\"ESCOLHA entre SALVAR a Irmãzinha\\nou COLHÊ-LA.\\n\\nSe a colher, você recebe o MÁXIMO de ADÃO para gastar em plasmídeos, mas ela NÃO SOBREVIVERÁ ao processo.\\n\\nSe a salvar, recebe MENOS ADÃO, mas Tenenbaum prometeu\\nque vai valer a pena.\""}
+{"sid": 4620, "pt": "Text=\"ESCOLHA entre RESGATAR a Irmãzinha\\nou COLHÊ-LA.\\n\\nSe a colher, você recebe o MÁXIMO de ADÃO para gastar em plasmídeos, mas ela NÃO SOBREVIVERÁ ao processo.\\n\\nSe a resgatar, recebe MENOS ADÃO, mas Tenenbaum prometeu\\nque vai valer a pena.\""}
 {"sid": 4621, "pt": "Text=\"\\n\\n\\nHá outra IRMÃZINHA adiante.\\n\\nPara pegar o ADÃO dela,\\nantes você deve lidar com o PAIZÃO.\""}
 {"sid": 4622, "pt": "Text=\"HACKEIE esta TORRETA para torná-la sua ALIADA.\""}
-{"sid": 4623, "pt": "Text=\"HACKEIE uma máquina ELETROCUTADA enquanto está desativada.\""}
+{"sid": 4623, "pt": "Text=\"HACKEIE uma máquina ELETRIZADA enquanto ela está desativada.\""}
 {"sid": 4624, "pt": "Text=\"INCINERE a MANCHA DE ÓLEO próxima.\""}
 {"sid": 4625, "pt": "Text=\"Você precisa da CHAVE DO CONSULTÓRIO DO DENTISTA DENTÃO.\""}
 {"sid": 4626, "pt": "Text=\"Procure a Pesqueira Fontaine para achar a Baía dos Submarinos escondida.\""}
@@ -145,7 +145,7 @@
 {"sid": 4706, "pt": "Text=\"Pressione <img src=Button_X> para SOLTAR um objeto segurado com Telecinesia.\""}
 {"sid": 4707, "pt": "Text=\"\\n\\nEsta Câmara Vital não estará na fase final.  Carregue um jogo salvo para continuar.\""}
 {"sid": 4708, "pt": "Text=\"Se está com dificuldade para hackear, compre Tônicos para ajudar no Jardim das Coletoras.\""}
-{"sid": 4709, "pt": "Text=\"\\nA Irmãzinha quer ser salva, mas esta área está infestada de criaturas hostis! Limpe as oito arenas de combate e ela deixará você entrar.\\n\\nSem quebra-cabeças e sem Câmara Vital: é matar ou morrer!\""}
+{"sid": 4709, "pt": "Text=\"\\nA Irmãzinha quer ser resgatada, mas esta área está infestada de criaturas hostis! Limpe as oito arenas de combate e ela deixará você entrar.\\n\\nSem quebra-cabeças e sem Câmara Vital: é matar ou morrer!\""}
 {"sid": 4710, "pt": "Text=\"\\nA Irmãzinha está presa no alto de uma roda-gigante defeituosa!   Para trazê-la em segurança, você precisará achar jeitos de eletrificar os controles da roda-gigante.\\n\\nConsegue resolver este quebra-cabeça eletrizante?\""}
 {"sid": 4711, "pt": "Text=\"\\nSalvar a Irmãzinha significa eliminar o Paizão dela, mas como?\\n\\nSem armas nem plasmídeos ofensivos, será preciso astúcia e criatividade para resolver este quebra-cabeça.\""}
 {"sid": 4712, "pt": "Text=\"Você pode SALVAR o jogo a qualquer momento\\npelo menu de PAUSA.\""}
@@ -184,7 +184,7 @@
 {"sid": 4745, "pt": "Text=\"Boas FOTOS rendem mais pontos de PESQUISA.\\nUma boa foto tem o alvo CENTRALIZADO\\ne totalmente VISÍVEL.\""}
 {"sid": 4746, "pt": "Text=\"Aprimore suas armas\\nnuma estação PODER PARA O POVO.\""}
 {"sid": 4747, "pt": "Text=\"CONGELE algo que possa ser HACKEADO para deixar o fluido mais lento e o HACKEAMENTO MAIS FÁCIL.\""}
-{"sid": 4748, "pt": "Text=\"Destrua uma Estação de SAÚDE\\ne ganhe um Kit de Saúde grátis!\""}
+{"sid": 4748, "pt": "Text=\"Destrua uma Estação de SAÚDE\\ne ganhe um kit de primeiros socorros grátis!\""}
 {"sid": 4749, "pt": "Text=\"Você pode passar pelas suas MINAS DE PROXIMIDADE\\nsem detoná-las.\""}
 {"sid": 4750, "pt": "Text=\"Você pode enxertar VÁRIAS VERSÕES do mesmo\\ntônico genético para EFEITOS AMPLIADOS.\""}
 {"sid": 4751, "pt": "Text=\"Fotos de perto dos inimigos rendem mais PONTOS DE PESQUISA. Fotos de inimigos em combate\\nrendem pontos extras.\""}
@@ -256,7 +256,7 @@
 {"sid": 4817, "pt": "\"Hackear esta estação com sucesso deixará todos os aprimoramentos mais baratos.\""}
 {"sid": 4818, "pt": "\"Estação de aprimoramento de armas\""}
 {"sid": 4819, "pt": "\"Estação de aprimoramento de armas fechada\""}
-{"sid": 4820, "pt": "\"Destranque um ESPAÇO DE TÔNICO DE COMBATE.\\n\\nTônicos de combate ajudam a causar e resistir a dano, e mais Espaços permitem usar mais deles.\""}
+{"sid": 4820, "pt": "\"Desbloqueie um ESPAÇO DE TÔNICO DE COMBATE.\\n\\nTônicos de combate ajudam a causar dano e a resistir a ele, e mais espaços permitem usar mais deles.\""}
 {"sid": 4821, "pt": "\"Espaço de tônico de combate\""}
 {"sid": 4822, "pt": "\" \""}
 {"sid": 4823, "pt": "Executar!"}
@@ -458,7 +458,7 @@
 {"sid": 5069, "pt": "\"Carregamento rápido\""}
 {"sid": 5070, "pt": "\"Salvamento rápido\""}
 {"sid": 5071, "pt": "\"Recarregar\""}
-{"sid": 5072, "pt": "\"Salvar Coletora\""}
+{"sid": 5072, "pt": "\"Resgatar Coletora\""}
 {"sid": 5073, "pt": "\"Pausar jogo\""}
 {"sid": 5074, "pt": "\"Deslocar para a esquerda\""}
 {"sid": 5075, "pt": "\"Deslocar para a direita\""}
@@ -484,13 +484,13 @@
 {"sid": 5427, "pt": "(Opcional) Ache todas as Rosas escondidas"}
 {"sid": 5428, "pt": "\"Há oito Rosas escondidas. Consegue achar todas?\""}
 {"sid": 5429, "pt": "(Objetivo opcional) Rosa encontrada"}
-{"sid": 5430, "pt": "\"Salve a Irmãzinha\""}
+{"sid": 5430, "pt": "\"Resgate a Irmãzinha\""}
 {"sid": 5431, "pt": "\"A Irmãzinha tem medo de todas as coisas perigosas daqui. Limpe as oito arenas e ela deixará você entrar.\""}
 {"sid": 5432, "pt": "\"Irmãzinha salva\""}
 {"sid": 5433, "pt": "\"Use o elevador no Hub para chegar à Irmãzinha.\""}
 {"sid": 5434, "pt": "\"Agora que as coisas assustadoras foram derrotadas, a Irmãzinha destrancou o elevador no Hub Central.\""}
 {"sid": 5435, "pt": "\"Há quatro Rosas escondidas. Consegue achar todas?\""}
-{"sid": 5436, "pt": "\"Sem armas nem plasmídeos ofensivos, você precisa matar o Paizão e salvar a Irmãzinha dele.\""}
+{"sid": 5436, "pt": "\"Sem armas nem plasmídeos ofensivos, você precisa matar o Paizão e resgatar a Irmãzinha dele.\""}
 {"sid": 5437, "pt": "\"Escape desta sala\""}
 {"sid": 5438, "pt": "\"Ache um jeito de sair desta sala.\""}
 {"sid": 5439, "pt": "\"Porta aberta\""}
@@ -508,7 +508,7 @@
 {"sid": 5451, "pt": "\"Você obteve todos os ingredientes necessários!  Agora vá a uma máquina Tu Inventa e faça o Vetor Lázaro.\""}
 {"sid": 5452, "pt": "(HintName=CraftMPRUpdateA_Hint01, Text=\"Há uma máquina Tu Inventa no escritório de Langford e em muitos outros lugares de Arcádia.\")"}
 {"sid": 5453, "pt": "\"Fartura de Netuno: obtenha ADÃO das Irmãzinhas\""}
-{"sid": 5454, "pt": "\"As Irmãzinhas são a única fonte do ADÃO de que você precisa para se aprimorar. Você pode escolher salvá-las ou colhê-las, mas deve lidar com o máximo que puder para sobreviver.\""}
+{"sid": 5454, "pt": "\"As Irmãzinhas são a única fonte do ADÃO de que você precisa para se aprimorar. Você pode escolher resgatá-las ou colhê-las, mas deve lidar com o máximo que puder para sobreviver.\""}
 {"sid": 5455, "pt": "\"ADÃO de uma Irmãzinha\""}
 {"sid": 5456, "pt": "\"Fartura de Netuno: ache todos os Tônicos genéticos\""}
 {"sid": 5457, "pt": "\"Ache todos os Tônicos genéticos de Fartura de Netuno.\""}
@@ -726,7 +726,7 @@
 {"sid": 5669, "pt": "\"Cohen quer que você ache e mate Hector Rodriguez para a obra-prima dele. Rodriguez era frequentador do Jardim de Eva, na Praça Poseidon.  Também era lendariamente chegado numa bebida boa (ou nem tão boa).\""}
 {"sid": 5670, "pt": "(HintName=KillRodriguez_Hint01, Text=\"Rodriguez era frequentador do Jardim de Eva, na Praça Poseidon.\")"}
 {"sid": 5671, "pt": "\"Ao ver você, Rodriguez entrou em pânico e fugiu do Jardim de Eva. Persiga-o e mate-o.\""}
-{"sid": 5672, "pt": "(HintName=KillRodriguezA_Hint01, Text=\"Rodriguez corre por Forte Folia em pânico cego. Siga a Seta de Missão para achá-lo e matá-lo.\")"}
+{"sid": 5672, "pt": "(HintName=KillRodriguezA_Hint01, Text=\"Rodriguez corre por Forte Folia em pânico cego. Siga a Seta de Objetivo para achá-lo e matá-lo.\")"}
 {"sid": 5673, "pt": "\"Fotografe o cadáver de Rodriguez.\""}
 {"sid": 5674, "pt": "\"Fotografe o cadáver de Rodriguez para que seja afixado na obra-prima.\""}
 {"sid": 5675, "pt": "(HintName=KillRodriguezUpdateA_Hint01, Text=\"Agora que Rodriguez está morto, use sua Câmera de Pesquisa para fotografar o cadáver dele.\")"}

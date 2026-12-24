@@ -15,8 +15,8 @@
 {"sid": 1796, "pt": "\"Lembrança de gratidão\""}
 {"sid": 1797, "pt": "\"Caça-níquel\""}
 {"sid": 1798, "pt": "\"APOSTAR (10 dólares)\""}
-{"sid": 1799, "pt": "(\"Esta é a fórmula das balas antipessoais.\")"}
-{"sid": 1800, "pt": "\"Fórmula de bala antipessoal\""}
+{"sid": 1799, "pt": "(\"Esta é a fórmula da munição antipessoal.\")"}
+{"sid": 1800, "pt": "\"Fórmula de munição antipessoal\""}
 {"sid": 1801, "pt": "\"Controle do fumante\""}
 {"sid": 1802, "pt": "\"Selo de acesso ao laboratório\""}
 {"sid": 1803, "pt": "(\"Esta é a fórmula da bala comum de metralhadora.\")"}
@@ -54,7 +54,7 @@
 {"sid": 1835, "pt": "\"Arquivo\""}
 {"sid": 1836, "pt": "\"Armário\""}
 {"sid": 1837, "pt": "\"Vazio\""}
-{"sid": 1838, "pt": "\"Vasculhado\""}
+{"sid": 1838, "pt": "\"Revistado\""}
 {"sid": 1839, "pt": "\"Caixa registradora\""}
 {"sid": 1840, "pt": "\"Disjuntor\""}
 {"sid": 1841, "pt": "(\"Esta é a fórmula do plasmídeo Camuflagem Orgânica.\")"}
@@ -240,7 +240,7 @@
 {"sid": 2021, "pt": "\"Estação de lavagem ocular\""}
 {"sid": 2022, "pt": "\"Substância química misteriosa\""}
 {"sid": 2023, "pt": "\"Estação Plasmi-Rápida\""}
-{"sid": 2024, "pt": "\"TROCAR UPGRADES GENÉTICOS\""}
+{"sid": 2024, "pt": "\"TROCAR APRIMORAMENTOS GENÉTICOS\""}
 {"sid": 2025, "pt": "(\"Queimou um fusível aí em cima? Não se vê porcaria nenhuma naquela cabine. Espere um instante que tiro você daí. Moira! Está me ouvindo aí dentro, querida?\")"}
 {"sid": 2026, "pt": "\"Fartura de Netuno: Esconderijo dos Contrabandistas\""}
 {"sid": 2027, "pt": "\"Escuro na cabine\""}
@@ -791,7 +791,7 @@
 {"sid": 2572, "pt": "\"Revólver\""}
 {"sid": 2573, "pt": "\"TU INVENTA\""}
 {"sid": 2574, "pt": "\"INVENTAR ITENS\""}
-{"sid": 2575, "pt": "\"COMPRAR MELHORIAS GENÉTICAS\""}
+{"sid": 2575, "pt": "\"COMPRAR APRIMORAMENTOS GENÉTICOS\""}
 {"sid": 2576, "pt": "\"CURAR\""}
 {"sid": 2577, "pt": "\"DESATIVAR ALARME\""}
 {"sid": 2578, "pt": "\"Máquina de venda\""}

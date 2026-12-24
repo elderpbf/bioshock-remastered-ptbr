@@ -106,8 +106,8 @@
 {"sid": 2778, "pt": "\"Pobres otários\""}
 {"sid": 2779, "pt": "(\"Quando acabei com a Culpepper, deixei ela no banheiro como estava. Vi que tinha uma manta pela metade ao lado da cama. Era bonita, sabe, preta e vermelha, bem bonita. Então levei, para ter alguém que terminasse. Para ser útil a alguém. Não parecia certo deixar ali largada, ali sozinha.\")"}
 {"sid": 2780, "pt": "\"A mulher artista\""}
-{"sid": 2781, "pt": "(\"Todos esses anos achamos que fazíamos progresso: com caixas de Skinner e choques elétricos... que perda de tempo. Antes do Adão, não se domesticava uma criança mais que uma jiboia... Fontaine dá a Suchong história para criança que quer gravar na cabeça da criança. Criança não é pessoa, é juke-box, pronta para tocar a música que Fontaine quiser ouvir.\")"}
-{"sid": 2782, "pt": "\"O juke-box humano de Fontaine\""}
+{"sid": 2781, "pt": "(\"Todos esses anos achamos que fazíamos progresso: com caixas de Skinner e choques elétricos... que perda de tempo. Antes do Adão, não se domesticava uma criança mais que uma jiboia... Fontaine dá a Suchong história para criança que quer gravar na cabeça da criança. Criança não é pessoa, é jukebox, pronta para tocar a música que Fontaine quiser ouvir.\")"}
+{"sid": 2782, "pt": "\"O jukebox humano de Fontaine\""}
 {"sid": 2783, "pt": "(\"Que monstrinha Fontaine desenterrou. Quando fala, o que é quase nunca, o sotaque é pesado e irritante. O cabelo é sujo e ela parece usar o mesmo avental manchado de mostarda todo dia. Mas tenho que reconhecer: Tenenbaum é o diamante bruto de todos os tempos. Sem formação, sem experiência... mas ponha diante de uma sequência genética e ela é Mozart ao cravo. \")"}
 {"sid": 2784, "pt": "\"A Mozart da genética\""}
 {"sid": 2785, "pt": "(\"Fontaine virou um bicho-papão em Rapture, esse mito dá poder a ele. Mas tire a enganação e a farsa, e é só mais um vigarista. E como todo vigarista, teme acabar do lado errado do golpe. Por isso encomendou o Lote 192, o antídoto do plasmídeo de controle mental. Fontaine disse para eu não contar a ninguém sobre o antídoto, nem a Tenenbaum. E Suchong tende a obedecer. \")"}
@@ -441,7 +441,7 @@
 {"sid": 3113, "pt": "\"Console de controle\""}
 {"sid": 3114, "pt": "\"Caixotes\""}
 {"sid": 3115, "pt": "\"Gerador de trava eletromagnética\""}
-{"sid": 3116, "pt": "\"Juke-box\""}
+{"sid": 3116, "pt": "\"Jukebox\""}
 {"sid": 3117, "pt": "\"Armário\""}
 {"sid": 3118, "pt": "\"Mala\""}
 {"sid": 3119, "pt": "\"Fumar um cachimbo dá um reforço bem pequeno de EVA.  AVISO:  Pode causar complicações de saúde.\""}
@@ -481,11 +481,11 @@
 {"sid": 3153, "pt": "\"Desenvolvido para o ambiente incerto de hoje, ENFURECER! faz a vítima esquecer de que lado está e atacar qualquer um por perto. Só garanta que esse 'qualquer um' não seja você!\""}
 {"sid": 3154, "pt": "\"ENFURECE o alvo, fazendo-o atacar outro que não você.\""}
 {"sid": 3155, "pt": "\"Enfurecer\""}
-{"sid": 3156, "pt": "\"Neste paraíso genético de hoje, você deve sentir que nunca tem EVA suficiente à mão. Com Economizador de EVA, seu EVA vai mais longe que nunca!\""}
+{"sid": 3156, "pt": "\"Neste paraíso genético de hoje, você deve sentir que nunca tem EVA suficiente à mão. Com Economizador de EVA, sua EVA vai render mais do que nunca!\""}
 {"sid": 3157, "pt": "\"Plasmídeos gastam menos EVA.\""}
 {"sid": 3158, "pt": "\"Economizador de EVA\""}
-{"sid": 3159, "pt": "\"EVA já está cheio\""}
-{"sid": 3160, "pt": "\"Aumenta seu EVA máximo\""}
+{"sid": 3159, "pt": "\"EVA já está cheia\""}
+{"sid": 3160, "pt": "\"Aumenta sua EVA máxima\""}
 {"sid": 3161, "pt": "\"Aprimoramento de EVA\""}
 {"sid": 3162, "pt": "\"Sede de Sangue cura corpo e mente enquanto você golpeia! Seja selvagem até os dentes -- com Sede de Sangue!\""}
 {"sid": 3163, "pt": "\"Você ganha pequenas quantias de SAÚDE e EVA ao causar dano com a CHAVE INGLESA.\""}
@@ -495,7 +495,7 @@
 {"sid": 3167, "pt": "\"Beberrão\""}
 {"sid": 3168, "pt": "\"Este órgão tem função misteriosa.  Talvez pesquisando o Enxertado Aranha você descubra mais sobre ele.\""}
 {"sid": 3169, "pt": "\"Órgão de Enxertado Aranha\""}
-{"sid": 3170, "pt": "\"Quer paz e sossego? Enxerte Camuflagem Natural, pare de se mexer e simplesmente desapareça. Lembre-se: o que os olhos não veem!\""}
+{"sid": 3170, "pt": "\"Quer paz e sossego? Enxerte Camuflagem Natural, pare de se mexer e simplesmente desapareça. Lembre-se: o que os olhos não veem, o coração não sente!\""}
 {"sid": 3171, "pt": "\"Quando PARADO, você fica INVISÍVEL.\""}
 {"sid": 3172, "pt": "\"Camuflagem Natural \""}
 {"sid": 3173, "pt": "\"A Indústrias Ryan apresenta o que há de mais novo em genética de dissuasão de guerra. Descarga Estática faz de você uma bobina de Tesla ambulante, eletrocutando tudo e todos tolos o bastante para atacá-lo. Sinta-se seguro, fique seguro com Descarga Estática.\""}
@@ -505,9 +505,9 @@
 {"sid": 3177, "pt": "\"Napalm para o lança-químicos.\\n\\nNapalm é especialmente eficaz contra alvos vulneráveis a fogo e incendeia as coisas se aplicado continuamente.\""}
 {"sid": 3178, "pt": "\"Nitrogênio líquido para o lança-químicos.\\n\\nNitrogênio líquido é especialmente eficaz contra alvos vulneráveis a frio e congela criaturas se aplicado continuamente.\""}
 {"sid": 3179, "pt": "\"Saúde já está cheia\""}
-{"sid": 3180, "pt": "\"EVA já está cheio\""}
+{"sid": 3180, "pt": "\"EVA já está cheia\""}
 {"sid": 3181, "pt": "\"Saúde totalmente restaurada\""}
-{"sid": 3182, "pt": "\"EVA totalmente restaurado\""}
+{"sid": 3182, "pt": "\"EVA totalmente restaurada\""}
 {"sid": 3183, "pt": "\"Criador Eficiente: 50% menos componentes necessários\""}
 {"sid": 3184, "pt": "\"Criador Prolífico: itens criados dobrados\""}
 {"sid": 3185, "pt": "\"RESULTADO DO HACK BEM-SUCEDIDO:  invenções exigem menos componentes.\""}
@@ -569,7 +569,7 @@
 {"sid": 3241, "pt": "\"Centro\""}
 {"sid": 3242, "pt": "\"Tamanho\""}
 {"sid": 3243, "pt": "\"BÔNUS\""}
-{"sid": 3244, "pt": "\"Faixa\""}
+{"sid": 3244, "pt": "\"Categoria\""}
 {"sid": 3245, "pt": "\"VÁRIOS ALVOS\""}
 {"sid": 3246, "pt": "\"Nota\""}
 {"sid": 3247, "pt": "\"Pontos\""}
@@ -594,7 +594,7 @@
 {"sid": 3266, "pt": "\"Campo Congelante \""}
 {"sid": 3267, "pt": "\"Caixa de fusíveis\""}
 {"sid": 3268, "pt": "\"TROCAR FUSÍVEL\""}
-{"sid": 3269, "pt": "\"Com Delícia do Hacker, seu corpo converte a corrente alterada de uma máquina hackeada em um poderoso agente de cura. Hackeie e se cure!\""}
+{"sid": 3269, "pt": "\"Com Delícia do Hacker, seu corpo converte a corrente alterada de uma máquina hackeada em um poderoso agente de cura. Hackeou, sarou!\""}
 {"sid": 3270, "pt": "\"Toda vez que você HACKEIA algo, ganha um pouco de SAÚDE e EVA.\""}
 {"sid": 3271, "pt": "\"Delícia do Hacker\""}
 {"sid": 3272, "pt": "\"Granadas de fragmentação para o lança-granadas.\\n\\nEssas granadas básicas causam dano enorme e têm raio de explosão considerável.\""}
@@ -606,7 +606,7 @@
 {"sid": 3278, "pt": "\"1 espaço de ALARME e 1 de SOBRECARGA a menos ao HACKEAR.\""}
 {"sid": 3279, "pt": "\"Especialista em Hackeamento\""}
 {"sid": 3280, "pt": "\"Saúde já está cheia.\""}
-{"sid": 3281, "pt": "\"Quebrado\""}
+{"sid": 3281, "pt": "\"Quebrada\""}
 {"sid": 3282, "pt": "\"RESULTADO DO HACK BEM-SUCEDIDO:  custo reduzido, e inimigos que o usarem sofrerão dano.\""}
 {"sid": 3283, "pt": "\"Estação de Saúde\""}
 {"sid": 3284, "pt": "\"Aumenta sua Saúde máxima\""}
@@ -614,7 +614,7 @@
 {"sid": 3286, "pt": "\"Nutrição Extra reforça a capacidade natural do corpo de transformar comida em vitalidade renovada.\""}
 {"sid": 3287, "pt": "\"Você ganha um pouco mais de SAÚDE com PETISCOS e BANDAGENS.\""}
 {"sid": 3288, "pt": "\"Nutrição Extra\""}
-{"sid": 3289, "pt": "\"Não seja pego sem esta poderosa ferramenta de autodefesa à mão. Dê aos inimigos o ombro frio com Rajada Invernal!\""}
+{"sid": 3289, "pt": "\"Não seja pego sem esta poderosa ferramenta de autodefesa à mão. Dê um gelo nos inimigos com Rajada Invernal!\""}
 {"sid": 3290, "pt": "\"Congele seus inimigos no lugar. Estilhace-os em mil pedaços! O que não há de gostar?\""}
 {"sid": 3291, "pt": "\"Incineração: quando algo tem que pegar fogo sem falta, não espere -- Incinerar!\""}
 {"sid": 3292, "pt": "\"Põe objetos e criaturas EM CHAMAS.  Use várias vezes para aumentar a dor! Para maiores de 12 anos.\""}
@@ -626,7 +626,7 @@
 {"sid": 3298, "pt": "\"Você não pode carregar mais do item: %s.\""}
 {"sid": 3299, "pt": "\"Descrição do item ainda não configurada em Inventory.ini para este item\""}
 {"sid": 3300, "pt": "\"O campo 'FriendlyName' precisa ser configurado em Inventory.ini para este item\""}
-{"sid": 3301, "pt": "\"No ambiente automatizado de hoje, você pode enfrentar hostis que não são de carne e osso. Destruidor de Máquinas dá a vantagem que você procurava contra antagonistas de metal.\""}
+{"sid": 3301, "pt": "\"No ambiente automatizado de hoje, você pode enfrentar inimigos que não são de carne e osso. Destruidor de Máquinas dá a vantagem que você procurava contra antagonistas de metal.\""}
 {"sid": 3302, "pt": "\"Aumenta o DANO que você causa a CÂMERAS, BOTS e TORRETAS.\""}
 {"sid": 3303, "pt": "\"Destruidor de Máquinas\""}
 {"sid": 3304, "pt": "\"Item inventável: 2 querosenes, 3 estojos de cartucho, 1 tubo de latão\\n\\nMunição perfurante calibre .45 para a metralhadora.\\n\\nEssas balas são especialmente eficazes contra alvos de metal ou blindados, como torretas, bots de segurança e Paizões.\""}
@@ -677,7 +677,7 @@
 {"sid": 3349, "pt": "\"ATIVAR\""}
 {"sid": 3350, "pt": "\"Chegou ao destino do objetivo.\""}
 {"sid": 3351, "pt": "\"Não há informação de local para este objetivo.\""}
-{"sid": 3352, "pt": "\"O local deste objetivo está em outro nível.\""}
+{"sid": 3352, "pt": "\"O local deste objetivo está em outra fase.\""}
 {"sid": 3353, "pt": "\"Seus ESPAÇOS acabaram e você terá de substituir um PLASMÍDEO.\\n\\nPode comprar mais espaços em um JARDIM DAS COLETORAS.\\n\\nPlasmídeos substituídos podem ser equipados de novo em um BANCO GENÉTICO.\""}
 {"sid": 3354, "pt": "\"Você pegou seu primeiro TÔNICO FÍSICO!\\n\\nTônicos físicos deixam você mais forte ou poderoso. São equipados separadamente de plasmídeos e outros tipos de tônicos.\""}
 {"sid": 3355, "pt": "\"Você pegou seu primeiro TÔNICO DE ENGENHARIA!\\n\\nTônicos de engenharia melhoram seu hackeamento e uso de máquinas. São equipados separadamente de plasmídeos e outros tipos de tônicos.\""}
@@ -697,13 +697,13 @@
 {"sid": 3369, "pt": "\"A máquina SOBRECARREGOU.\""}
 {"sid": 3370, "pt": "\"A máquina entrou em curto-circuito.\""}
 {"sid": 3371, "pt": "\" Bots soltos porque o alarme de segurança foi ativado.\""}
-{"sid": 3372, "pt": "\"Nenhum hack tentado.\""}
+{"sid": 3372, "pt": "\"Nenhuma tentativa de hack.\""}
 {"sid": 3373, "pt": "\"Hack bem-sucedido!\""}
 {"sid": 3374, "pt": "\"Sua velocidade é BioShockante! MUDE MEU TEXTO em ShockPawn.ini\""}
 {"sid": 3375, "pt": "\"Uma irmãzinha corre mais que você! MUDE MEU TEXTO em ShockPawn.ini\""}
 {"sid": 3376, "pt": "\"Nenhum alvo à vista. Foto não tirada.\""}
 {"sid": 3377, "pt": "\"Alvo quase fora do quadro. Foto não tirada.\""}
-{"sid": 3378, "pt": "\"O alvo é amigável. Foto não tirada.\""}
+{"sid": 3378, "pt": "\"O alvo é aliado. Foto não tirada.\""}
 {"sid": 3379, "pt": "\"Pontuação baixa demais. Foto não tirada.\""}
 {"sid": 3380, "pt": "\"Pesquisa do alvo concluída. Foto não tirada\""}
 {"sid": 3381, "pt": "FriendlyName=\"Enxertado Brutamontes\""}
@@ -772,18 +772,18 @@
 {"sid": 3444, "pt": "Text=\"CÂMERA DE SEGURANÇA, bônus de pesquisa:\\n\\nDano aumentado ++\",ExtendedText=\"Security Camera ExtendedText for Level 3\""}
 {"sid": 3445, "pt": "Text=\"CÂMERA DE SEGURANÇA, bônus de pesquisa:\\n\\nVelocidade do fluxo reduzida ao hackear qualquer Câmera de Segurança\",ExtendedText=\"Security Camera ExtendedText for Level 4\""}
 {"sid": 3446, "pt": "Text=\"CÂMERA DE SEGURANÇA, bônus de pesquisa:\\n\\nDano aumentado +++\",ExtendedText=\"Security Camera ExtendedText for Level 5\""}
-{"sid": 3447, "pt": "FriendlyName=\"Contusão\""}
+{"sid": 3447, "pt": "FriendlyName=\"Contundente\""}
 {"sid": 3448, "pt": "FriendlyName=\"Calor\""}
 {"sid": 3449, "pt": "FriendlyName=\"Frio\""}
 {"sid": 3450, "pt": "FriendlyName=\"Elétrico\""}
 {"sid": 3451, "pt": "\"Resistência a: \""}
 {"sid": 3452, "pt": "\"Informação de fraqueza do inimigo obtida.\\nVulnerável a: \""}
-{"sid": 3453, "pt": "\"SALVAR\""}
-{"sid": 3454, "pt": "\"Procurar de novo\""}
+{"sid": 3453, "pt": "\"RESGATAR\""}
+{"sid": 3454, "pt": "\"Revistar de novo\""}
 {"sid": 3455, "pt": "\"O QUE É ISSO?\""}
 {"sid": 3456, "pt": "\"<Mapping=ShowContextHelp> O QUE É ISSO?\""}
 {"sid": 3457, "pt": "\"HACKEAR\""}
-{"sid": 3458, "pt": "\"Salvar\""}
+{"sid": 3458, "pt": "\"Resgatar\""}
 {"sid": 3459, "pt": "\"Que som é mais agourento que um alarme de segurança tagarela? Com Alarmes Curtos enxertado, sua assinatura eletromagnética pessoal se altera para interagir de modo único com os sensores de alarme, encurtando o tempo até você ficar livre.\""}
 {"sid": 3460, "pt": "\"Reduz a DURAÇÃO dos ALARMES de câmeras.\""}
 {"sid": 3461, "pt": "\"Alarmes Curtos\""}
@@ -811,28 +811,28 @@
 {"sid": 4481, "pt": "\"Pegue coisas grandes com a mente. Arremesse nos inimigos. O que mais precisa saber?\""}
 {"sid": 4482, "pt": "\"PUXA um objeto até você e o ARREMESSA (até granadas inimigas!).\\nTambém serve para segurar objetos como ESCUDO ou pegar objetos FORA DE ALCANCE.\""}
 {"sid": 4483, "pt": "\"Telecinesia\""}
-{"sid": 4484, "pt": "\"Enxertar Catador é como ter um sexto sentido. Você vai notar coisas que perderia e achar o que deixaria para trás. Com Catador, jura que tem visão de raios X!\""}
-{"sid": 4485, "pt": "\"Ao PROCURAR em recipientes ou cadáveres, você pode procurar de novo para obter SAQUE DIFERENTE.\""}
+{"sid": 4484, "pt": "\"Enxertar Catador é como ter um sexto sentido. Você vai notar coisas que perderia e achar o que deixaria para trás. Com Catador, você vai jurar que tem visão de raios X!\""}
+{"sid": 4485, "pt": "\"Ao REVISTAR recipientes ou cadáveres, você pode revistar de novo para obter SAQUE DIFERENTE.\""}
 {"sid": 4486, "pt": "\"Catador\""}
-{"sid": 4487, "pt": "Text=\"Use <img src=Button_LS> para ANDAR.\",TextPC=\"Aperte <Mapping=MoveForward>, <Mapping=MoveBackward>, <Mapping=StrafeLeft> e <Mapping=StrafeRight>  para ANDAR.\""}
-{"sid": 4488, "pt": "Text=\"Clique <img src=Button_LS> para AGACHAR.\",TextPC=\"Aperte <Mapping=Duck> para AGACHAR\""}
-{"sid": 4489, "pt": "Text=\"Clique <img src=Button_LS> para LEVANTAR.\",TextPC=\"Aperte <Mapping=Duck> para LEVANTAR.\""}
-{"sid": 4490, "pt": "Text=\"Aperte <img src=Button_Y> para PULAR.\",TextPC=\"Aperte <Mapping=Jump> para PULAR.\""}
+{"sid": 4487, "pt": "Text=\"Use <img src=Button_LS> para ANDAR.\",TextPC=\"Pressione <Mapping=MoveForward>, <Mapping=MoveBackward>, <Mapping=StrafeLeft> e <Mapping=StrafeRight>  para ANDAR.\""}
+{"sid": 4488, "pt": "Text=\"Clique <img src=Button_LS> para se AGACHAR.\",TextPC=\"Pressione <Mapping=Duck> para se AGACHAR\""}
+{"sid": 4489, "pt": "Text=\"Clique <img src=Button_LS> para se LEVANTAR.\",TextPC=\"Pressione <Mapping=Duck> para se LEVANTAR.\""}
+{"sid": 4490, "pt": "Text=\"Pressione <img src=Button_Y> para PULAR.\",TextPC=\"Pressione <Mapping=Jump> para PULAR.\""}
 {"sid": 4491, "pt": "Text=\"Use <img src=Button_RS> para OLHAR ao redor.\",TextPC=\"Use o MOUSE para OLHAR ao redor.\""}
-{"sid": 4492, "pt": "Text=\"Clique <img src=Button_LS> para AGACHAR e rastejar por passagens estreitas.\",TextPC=\"Aperte <Mapping=Duck> para AGACHAR e rastejar por passagens estreitas.\""}
+{"sid": 4492, "pt": "Text=\"Clique <img src=Button_LS> para se AGACHAR e rastejar por passagens estreitas.\",TextPC=\"Pressione <Mapping=Duck> para se AGACHAR e rastejar por passagens estreitas.\""}
 {"sid": 4493, "pt": "Text=\"Esconda-se da CÂMERA DE SEGURANÇA!\""}
 {"sid": 4494, "pt": "Text=\"Você se escondeu da CÂMERA DE SEGURANÇA.\""}
 {"sid": 4495, "pt": "Text=\"ALARME ativado!\""}
 {"sid": 4496, "pt": "Text=\"Cancele o alarme em uma MÁQUINA DE DESLIGAMENTO DE BOTS.\""}
-{"sid": 4497, "pt": "Text=\"Puxe <img src=Button_RT> para golpear com a CHAVE INGLESA.\",TextPC=\"Aperte <Mapping=Fire> para golpear com a CHAVE INGLESA.\""}
-{"sid": 4498, "pt": "Text=\"Aperte <img src=Button_RB> para a PRÓXIMA ARMA.\",TextPC=\"Use <Mapping=NextWeaponOrPlasmid> para selecionar a PRÓXIMA ARMA.\""}
-{"sid": 4499, "pt": "Text=\"Segure <img src=Button_RB> para ESCOLHER ARMA no menu.\",TextPC=\"Aperte <Mapping=LaunchPCWeaponSelection> para ESCOLHER ARMA no menu.\""}
-{"sid": 4500, "pt": "Text=\"Aperte <img src=Button_X> para CARREGAR a arma.\",TextPC=\"Aperte <Mapping=Reload> para CARREGAR a arma.\""}
+{"sid": 4497, "pt": "Text=\"Puxe <img src=Button_RT> para golpear com a CHAVE INGLESA.\",TextPC=\"Pressione <Mapping=Fire> para golpear com a CHAVE INGLESA.\""}
+{"sid": 4498, "pt": "Text=\"Pressione <img src=Button_RB> para a PRÓXIMA ARMA.\",TextPC=\"Use <Mapping=NextWeaponOrPlasmid> para selecionar a PRÓXIMA ARMA.\""}
+{"sid": 4499, "pt": "Text=\"Segure <img src=Button_RB> para ESCOLHER ARMA no menu.\",TextPC=\"Pressione <Mapping=LaunchPCWeaponSelection> para ESCOLHER ARMA no menu.\""}
+{"sid": 4500, "pt": "Text=\"Pressione <img src=Button_X> para CARREGAR a arma.\",TextPC=\"Pressione <Mapping=Reload> para CARREGAR a arma.\""}
 {"sid": 4501, "pt": "Text=\"Use <img src=Button_DPad> para TROCAR MUNIÇÃO no MODO ARMA.\",TextPC=\"Use <Mapping=AmmoSelectionUp> e <Mapping=AmmoSelectionDown> para TROCAR MUNIÇÃO no MODO ARMA.\""}
-{"sid": 4502, "pt": "Text=\"Clique <img src=Button_RS> para dar ZOOM.\",TextPC=\"Aperte <Mapping=ZoomCycle> para dar ZOOM.\""}
-{"sid": 4503, "pt": "Text=\"Clique <img src=Button_RS> para SAIR DO ZOOM.\",TextPC=\"Aperte <Mapping=ZoomCycle> para SAIR DO ZOOM.\""}
-{"sid": 4504, "pt": "Text=\"Aperte <img src=Button_RB> para EQUIPAR ARMA.\",TextPC=\"Aperte <Mapping=SwitchWeaponsOrPlasmids> para EQUIPAR ARMA.\""}
-{"sid": 4505, "pt": "Text=\"SEM MUNIÇÃO (aperte <img src=Button_RB> para a PRÓXIMA ARMA)\",TextPC=\"SEM MUNIÇÃO (use <Mapping=NextWeaponOrPlasmid> para selecionar a PRÓXIMA ARMA)\""}
+{"sid": 4502, "pt": "Text=\"Clique <img src=Button_RS> para dar ZOOM.\",TextPC=\"Pressione <Mapping=ZoomCycle> para dar ZOOM.\""}
+{"sid": 4503, "pt": "Text=\"Clique <img src=Button_RS> para SAIR DO ZOOM.\",TextPC=\"Pressione <Mapping=ZoomCycle> para SAIR DO ZOOM.\""}
+{"sid": 4504, "pt": "Text=\"Pressione <img src=Button_RB> para EQUIPAR ARMA.\",TextPC=\"Pressione <Mapping=SwitchWeaponsOrPlasmids> para EQUIPAR ARMA.\""}
+{"sid": 4505, "pt": "Text=\"SEM MUNIÇÃO (pressione <img src=Button_RB> para a PRÓXIMA ARMA)\",TextPC=\"SEM MUNIÇÃO (use <Mapping=NextWeaponOrPlasmid> para selecionar a PRÓXIMA ARMA)\""}
 {"sid": 4506, "pt": "Text=\"\\n\\nVocê pegou MUNIÇÃO ESPECIAL!\\n\\nAperte <img src=Button_DPad> para TROCAR o tipo de MUNIÇÃO.\\n\\nEscolha a munição certa para cada inimigo!\",TextPC=\"\\n\\nVocê pegou MUNIÇÃO ESPECIAL!\\n\\nUse <Mapping=AmmoSelectionUp> e <Mapping=AmmoSelectionDown> para TROCAR o tipo de MUNIÇÃO.\\n\\nEscolha a munição certa para cada inimigo!\""}
 {"sid": 4507, "pt": "Text=\"Esta GRANADA só pode ser disparada de um LANÇA-GRANADAS.\""}
 {"sid": 4508, "pt": "Text=\"Use munição perfurante de pistola contra alvos blindados.\""}
@@ -849,43 +849,43 @@
 {"sid": 4519, "pt": "Text=\"Use munição perfurante de metralhadora contra alvos blindados.\""}
 {"sid": 4520, "pt": "Text=\"O raio ELÉTRICO ATORDOA mas NÃO CAUSA DANO.\""}
 {"sid": 4521, "pt": "Text=\"Acerte a ÁGUA com o raio ELÉTRICO para FRITAR quem estiver nela!\""}
-{"sid": 4522, "pt": "Text=\"Equipe e dispare a arma (segure <img src=Button_RT>) para matar um inimigo ATORDOADO.\",TextPC=\"Equipe e dispare a arma (aperte <Mapping=Fire>) para matar um inimigo ATORDOADO.\""}
+{"sid": 4522, "pt": "Text=\"Equipe e dispare a arma (segure <img src=Button_RT>) para matar um inimigo ATORDOADO.\",TextPC=\"Equipe e dispare a arma (pressione <Mapping=Fire>) para matar um inimigo ATORDOADO.\""}
 {"sid": 4523, "pt": "Text=\"ESTILHACE inimigos RÁPIDO antes que DESCONGELEM.\""}
 {"sid": 4524, "pt": "Text=\"Alvo já CONGELADO.\""}
 {"sid": 4525, "pt": "Text=\"Inimigos CONGELADOS morrem fácil, mas SE ESTILHAÇAM e não deixam saque.\""}
 {"sid": 4526, "pt": "Text=\"Alvo já EM CHAMAS.\""}
 {"sid": 4527, "pt": "Text=\"NÃO enfureça inimigos ISOLADOS.\""}
 {"sid": 4528, "pt": "Text=\"Alvo já ENFURECIDO.\""}
-{"sid": 4529, "pt": "Text=\"Aperte <img src=Button_RB> para equipar uma ARMA.\",TextPC=\"Aperte <Mapping=SwitchWeaponsOrPlasmids> para equipar uma ARMA.\""}
-{"sid": 4530, "pt": "Text=\"Puxe <img src=Button_RT> para matar o inimigo ATORDOADO.\",TextPC=\"Aperte <Mapping=Fire> para matar o inimigo ATORDOADO.\""}
-{"sid": 4531, "pt": "Text=\"Puxe <img src=Button_LT> para ATORDOAR o inimigo.\",TextPC=\"Aperte <Mapping=Fire> para ATORDOAR o inimigo.\""}
+{"sid": 4529, "pt": "Text=\"Pressione <img src=Button_RB> para equipar uma ARMA.\",TextPC=\"Pressione <Mapping=SwitchWeaponsOrPlasmids> para equipar uma ARMA.\""}
+{"sid": 4530, "pt": "Text=\"Puxe <img src=Button_RT> para matar o inimigo ATORDOADO.\",TextPC=\"Pressione <Mapping=Fire> para matar o inimigo ATORDOADO.\""}
+{"sid": 4531, "pt": "Text=\"Puxe <img src=Button_LT> para ATORDOAR o inimigo.\",TextPC=\"Pressione <Mapping=Fire> para ATORDOAR o inimigo.\""}
 {"sid": 4532, "pt": "Text=\"Se seus plasmídeos perdem eficácia contra inimigos mais duros,\\nache as versões melhoradas deles.\""}
-{"sid": 4533, "pt": "Text=\"Segure <img src=Button_LB> para ESCOLHER PLASMÍDEO no menu.\",TextPC=\"Aperte <Mapping=LaunchPCWeaponSelection> para ESCOLHER PLASMÍDEO no menu.\""}
-{"sid": 4534, "pt": "Text=\"Puxe <img src=Button_LT> para usar o PLASMÍDEO.\",TextPC=\"Aperte <Mapping=Fire> para usar o PLASMÍDEO.\""}
-{"sid": 4535, "pt": "Text=\"Aperte <img src=Button_LB> para EQUIPAR PLASMÍDEO.\",TextPC=\"Aperte <Mapping=SwitchWeaponsOrPlasmids> para EQUIPAR PLASMÍDEO.\""}
-{"sid": 4536, "pt": "Text=\"Aperte <img src=Button_LB> para o PRÓXIMO PLASMÍDEO.\",TextPC=\"Use <Mapping=NextWeaponOrPlasmid> para selecionar o PRÓXIMO PLASMÍDEO.\""}
+{"sid": 4533, "pt": "Text=\"Segure <img src=Button_LB> para ESCOLHER PLASMÍDEO no menu.\",TextPC=\"Pressione <Mapping=LaunchPCWeaponSelection> para ESCOLHER PLASMÍDEO no menu.\""}
+{"sid": 4534, "pt": "Text=\"Puxe <img src=Button_LT> para usar o PLASMÍDEO.\",TextPC=\"Pressione <Mapping=Fire> para usar o PLASMÍDEO.\""}
+{"sid": 4535, "pt": "Text=\"Pressione <img src=Button_LB> para EQUIPAR PLASMÍDEO.\",TextPC=\"Pressione <Mapping=SwitchWeaponsOrPlasmids> para EQUIPAR PLASMÍDEO.\""}
+{"sid": 4536, "pt": "Text=\"Pressione <img src=Button_LB> para o PRÓXIMO PLASMÍDEO.\",TextPC=\"Use <Mapping=NextWeaponOrPlasmid> para selecionar o PRÓXIMO PLASMÍDEO.\""}
 {"sid": 4537, "pt": "Text=\"NENHUM PLASMÍDEO para equipar.\""}
-{"sid": 4538, "pt": "Text=\"\\n\\nSegure <img src=Button_LT> para AGARRAR objetos.\\n\\nSolte <img src=Button_LT> para ARREMESSAR ou aperte <img src=Button_X> para LARGAR.\\n\\nSegure <img src=Button_LT> para PEGAR granadas ou bolas de tênis.\",TextPC=\"\\n\\nSegure <Mapping=Fire> para AGARRAR objetos.\\n\\nSolte <Mapping=Fire>\\npara ARREMESSAR ou aperte <Mapping=Hack> para LARGAR.\\n\\nSegure <Mapping=Fire> para PEGAR granadas ou bolas de tênis.\""}
+{"sid": 4538, "pt": "Text=\"\\n\\nSegure <img src=Button_LT> para AGARRAR objetos.\\n\\nSolte <img src=Button_LT> para ARREMESSAR ou pressione <img src=Button_X> para LARGAR.\\n\\nSegure <img src=Button_LT> para PEGAR granadas ou bolas de tênis.\",TextPC=\"\\n\\nSegure <Mapping=Fire> para AGARRAR objetos.\\n\\nSolte <Mapping=Fire>\\npara ARREMESSAR ou pressione <Mapping=Hack> para LARGAR.\\n\\nSegure <Mapping=Fire> para PEGAR granadas ou bolas de tênis.\""}
 {"sid": 4539, "pt": "Text=\"Segure <img src=Button_LT> para MARCAR sua posição.\\n\\nAperte <img src=Button_LT> para VOLTAR a ela.\",TextPC=\"Segure <Mapping=Fire> para MARCAR sua posição.\\n\\nAperte <Mapping=Fire> para VOLTAR a ela.\""}
 {"sid": 4540, "pt": "Text=\"AVISO: você tem ESPAÇOS de tônico genético VAZIOS.\""}
 {"sid": 4541, "pt": "Text=\"AVISO: Você tem um ESPAÇO VAZIO onde poderia pôr\\num PLASMÍDEO ou TÔNICO GENÉTICO.\""}
 {"sid": 4542, "pt": "Text=\"O inimigo já está marcado com ALVO DA SEGURANÇA.\""}
 {"sid": 4543, "pt": "Text=\"Este Paizão já é seu amigo.\""}
 {"sid": 4544, "pt": "Text=\"Fazer amizade só funciona com Paizão.\""}
-{"sid": 4545, "pt": "Text=\"Você pegou um kit de PRIMEIROS SOCORROS. Quando ferido, aperte <img src=Button_B> para usá-lo e se CURAR.\",TextPC=\"Você pegou um kit de PRIMEIROS SOCORROS. Quando ferido, aperte <Mapping=MedHypo> para usá-lo e se CURAR.\""}
-{"sid": 4546, "pt": "Text=\"Aperte <img src=Button_B> para usar PRIMEIROS SOCORROS.\",TextPC=\"Aperte <Mapping=MedHypo> para usar PRIMEIROS SOCORROS.\""}
+{"sid": 4545, "pt": "Text=\"Você pegou um kit de PRIMEIROS SOCORROS. Quando ferido, pressione <img src=Button_B> para usá-lo e se CURAR.\",TextPC=\"Você pegou um kit de PRIMEIROS SOCORROS. Quando ferido, pressione <Mapping=MedHypo> para usá-lo e se CURAR.\""}
+{"sid": 4546, "pt": "Text=\"Pressione <img src=Button_B> para usar PRIMEIROS SOCORROS.\",TextPC=\"Pressione <Mapping=MedHypo> para usar PRIMEIROS SOCORROS.\""}
 {"sid": 4547, "pt": "Text=\"Você está FERIDO! Ache um kit de PRIMEIROS SOCORROS.\""}
 {"sid": 4548, "pt": "Text=\"Você está FERIDO! Ache uma ESTAÇÃO DE SAÚDE.\""}
-{"sid": 4549, "pt": "Text=\"Sem EVA. Aperte <img src=Button_RB> para EQUIPAR ARMA.\",TextPC=\"Sem EVA. Aperte <Mapping=SwitchWeaponsOrPlasmids> para EQUIPAR ARMA.\""}
-{"sid": 4550, "pt": "Text=\"SAÚDE PERDIDA mas EVA GANHA ao fumar.\""}
+{"sid": 4549, "pt": "Text=\"Sem EVA. Pressione <img src=Button_RB> para EQUIPAR ARMA.\",TextPC=\"Sem EVA. Pressione <Mapping=SwitchWeaponsOrPlasmids> para EQUIPAR ARMA.\""}
+{"sid": 4550, "pt": "Text=\"SAÚDE PERDIDA, mas EVA GANHA ao fumar.\""}
 {"sid": 4551, "pt": "Text=\"SAÚDE GANHA com o bolo.\""}
 {"sid": 4552, "pt": "Text=\"SAÚDE GANHA com as batatinhas.\""}
-{"sid": 4553, "pt": "Text=\"SAÚDE GANHA mas EVA PERDIDO ao beber.\""}
-{"sid": 4554, "pt": "Text=\"EVA GANHO com o café.\""}
-{"sid": 4555, "pt": "Text=\"SAÚDE e EVA GANHOS com Pep Bar.\""}
+{"sid": 4553, "pt": "Text=\"SAÚDE GANHA, mas EVA PERDIDA ao beber.\""}
+{"sid": 4554, "pt": "Text=\"EVA GANHA com o café.\""}
+{"sid": 4555, "pt": "Text=\"SAÚDE e EVA GANHAS com Pep Bar.\""}
 {"sid": 4556, "pt": "Text=\"SAÚDE GANHA com as bandagens.\""}
-{"sid": 4557, "pt": "Text=\"PROCURE saque em recipientes.\""}
-{"sid": 4558, "pt": "Text=\"PROCURE saque em cadáveres.\""}
+{"sid": 4557, "pt": "Text=\"REVISTE recipientes em busca de SAQUE.\""}
+{"sid": 4558, "pt": "Text=\"REVISTE cadáveres em busca de SAQUE.\""}
 {"sid": 4559, "pt": "Text=\"Você pegou uma FERRAMENTA DE HACK AUTOMÁTICO. Use para HACKEAR DE GRAÇA!\""}
 {"sid": 4560, "pt": "Text=\"Gaste seu DINHEIRO numa estação de VENDA.\""}
-{"sid": 4561, "pt": "Text=\"Você está com pouca saúde mas rico.\\nCompre PRIMEIROS SOCORROS numa estação de VENDA.\""}
+{"sid": 4561, "pt": "Text=\"Você está com pouca saúde, mas rico.\\nCompre PRIMEIROS SOCORROS numa estação de VENDA.\""}

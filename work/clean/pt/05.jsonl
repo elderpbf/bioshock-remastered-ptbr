@@ -146,7 +146,7 @@
 {"sid": 1036, "pt": "O 'Eu' da equipe"}
 {"sid": 1037, "pt": "Uma virada chocante"}
 {"sid": 1038, "pt": "Conteúdo baixável"}
-{"sid": 1039, "pt": "Sem armas nem plasmídeos que causem dano, ache um jeito de derrotar o Paizão e salvar a Irmãzinha."}
+{"sid": 1039, "pt": "Sem armas nem plasmídeos que causem dano, ache um jeito de derrotar o Paizão e resgatar a Irmãzinha."}
 {"sid": 1040, "pt": "Salve uma Irmãzinha presa no alto de uma roda-gigante com defeito."}
 {"sid": 1041, "pt": "Para salvar a Irmãzinha, escolha entre diversas ferramentas, armas e estratégias em arenas de combate."}
 {"sid": 1042, "pt": "Atenção: embora seja um produto BioShock, ele NÃO pretende estender a história de BioShock nem se ligar aos eventos do jogo principal. É um produto à parte, para ser aproveitado por seus próprios méritos. Recomendamos jogar BioShock primeiro, para se familiarizar com a interface e os sistemas do jogo.\\r\\rEstes desafios exigem uma mistura de quebra-cabeças, exploração, combate e experimentação. Cada um oferece uma experiência diferente. Esperamos que goste!\\r\\r- A equipe das Salas de Desafio de BioShock\\r\\r\\r"}
@@ -166,7 +166,7 @@
 {"sid": 1056, "pt": "Sair para o Windows?\\r\\r"}
 {"sid": 1057, "pt": "Fácil - Você é novato em jogos de tiro"}
 {"sid": 1058, "pt": "Médio - Você já jogou outros jogos de tiro"}
-{"sid": 1059, "pt": "Difícil - Você jogou MUITOS jogos de tiro"}
+{"sid": 1059, "pt": "Difícil - Você já jogou MUITOS jogos de tiro"}
 {"sid": 1060, "pt": "Sobrevivente - Cada bala conta"}
 {"sid": 1061, "pt": "Escolha a dificuldade"}
 {"sid": 1062, "pt": "BIOSHOCK"}
@@ -524,8 +524,8 @@
 {"sid": 1414, "pt": "Tônicos físicos deixam você mais forte e poderoso.\\r\\rClique em <img src=Key_LeftMouse> para ver os que você tem equipados."}
 {"sid": 1415, "pt": "Tônicos de engenharia melhoram seu jeito com máquinas.\\r\\rPressione <img src=Button_A> para ver os que você tem equipados."}
 {"sid": 1416, "pt": "Tônicos de engenharia melhoram seu jeito com máquinas.\\r\\rClique em <img src=Key_LeftMouse> para ver os que você tem equipados."}
-{"sid": 1417, "pt": "Tônicos de combate melhoram sua capacidade de causar e resistir a dano.\\r\\rPressione <img src=Button_A> para ver os que você tem equipados."}
-{"sid": 1418, "pt": "Tônicos de combate melhoram sua capacidade de causar e resistir a dano.\\r\\rClique em <img src=Key_LeftMouse> para ver os que você tem equipados."}
+{"sid": 1417, "pt": "Tônicos de combate melhoram sua capacidade de causar dano e resistir a ele.\\r\\rPressione <img src=Button_A> para ver os que você tem equipados."}
+{"sid": 1418, "pt": "Tônicos de combate melhoram sua capacidade de causar dano e resistir a ele.\\r\\rClique em <img src=Key_LeftMouse> para ver os que você tem equipados."}
 {"sid": 1419, "pt": "Estes são seus plasmídeos instalados. \\r\\rPressione <img src=Button_A> para abrir seu Banco Genético e fazer uma troca."}
 {"sid": 1420, "pt": "Estes são seus plasmídeos instalados. \\r\\rClique em <img src=Key_LeftMouse> para abrir seu Banco Genético e fazer uma troca."}
 {"sid": 1421, "pt": "Estes são seus tônicos físicos instalados.\\r\\rPressione <img src=Button_A> para abrir seu Banco Genético e fazer uma troca."}
@@ -534,7 +534,7 @@
 {"sid": 1424, "pt": "Estes são seus tônicos de engenharia instalados. \\r\\rClique em <img src=Key_LeftMouse> para abrir seu Banco Genético e fazer uma troca."}
 {"sid": 1425, "pt": "Estes são seus tônicos de combate instalados.\\r\\rPressione <img src=Button_A> para abrir seu Banco Genético e fazer uma troca."}
 {"sid": 1426, "pt": "Estes são seus tônicos de combate instalados.\\r\\rClique em <img src=Key_LeftMouse> para abrir seu Banco Genético e fazer uma troca."}
-{"sid": 1427, "pt": "Etapa 1 - Selecionar trilha"}
+{"sid": 1427, "pt": "Etapa 1 - Selecionar categoria"}
 {"sid": 1428, "pt": "Etapa 2 - Selecionar espaço"}
 {"sid": 1429, "pt": "Etapa 3 - Substituir"}
 {"sid": 1430, "pt": "Nenhum plasmídeo para usar no novo espaço"}
@@ -685,7 +685,7 @@
 {"sid": 1575, "pt": "\"(Conteúdo baixado)\""}
 {"sid": 1576, "pt": "(\"\\nAtenção: embora seja um produto BioShock, ele NÃO pretende estender a história de BioShock nem se ligar aos eventos do jogo principal.  É um produto à parte, para ser aproveitado por seus próprios méritos.  Recomendamos jogar BioShock primeiro, para se familiarizar com a interface e os sistemas do jogo. \",\"\\nEstes desafios exigem uma mistura de quebra-cabeças, exploração, combate e experimentação, e cada um oferece uma experiência diferente.  Esperamos que goste!\",\"\\n- A equipe das Salas de Desafio de BioShock\")"}
 {"sid": 1577, "pt": "\"Tipos de dano\""}
-{"sid": 1578, "pt": "(\"Cada tipo de munição é eficaz contra oponentes diferentes.  Usar a munição certa contra um inimigo o mata mais rápido e deixa você com mais munição no fim da luta.\",\"\\nPor exemplo, balas perfurantes causam mais dano a oponentes de metal, como Câmeras de Segurança e Torretas.  \")"}
+{"sid": 1578, "pt": "(\"Cada tipo de munição é eficaz contra oponentes diferentes.  Usar a munição certa contra um inimigo o mata mais rápido e deixa você com mais munição no fim da luta.\",\"\\nPor exemplo, a munição perfurante causa mais dano a inimigos de metal, como Câmeras de Segurança e Torretas.  \")"}
 {"sid": 1579, "pt": "\"Tônicos genéticos de engenharia\""}
 {"sid": 1580, "pt": "(\"Tônicos de engenharia alteram seus genes para melhorar sua afinidade com sistemas eletrônicos.  Como todo tônico genético, são PASSIVOS: fazem efeito automaticamente quando instalados.\",\"\\nVocê pode aumentar o número de tônicos de engenharia disponíveis comprando espaços de tônico de engenharia em um Jardim das Coletoras, com ADÃO das IRMÃZINHAS.\",\"\\nSe instalar várias versões de um tônico de engenharia, os efeitos se acumulam.\")"}
 {"sid": 1581, "pt": "\"Hipo de EVA\""}
@@ -703,7 +703,7 @@
 {"sid": 1593, "pt": "\"Nitrogênio líquido\""}
 {"sid": 1594, "pt": "(\"Nitrogênio líquido é a munição avançada do lança-químicos.\",\"\\nÉ especialmente eficaz contra alvos vulneráveis ao frio e congela criaturas atingidas continuamente.\")"}
 {"sid": 1595, "pt": "\"Irmãzinha\""}
-{"sid": 1596, "pt": "(\"As Irmãzinhas percorrem Rapture coletando ADÃO de cadáveres.  Depois da coleta, voltam para seus dutos.  \",\"\\nO ADÃO das Irmãzinhas é necessário para melhorar seu personagem, então você terá que salvá-las ou colhê-las.  Infelizmente, isso só é possível depois de eliminar o Paizão delas...\")"}
+{"sid": 1596, "pt": "(\"As Irmãzinhas percorrem Rapture coletando ADÃO de cadáveres.  Depois da coleta, voltam para seus dutos.  \",\"\\nO ADÃO das Irmãzinhas é necessário para melhorar seu personagem, então você terá que resgatá-las ou colhê-las.  Infelizmente, isso só é possível depois de eliminar o Paizão delas...\")"}
 {"sid": 1597, "pt": "\"Gim\""}
 {"sid": 1598, "pt": "(\"Uma garrafa de gim restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
 {"sid": 1599, "pt": "\"Lança-granadas\""}
@@ -712,7 +712,7 @@
 {"sid": 1602, "pt": "\"Enxertado Nitro\""}
 {"sid": 1603, "pt": "(\"Os Enxertados Nitro têm esse nome por causa das granadas que usam em combate.  Alguns usam granadas de fragmentação comuns, outros, granadas incendiárias.\",\"\\n\"Enxertado\" é como se chamam os habitantes de Rapture que perderam a humanidade por usar plasmídeos demais.\")"}
 {"sid": 1604, "pt": "\"Jardim das Coletoras\""}
-{"sid": 1605, "pt": "(\"Um Jardim das Coletoras é onde você gasta seu ADÃO para melhorar seu personagem.\",\"\\nCada Jardim das Coletoras oferece aumentos na sua saúde e EVA máximas, além de espaços extras para instalar plasmídeos e tônicos genéticos.\",\"\\nA maioria dos Jardins das Coletoras também oferece plasmídeos e tônicos específicos.  Alguns são novos, outros são melhorias de poderes que você já tem. \",\"\\nEm cada Jardim das Coletoras, cada item à venda só pode ser comprado uma vez.\")"}
+{"sid": 1605, "pt": "(\"Um Jardim das Coletoras é onde você gasta seu ADÃO para melhorar seu personagem.\",\"\\nCada Jardim das Coletoras oferece aumentos na sua saúde e EVA máximas, além de espaços extras para instalar plasmídeos e tônicos genéticos.\",\"\\nA maioria dos Jardins das Coletoras também oferece plasmídeos e tônicos específicos.  Alguns são novos, outros são aprimoramentos de poderes que você já tem. \",\"\\nEm cada Jardim das Coletoras, cada item à venda só pode ser comprado uma vez.\")"}
 {"sid": 1606, "pt": "\"Sistema de segurança\""}
 {"sid": 1607, "pt": "\"Hackeando a segurança\""}
 {"sid": 1608, "pt": "(\"\\nHackear uma Câmera de Segurança ou uma Torreta faz com que ela trate outras criaturas como intrusas.  Ela deixa de se importar com você.\",\"\\nHackear um Bot de Segurança o torna um aliado, que passa a segui-lo e atacar seus inimigos.\")"}
@@ -751,7 +751,7 @@
 {"sid": 1641, "pt": "(\"Pressione <img src=Button_RT> para atirar.\",\"\\nMunição básica: calibre .38 -- dano perfurante moderado.\",\"\\nMunição avançada: calibre .38 perfurante -- dano perfurante de blindagem moderado.\",\"\\nMunição de invenção: calibre .38 antipessoal -- dano antipessoal moderado.\")"}
 {"sid": 1642, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nMunição básica: calibre .38 -- dano perfurante moderado.\",\"\\nMunição avançada: calibre .38 perfurante -- dano perfurante de blindagem moderado.\",\"\\nMunição de invenção: calibre .38 antipessoal -- dano antipessoal moderado.\")"}
 {"sid": 1643, "pt": "\"Banco Genético\""}
-{"sid": 1644, "pt": "(\"O Banco Genético serve para trocar PLASMÍDEOS e TÔNICOS GENÉTICOS por outros.  Todo PLASMÍDEO ou TÔNICO GENÉTICO coletado até agora estará disponível para troca.  Você também pode usar o Banco Genético só para revisar sua coleção de PLASMÍDEOS e TÔNICOS GENÉTICOS.\",\"\\nHá quatro trilhas: Plasmídeos, Tônicos físicos, Tônicos de engenharia e Tônicos de combate.  Para revisar ou trocar, primeiro escolha a trilha desejada.\",\"\\nDepois, escolha o plasmídeo ou tônico que quer tirar.  Por fim, veja a lista de plasmídeos ou tônicos coletados daquela trilha e escolha o que quer instalar.  Você sempre pode reinstalar o que acabou de tirar, se ainda for o seu favorito.\")"}
+{"sid": 1644, "pt": "(\"O Banco Genético serve para trocar PLASMÍDEOS e TÔNICOS GENÉTICOS por outros.  Todo PLASMÍDEO ou TÔNICO GENÉTICO coletado até agora estará disponível para troca.  Você também pode usar o Banco Genético só para revisar sua coleção de PLASMÍDEOS e TÔNICOS GENÉTICOS.\",\"\\nHá quatro categorias: Plasmídeos, Tônicos físicos, Tônicos de engenharia e Tônicos de combate.  Para revisar ou trocar, primeiro escolha a categoria desejada.\",\"\\nDepois, escolha o plasmídeo ou tônico que quer tirar.  Por fim, veja a lista de plasmídeos ou tônicos coletados daquela categoria e escolha o que quer instalar.  Você sempre pode reinstalar o que acabou de tirar, se ainda for o seu favorito.\")"}
 {"sid": 1645, "pt": "\"Tônicos genéticos desbloqueados!\""}
 {"sid": 1646, "pt": "(\"\\nNOVIDADE DAS INDÚSTRIAS RYAN! \",\"\\nApós concluir os testes clínicos de quatro novas Melhorias Genéticas, as Indústrias Ryan têm o orgulho de anunciar o lançamento geral de seus mais novos produtos: \",\"\\nDestruidor de Máquinas\",\"Especialista em Máquinas de Venda\",\"Estrondo Sônico\",\"Economizador de EVA\",\"\\nProcure nos Jardins das Coletoras perto de você!\")"}
 {"sid": 1647, "pt": "\"Pep Bar\""}
@@ -763,7 +763,7 @@
 {"sid": 1653, "pt": "\"Mina de proximidade\""}
 {"sid": 1654, "pt": "(\"Minas de proximidade são a munição avançada do lança-granadas.\",\"\\nFuncionam como minas terrestres, armadas e prontas até uma vítima desavisada chegar perto demais.\")"}
 {"sid": 1655, "pt": "\"Foguete teleguiado por calor\""}
-{"sid": 1656, "pt": "(\"Foguetes teleguiados por calor são a munição de invenção do lança-granadas.\",\"\\nEsses mísseis teleguiados são a solução perfeita para alvos em movimento e causam estrago devastador até em quinas!\")"}
+{"sid": 1656, "pt": "(\"Foguetes teleguiados por calor são a munição de invenção do lança-granadas.\",\"\\nEsses mísseis teleguiados são a solução perfeita para alvos em movimento e causam estrago devastador até virando esquinas!\")"}
 {"sid": 1657, "pt": "(\"O Rádio é como seu amigo Atlas fala com você dentro de Rapture.\")"}
 {"sid": 1658, "pt": "\"Enxertado Cabeça de Chumbo\""}
 {"sid": 1659, "pt": "(\"Enxertados Cabeça de Chumbo usam pistolas ou submetralhadoras como armas preferidas.  Você os reconhece pelo chumbo voando.\",\"\\n\"Enxertado\" é como se chamam os habitantes de Rapture que perderam a humanidade por usar plasmídeos demais.\")"}
@@ -773,7 +773,7 @@
 {"sid": 1663, "pt": "(\"Pressione <img src=Button_RT> para tirar fotos.\",\"\\nUsada para fotografar as várias criaturas de Rapture.\",\"\\nTirar fotos suficientes dá vários bônus contra o tipo de criatura fotografada.\",\"\\nA Câmera de Pesquisa precisa de filme, assim como as armas precisam de munição.\")"}
 {"sid": 1664, "pt": "(\"Pressione <Mapping=Fire> para tirar fotos.\",\"\\nUsada para fotografar as várias criaturas de Rapture.\",\"\\nTirar fotos suficientes dá vários bônus contra o tipo de criatura fotografada.\",\"\\nA Câmera de Pesquisa precisa de filme, assim como as armas precisam de munição.\")"}
 {"sid": 1665, "pt": "\"Câmara Vital\""}
-{"sid": 1666, "pt": "(\"Se você for morto pelos hostis habitantes de Rapture, será revivido vivo e inteiro na última Câmara Vital por que passou.  Parte da sua saúde será restaurada, e você sempre terá ao menos um pouco de EVA.\",\"\\nAs Câmaras Vitais funcionam automaticamente -- não é preciso usá-las nem ativá-las.\")"}
+{"sid": 1666, "pt": "(\"Se você for morto pelos hostis habitantes de Rapture, voltará à vida inteiro na última Câmara Vital por que passou.  Parte da sua saúde será restaurada, e você sempre terá ao menos um pouco de EVA.\",\"\\nAs Câmaras Vitais funcionam automaticamente -- não é preciso usá-las nem ativá-las.\")"}
 {"sid": 1667, "pt": "\"Virote incendiário\""}
 {"sid": 1668, "pt": "(\"Virotes incendiários são a munição avançada da besta.\",\"\\nEsses virotes são especialmente eficazes contra alvos vulneráveis ao fogo.\")"}
 {"sid": 1669, "pt": "\"Painel de desligamento de bots\""}
@@ -854,7 +854,7 @@
 {"sid": 1744, "pt": "\"Incinerar! temporário\""}
 {"sid": 1745, "pt": "\"Enxame de Insetos 3\""}
 {"sid": 1746, "pt": "\"Enxame de Insetos 2\""}
-{"sid": 1747, "pt": "\"Caixa-forte\""}
+{"sid": 1747, "pt": "\"Cofre portátil\""}
 {"sid": 1748, "pt": "\"Um kit de primeiros socorros contém vários agentes de cura feitos para regenerar tecidos no nível genético.  \""}
 {"sid": 1749, "pt": "\"Quando seu oponente tem Mestre da Chave Inglesa, como esperar vencê-lo numa luta? Instalando o novo Mestre da Chave Inglesa Dois, claro! Não fique com o modelo do ano passado, atualize hoje!\""}
 {"sid": 1750, "pt": "\"Aumenta muito o dano da CHAVE INGLESA.\""}

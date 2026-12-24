@@ -481,7 +481,7 @@
 {"sid": 480, "pt": "Joy V"}
 {"sid": 481, "pt": "Joy Slider 1"}
 {"sid": 482, "pt": "Joy Slider 2"}
-{"sid": 483, "pt": "\"Seu endereço IP foi banido neste servidor.\""}
+{"sid": 483, "pt": "\"Seu endereço IP foi banido deste servidor.\""}
 {"sid": 484, "pt": "\"A senha digitada está incorreta.\""}
 {"sid": 485, "pt": "\"Você precisa digitar uma senha para entrar neste jogo.\""}
 {"sid": 486, "pt": "\"As opções especificadas são inválidas\""}
@@ -548,7 +548,7 @@
 {"sid": 547, "pt": "\"Legendas de diálogo\""}
 {"sid": 548, "pt": "\"Legendas de arte\""}
 {"sid": 549, "pt": "\"Desativar Câmaras Vitais\""}
-{"sid": 550, "pt": "\"Seta de missão\""}
+{"sid": 550, "pt": "\"Seta de objetivo\""}
 {"sid": 551, "pt": "\"Brilho de itens\""}
 {"sid": 552, "pt": "\"Destaque de objetos utilizáveis\""}
 {"sid": 553, "pt": "\"Alto\""}
@@ -596,7 +596,7 @@
 {"sid": 595, "pt": "TROCAR DE PLASMÍDEO\\r(SEGURE PARA ABRIR O MENU RADIAL)"}
 {"sid": 596, "pt": "MAPA / OBJETIVOS / MENSAGENS / AJUDA"}
 {"sid": 597, "pt": "PULAR"}
-{"sid": 598, "pt": "USAR KIT DE PRIMEIROS SOCORROS"}
+{"sid": 598, "pt": "USAR PRIMEIROS SOCORROS"}
 {"sid": 599, "pt": "TROCAR MUNIÇÃO"}
 {"sid": 600, "pt": "INTERAGIR"}
 {"sid": 601, "pt": "RECARREGAR"}
@@ -645,13 +645,13 @@
 {"sid": 644, "pt": "Camuflagem Orgânica"}
 {"sid": 645, "pt": "Plasmídeos dão o poder de mudar o mundo\\r\\rClique para ver os que você tem equipados no momento."}
 {"sid": 646, "pt": "Plasmídeos"}
-{"sid": 647, "pt": "Faixa selecionada:"}
+{"sid": 647, "pt": "Categoria selecionada:"}
 {"sid": 648, "pt": "Tônicos\\rfísicos"}
 {"sid": 649, "pt": "Tônicos físicos deixam você mais forte e mais poderoso.\\r\\rClique para ver os que você tem equipados no momento."}
 {"sid": 650, "pt": "Tônicos de\\rengenharia"}
 {"sid": 651, "pt": "Tônicos de engenharia melhoram sua capacidade de interagir com máquinas.\\r\\rClique para ver os que você tem equipados no momento."}
 {"sid": 652, "pt": "Tônicos de\\rcombate"}
-{"sid": 653, "pt": "Tônicos de combate melhoram sua capacidade de causar e resistir a dano.\\r\\rClique para ver os que você tem equipados no momento."}
+{"sid": 653, "pt": "Tônicos de combate melhoram sua capacidade de causar dano e resistir a ele.\\r\\rClique para ver os que você tem equipados no momento."}
 {"sid": 654, "pt": "Estes são seus plasmídeos instalados. \\r\\rClique para ver seu Banco Genético e fazer uma troca."}
 {"sid": 655, "pt": "Estes são seus tônicos físicos instalados.\\r\\rClique para ver seu Banco Genético e fazer uma troca."}
 {"sid": 656, "pt": "Estes são seus tônicos de engenharia instalados. \\r\\rClique para ver seu Banco Genético e fazer uma troca."}
@@ -659,7 +659,7 @@
 {"sid": 658, "pt": "Espaço vazio"}
 {"sid": 659, "pt": "Espaço bloqueado"}
 {"sid": 660, "pt": "-PASSO 1-"}
-{"sid": 661, "pt": "Selecione uma faixa"}
+{"sid": 661, "pt": "Selecione uma categoria"}
 {"sid": 662, "pt": "-PASSO 2-"}
 {"sid": 663, "pt": "Arraste e solte para equipar"}
 {"sid": 664, "pt": "-PASSO 3-"}
@@ -681,7 +681,7 @@
 {"sid": 680, "pt": "Resistor"}
 {"sid": 681, "pt": "Peças aceleradoras aumentam a velocidade do fluxo. Evite usar, se possível!"}
 {"sid": 682, "pt": "Acelerador"}
-{"sid": 683, "pt": "Revele peças ocultas selecionando-as e apertando <img src=Button_A>. Depois de reveladas, as peças podem ser trocadas apertando <img src=Button_A> de novo."}
+{"sid": 683, "pt": "Revele peças ocultas selecionando-as e pressionando <img src=Button_A>. Depois de reveladas, as peças podem ser trocadas pressionando <img src=Button_A> de novo."}
 {"sid": 684, "pt": "Oculta"}
 {"sid": 685, "pt": "Falha no hackeamento!"}
 {"sid": 686, "pt": "Restantes"}
@@ -697,7 +697,7 @@
 {"sid": 696, "pt": "AUTOHACK (8 RESTANTES)"}
 {"sid": 697, "pt": "AUTOHACK (9+ RESTANTES)"}
 {"sid": 698, "pt": "DÓLARES"}
-{"sid": 699, "pt": "COMPRAR"}
+{"sid": 699, "pt": "PAGAR"}
 {"sid": 700, "pt": "Encontre segmentos de cano revelando as peças ocultas."}
 {"sid": 701, "pt": "Revele as peças"}
 {"sid": 702, "pt": "Troque os canos"}
@@ -719,11 +719,11 @@
 {"sid": 718, "pt": "Recipiente\\r\\r"}
 {"sid": 719, "pt": "<Mapping=Use> PEGAR/FECHAR"}
 {"sid": 720, "pt": "PEGAR/FECHAR"}
-{"sid": 721, "pt": "PROCURAR DE NOVO (Padrão: R)"}
+{"sid": 721, "pt": "REVISTAR DE NOVO (Padrão: R)"}
 {"sid": 722, "pt": "Coletar"}
 {"sid": 723, "pt": "CLIQUE PARA COLHER"}
 {"sid": 724, "pt": "Alerta de segurança\\r"}
-{"sid": 725, "pt": "Inimigo alertado \\r"}
+{"sid": 725, "pt": "Acionado por inimigo \\r"}
 {"sid": 726, "pt": "Segurança desligada\\r"}
 {"sid": 727, "pt": "00:00:00:000"}
 {"sid": 728, "pt": "TENENBAUM"}
@@ -818,8 +818,8 @@
 {"sid": 817, "pt": "B"}
 {"sid": 818, "pt": "ALT"}
 {"sid": 819, "pt": "A"}
-{"sid": 820, "pt": "PROCURAR DE NOVO"}
-{"sid": 821, "pt": "Salvar"}
+{"sid": 820, "pt": "REVISTAR DE NOVO"}
+{"sid": 821, "pt": "Resgatar"}
 {"sid": 822, "pt": "COLHER"}
 {"sid": 823, "pt": "Texto texto texto texto"}
 {"sid": 824, "pt": "NOVO NÍVEL DE PESQUISA \\rALCANÇADO!"}
@@ -834,9 +834,9 @@
 {"sid": 833, "pt": "NOVO ESPAÇO DE TÔNICO DE ENGENHARIA DESBLOQUEADO!"}
 {"sid": 834, "pt": "NOVO ESPAÇO DE TÔNICO DE COMBATE DESBLOQUEADO!"}
 {"sid": 835, "pt": "Sua saúde máxima aumentou, permitindo aguentar mais golpes sem ir parar numa Câmara Vital."}
-{"sid": 836, "pt": "SAÚDE MELHORADA!"}
+{"sid": 836, "pt": "SAÚDE APRIMORADA!"}
 {"sid": 837, "pt": "Agora você pode carregar mais EVA no corpo e usar mais plasmídeos antes de recarregar com um Hipo de EVA."}
-{"sid": 838, "pt": "EVA MELHORADA!"}
+{"sid": 838, "pt": "EVA APRIMORADA!"}
 {"sid": 839, "pt": "HACKEAMENTO BEM-SUCEDIDO!"}
 {"sid": 840, "pt": "TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO TEXTO"}
 {"sid": 841, "pt": "Rolar texto"}

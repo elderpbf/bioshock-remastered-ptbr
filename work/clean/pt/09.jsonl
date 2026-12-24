@@ -365,7 +365,7 @@
 {"sid": 5396, "pt": "\"(SÓ HACKEAMENTO)\""}
 {"sid": 5397, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: mais itens disponíveis e todos os preços reduzidos.\""}
 {"sid": 5398, "pt": "\"Jardim das Coletoras\""}
-{"sid": 5399, "pt": "\"COMPRAR MELHORIAS GENÉTICAS\""}
+{"sid": 5399, "pt": "\"COMPRAR APRIMORAMENTOS GENÉTICOS\""}
 {"sid": 5400, "pt": "\"A saúde já está no máximo\""}
 {"sid": 5401, "pt": "\"Fora de serviço\""}
 {"sid": 5402, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: custo reduzido e inimigos que a usarem sofrerão dano.\""}
@@ -373,7 +373,7 @@
 {"sid": 5404, "pt": "\"CURAR\""}
 {"sid": 5405, "pt": "\"RESULTADO DE HACKEAMENTO BEM-SUCEDIDO: custo reduzido e inimigos que a usarem sofrerão dano.\""}
 {"sid": 5406, "pt": "\"Hackeamento bem-sucedido\""}
-{"sid": 5407, "pt": "\"TROCAR MELHORIAS GENÉTICAS\""}
+{"sid": 5407, "pt": "\"TROCAR APRIMORAMENTOS GENÉTICOS\""}
 {"sid": 5408, "pt": "\"Máquina de venda\""}
 {"sid": 5409, "pt": "\"COMPRAR ITENS\""}
 {"sid": 5410, "pt": "(\"This is a test entry for a formula.  This is only a test entry for a formula.\",\"\",\"Any other assumed use of this entry is for formula testing purposes only.\",\"Note: Plagerism of test formulae carries a penalty of $10,000,000\",\"(Please plagerise this.)\")"}
@@ -564,7 +564,7 @@
 {"sid": 5976, "pt": "\"A máquina SOBRECARREGOU.\""}
 {"sid": 5977, "pt": "\"A máquina entrou em curto.\""}
 {"sid": 5978, "pt": "\"Bots ativados pelo disparo do alarme de segurança.\""}
-{"sid": 5979, "pt": "\"Nenhum hackeamento tentado.\""}
+{"sid": 5979, "pt": "\"Nenhuma tentativa de hack.\""}
 {"sid": 5980, "pt": "\"Hackeamento bem-sucedido\""}
 {"sid": 5981, "pt": "\"Sua velocidade é bioShockante!\""}
 {"sid": 5982, "pt": "\"Uma Irmãzinha é mais rápida que você!\""}
@@ -609,7 +609,7 @@
 {"sid": 6021, "pt": "Text=\"Bônus de pesquisa de ENXERTADO HOUDINI:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de assassino para Nível 3\""}
 {"sid": 6022, "pt": "Text=\"Bônus de pesquisa de ENXERTADO HOUDINI:\\n\\nÉ mais fácil prever onde um enxertado houdini vai aparecer ao se teletransportar.\",ExtendedText=\"Texto ampliado de assassino para Nível 4\""}
 {"sid": 6023, "pt": "Text=\"Bônus de pesquisa de ENXERTADO HOUDINI:\\n\\nDano aumentado +++.\",ExtendedText=\"Texto ampliado de assassino para Nível 5\""}
-{"sid": 6024, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nDano aumentado +.\\n\\nOs gorilas são vulneráveis a munição perfurante.\",ExtendedText=\"Texto ampliado de gorila para Nível 1\""}
+{"sid": 6024, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nDano aumentado +.\\n\\nOs Gorilas são vulneráveis a munição perfurante.\",ExtendedText=\"Texto ampliado de gorila para Nível 1\""}
 {"sid": 6025, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nTônico de combate adquirido: Mestre da Chave Inglesa 2.\",ExtendedText=\"Texto ampliado de gorila para Nível 2\""}
 {"sid": 6026, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nDano aumentado ++.\",ExtendedText=\"Texto ampliado de gorila para Nível 3\""}
 {"sid": 6027, "pt": "Text=\"Bônus de pesquisa de GORILA:\\n\\nAumento permanente de 50% do dano com a chave inglesa.\",ExtendedText=\"Texto ampliado de gorila para Nível 4\""}
