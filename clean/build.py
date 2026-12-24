@@ -15,11 +15,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 WORK = os.path.join(ROOT, "work", "clean")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-import lbf
+import game, lbf
 sys.path.insert(0, HERE)
 import names_en
 
-GAME = "C:/Program Files (x86)/Steam/steamapps/common/BioShock Remastered/ContentBaked/pc/"
 STOCK = os.path.join(ROOT, "backup", "stock-2026-12-10", "Localizedint.lbf")
 SRT = os.path.join(ROOT, "backup", "stock", "BinkMovies")
 SEP = re.compile(r"(\),\s*\()")
@@ -97,7 +96,7 @@ def main():
         f = name.lower()[:-4]
         mine = per_file.pop(f, None)
         entries.append((name, utf16(patch(lbf.decode(data), mine, pt, missing, True)) if mine else data))
-    for name, data in lbf.read(GAME + "Localizeddeu.lbf"):
+    for name, data in lbf.read(os.path.join(game.PC, "Localizeddeu.lbf")):
         f = name.lower()[:-4]
         mine = per_file.pop(f, None)
         if mine:

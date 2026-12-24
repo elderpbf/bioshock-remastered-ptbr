@@ -17,7 +17,8 @@ SWAPS = [
     ("Gorilas", "Bouncers"), ("Gorila", "Bouncer"), ("Rosinhas", "Rosies"), ("Rosinha", "Rosie"),
     ("Sr. Bolhas", "Mr. Bubbles"), ("ADÃO", "ADAM"), ("EVA", "EVE"),
 ]
-RX = re.compile(r"(?<![\wÀ-ÿ])(" + "|".join(re.escape(a) for a, _ in SWAPS) + r")(?![\wÀ-ÿ])")
+# a literal \n or \r right before a name is a line break, not a letter of the word
+RX = re.compile(r"(?:(?<![\wÀ-ÿ])|(?<=\\n)|(?<=\\r))(" + "|".join(re.escape(a) for a, _ in SWAPS) + r")(?![\wÀ-ÿ])")
 TO = dict(SWAPS)
 
 

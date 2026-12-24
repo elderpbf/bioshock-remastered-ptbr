@@ -21,10 +21,10 @@
 {"sid": 4997, "pt": "\"Caça-níqueis\""}
 {"sid": 4998, "pt": "\"Válvula de segurança\""}
 {"sid": 4999, "pt": "\"GIRAR\""}
-{"sid": 5000, "pt": "\"Ventilação\""}
+{"sid": 5000, "pt": "\"Duto\""}
 {"sid": 5001, "pt": "\"Pressione <img src=Button_A> para abrir\""}
 {"sid": 5002, "pt": "\"Obter valor da mensagem\""}
-{"sid": 5003, "pt": "\"Controle da porta\""}
+{"sid": 5003, "pt": "\"Visor\""}
 {"sid": 5004, "pt": "\"BioShock Nível 1 - Boas-vindas/Pavilhão Médico\""}
 {"sid": 5005, "pt": "(,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,)"}
 {"sid": 5006, "pt": "Description=\"Saguão do Pavilhão Médico\""}
@@ -124,7 +124,7 @@
 {"sid": 5155, "pt": "\"Uísque\""}
 {"sid": 5156, "pt": "\"Vinho\""}
 {"sid": 5157, "pt": "\"Estado do duto das coletoras\""}
-{"sid": 5158, "pt": "\"Campo de Provas\""}
+{"sid": 5158, "pt": "\"Campo de Provas: sentido do fluxo\""}
 {"sid": 5159, "pt": "\"Teste em andamento - proibido entrar\""}
 {"sid": 5160, "pt": "\"Saída liberada - pode passar\""}
 {"sid": 5161, "pt": "\"Vazio\""}
@@ -162,7 +162,7 @@
 {"sid": 5193, "pt": "\"Somente pessoal autorizado\""}
 {"sid": 5194, "pt": "\"Saída\""}
 {"sid": 5195, "pt": "\"Visite o Jardim das Coletoras\""}
-{"sid": 5196, "pt": "\"Orfanato de Fontaine\""}
+{"sid": 5196, "pt": "\"Mãos Amigas de Fontaine\""}
 {"sid": 5197, "pt": "\"Atenção! Deixem as identificações à mão.\""}
 {"sid": 5198, "pt": "\"Baile lá embaixo\""}
 {"sid": 5199, "pt": "\"Orfanato das Irmãzinhas de Fontaine: levando grandes sorrisos a rostinhos pequenos\""}
@@ -188,10 +188,10 @@
 {"sid": 5219, "pt": "\"Jardim de Chá\""}
 {"sid": 5220, "pt": "\"Jardins aquáticos\""}
 {"sid": 5221, "pt": "\"Grutas da Cachoeira\""}
-{"sid": 5222, "pt": "\"Pavilhão Médico\""}
+{"sid": 5222, "pt": "\"Para o Pavilhão Médico\""}
 {"sid": 5223, "pt": "\"Pavilhão Médico\""}
-{"sid": 5224, "pt": "\"Netuno\""}
-{"sid": 5225, "pt": "\"Cirurgia\""}
+{"sid": 5224, "pt": "\"Para Netuno\""}
+{"sid": 5225, "pt": "\"Para a Cirurgia\""}
 {"sid": 5226, "pt": "\"Por aqui\""}
 {"sid": 5227, "pt": "\"Clínica gratuita\""}
 {"sid": 5228, "pt": "\"Autópsia\""}
@@ -226,7 +226,7 @@
 {"sid": 5257, "pt": "\"Cerveja Poseidon Pilsner: Seabed Brewing Co., Rapture\""}
 {"sid": 5258, "pt": "\"Cerveja Ryan Club Ale: a cerveja mais gostosa da cidade!\""}
 {"sid": 5259, "pt": "\"Cavalo-marinho gigante: contemple o incrível! 40 pés de altura! Você não vai acreditar no que vê!\""}
-{"sid": 5260, "pt": "\"Baliza de segurança - Acenda-as!\""}
+{"sid": 5260, "pt": "\"Baliza de segurança: ilumine-os!\""}
 {"sid": 5261, "pt": "\"Metrô\""}
 {"sid": 5262, "pt": "\"Aviso de comparecimento\""}
 {"sid": 5263, "pt": "\"Crematório\""}
@@ -251,7 +251,7 @@
 {"sid": 5282, "pt": "\"Maçãs Lady Venus\""}
 {"sid": 5283, "pt": "\"Frutas Good News: peras Bartlett extra da Califórnia\""}
 {"sid": 5284, "pt": "\"Frutas Porky Brand\""}
-{"sid": 5285, "pt": "\"Nebulizador\""}
+{"sid": 5285, "pt": "\"Controle Central de Nebulização\""}
 {"sid": 5286, "pt": "\"Risco biológico\""}
 {"sid": 5287, "pt": "\"Depósito\""}
 {"sid": 5288, "pt": "\"Viveiro: flora modificada\""}
@@ -279,7 +279,7 @@
 {"sid": 5310, "pt": "\"Estação da Batisfera\""}
 {"sid": 5311, "pt": "\"Vales da Arcádia\""}
 {"sid": 5312, "pt": "\"Ponta Prometeu\""}
-{"sid": 5313, "pt": "\"Estação de bombeamento\""}
+{"sid": 5313, "pt": "\"Sala das bombas\""}
 {"sid": 5314, "pt": "\"Colinas Onduladas\""}
 {"sid": 5315, "pt": "\"Arcádia\""}
 {"sid": 5316, "pt": "\"Apiário Asa de Prata\""}
@@ -322,9 +322,9 @@
 {"sid": 5353, "pt": "\"Cirurgia Econômica\""}
 {"sid": 5354, "pt": "\"Seguro! Rápido! Em conta!\""}
 {"sid": 5355, "pt": "\"ThriftyCare\""}
-{"sid": 5356, "pt": "\"Salas de observação\""}
+{"sid": 5356, "pt": "\"Salas de velório\""}
 {"sid": 5357, "pt": "\"Ideais Estéticos do Dr. Steinman\""}
-{"sid": 5358, "pt": "\"Fechado por quarentena\""}
+{"sid": 5358, "pt": "\"Bloqueio de segurança\""}
 {"sid": 5359, "pt": "\"Dentista Dentão\""}
 {"sid": 5360, "pt": "\"Fechado até amanhã.\""}
 {"sid": 5361, "pt": "\"Cortesia da casa para nossos clientes\""}
@@ -380,7 +380,7 @@
 {"sid": 5411, "pt": "Test Formula A"}
 {"sid": 5412, "pt": "(\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\",\"TextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextTextText\")"}
 {"sid": 5413, "pt": "Test Formula B"}
-{"sid": 5795, "pt": "\"Boa-ventura\""}
+{"sid": 5795, "pt": "\"Leitura da sorte\""}
 {"sid": 5796, "pt": "\"Epstein, o Swami\""}
 {"sid": 5797, "pt": "\"Este era meu filho.\""}
 {"sid": 5798, "pt": "\"Apartamentos Glória de Atenas: luxo de sobra, 85% ocupado, apartamentos já disponíveis!\""}
@@ -514,25 +514,25 @@
 {"sid": 5926, "pt": "\"REUNIR VIROTES\""}
 {"sid": 5927, "pt": "\"Torretas hackeadas serão suas aliadas e atacarão seus inimigos.\""}
 {"sid": 5928, "pt": "\"Torreta destruída\""}
-{"sid": 5929, "pt": "\"Granadas teleguiadas\""}
+{"sid": 5929, "pt": "\"Foguetes teleguiados\""}
 {"sid": 5930, "pt": "\"Gorila\""}
 {"sid": 5931, "pt": "\"Gorila de elite\""}
 {"sid": 5932, "pt": "\"Enxertado Brutamontes\""}
-{"sid": 5933, "pt": "\"Irmãzinha\""}
+{"sid": 5933, "pt": "\"Pequenina\""}
 {"sid": 5934, "pt": "\"Enxertado Nitro\""}
 {"sid": 5935, "pt": "\"Enxertado Cabeça de Chumbo\""}
 {"sid": 5936, "pt": "\"Rosinha\""}
 {"sid": 5937, "pt": "\"Rosinha de elite\""}
 {"sid": 5938, "pt": "\"ProFUMLento\""}
-{"sid": 5939, "pt": "\"Irmãzinhas\""}
+{"sid": 5939, "pt": "\"Pequeninas\""}
 {"sid": 5940, "pt": "\"Boneco-Alvo\""}
 {"sid": 5941, "pt": "\"Bot de Segurança modelo 2 (inativo)\""}
 {"sid": 5942, "pt": "\"Bot de Segurança modelo 2 (desativado)\""}
 {"sid": 5943, "pt": "\"Bot de Segurança modelo 2\""}
-{"sid": 5944, "pt": "\"Torreta\""}
-{"sid": 5945, "pt": "\"Torreta\""}
+{"sid": 5944, "pt": "\"Torreta de foguetes\""}
+{"sid": 5945, "pt": "\"Torreta lança-chamas\""}
 {"sid": 5946, "pt": "\"Bot de Segurança (desativado)\""}
-{"sid": 5947, "pt": "\"Torreta\""}
+{"sid": 5947, "pt": "\"Torreta de metralhadora\""}
 {"sid": 5948, "pt": "\"Câmeras hackeadas trabalham para você, descobrem inimigos e enviam bots de segurança atrás deles.\""}
 {"sid": 5949, "pt": "\"Câmera de Segurança\""}
 {"sid": 5950, "pt": "\"Câmera destruída\""}
@@ -691,16 +691,16 @@
 {"sid": 6139, "pt": "\"PEÇA - PROTÓTIPO DE GORILA\\n\\nEste modelo original de Paizão tipo \"Gorila\" incluía uma furadeira de cabeça plana na ponta de cada braço. Os Paizões foram concebidos como construtores de Rapture, com armas adaptadas das ferramentas que teriam usado nessa fase de construção. Quando as coletoras viraram Irmãzinhas, uma das furadeiras dos Gorilas foi trocada por uma mão com luva para que os dois personagens pudessem interagir.\""}
 {"sid": 6140, "pt": "\"PEÇA - DESENHO DE FLORESTA\\n\\nOs artistas da Irrational tentaram imaginar como funcionaria uma cidade submarina neste desenho conceitual preliminar de Rapture. Uma das ideias previa uma floresta densa para a troca de oxigênio, mostrada aqui com uma passarela de observação ao redor. O conceito de usar árvores para a troca de oxigênio apareceu no jogo final no nível \"Arcádia\".\""}
 {"sid": 6141, "pt": "\"PEÇA - A COLETORA\\n\\nTalvez seja difícil imaginar que esta criatura, cujo trabalho era recolher ADÃO dos cadáveres de Rapture, tenha sido a primeira encarnação da ideia por trás do termo Irmãzinha. Como as coletoras não despertavam simpatia nos jogadores, a equipe experimentou conceitos com uma série de animais (incluindo o tristemente célebre \"cachorro em cadeira de rodas\") e depois um humanoide grotesco em miniatura. Por fim, o esboço de uma menina deformada deu o estalo de inspiração de onde nasceram as Irmãzinhas.\""}
-{"sid": 6142, "pt": "\"PEÇA - ENXERTADO GRANADEIRO\\n\\nEste enxertado cinza gigante foi um \"Granadeiro\" preliminar da mesma época em que foram desenvolvidos o \"Amorfo\" e o \"Gancho\". \"Era um sujeito que tomava plasmídeos para jogar granadas gigantes em você\", conta o designer-chefe Shawn Robertson. Este modelo recebeu texturas, mas nunca chegou a ser animado.\""}
-{"sid": 6143, "pt": "\"PEÇA - MODELO MÃO DE BATATA-DOCE\\n\\nEste personagem, chamado de brincadeira de \"Mão de batata-doce\" na Irrational Games, foi o grande exemplo da fase conceitual que precedeu a decisão de que os inimigos seriam humanos. \"Eu destacaria os desenhos que ficam por trás do modelo\", diz o designer-chefe Shawn Robertson. \"Dá para ver que o de cima chegou a ser criado, mas os outros dois também influenciaram o design. À medida que nos aproximávamos dos humanoides, os monstros do Scooby-Doo ficaram mais bobões e menos assustadores\".\""}
+{"sid": 6142, "pt": "\"PEÇA - ENXERTADO GRANADEIRO\\n\\nEste enxertado cinza gigante foi um \"Granadeiro\" preliminar da mesma época em que foram desenvolvidos o \"Costurado\" e o \"Gancho\". \"Era um sujeito que tomava plasmídeos para jogar granadas gigantes em você\", conta o designer-chefe Shawn Robertson. Este modelo recebeu texturas, mas nunca chegou a ser animado.\""}
+{"sid": 6143, "pt": "\"PEÇA - MODELO MÃO DE BATATA-DOCE\\n\\nEste personagem, chamado com deboche de \"Mão de batata-doce\" na Irrational Games, foi o grande exemplo da fase conceitual que precedeu a decisão de que os inimigos seriam humanos. \"Eu destacaria os desenhos que ficam por trás do modelo\", diz o designer-chefe Shawn Robertson. \"Dá para ver que o de cima chegou a ser criado, mas os outros dois também influenciaram o design. À medida que nos aproximávamos dos humanoides, os monstros do Scooby-Doo ficaram mais bobões e menos assustadores\".\""}
 {"sid": 6144, "pt": "\"PEÇA - DESENHO DE PROTETOR\\n\\nOs Paizões, originalmente conhecidos como Protetores, foram concebidos como operários de construção em trajes de mergulho, encarregados de defender as Coletoras de ADÃO. Usavam ferramentas de construção ou armas improvisadas que pareciam ter sido achadas no fundo do mar.\\n\\nDa esquerda para a direita, aparecem os primeiros desenhos dos Protetores que lutavam corpo a corpo, à distância e com projéteis lentos.\""}
-{"sid": 6145, "pt": "\"PEÇA - \"AMORFO\"\\n\\nO primeiro enxertado que a Irrational desenhou para BioShock, \"Amorfo\", foi usado em muitas demos iniciais e tinha funcionalidade completa no jogo em movimentos, reações a impactos e dublagem. \"Demoramos muito para perceber que não era um bom modelo\", afirma o designer-chefe Shawn Robertson. \"É provavelmente o pior aborto que a Irrational já criou\".\""}
+{"sid": 6145, "pt": "\"PEÇA - \"COSTURADO\"\\n\\nO primeiro enxertado que a Irrational desenhou para BioShock, \"Costurado\", foi usado em muitas demos iniciais e tinha funcionalidade completa no jogo em movimentos, reações a impactos e dublagem. \"Demoramos muito para perceber que não era um bom modelo\", afirma o designer-chefe Shawn Robertson. \"É provavelmente o pior aborto que a Irrational já criou\".\""}
 {"sid": 6146, "pt": "\"PEÇA - DESENHO PRELIMINAR DE ENXERTADO\\n\\nEstes são alguns dos primeiros esboços em que os inimigos de BioShock evoluíam para um conceito mais humano. Os designers combinaram essa abordagem com a ideia de que o ADÃO deformava o corpo de alguma forma ligada ao propósito do personagem, por exemplo, um braço grotesco e gigante em um inimigo que luta corpo a corpo.\""}
-{"sid": 6147, "pt": "\"PEÇA - \"MÃO MONSTRUOSA\"\\n\\nAntes de definir a ficção em torno do ADÃO, a Irrational experimentou a ideia de que fosse uma substância externa e injetável. \"Aqui dá para ver como experimentamos com ADÃO injetado mecanicamente, por isso este enxertado leva frascos no cinto\", diz o designer-chefe Shawn Robertson. Este modelo foi desenhado, mas não chegou a aparecer no jogo de forma alguma.\""}
+{"sid": 6147, "pt": "\"PEÇA - \"PRÉ-MÃO DE BATATA-DOCE\"\\n\\nAntes de definir a ficção em torno do ADÃO, a Irrational experimentou a ideia de que fosse uma substância externa e injetável. \"Aqui dá para ver como experimentamos com ADÃO injetado mecanicamente, por isso este enxertado leva frascos no cinto\", diz o designer-chefe Shawn Robertson. Este modelo foi desenhado, mas não chegou a aparecer no jogo de forma alguma.\""}
 {"sid": 6148, "pt": "\"PEÇA - DESENHO PRELIMINAR DE ENXERTADO\\n\\nA passagem do grotesco ao humano foi um processo lento. Nos conceitos preliminares, os inimigos corpo a corpo desenvolveram braços monstruosos e a equipe tinha dificuldade para representar alguém que tomara plasmídeos para virar atirador.\""}
 {"sid": 6149, "pt": "\"PEÇA - DESENHO DO CONCEITO DE RAPTURE\\n\\nEste quadro, junto com vários outros, tentava reunir os elementos mais importantes de Rapture. Essas imagens ajudariam a definir a estética submarina, em ruínas e art déco que a equipe queria transmitir.\""}
 {"sid": 6150, "pt": "\"PEÇA - DESENHO PRELIMINAR DE PAIZÃO\\n\\nEstes são desenhos preliminares do Paizão tipo \"Rosinha\" que, assim como o \"Gorila\", foi concebido como um operário cuja missão passou a ser proteger as Coletoras.\""}
-{"sid": 6151, "pt": "\"PEÇA - GANCHO\\n\\nEsta enxertada, criada na mesma época que \"Amorfo\" e \"Granadeiro\", recebeu o nome de \"Gancho\" por causa da arma que usa. Este design evoluiu para o enxertado aranha quando se decidiu que os modelos de enxertado podiam se adaptar a qualquer comportamento. O modelo Gancho virou depois o enxertado bebê.\""}
+{"sid": 6151, "pt": "\"PEÇA - GANCHO\\n\\nEsta enxertada, criada na mesma época que \"Costurado\" e \"Granadeiro\", recebeu o nome de \"Gancho\" por causa da arma que usa. Este design evoluiu para o enxertado aranha quando se decidiu que os modelos de enxertado podiam se adaptar a qualquer comportamento. O modelo Gancho virou depois a Enxertada Baby Jane.\""}
 {"sid": 6152, "pt": "\"PEÇA - DESENHO DA FARTURA DE NETUNO\\n\\nEsta área aparece no nível da Fartura de Netuno de BioShock, mas os corpos que flutuavam no oceano foram removidos numa fase posterior do desenvolvimento, quando se viu que suas sombras distraíam demais da ação da sala.\""}
 {"sid": 6153, "pt": "\"PEÇA - ESTUDO AMBIENTAL PRELIMINAR\\n\\nO local mostrado aqui foi criado para a \"demo de visualização\" de BioShock, um pequeno nível que mostrava vários elementos-chave do jogo, como os Paizões e as Coletoras.\""}
 {"sid": 6154, "pt": "\"PEÇA - DESENHO DO SALÃO DA FROTA\\n\\nEste desenho preliminar do Salão da Frota de Sander Cohen foi criado depois que a construção dos níveis começou, quando os designers perceberam que não era fácil conceituar o espaço do teatro. Foi um dos primeiros espaços criados para BioShock e muitos dos elementos usados neste museu vêm dele.\""}

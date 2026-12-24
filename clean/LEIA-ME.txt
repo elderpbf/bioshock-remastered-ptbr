@@ -3,17 +3,17 @@ BioShock: Legacy Edition (antigo BioShock Remastered) em português do Brasil
 
 Tradução de fã, gratuita, sem ligação com a 2K. Traduz legendas, menus, objetivos, diários, placas,
 pôsteres e as legendas dos vídeos: a abertura no avião, os três finais, os vídeos dos plasmídeos e
-os comentários dos desenvolvedores. O áudio continua em inglês.
+os comentários dos desenvolvedores.
 
-Foi feita com o Claude a partir dos arquivos em inglês do próprio jogo. As placas e objetos que
-não têm texto em inglês nos arquivos vieram das traduções oficiais em espanhol e francês da 2K. Em 58
+Foi feita com o Claude a partir dos arquivos em inglês do próprio jogo. As placas e objetos foram
+traduzidos do espanhol e do francês oficiais da 2K e conferidos com o inglês que está nos mapas. Em 58
 pôsteres, o texto completo foi lido nas imagens da arte do jogo publicadas na BioShock Wiki em
 inglês; nos outros, a legenda é o nome curto que a 2K deu ao pôster. Os vídeos que o jogo não legenda em inglês foram transcritos do áudio original.
 Os arquivos da tradução são só texto do jogo. O único código é o INSTALAR.bat (com o instalar.ps1),
 que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloco de Notas e conferir.
 
 Feita para a versão da Steam, já com a atualização de dezembro de 2026. Na versão da Epic não foi
-testada. Estou planejando traduzir o BioShock 2 Legacy também.
+testada.
 
 
 Duas opções
@@ -28,25 +28,25 @@ O resto do texto é igual nas duas.
 Como instalar
 -------------
 
-Jeito fácil: feche o jogo, dê dois cliques em INSTALAR.bat e escolha a opção. Ele acha o jogo na
+O jeito fácil é fechar o jogo, dar dois cliques em INSTALAR.bat e escolher a opção. Ele acha o jogo na
 Steam sozinho e copia os arquivos.
 
-Jeito manual:
+Para instalar na mão:
 
 1. Na Steam, clique com o botão direito em BioShock: Legacy Edition > Gerenciar > Ver arquivos locais.
    A pasta do jogo continua se chamando BioShock Remastered.
 2. Abra a pasta da opção que você quer (dentro deste zip).
 3. Copie a pasta ContentBaked dela para a pasta do jogo que abriu no passo 1.
-   O Windows vai perguntar se quer substituir os arquivos: diga que sim.
+   Quando o Windows perguntar se quer substituir os arquivos, diga que sim.
 4. Abra o jogo.
 
 Depois de instalar, no jogo, vá em Opções e ligue "Legendas de diálogo" e "Legendas de arte"
 (esta última mostra o texto das placas e dos pôsteres). Sem elas, quase nada aparece traduzido.
 
-Para voltar ao inglês: na Steam, botão direito no jogo > Propriedades > Arquivos instalados >
+Para voltar ao inglês, na Steam, botão direito no jogo > Propriedades > Arquivos instalados >
 Verificar integridade dos arquivos do jogo.
 
-Se a Steam atualizar o jogo, ela pode trazer o inglês de volta: é só copiar de novo.
+Se a Steam atualizar o jogo, ela pode trazer o inglês de volta. É só copiar de novo.
 
 
 Aviso
