@@ -17,6 +17,8 @@ que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloc
 Feita para a versão da Steam, já com a atualização de dezembro de 2026. Na versão da Epic não foi
 testada.
 
+O BioShock 2 também tem tradução, em https://github.com/elderpbf/bioshock-2-remastered-ptbr
+
 
 Duas opções
 -----------
