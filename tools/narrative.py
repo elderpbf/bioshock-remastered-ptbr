@@ -11,10 +11,10 @@ import json, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import lbf
+import game, lbf
 
 ROOT = os.path.join(HERE, "..")
-GAME = r"C:\Program Files (x86)\Steam\steamapps\common\BioShock Remastered\ContentBaked\pc\ConfigINI.IBF"
+GAME = os.path.join(game.PC, "ConfigINI.IBF")
 STOCK = os.path.join(ROOT, "backup", "stock-2026-12-10", "ConfigINI.IBF")
 TARGET = "NarrativeCollectible.ini"
 
