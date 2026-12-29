@@ -118,10 +118,10 @@
 {"sid": 4679, "pt": "Text=\"Vá à Eugenia Otimizada para modificar sua voz.\""}
 {"sid": 4680, "pt": "Text=\"Vá a Escoltas Blindadas Failsafe para pegar um traje blindado.\""}
 {"sid": 4681, "pt": "Text=\"Volte à entrada do Campo de Provas.\""}
-{"sid": 4682, "pt": "Text=\"Bata na ventilação próxima com a chave inglesa para chamar uma Irmãzinha.\""}
-{"sid": 4683, "pt": "Text=\"Vá a qualquer ventilação brilhante e bata nela com a chave inglesa para chamar uma nova Irmãzinha.\""}
+{"sid": 4682, "pt": "Text=\"Bata no duto próximo com a chave inglesa para chamar uma Irmãzinha.\""}
+{"sid": 4683, "pt": "Text=\"Vá a qualquer duto brilhante e bata nele com a chave inglesa para chamar uma nova Irmãzinha.\""}
 {"sid": 4684, "pt": "Text=\"Você já chamou uma Irmãzinha. Proteja-a!\""}
-{"sid": 4685, "pt": "Text=\"Esta ventilação ainda não foi ativada por uma Irmãzinha. Volte a uma ventilação brilhante para chamar uma nova Irmãzinha.\""}
+{"sid": 4685, "pt": "Text=\"Este duto ainda não foi ativado por uma Irmãzinha. Volte a um duto brilhante para chamar uma nova Irmãzinha.\""}
 {"sid": 4686, "pt": "Text=\"Pegue a Ferramenta de coleta de ADÃO. Você vai precisar dela para derrotar Fontaine!\""}
 {"sid": 4687, "pt": "Text=\"Pegue o elevador para enfrentar Fontaine!\""}
 {"sid": 4688, "pt": "Text=\"Atlas está vulnerável na cadeira. Drene o ADÃO dele AGORA!\""}
@@ -538,7 +538,7 @@
 {"sid": 5481, "pt": "\"Fuja do túnel.\""}
 {"sid": 5482, "pt": "\"Corra!  O túnel vai desabar.  Saia daí, rápido!\""}
 {"sid": 5483, "pt": "\"Escolte a Irmãzinha\""}
-{"sid": 5484, "pt": "\"Só uma Irmãzinha pode destrancar as portas do Campo de Provas para você chegar a Fontaine. Mantenha-a viva o quanto puder. Se ela morrer, chame outra Irmãzinha em qualquer ventilação brilhante batendo nela com a chave inglesa.\""}
+{"sid": 5484, "pt": "\"Só uma Irmãzinha pode destrancar as portas do Campo de Provas para você chegar a Fontaine. Mantenha-a viva o quanto puder. Se ela morrer, chame outra Irmãzinha em qualquer duto brilhante batendo nele com a chave inglesa.\""}
 {"sid": 5485, "pt": "\"Ache Sander Cohen.\""}
 {"sid": 5486, "pt": "\"Um artista chamado Sander Cohen prendeu você em Forte Folia, cortando o acesso à Batisfera para Hefesto. Ache-o e convença-o a deixar você ir.\""}
 {"sid": 5487, "pt": "(HintName=FindCohen_Hint01, Text=\"Cohen mandou alguns Enxertados para testar você. Se você os matar, ele ficará interessado o bastante para falar com você.\")"}
@@ -610,14 +610,14 @@
 {"sid": 5553, "pt": "(HintName=Get1stDoseUpdated_Hint01, Text=\"A amostra mais próxima do Lote 192 está no alto das Suítes Mercúrio, na cobertura de Fontaine. O código do elevador está no diário do Paparazzi, no terceiro andar.\")"}
 {"sid": 5554, "pt": "\"Pegue uma segunda dose do Lote 192.\""}
 {"sid": 5555, "pt": "\"Você tomou o composto, mas teve efeitos colaterais.  Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está no laboratório de Suchong, nas Suítes Ártemis, perto da Praça Apolo.\""}
-{"sid": 5556, "pt": "(HintName=Get2ndDoseAtLab_Hint01, Text=\"A segunda amostra do Lote 192 está no laboratório de Suchong, no segundo andar das Suítes Ártemis. Passe pela antepara fora do Bistrô das Alturas do Olimpo e siga a rua até a Praça Apolo. De lá, siga as placas até as Suítes Ártemis.\")"}
+{"sid": 5556, "pt": "(HintName=Get2ndDoseAtLab_Hint01, Text=\"A segunda amostra do Lote 192 está no laboratório de Suchong, no segundo andar das Suítes Ártemis. Passe pela comporta fora do Bistrô das Alturas do Olimpo e siga a rua até a Praça Apolo. De lá, siga as placas até as Suítes Ártemis.\")"}
 {"sid": 5557, "pt": "\"Você tomou o composto, mas teve efeitos colaterais.  Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está no apartamento do 2º andar de Tenenbaum nas Suítes Mercúrio.\""}
-{"sid": 5558, "pt": "(HintName=Get2ndDoseAtTen_Hint01, Text=\"A segunda amostra do Lote 192 está no apartamento de Tenenbaum, nas Suítes Mercúrio. Passe pela antepara até as Alturas do Olimpo e siga as placas até as Suítes Mercúrio. Mas a porta da frente de Tenenbaum está trancada, então ache outra entrada. Tente o terceiro andar.\")"}
+{"sid": 5558, "pt": "(HintName=Get2ndDoseAtTen_Hint01, Text=\"A segunda amostra do Lote 192 está no apartamento de Tenenbaum, nas Suítes Mercúrio. Passe pela comporta até as Alturas do Olimpo e siga as placas até as Suítes Mercúrio. Mas a porta da frente de Tenenbaum está trancada, então ache outra entrada. Tente o terceiro andar.\")"}
 {"sid": 5559, "pt": "\"Você tomou o composto, mas teve efeitos colaterais. Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está na cobertura de Fontaine nas Suítes Mercúrio.\""}
 {"sid": 5560, "pt": "(HintName=Get2ndDoseAtTenUpdated_Hint01, Text=\"A próxima amostra do Lote 192 está no alto das Suítes Mercúrio, na cobertura de Fontaine. O código do elevador está no diário do Paparazzi, no terceiro andar.\")"}
 {"sid": 5561, "pt": "\"Chame uma Irmãzinha.\""}
-{"sid": 5562, "pt": "\"Para perseguir Fontaine pelo Campo de Provas, você precisa levar uma Irmãzinha. Chame uma na ventilação brilhante próxima, batendo nela com a chave inglesa.\""}
-{"sid": 5563, "pt": "(HintName=GetAGatherer_00, Text=\"Bata na ventilação brilhante com a chave inglesa.\")"}
+{"sid": 5562, "pt": "\"Para perseguir Fontaine pelo Campo de Provas, você precisa levar uma Irmãzinha. Chame uma no duto brilhante próximo, batendo nele com a chave inglesa.\""}
+{"sid": 5563, "pt": "(HintName=GetAGatherer_00, Text=\"Bata no duto brilhante com a chave inglesa.\")"}
 {"sid": 5564, "pt": "\"Aparência: ache um traje de Paizão.\""}
 {"sid": 5565, "pt": "\"Para parecer um Paizão, você precisa de um Traje sem uso. Procure em Escoltas Blindadas Failsafe.\""}
 {"sid": 5566, "pt": "\"Peça do traje encontrada\""}
@@ -660,7 +660,7 @@
 {"sid": 5603, "pt": "HintName=GoToCentralControl_Hint02, Text=\"Você não conseguirá chegar a Ryan até causar uma sobrecarga no Núcleo de Hefesto. Volte então ao disjuntor.\""}
 {"sid": 5604, "pt": "\"Fuja da doca.\""}
 {"sid": 5605, "pt": "\"O submarino, e a família de Atlas, foi destruído por Ryan. Ache um jeito de sair da baía e siga para Arcádia para se reagrupar.\""}
-{"sid": 5606, "pt": "(HintName=GoToDeck3_Hint01, Text=\"Siga as placas até Arcádia e saia da fase pela sala da antepara.\")"}
+{"sid": 5606, "pt": "(HintName=GoToDeck3_Hint01, Text=\"Siga as placas até Arcádia e saia da fase pela sala da comporta.\")"}
 {"sid": 5607, "pt": "\"Vá à Estação de Metrô.\""}
 {"sid": 5608, "pt": "\"A única saída da cidade agora é Ryan.  Você precisa pegar uma batisfera para chegar até ele.  A Estação de Metrô da batisfera em Arcádia fica nas Colinas Onduladas.\""}
 {"sid": 5609, "pt": "(HintName=GoToDeck4_Hint01, Text=\"Siga as placas até a Estação de Metrô nas Colinas Onduladas.\")"}
@@ -678,7 +678,7 @@
 {"sid": 5621, "pt": "(HintName=GoToHeatLoss_Hint01, Text=\"Procure no corredor fora do Escritório de Andrew Ryan uma pista para entrar. Talvez um dos troféus de Ryan tenha percebido algo.\")"}
 {"sid": 5622, "pt": "\"Vá ao Mercado dos Fazendeiros.\""}
 {"sid": 5623, "pt": "\"O Mercado dos Fazendeiros tem componentes de que você precisa para criar o Vetor Lázaro.  O cofre de Langford tinha uma chave dos portões da frente, então você já pode ir até lá.  A entrada do Mercado fica logo depois da Fazenda de Árvores.\""}
-{"sid": 5624, "pt": "(HintName=GoToMarket_Hint01, Text=\"A antepara para o Mercado dos Fazendeiros fica logo depois da Fazenda de Árvores.  Siga as placas pelos Vales da Arcádia.\")"}
+{"sid": 5624, "pt": "(HintName=GoToMarket_Hint01, Text=\"A comporta para o Mercado dos Fazendeiros fica logo depois da Fazenda de Árvores.  Siga as placas pelos Vales da Arcádia.\")"}
 {"sid": 5625, "pt": "\"Vá ao Pavilhão Médico!\""}
 {"sid": 5626, "pt": "\"Andrew Ryan bloqueou seu caminho até Porto Netuno. Atlas disse que há outro caminho para Porto Netuno pelo Pavilhão Médico. Vá já!\""}
 {"sid": 5627, "pt": "(HintName=GoToMedical_Hint01, Text=\"Siga pelo corredor marcado Pavilhão Médico, em frente à saída de Fartura de Netuno.\")"}
