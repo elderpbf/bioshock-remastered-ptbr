@@ -13,8 +13,7 @@ Os arquivos da tradução são só texto do jogo. O único código é o INSTALAR
 que faz o mesmo que a instalação manual abaixo; dá para abrir os dois no Bloco de Notas e conferir.
 
 Feita para a versão da Steam, já com a atualização de dezembro de 2026. Na versão da Epic não foi
-testada. No Mac, um jogador trocou os arquivos à mão e, num teste rápido, funcionou; eu não tenho um
-Mac para testar.
+testada. Possivelmente funciona também no Mac, mas eu não tenho um para testar.
 
 O BioShock 2 também tem tradução, em https://github.com/elderpbf/bioshock-2-remastered-ptbr
 
@@ -43,8 +42,15 @@ Para instalar na mão:
    Quando o Windows perguntar se quer substituir os arquivos, diga que sim.
 4. Abra o jogo.
 
-No Mac, o INSTALAR.bat não funciona, só a instalação na mão. E no passo 3 não substitua a pasta
-ContentBaked inteira: o Finder apaga o que havia nela. Abra as pastas e substitua só os arquivos.
+No Mac, o INSTALAR.bat não funciona, só a instalação na mão, e não arraste a pasta ContentBaked por cima
+da outra: o Finder pode apagar o que havia nela. O jeito mais seguro é pelo Terminal, que junta as duas:
+
+1. Ache a pasta ContentBaked do jogo. Se ela não aparecer em Ver arquivos locais, clique com o botão
+   direito no aplicativo do jogo e escolha Mostrar Conteúdo do Pacote.
+2. Abra o Terminal, digite ditto e um espaço.
+3. Arraste para a janela do Terminal a pasta ContentBaked da opção que você quer e, depois, a pasta
+   ContentBaked do jogo. Nessa ordem.
+4. Aperte Enter e abra o jogo.
 
 Depois de instalar, no jogo, vá em Opções e ligue "Legendas de diálogo" e "Legendas de arte"
 (esta última mostra o texto das placas e dos pôsteres). Sem elas, quase nada aparece traduzido.

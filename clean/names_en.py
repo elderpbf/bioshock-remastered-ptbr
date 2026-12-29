@@ -12,6 +12,11 @@ KINDS = [
 ]
 
 
+# "spliced" as a state, not the enemy's name: stays in Portuguese
+STATE = ["muito enxertada", "enxertada demais", "enxertado demais", "Enxertado demais", "estou enxertada",
+         "idiotas enxertados", "Curtos enxertado"]
+
+
 def kinds():
     for pt, en in KINDS:
         for a, b in (("Enxertado " + pt, en + " Splicer"), ("Enxertados " + pt, en + " Splicers")):
@@ -22,7 +27,7 @@ def kinds():
 
 # longest first, so plurals and compounds win over their stems
 # lowercase "gorila" stays out: in this game it is also a hired thug
-SWAPS = list(kinds()) + [
+SWAPS = [(s, s) for s in STATE] + [("EVA enxertada", "EVE enxertada")] + list(kinds()) + [
     ("Enxertada Baby Jane", "Baby Jane Splicer"), ("Granadeiro", "Grenadier"), ("Gorila de elite", "Elite Bouncer"), ("Rosinha de elite", "Elite Rosie"),
     ("paizão de lata", "metal daddy"), ("irmãzinhas", "little sisters"), ("irmãzinha", "little sister"),
     ("Futurísticos Fontaine", "Fontaine Futuristics"), ("Forte Folia", "Fort Frolic"),
