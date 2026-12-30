@@ -487,8 +487,8 @@
 {"sid": 5430, "pt": "\"Resgate a Irmãzinha\""}
 {"sid": 5431, "pt": "\"A Irmãzinha tem medo de todas as coisas perigosas daqui. Limpe as oito arenas e ela deixará você entrar.\""}
 {"sid": 5432, "pt": "\"Irmãzinha salva\""}
-{"sid": 5433, "pt": "\"Use o elevador no Hub para chegar à Irmãzinha.\""}
-{"sid": 5434, "pt": "\"Agora que as coisas assustadoras foram derrotadas, a Irmãzinha destrancou o elevador no Hub Central.\""}
+{"sid": 5433, "pt": "\"Use o elevador no Núcleo Central para chegar à Irmãzinha.\""}
+{"sid": 5434, "pt": "\"Agora que as coisas assustadoras foram derrotadas, a Irmãzinha destrancou o elevador no Núcleo Central.\""}
 {"sid": 5435, "pt": "\"Há quatro Rosas escondidas. Consegue achar todas?\""}
 {"sid": 5436, "pt": "\"Sem armas nem plasmídeos ofensivos, você precisa matar o Paizão e resgatar a Irmãzinha dele.\""}
 {"sid": 5437, "pt": "\"Escape desta sala\""}
@@ -549,7 +549,7 @@
 {"sid": 5492, "pt": "\"Você suspeita que Kyburz e as OFICINAS guardam a chave para Ryan.  Kyburz mencionou que um \"dispositivo\" estava quase pronto.  Provavelmente está escondido de olhares curiosos.  Ache-o.\""}
 {"sid": 5493, "pt": "(HintName=FindEMPBombUpdate_Hint01, Text=\"Kyburz escondia um dispositivo que sobrecarregaria o núcleo. Procure um vão escondido ou uma porta secreta no nível inferior, na área depois do escritório dele.\")"}
 {"sid": 5494, "pt": "\"Ache Fontaine!\""}
-{"sid": 5495, "pt": "\"Você neutralizou os efeitos do interruptor de morte e não está mais sob o controle de Fontaine.  Hora de achá-lo e acertar as contas cara a cara.\""}
+{"sid": 5495, "pt": "\"Você neutralizou os efeitos do comando de morte e não está mais sob o controle de Fontaine.  Hora de achá-lo e acertar as contas cara a cara.\""}
 {"sid": 5496, "pt": "(HintName=FindFontaine_Hint01, Text=\"Fontaine espera você em Ponta Prometeu. Você terá que pegar o Metrô de Rapture.\")"}
 {"sid": 5497, "pt": "\"Ache dois quartos de lata de gel iônico.\""}
 {"sid": 5498, "pt": "\"A bomba precisa de dois quartos de lata de gel iônico para fornecer a carga elétrica.  Você acha gel iônico por toda Hefesto.\""}
@@ -566,7 +566,7 @@
 {"sid": 5509, "pt": "HintName=FindNitroglycerin_Hint02, Text=\"A Bomba EMP precisa de uma carga de nitroglicerina. Você a encontra num armário dentro do escritório de Kyburz. Para abrir o armário, procure um botão na mesa próxima.\""}
 {"sid": 5510, "pt": "\"Ache a baía dos submarinos.\""}
 {"sid": 5511, "pt": "\"Ache a passagem secreta que leva à baía dos submarinos escondida e, depois, localize o submarino com a Família de Atlas. O acesso à baía dos submarinos está escondido na Pesqueira Fontaine.\""}
-{"sid": 5512, "pt": "(HintName=FindPassage_Hint01, Text=\"A passagem para a baía dos submarinos escondida fica no porão da Pesqueira Fontaine. Use seu plasmídeo Incinerar para derreter o gelo que bloqueia a entrada do freezer à direita e, depois, derreta o gelo dentro do freezer para revelar a passagem escondida.\")"}
+{"sid": 5512, "pt": "(HintName=FindPassage_Hint01, Text=\"A passagem para a baía dos submarinos escondida fica no porão da Pesqueira Fontaine. Use seu plasmídeo Incinerar para derreter o gelo que bloqueia a entrada da câmara fria à direita e, depois, derreta o gelo dentro da câmara fria para revelar a passagem escondida.\")"}
 {"sid": 5513, "pt": "\"Cheiro: ache 3 Amostras de feromônio de Paizão.\""}
 {"sid": 5514, "pt": "\"Para ter cheiro de Paizão, você precisará achar três Amostras de feromônio de Paizão. Elas estão no Instituto Educacional Pequenas Maravilhas.\""}
 {"sid": 5515, "pt": "\"Amostra de feromônio encontrada\""}
@@ -604,17 +604,17 @@
 {"sid": 5547, "pt": "\"A fórmula do Vetor Lázaro pede 7 unidades de Água destilada.  Explore Arcádia e o Mercado dos Fazendeiros para obter o bastante e criar o Vetor.  Uma gravação de diário sugere que dá para achar um pouco na Vinícola Worley, no Mercado dos Fazendeiros.\""}
 {"sid": 5548, "pt": "(HintName=GatherWaterUpdateA_Hint01, Text=\"A água destilada está na Vinícola Worley.  Vá até lá e revire as adegas.\")"}
 {"sid": 5549, "pt": "\"Pegue o remédio do Lote 192.\""}
-{"sid": 5550, "pt": "\"Suchong desenvolveu um antídoto para o interruptor de morte que Fontaine usa para destruir você.  Ele o chamou de Lote 192 experimental.  Tenenbaum indicou dois lugares possíveis para achá-lo.  Suchong desenvolveu a droga no laboratório dele nas Suítes Ártemis, perto da Praça Apolo, mas Tenenbaum roubou uma amostra e a escondeu no apartamento do 2º andar dela nas Suítes Mercúrio.\""}
+{"sid": 5550, "pt": "\"Suchong desenvolveu um antídoto para o comando de morte que Fontaine usa para destruir você.  Ele o chamou de Lote 192 experimental.  Tenenbaum indicou dois lugares possíveis para achá-lo.  Suchong desenvolveu a droga no laboratório dele nas Suítes Ártemis, perto da Praça Apolo, mas Tenenbaum roubou uma amostra e a escondeu no apartamento do 2º andar dela nas Suítes Mercúrio.\""}
 {"sid": 5551, "pt": "(HintName=Get1stDose_Hint01, Text=\"O Lote 192 ajudará você a romper o controle mental de Fontaine. Tenenbaum guarda uma amostra no apartamento do segundo andar dela nas Suítes Mercúrio. Mas a porta da frente está trancada, então você terá que achar outra entrada. Tente o terceiro andar.\")"}
-{"sid": 5552, "pt": "\"Suchong desenvolveu um antídoto para o interruptor de morte que Fontaine usa para destruir você. A droga Lote 192 pode estar em dois lugares. Você sabe que Suchong desenvolveu a droga no laboratório dele nas Suítes Ártemis, perto da Praça Apolo.  A amostra de Tenenbaum sumiu.  Ela acredita que Fontaine a roubou e provavelmente a guarda na cobertura dele nas Suítes Mercúrio.\""}
-{"sid": 5553, "pt": "(HintName=Get1stDoseUpdated_Hint01, Text=\"A amostra mais próxima do Lote 192 está no alto das Suítes Mercúrio, na cobertura de Fontaine. O código do elevador está no diário do Paparazzi, no terceiro andar.\")"}
+{"sid": 5552, "pt": "\"Suchong desenvolveu um antídoto para o comando de morte que Fontaine usa para destruir você. A droga Lote 192 pode estar em dois lugares. Você sabe que Suchong desenvolveu a droga no laboratório dele nas Suítes Ártemis, perto da Praça Apolo.  A amostra de Tenenbaum sumiu.  Ela acredita que Fontaine a roubou e provavelmente a guarda na cobertura dele nas Suítes Mercúrio.\""}
+{"sid": 5553, "pt": "(HintName=Get1stDoseUpdated_Hint01, Text=\"A amostra mais próxima do Lote 192 está no alto das Suítes Mercúrio, na cobertura de Fontaine. O código do elevador está no diário do Paparazzo, no terceiro andar.\")"}
 {"sid": 5554, "pt": "\"Pegue uma segunda dose do Lote 192.\""}
 {"sid": 5555, "pt": "\"Você tomou o composto, mas teve efeitos colaterais.  Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está no laboratório de Suchong, nas Suítes Ártemis, perto da Praça Apolo.\""}
 {"sid": 5556, "pt": "(HintName=Get2ndDoseAtLab_Hint01, Text=\"A segunda amostra do Lote 192 está no laboratório de Suchong, no segundo andar das Suítes Ártemis. Passe pela comporta fora do Bistrô das Alturas do Olimpo e siga a rua até a Praça Apolo. De lá, siga as placas até as Suítes Ártemis.\")"}
 {"sid": 5557, "pt": "\"Você tomou o composto, mas teve efeitos colaterais.  Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está no apartamento do 2º andar de Tenenbaum nas Suítes Mercúrio.\""}
 {"sid": 5558, "pt": "(HintName=Get2ndDoseAtTen_Hint01, Text=\"A segunda amostra do Lote 192 está no apartamento de Tenenbaum, nas Suítes Mercúrio. Passe pela comporta até as Alturas do Olimpo e siga as placas até as Suítes Mercúrio. Mas a porta da frente de Tenenbaum está trancada, então ache outra entrada. Tente o terceiro andar.\")"}
 {"sid": 5559, "pt": "\"Você tomou o composto, mas teve efeitos colaterais. Tenenbaum acredita que uma segunda dose do Lote 192 restaurará por completo seus enxertos.  Mais da droga provavelmente está na cobertura de Fontaine nas Suítes Mercúrio.\""}
-{"sid": 5560, "pt": "(HintName=Get2ndDoseAtTenUpdated_Hint01, Text=\"A próxima amostra do Lote 192 está no alto das Suítes Mercúrio, na cobertura de Fontaine. O código do elevador está no diário do Paparazzi, no terceiro andar.\")"}
+{"sid": 5560, "pt": "(HintName=Get2ndDoseAtTenUpdated_Hint01, Text=\"A próxima amostra do Lote 192 está no alto das Suítes Mercúrio, na cobertura de Fontaine. O código do elevador está no diário do Paparazzo, no terceiro andar.\")"}
 {"sid": 5561, "pt": "\"Chame uma Irmãzinha.\""}
 {"sid": 5562, "pt": "\"Para perseguir Fontaine pelo Campo de Provas, você precisa levar uma Irmãzinha. Chame uma no duto brilhante próximo, batendo nele com a chave inglesa.\""}
 {"sid": 5563, "pt": "(HintName=GetAGatherer_00, Text=\"Bata no duto brilhante com a chave inglesa.\")"}
@@ -791,7 +791,7 @@
 {"sid": 5734, "pt": "HintName=QuarantineKey_Hint03, Text=\"O Dr. Steinman está no fim da ala cirúrgica.\""}
 {"sid": 5735, "pt": "\"Desvie o fluxo de magma.\""}
 {"sid": 5736, "pt": "\"Para escoar a inundação, gire a Válvula de Desvio até o travamento encaixar por completo.  Isso desviará o magma para os níveis inferiores e deve evaporar a água.\""}
-{"sid": 5737, "pt": "(HintName=RedirectSteam_Hint01, Text=\"Você precisa escoar a inundação em Geotérmico para o elevador voltar a funcionar. Mantenha pressionado o botão USAR na Válvula de Desvio para despejar magma na água e evaporá-la.\")"}
+{"sid": 5737, "pt": "(HintName=RedirectSteam_Hint01, Text=\"Você precisa escoar a inundação no Controle Geotérmico para o elevador voltar a funcionar. Mantenha pressionado o botão USAR na Válvula de Desvio para despejar magma na água e evaporá-la.\")"}
 {"sid": 5738, "pt": "\"Libere o Vetor Lázaro.\""}
 {"sid": 5739, "pt": "\"O Vetor Lázaro está circulando pelo sistema de irrigação de Arcádia.  Quando a luz do Painel de Controle da Irrigação ficar verde, você poderá liberar o Vetor Lázaro para restaurar as plantas e o suprimento de ar de Arcádia.\""}
 {"sid": 5740, "pt": "\"Circulação do Vetor Lázaro: 1/3 concluída.\""}
@@ -855,7 +855,7 @@
 {"sid": 6088, "pt": "\"Alcance do lança-químicos\""}
 {"sid": 6089, "pt": "\"Uma mangueira calibrada por pressão aumenta o alcance do lança-químicos.\""}
 {"sid": 6090, "pt": "\"O alcance do lança-químicos já foi aprimorado.\""}
-{"sid": 6091, "pt": "\"Chance de quebra da besta\""}
+{"sid": 6091, "pt": "\"Chance de quebra dos virotes\""}
 {"sid": 6092, "pt": "\"Um ajustador automático de tensão reduz muito a chance de os virotes quebrarem no impacto.\""}
 {"sid": 6093, "pt": "\"A chance de quebra dos virotes da besta já foi aprimorada.\""}
 {"sid": 6094, "pt": "\"Aumento de dano da besta\""}

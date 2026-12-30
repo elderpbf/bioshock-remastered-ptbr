@@ -137,14 +137,14 @@
 {"sid": 1027, "pt": "Sander Cohen"}
 {"sid": 1028, "pt": "Teaser de BioShock 2 (desbloqueado)"}
 {"sid": 1029, "pt": "EXTRAS"}
-{"sid": 1030, "pt": "NOVO JOGO MAIS"}
+{"sid": 1030, "pt": "NOVO JOGO+"}
 {"sid": 1031, "pt": "NOVO JOGO"}
 {"sid": 1032, "pt": "(Conquistas não são concedidas neste modo)\\r"}
 {"sid": 1033, "pt": "(Conclua a fase final para ativar este recurso!)\\r"}
 {"sid": 1034, "pt": "Você pode começar um novo jogo com os dados do seu personagem (armas, inventário, pesquisa etc.) do último jogo concluído. Esses dados serão ativados ao chegar ao Pavilhão Médico. Você poderá equipar seus plasmídeos e tônicos no primeiro Banco Genético na Fartura de Netuno."}
 {"sid": 1035, "pt": "Mundos de dor"}
 {"sid": 1036, "pt": "O 'Eu' da equipe"}
-{"sid": 1037, "pt": "Uma virada chocante"}
+{"sid": 1037, "pt": "Uma reviravolta chocante"}
 {"sid": 1038, "pt": "Conteúdo baixável"}
 {"sid": 1039, "pt": "Sem armas nem plasmídeos que causem dano, ache um jeito de derrotar o Paizão e resgatar a Irmãzinha."}
 {"sid": 1040, "pt": "Salve uma Irmãzinha presa no alto de uma roda-gigante com defeito."}
@@ -560,7 +560,7 @@
 {"sid": 1450, "pt": "CAMPO DE PROVAS"}
 {"sid": 1451, "pt": "FONTAINE"}
 {"sid": 1452, "pt": "O 'Eu' da equipe"}
-{"sid": 1453, "pt": "Importando dados de Novo jogo mais"}
+{"sid": 1453, "pt": "Importando dados do Novo Jogo+"}
 {"sid": 1454, "pt": "Museu"}
 {"sid": 1455, "pt": "SELEÇÃO DE MUNIÇÃO"}
 {"sid": 1456, "pt": "Desbloquear"}
@@ -642,7 +642,7 @@
 {"sid": 1532, "pt": "\"Absinto\""}
 {"sid": 1533, "pt": "(\"Uma garrafa de absinto restaura um pouco de saúde, mas drena um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.  O absinto leva a cabeça para outras bandas!\")"}
 {"sid": 1534, "pt": "\"Plasmídeos\""}
-{"sid": 1535, "pt": "(\"Plasmídeos alteram seus genes e dão poderes.  Entre eles: incendiar criaturas e objetos, fazer os sistemas de segurança atacarem seus inimigos, chocar os adversários com eletricidade... e mais.\",\"\\nPara usar seus poderes de plasmídeo, entre no Modo Plasmídeo pressionando <img src=Button_LB>.  Nele, pressione <img src=Button_LT> para usar o poder ativo.\",\"\\nPara trocar o poder ativo, segure <img src=Button_LB> para abrir um menu radial e escolha um poder com <img src=Button_RS>.\",\"\\nVocê pode aumentar o número de plasmídeos disponíveis comprando espaços de plasmídeo em um Jardim das Coletoras, com ADÃO das IRMÃZINHAS.\",\"\\nTodo plasmídeo exige EVA.  Ao usá-los, sua barra azul de EVA, no alto à esquerda da tela, vai encurtando.\",\"\\nQuando a EVA acabar, você usará o próximo hipo de EVA automaticamente, mas pode 'recarregar manualmente' pressionando <img src=Button_X> no Modo Plasmídeo.\")"}
+{"sid": 1535, "pt": "(\"Plasmídeos alteram seus genes e dão poderes.  Entre eles: incendiar criaturas e objetos, fazer os sistemas de segurança atacarem seus inimigos, dar choque nos adversários... e mais.\",\"\\nPara usar seus poderes de plasmídeo, entre no Modo Plasmídeo pressionando <img src=Button_LB>.  Nele, pressione <img src=Button_LT> para usar o poder ativo.\",\"\\nPara trocar o poder ativo, segure <img src=Button_LB> para abrir um menu radial e escolha um poder com <img src=Button_RS>.\",\"\\nVocê pode aumentar o número de plasmídeos disponíveis comprando espaços de plasmídeo em um Jardim das Coletoras, com ADÃO das IRMÃZINHAS.\",\"\\nTodo plasmídeo exige EVA.  Ao usá-los, sua barra azul de EVA, no alto à esquerda da tela, vai encurtando.\",\"\\nQuando a EVA acabar, você usará o próximo hipo de EVA automaticamente, mas pode 'recarregar manualmente' pressionando <img src=Button_X> no Modo Plasmídeo.\")"}
 {"sid": 1536, "pt": "(\"Plasmídeos alteram seus genes e dão poderes, como incendiar criaturas ou fazer os sistemas de segurança atacarem seus inimigos.\",\"\\nEntre no Modo Plasmídeo pressionando <Mapping=SwitchWeaponsOrPlasmids>.  Pressione <Mapping=Fire> para usar o poder ativo.\",\"\\nTroque o poder ativo pressionando <Mapping=LaunchPCWeaponSelection> e escolhendo um poder com o MOUSE.\",\"\\nVocê pode aumentar o número de plasmídeos equipáveis comprando espaços de plasmídeo em um Jardim das Coletoras.\",\"\\nTodo plasmídeo exige EVA.  Quando a EVA acabar, você usará um hipo de EVA automaticamente, mas pode 'recarregar manualmente' pressionando <Mapping=Reload>.\")"}
 {"sid": 1537, "pt": "\"Máquinas de munição\""}
 {"sid": 1538, "pt": "(\"Uma máquina de munição vende vários tipos de munição.\",\"\\nA maioria tem uma seleção limitada de munições avançadas raras.  Um hackeamento bem-sucedido reduz o preço de toda a munição disponível.\")"}
@@ -669,8 +669,8 @@
 {"sid": 1559, "pt": "(\"Use <Mapping=NextWeaponOrPlasmid> e <Mapping=PreviousWeaponOrPlasmid> para trocar a arma atual.\",\"\\nPressione <Mapping=LaunchPCWeaponSelection> para pausar o jogo e abrir um menu com todas as suas armas e munições.\")"}
 {"sid": 1560, "pt": "\"Armas\""}
 {"sid": 1561, "pt": "\"Lança-químicos\""}
-{"sid": 1562, "pt": "(\"Segure <img src=Button_RT> para atirar.\",\"\\nLança um jato de químicos a curta distância.\",\"\\nMunição básica: Napalm -- dano de calor moderado, com chance de incendiar o oponente.\",\"\\nMunição avançada: Nitrogênio líquido -- dano de frio moderado, com chance de congelar o oponente.\",\"\\nMunição de invenção: Gel elétrico -- dano elétrico moderado, com chance de chocar o oponente.\")"}
-{"sid": 1563, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nLança um jato de químicos a curta distância.\",\"\\nMunição básica: Napalm -- dano de calor moderado, com chance de incendiar o oponente.\",\"\\nMunição avançada: Nitrogênio líquido -- dano de frio moderado, com chance de congelar o oponente.\",\"\\nMunição de invenção: Gel elétrico -- dano elétrico moderado, com chance de chocar o oponente.\")"}
+{"sid": 1562, "pt": "(\"Segure <img src=Button_RT> para atirar.\",\"\\nLança um jato de químicos a curta distância.\",\"\\nMunição básica: Napalm -- dano de calor moderado, com chance de incendiar o oponente.\",\"\\nMunição avançada: Nitrogênio líquido -- dano de frio moderado, com chance de congelar o oponente.\",\"\\nMunição de invenção: Gel elétrico -- dano elétrico moderado, com chance de dar choque no oponente.\")"}
+{"sid": 1563, "pt": "(\"Pressione <Mapping=Fire> para atirar.\",\"\\nLança um jato de químicos a curta distância.\",\"\\nMunição básica: Napalm -- dano de calor moderado, com chance de incendiar o oponente.\",\"\\nMunição avançada: Nitrogênio líquido -- dano de frio moderado, com chance de congelar o oponente.\",\"\\nMunição de invenção: Gel elétrico -- dano elétrico moderado, com chance de dar choque no oponente.\")"}
 {"sid": 1564, "pt": "\"Café\""}
 {"sid": 1565, "pt": "(\"A cafeína de uma garrafa térmica de café restaura um pouco de EVA.  Como toda comida e bebida, é consumida na hora ao ser pega.\")"}
 {"sid": 1566, "pt": "\"Recipientes\""}
@@ -796,7 +796,7 @@
 {"sid": 1686, "pt": "\"Virote-armadilha\""}
 {"sid": 1687, "pt": "(\"Virotes-armadilha são a munição de invenção da besta.\",\"\\nEsses virotes engenhosos lançam um fio eletrificado quando disparados contra uma parede.\")"}
 {"sid": 1688, "pt": "\"Torretas\""}
-{"sid": 1689, "pt": "(\"Torretas de segurança são canhões fixos que protegem áreas de Rapture.  Elas atacam você assim que o veem, haja alarme de segurança ou não.\",\"\\nTorretas podem ser hackeadas quando não notam você ou quando estão Chocadas ou Congeladas.  Ao hackear uma torreta com sucesso, ela passa a ignorá-lo e atacar seus inimigos.\")"}
+{"sid": 1689, "pt": "(\"Torretas de segurança são canhões fixos que protegem áreas de Rapture.  Elas atacam você assim que o veem, haja alarme de segurança ou não.\",\"\\nTorretas podem ser hackeadas quando não notam você ou quando estão Eletrizadas ou Congeladas.  Ao hackear uma torreta com sucesso, ela passa a ignorá-lo e atacar seus inimigos.\")"}
 {"sid": 1690, "pt": "\"Bolo recheado de creme\""}
 {"sid": 1691, "pt": "(\"Este delicioso bolo recheado de creme dá um pouco de saúde.  Como toda comida e bebida, é consumido na hora ao ser pego.\")"}
 {"sid": 1692, "pt": "\"Usando seu plasmídeo ativo.\""}
@@ -842,7 +842,7 @@
 {"sid": 1732, "pt": "\"Olho de Fotógrafo 2\""}
 {"sid": 1733, "pt": "\"\\n\\nVelocidade atual: {GroundSpeed_Bonus,0} unidades/s\""}
 {"sid": 1734, "pt": "\"Cansado de ser ultrapassado pelo vizinho com SportBoost instalado? Pegue o novo SportBoost Dois e ultrapasse ELE!\""}
-{"sid": 1735, "pt": "\"Você se move e GIRA a chave inglesa MUITO MAIS RÁPIDO.\""}
+{"sid": 1735, "pt": "\"Você se move e GOLPEIA com a chave inglesa MUITO MAIS RÁPIDO.\""}
 {"sid": 1736, "pt": "\"SportBoost 2\""}
 {"sid": 1737, "pt": "\"O mais novo da linha Nutrição Extra deixa a comida duas vezes mais gostosa que antes. Experimente hoje!\""}
 {"sid": 1738, "pt": "\"Você ganha MUITA SAÚDE de LANCHES e BANDAGENS.\""}
@@ -873,7 +873,7 @@
 {"sid": 1763, "pt": "\"O Estrondo Sônico não empurra mais ninguém com força? Experimente a nova versão, com ainda mais ESTRONDO! Estrondo Sônico 2 -- quando você precisa de um empurrãozinho extra.\""}
 {"sid": 1764, "pt": "\"Arremessa criaturas e objetos PARA TRÁS com uma EXPLOSÃO PODEROSA de força.\""}
 {"sid": 1765, "pt": "\"Seus hackeamentos ainda são interrompidos por Alarmes? Então você precisa já do Especialista em Alarmes Dois! (Um tônico genético da HackSmart.)\""}
-{"sid": 1766, "pt": "\"4 casas de ALARME a menos ao HACKEAR.\""}
+{"sid": 1766, "pt": "\"4 peças de ALARME a menos ao HACKEAR.\""}
 {"sid": 1767, "pt": "\"Especialista em Alarmes 2\""}
 {"sid": 1768, "pt": "\"Álcool\""}
 {"sid": 1769, "pt": "(\"Tudo bem aí, rapaz? Parece que o mundo inteiro está desabando!\")"}

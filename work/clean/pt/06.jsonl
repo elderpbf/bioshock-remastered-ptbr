@@ -17,8 +17,8 @@
 {"sid": 1798, "pt": "\"APOSTAR (10 dólares)\""}
 {"sid": 1799, "pt": "(\"Esta é a fórmula da munição antipessoal.\")"}
 {"sid": 1800, "pt": "\"Fórmula de munição antipessoal\""}
-{"sid": 1801, "pt": "\"Controle do fumante\""}
-{"sid": 1802, "pt": "\"Selo de acesso ao laboratório\""}
+{"sid": 1801, "pt": "\"Controle de fumaça\""}
+{"sid": 1802, "pt": "\"Fechamento do acesso ao laboratório\""}
 {"sid": 1803, "pt": "(\"Esta é a fórmula da bala comum de metralhadora.\")"}
 {"sid": 1804, "pt": "\"Fórmula de bala comum de metralhadora\""}
 {"sid": 1805, "pt": "\"Quando as balas e os golpes voam, você precisa de toda a proteção possível. Carapaça Blindada 2 protege mais que a concorrência!\""}
@@ -72,7 +72,7 @@
 {"sid": 1853, "pt": "\"DESTRANCAR\""}
 {"sid": 1854, "pt": "\"Chave das Musas de Sander Cohen\""}
 {"sid": 1855, "pt": "\"Colocar bomba EMP\""}
-{"sid": 1856, "pt": "\"Controle do elevador central\""}
+{"sid": 1856, "pt": "\"Controle do elevador do núcleo\""}
 {"sid": 1857, "pt": "\"Caixa\""}
 {"sid": 1858, "pt": "\"Caixote\""}
 {"sid": 1859, "pt": "\"Porta do vão\""}
@@ -105,9 +105,9 @@
 {"sid": 1886, "pt": "\"O MÁXIMO em ataques elétricos.\\nAtordoa por MAIS tempo que qualquer outro.\""}
 {"sid": 1887, "pt": "\"Raio Elétrico decepcionando? Experimente o novo e melhorado Raio Elétrico 2!\""}
 {"sid": 1888, "pt": "\"Raio elétrico que ATORDOA por MAIS tempo. \""}
-{"sid": 1889, "pt": "\"Dispara um raio elétrico que causa 120 pontos de dano e tem 50% de chance de chocar um alvo próximo.\\n<b>Custo de EVA:</b>6\\n\\nNão seja bobo, use Raio Elétrico!\""}
+{"sid": 1889, "pt": "\"Dispara um raio elétrico que causa 120 pontos de dano e tem 50% de chance de dar choque em um alvo próximo.\\n<b>Custo de EVA:</b>6\\n\\nNão seja bobo, use Raio Elétrico!\""}
 {"sid": 1890, "pt": "\"Para hackear os sistemas mais delicados, só Hacker Focado 2, da HackSmart, garante sua segurança contra sobrecargas.\""}
-{"sid": 1891, "pt": "\"4 blocos de SOBRECARGA a menos ao HACKEAR.\""}
+{"sid": 1891, "pt": "\"4 peças de SOBRECARGA a menos ao HACKEAR.\""}
 {"sid": 1892, "pt": "\"Hacker Focado 2\""}
 {"sid": 1893, "pt": "\"CHAMAR ELEVADOR\""}
 {"sid": 1894, "pt": "\"Hipo vazio\""}
@@ -149,7 +149,7 @@
 {"sid": 1930, "pt": "(\"Obrigado por tudo, garoto... Não esqueça de mandar um alô ao Ryan por mim.\")"}
 {"sid": 1931, "pt": "(\"Ryan nacionalizou a Futurísticos Fontaine, agora é dele, de porteira fechada. Pelo bem da cidade, diz ele. Vai desmembrar no devido tempo, diz ele. Deixei o conselho e entreguei minha carta de protesto, mas é mijar contra o vento. Vai ser guerra, digo eu... a menos que alguém detenha Ryan, e rápido.\")"}
 {"sid": 1932, "pt": "\"McDonagh\""}
-{"sid": 1933, "pt": "\"Ryan toma a F. Futuristics\""}
+{"sid": 1933, "pt": "\"Ryan toma a Futurísticos\""}
 {"sid": 1934, "pt": "(\"Parece que Fontaine não se incomodou muito com a própria morte. Na noite de Ano-Novo, seus malditos enxertados saíram dos asilos de pobres e tomaram as barricadas! Os mortos apodrecem nas ruas, e o Zé e a Maria da cidade fazem fila no quarteirão atrás de plasmídeos... qualquer coisa para afastar a ralé. \")"}
 {"sid": 1935, "pt": "\"O legado de Fontaine\""}
 {"sid": 1936, "pt": "(\"Implorei ao Sr. Ryan que entregasse a Futurísticos Fontaine aos rapazes do Atlas como oferta de paz, mas o tolo não ouve a razão. Em vez disso, só enxerta a turba, dando mais plasmídeos e mais fortes. Há uma corrida armamentista em Rapture, mas não é sobre quem faz as melhores armas e as maiores bombas. É sobre quem consegue ser menos homem e mais monstro..\")"}
@@ -191,7 +191,7 @@
 {"sid": 1972, "pt": "(\"Qual a diferença entre um homem e um parasita? O homem constrói. O parasita pergunta: 'Cadê a minha parte?' O homem cria. O parasita diz: 'O que os vizinhos vão pensar?' O homem inventa. O parasita diz: 'Cuidado, ou pode pisar nos calos de Deus...'\")"}
 {"sid": 1973, "pt": "\"Homem ou parasita\""}
 {"sid": 1974, "pt": "(\"Vejo que Cohen perdeu o toque. Se o tivesse conhecido quando... quando ainda acreditava no trabalho... na luta. E agora apodrece naquele país das fadas, esperando alguém dizer que ainda tem talento. Suponho que seja por isso que ele deixou você viver. \")"}
-{"sid": 1975, "pt": "\"Cohen perdeu o toque\""}
+{"sid": 1975, "pt": "\"Cohen perdeu a mão\""}
 {"sid": 1976, "pt": "(\"Há algo que você não trocaria por mais um fôlego, parasita? Dignidade? Honra? Sua própria identidade? Veio roubar minha cidade, mas, na sua ausência, estudei você. E me perguntei se havia algo que eu pudesse tirar de você. E agora sei exatamente o quê...\")"}
 {"sid": 1977, "pt": "\"Tirando de você\""}
 {"sid": 1978, "pt": "(\"Ah, atire à vontade! Desta vez com certeza vai dar certo. Pensar no esforço para criar você... como receberam pouco pelo dinheiro!\")"}
@@ -426,7 +426,7 @@
 {"sid": 2207, "pt": "\"Piano de cauda\""}
 {"sid": 2208, "pt": "\"TOCAR\""}
 {"sid": 2209, "pt": "\"Quando Especialista em Hackeamento sozinho não basta, você precisa de Especialista em Hackeamento 2! Da HackSmart, só o melhor em tônicos de hackeamento.\""}
-{"sid": 2210, "pt": "\"2 blocos de ALARME e 2 de SOBRECARGA a menos ao HACKEAR.\""}
+{"sid": 2210, "pt": "\"2 peças de ALARME e 2 de SOBRECARGA a menos ao HACKEAR.\""}
 {"sid": 2211, "pt": "\"Especialista em Hackeamento 2\""}
 {"sid": 2212, "pt": "\"Sua Saúde máxima aumenta em 60.\\n\\nO que é mais importante que sua saúde? Nada, claro! Saúde-Mais! vai fazer você se sentir como nunca, pronto para novos desafios e para subir cada vez mais alto.\""}
 {"sid": 2213, "pt": "\"Saúde-Mais! v.3\""}
@@ -562,7 +562,7 @@
 {"sid": 2343, "pt": "\"Põe objetos e criaturas em CHAMAS. Uso repetido aumenta o calor.\\nSUPERQUENTE!\""}
 {"sid": 2344, "pt": "\"<b>Uso: </b>Põe objetos e criaturas em chamas e causa 60 pontos de dano de calor.\\n<b>Custo de EVA:</b> 12\\n\\nIncinerar: quando é absolutamente preciso que tudo exploda em chamas, não espere: Incinere!\""}
 {"sid": 2345, "pt": "\"Controle da fornalha\""}
-{"sid": 2346, "pt": "\"Enxame de Insetos 3: pica! (Aviso: não recomendado para usuários com alergias, asma ou problemas cardíacos.)\""}
+{"sid": 2346, "pt": "\"Enxame de Insetos 3: que ferroada! (Aviso: não recomendado para usuários com alergias, asma ou problemas cardíacos.)\""}
 {"sid": 2347, "pt": "\"O ENXAME DE INSETOS mais perigoso de todos.\""}
 {"sid": 2348, "pt": "\"Enxame de Insetos 2, mais ferroada pelo seu dinheiro! (Aviso: não recomendado para usuários com alergias ou asma.)\""}
 {"sid": 2349, "pt": "\"Um ENXAME DE INSETOS mais perigoso. \""}
@@ -761,7 +761,7 @@
 {"sid": 2542, "pt": "\"O caminho do justo\""}
 {"sid": 2543, "pt": "(\"No campo de prisão alemão me põem para trabalhar em experimentos genéticos com outros prisioneiros. Me chamam 'Das Wunderkind', a criança prodígio. Alemães, só falam de olhos azuis e formato de testa. Eu só quero saber por que este nasce forte e aquele fraco? Este esperto, aquele burro? Com tanta morte, os alemães podiam se interessar por algo útil, não?\")"}
 {"sid": 2544, "pt": "\"Experimentos inúteis\""}
-{"sid": 2545, "pt": "\"Chave de acesso médico\""}
+{"sid": 2545, "pt": "\"Interruptor de acesso médico\""}
 {"sid": 2546, "pt": "\"Cure seus ferimentos num piscar de olhos com o novo Especialista Médico 3. Seu melhor amigo acaba de melhorar!\""}
 {"sid": 2547, "pt": "\"Kits de PRIMEIROS SOCORROS dão muito mais SAÚDE.\""}
 {"sid": 2548, "pt": "\"Especialista Médico 3\""}

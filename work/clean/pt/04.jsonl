@@ -160,7 +160,7 @@
 {"sid": 159, "pt": "Description=\"Núcleo Central\""}
 {"sid": 160, "pt": "Description=\"Um único Enxertado\""}
 {"sid": 161, "pt": "Description=\"Um único Paizão\""}
-{"sid": 162, "pt": "Description=\"Labirinto de torres de segurança\""}
+{"sid": 162, "pt": "Description=\"Labirinto de torretas de segurança\""}
 {"sid": 163, "pt": "Description=\"Enxertados Aranha\""}
 {"sid": 164, "pt": "Description=\"Enxertados Houdini\""}
 {"sid": 165, "pt": "Description=\"Bots de segurança\""}
@@ -186,7 +186,7 @@
 {"sid": 185, "pt": "\"GIRAR TRAVA\""}
 {"sid": 186, "pt": "\"Luneta\""}
 {"sid": 187, "pt": "\"Olhar\""}
-{"sid": 188, "pt": "\"Vidente\""}
+{"sid": 188, "pt": "\"Cartomante\""}
 {"sid": 189, "pt": "\"Uma reviravolta chocante\""}
 {"sid": 190, "pt": "\"Interruptor de luz\""}
 {"sid": 191, "pt": "\"Controle do elevador\""}
@@ -569,7 +569,7 @@
 {"sid": 568, "pt": "\"O jogo não pode ser pausado\""}
 {"sid": 569, "pt": "\"Agora vendo de\""}
 {"sid": 570, "pt": "\"Agora vendo da própria câmera\""}
-{"sid": 571, "pt": "\"Jogo mais:\""}
+{"sid": 571, "pt": "\"Jogo+:\""}
 {"sid": 572, "pt": "\"Morto\""}
 {"sid": 573, "pt": "\"Observando\""}
 {"sid": 574, "pt": "\"Desconhecido\""}

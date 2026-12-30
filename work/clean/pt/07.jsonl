@@ -65,7 +65,7 @@
 {"sid": 2737, "pt": "(\"Vejo que ainda testa as asas, mariposinha. Fique e aproveite a dança, se quiser... mas não ouse atrapalhar o ritmo deles. \")"}
 {"sid": 2738, "pt": "\"Fique, se quiser\""}
 {"sid": 2739, "pt": "(\"Ryan ficou furioso quando entrei na onda da caridade. O Lar Fontaine para os Pobres. Quando vi, estava me chamando de Atlas e liderando um exército. Ryan e sua preciosa Rapture. Não precisa construir uma cidade para o povo te adorar... basta fazer os trouxas acharem que valem um tostão.\")"}
-{"sid": 2740, "pt": "\"A onda da caridade\""}
+{"sid": 2740, "pt": "\"O golpe da caridade\""}
 {"sid": 2741, "pt": "(\"Vou sentir falta deste lugar. Rapture era uma doceria para um cara como eu. Caras que achavam que sabiam tudo. Madames que achavam que já tinham VISTO tudo. Prefiro um otário esperto a um burro, sempre.\")"}
 {"sid": 2742, "pt": "\"Prefiro um otário esperto\""}
 {"sid": 2743, "pt": "(\"Acha que é algum herói? Encomendei você do Suchong como comida chinesa, um pouco da coluna A, um pouco da coluna B. Para onde pensa em voltar? Sua família falsa? Seus sonhos de mentira? Acabar com seu sofrimento será a coisa mais gentil que alguém já fez por você.\")"}
@@ -357,7 +357,7 @@
 {"sid": 3029, "pt": "\"Silencia seus passos e aumenta muito o DANO de ataques corpo a corpo contra oponentes DESATENTOS.\""}
 {"sid": 3030, "pt": "\"Espreitador da Chave Inglesa 2\""}
 {"sid": 3031, "pt": "\"Refrigerante\""}
-{"sid": 3032, "pt": "\"Armadilha Ciclone 2 manda seus inimigos ainda mais alto -- porque a Indústrias Ryan nunca para de melhorar. (A Indústrias Ryan não se responsabiliza por danos a ventiladores de teto, lustres ou outras peças do teto.)\""}
+{"sid": 3032, "pt": "\"Armadilha Ciclone 2 manda seus inimigos ainda mais alto -- porque as Indústrias Ryan nunca param de melhorar. (As Indústrias Ryan não se responsabilizam por danos a ventiladores de teto, lustres ou outras peças do teto.)\""}
 {"sid": 3033, "pt": "\"Lança Enxertados MAIS ALTO no ar quando passam pelo vórtice giratório.\""}
 {"sid": 3034, "pt": "\"Seus inimigos tentam trancar o que é seu por direito? Não deixe que fiquem com seus bens suados! Recupere com o novo Arrombador de Cofres 2. A HackSmart quer que você receba o que merece!\""}
 {"sid": 3035, "pt": "\"Reduz muito a DIFICULDADE ao HACKEAR COFRES e FECHADURAS DE COMBINAÇÃO.\""}
@@ -402,7 +402,7 @@
 {"sid": 3074, "pt": "\"Comporta para Ponta Prometeu\""}
 {"sid": 3075, "pt": "\"Comporta para Praça Apolo\""}
 {"sid": 3076, "pt": "\"Comporta para Esconderijo dos Contrabandistas\""}
-{"sid": 3077, "pt": "\"Comporta para Welcome\""}
+{"sid": 3077, "pt": "\"Comporta para Bem-vindo a Rapture\""}
 {"sid": 3078, "pt": "\"Torradeira\""}
 {"sid": 3079, "pt": "\"Torrar\""}
 {"sid": 3080, "pt": "\"Privada\""}
@@ -464,7 +464,7 @@
 {"sid": 3136, "pt": "\"Lança criaturas e objetos PARA TRÁS com uma EXPLOSÃO de força.\""}
 {"sid": 3137, "pt": "\"Estrondo Sônico\""}
 {"sid": 3138, "pt": "\"Um clássico da linha de tônicos genéticos HackSmart, Especialista em Alarmes usa a composição eletroquímica do seu corpo para desarmar alarmes de circuitos em sistemas seguros. Experimente hoje!\""}
-{"sid": 3139, "pt": "\"2 espaços de ALARME a menos ao HACKEAR.\""}
+{"sid": 3139, "pt": "\"2 peças de ALARME a menos ao HACKEAR.\""}
 {"sid": 3140, "pt": "\"Especialista em Alarmes\""}
 {"sid": 3141, "pt": "\"Descrição do item ainda não configurada em Weapons.ini para esta munição\""}
 {"sid": 3142, "pt": "\"O campo 'FriendlyName' precisa ser configurado em Weapons.ini para esta munição\""}
@@ -498,7 +498,7 @@
 {"sid": 3170, "pt": "\"Quer paz e sossego? Enxerte Camuflagem Natural, pare de se mexer e simplesmente desapareça. Lembre-se: o que os olhos não veem, o coração não sente!\""}
 {"sid": 3171, "pt": "\"Quando PARADO, você fica INVISÍVEL.\""}
 {"sid": 3172, "pt": "\"Camuflagem Natural \""}
-{"sid": 3173, "pt": "\"A Indústrias Ryan apresenta o que há de mais novo em genética de dissuasão de guerra. Descarga Estática faz de você uma bobina de Tesla ambulante, eletrocutando tudo e todos tolos o bastante para atacá-lo. Sinta-se seguro, fique seguro com Descarga Estática.\""}
+{"sid": 3173, "pt": "\"As Indústrias Ryan apresentam o que há de mais novo em genética de dissuasão de guerra. Descarga Estática faz de você uma bobina de Tesla ambulante, eletrocutando tudo e todos tolos o bastante para atacá-lo. Sinta-se seguro, fique seguro com Descarga Estática.\""}
 {"sid": 3174, "pt": "\"Você emite uma descarga de ELETRICIDADE quando atingido, ferindo todos ao redor.\""}
 {"sid": 3175, "pt": "\"Descarga Estática \""}
 {"sid": 3176, "pt": "\"Item inventável: 3 águas destiladas, 2 baterias, 1 álcool\\n\\nGel elétrico para o lança-químicos.\\n\\nGel elétrico causa dano elétrico aos alvos e pode causar convulsões de choque.  Também serve para desativar máquinas temporariamente.\""}
@@ -518,7 +518,7 @@
 {"sid": 3190, "pt": "\"Virotes de ponta de aço para a besta.\\n\\nEsses virotes voam retos mesmo a longa distância.\""}
 {"sid": 3191, "pt": "\"Virotes incendiários para a besta.\\n\\nEsses virotes são especialmente eficazes contra alvos vulneráveis a fogo.\""}
 {"sid": 3192, "pt": "\"Item inventável: 2 baterias, 3 colas, 1 álcool\\n\\nVirotes de fio de tropeço para a besta.\\n\\nEsses virotes engenhosos disparam um fio eletrificado quando cravados numa parede.\""}
-{"sid": 3193, "pt": "\"Inimigos nas suas costas? Distraia a atenção deles com um chamariz. Eles levam o calor... e você não precisa!\""}
+{"sid": 3193, "pt": "\"Inimigos na sua cola? Distraia a atenção deles com um chamariz. Ele leva a pancada... para você não ter que levar!\""}
 {"sid": 3194, "pt": "\"Cria um CHAMARIZ que desvia ataques de você.\""}
 {"sid": 3195, "pt": "\"Boneco-Alvo\""}
 {"sid": 3196, "pt": "\"Tire mais proveito da Pesquisa com Pesquisa de Dano. Leve suas análises mais longe do que jamais imaginou!\""}
@@ -532,14 +532,14 @@
 {"sid": 3204, "pt": "\"As Estações Tu Inventa são uma maravilha da engenharia moderna, e agora você precisa de menos matéria-prima para fazer o que quer. Não é bruxaria -- é Inventor Engenhoso!\""}
 {"sid": 3205, "pt": "\"INVENTAR itens exige 1 a menos de cada COMPONENTE (mínimo de 1).\""}
 {"sid": 3206, "pt": "\"Inventor Engenhoso\""}
-{"sid": 3207, "pt": "\"Sobrecarregue seu corpo com Carne Elétrica, o máximo em aprimoramentos elétricos. Isole-se do perigo com a nova CE!\""}
+{"sid": 3207, "pt": "\"Turbine seu corpo com Carne Elétrica, o máximo em aprimoramentos elétricos. Isole-se do perigo com a nova CE!\""}
 {"sid": 3208, "pt": "\"Você sofre menos DANO de ELETRICIDADE.\\nVocê causa mais DANO ao usar ataques ELÉTRICOS.\""}
 {"sid": 3209, "pt": "\"Carne Elétrica\""}
 {"sid": 3210, "pt": "\"Não seja bobo -- use Raio Elétrico!\""}
 {"sid": 3211, "pt": "\"Um raio de ELETRICIDADE que ATORDOA homem e máquina.\\nDEVASTADOR contra inimigos na ÁGUA.\""}
 {"sid": 3212, "pt": "\"Raio Elétrico\""}
 {"sid": 3213, "pt": "\"Outro favorito da linha de tônicos genéticos HackSmart, Hacker Focado desarma armadilhas de sobrecarga em sistemas seguros. Menos circuitos fritos garantidos ou seu dinheiro de volta!\""}
-{"sid": 3214, "pt": "\"2 espaços de SOBRECARGA a menos ao HACKEAR.\""}
+{"sid": 3214, "pt": "\"2 peças de SOBRECARGA a menos ao HACKEAR.\""}
 {"sid": 3215, "pt": "\"Hacker Focado\""}
 {"sid": 3216, "pt": "\"Desbloqueie um ESPAÇO DE TÔNICO DE ENGENHARIA.\\n\\nTônicos de engenharia melhoram sua capacidade de HACKEAR ou usar máquinas, e mais espaços permitem usar mais deles.\""}
 {"sid": 3217, "pt": "\"Espaço de tônico de engenharia\""}
@@ -603,7 +603,7 @@
 {"sid": 3275, "pt": "\"Estação de crescimento\""}
 {"sid": 3276, "pt": "\"ShockAIClasses.SpawnedMediumSecurityBotA\""}
 {"sid": 3277, "pt": "\"O tônico genético original da HackSmart, Especialista em Hackeamento desarma alarmes e ajuda a evitar sobrecargas. É o plasmídeo indispensável da linha HackSmart.\""}
-{"sid": 3278, "pt": "\"1 espaço de ALARME e 1 de SOBRECARGA a menos ao HACKEAR.\""}
+{"sid": 3278, "pt": "\"1 peça de ALARME e 1 de SOBRECARGA a menos ao HACKEAR.\""}
 {"sid": 3279, "pt": "\"Especialista em Hackeamento\""}
 {"sid": 3280, "pt": "\"Saúde já está cheia.\""}
 {"sid": 3281, "pt": "\"Quebrada\""}
@@ -615,7 +615,7 @@
 {"sid": 3287, "pt": "\"Você ganha um pouco mais de SAÚDE com PETISCOS e BANDAGENS.\""}
 {"sid": 3288, "pt": "\"Nutrição Extra\""}
 {"sid": 3289, "pt": "\"Não seja pego sem esta poderosa ferramenta de autodefesa à mão. Dê um gelo nos inimigos com Rajada Invernal!\""}
-{"sid": 3290, "pt": "\"Congele seus inimigos no lugar. Estilhace-os em mil pedaços! O que não há de gostar?\""}
+{"sid": 3290, "pt": "\"Congele seus inimigos no lugar. Estilhace-os em mil pedaços! Como não gostar?\""}
 {"sid": 3291, "pt": "\"Incineração: quando algo tem que pegar fogo sem falta, não espere -- Incinerar!\""}
 {"sid": 3292, "pt": "\"Põe objetos e criaturas EM CHAMAS.  Use várias vezes para aumentar a dor! Para maiores de 12 anos.\""}
 {"sid": 3293, "pt": "\"Incinerar!\""}
@@ -646,7 +646,7 @@
 {"sid": 3318, "pt": "\"Uma facção rival pôs Câmeras de Segurança e Torretas onde você precisa ir? Evasão de Segurança ajusta a assinatura térmica da sua epiderme, confundindo câmeras e torretas e atrasando a resposta delas.\""}
 {"sid": 3319, "pt": "\"CÂMERAS DE SEGURANÇA e TORRETAS demoram mais para VER você.\""}
 {"sid": 3320, "pt": "\"Evasão de Segurança \""}
-{"sid": 3321, "pt": "\"Há muito para carregar neste mundo, e estamos aqui para ajudar!  Bolsos Orgânicos cria dobras elásticas na epiderme capazes de guardar quase tudo que você imaginar.  Leve o dia com Bolsos Orgânicos!\""}
+{"sid": 3321, "pt": "\"Há muito para carregar neste mundo, e estamos aqui para ajudar!  Bolsos Orgânicos cria dobras elásticas na epiderme capazes de guardar quase tudo que você imaginar.  Ganhe o dia com Bolsos Orgânicos!\""}
 {"sid": 3322, "pt": "\"Permite carregar mais munição, hipos, kits de primeiros socorros e outras coisas.\""}
 {"sid": 3323, "pt": "\"Bolsos Orgânicos\""}
 {"sid": 3324, "pt": "\"Desbloqueie um ESPAÇO DE TÔNICO FÍSICO.\\n\\nTônicos físicos deixam você mais forte e poderoso, e mais espaços permitem usar mais deles.\""}
@@ -725,7 +725,7 @@
 {"sid": 3397, "pt": "Text=\"ENXERTADO CABEÇA DE CHUMBO, bônus de pesquisa:\\n\\nDano aumentado +\\n\\nEnxertados Cabeça de Chumbo são vulneráveis a munição antipessoal.\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 1\""}
 {"sid": 3398, "pt": "Text=\"ENXERTADO CABEÇA DE CHUMBO, bônus de pesquisa:\\n\\nTônico físico adquirido: Catador\",ExtendedText=\"Melee Aggressor ExtendedText for Level 2\""}
 {"sid": 3399, "pt": "Text=\"ENXERTADO CABEÇA DE CHUMBO, bônus de pesquisa:\\n\\nDano aumentado ++\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 3\""}
-{"sid": 3400, "pt": "Text=\"ENXERTADO CABEÇA DE CHUMBO, bônus de pesquisa:\\n\\nTônico de combate adquirido: Rajadas Carregadas 2\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 4\""}
+{"sid": 3400, "pt": "Text=\"ENXERTADO CABEÇA DE CHUMBO, bônus de pesquisa:\\n\\nTônico de combate adquirido: Descarga Estática 2\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 4\""}
 {"sid": 3401, "pt": "Text=\"ENXERTADO CABEÇA DE CHUMBO, bônus de pesquisa:\\n\\nDano aumentado +++\",ExtendedText=\"Machine Gun Mutant ExtendedText for Level 5\""}
 {"sid": 3402, "pt": "Text=\"ENXERTADO NITRO, bônus de pesquisa:\\n\\nDano aumentado +\\n\\nEnxertados Nitro são vulneráveis a munição antipessoal.\",ExtendedText=\"Grenadier ExtendedText for Level 1\""}
 {"sid": 3403, "pt": "Text=\"ENXERTADO NITRO, bônus de pesquisa:\\n\\nChance permanente de 15% de qualquer granada inimiga ser falha.\",ExtendedText=\"Grenadier ExtendedText for Level 2\""}
@@ -797,7 +797,7 @@
 {"sid": 3469, "pt": "\"Silencia seus passos e aumenta o DANO de ataques corpo a corpo contra oponentes DESATENTOS\""}
 {"sid": 3470, "pt": "\"Espreitador da Chave Inglesa\""}
 {"sid": 3471, "pt": "\"Armadilha Ciclone\""}
-{"sid": 3472, "pt": "\"Dê aos inimigos uma lição inesquecível com Armadilha Ciclone da Indústrias Ryan. (A Indústrias Ryan não se responsabiliza por danos a ventiladores de teto, lustres ou outras peças do teto.)\""}
+{"sid": 3472, "pt": "\"Dê aos inimigos uma lição inesquecível com Armadilha Ciclone das Indústrias Ryan. (As Indústrias Ryan não se responsabilizam por danos a ventiladores de teto, lustres ou outras peças do teto.)\""}
 {"sid": 3473, "pt": "\"Lança Enxertados no ar -- e os machuca feio na descida!\""}
 {"sid": 3474, "pt": "\"Uma das ofertas mais populares da HackSmart, Arrombador de Cofres deixa você entrar onde ELES querem barrar. Enxerte agora e comece a Hackear!\""}
 {"sid": 3475, "pt": "\"Reduz a DIFICULDADE ao HACKEAR COFRES e FECHADURAS DE COMBINAÇÃO.\""}
@@ -887,5 +887,5 @@
 {"sid": 4557, "pt": "Text=\"REVISTE recipientes em busca de SAQUE.\""}
 {"sid": 4558, "pt": "Text=\"REVISTE cadáveres em busca de SAQUE.\""}
 {"sid": 4559, "pt": "Text=\"Você pegou uma FERRAMENTA DE HACK AUTOMÁTICO. Use para HACKEAR DE GRAÇA!\""}
-{"sid": 4560, "pt": "Text=\"Gaste seu DINHEIRO numa estação de VENDA.\""}
-{"sid": 4561, "pt": "Text=\"Você está com pouca saúde, mas rico.\\nCompre PRIMEIROS SOCORROS numa estação de VENDA.\""}
+{"sid": 4560, "pt": "Text=\"Gaste seu DINHEIRO numa máquina de VENDA.\""}
+{"sid": 4561, "pt": "Text=\"Você está com pouca saúde, mas rico.\\nCompre PRIMEIROS SOCORROS numa máquina de VENDA.\""}
