@@ -22,6 +22,7 @@ ENGLISH_TERMS = re.compile(r"\b(Splicers?|ADAM|EVE|Big Dadd(?:y|ies)|Little Sist
 ENGLISH_WORDS = re.compile(r"\b(the|and|you|your|with|this|that|have|will|from|what)\b", re.I)
 SEP = re.compile(r"\),\s*\(")
 LEAK_MIN = 25
+NO_BREAK = {828}  # the English line break is only layout; our shorter label must not force a third line
 
 
 def body(v):
@@ -55,7 +56,7 @@ def check(src, pt, fan):
     en = src.get("en") or src.get("esp") or ""
     if not pt.strip() and en.strip():
         err.append("empty")
-    if sorted(t.lower() for t in TOKEN.findall(en)) != sorted(t.lower() for t in TOKEN.findall(pt)):
+    if src.get("sid") not in NO_BREAK and sorted(t.lower() for t in TOKEN.findall(en)) != sorted(t.lower() for t in TOKEN.findall(pt)):
         err.append("markup differs")
     if en.count('"') != pt.count('"'):
         err.append("quote count differs")

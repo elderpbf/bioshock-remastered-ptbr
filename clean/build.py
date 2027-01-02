@@ -22,6 +22,19 @@ import names_en
 STOCK = os.path.join(ROOT, "backup", "stock-2026-12-10", "Localizedint.lbf")
 SRT = os.path.join(ROOT, "backup", "stock", "BinkMovies")
 SEP = re.compile(r"(\),\s*\()")
+# The English bundle keeps these menu texts in sections the screens never read, so they show the movie's
+# own English. 2K's other languages repeat them in the section on the left; so do we.
+MIRROR = {
+    "pausepc": {"collectibles": r"acquirecollectibles\w+|buttoninvestigate",
+                "accountlink": r"account(enteractivationcode|linkor|linktitle|openlink|scanqrcode)|userconfirmationbody",
+                "promopopup": r"accountlinkingbody|dlcskinsinstruction|newslettersignupbody|promopopupbutton\w+",
+                "dlcskins": r"dlcweaponskin[123]|pausescreendlcskins(body)?",
+                "promopanel": r"promopanel(button|title)",
+                "pause": r"huddeletesave(no|yes)"},
+    "ingamemanual": {"collectibles": r"manualcollectiblestext"},
+    "genebankpc": {"plasmidequipstation": r"description(combat|engineering|physical|plasmids)[12]?(pc|controller)"},
+    "hudpc": {"hudradial": r"new\w+|(eve|health)textbox|textboxnewslot|eveupgraded|healthupgrade|hacksuccessful|plasmidreplacement"},
+}
 
 
 def translations(names):
@@ -79,6 +92,23 @@ def patch(text, by_key, pt, missing, keep_unknown):
     return "".join(out)
 
 
+def mirror(text):
+    """Gui.int with the MIRROR keys copied into the sections the screens read."""
+    lines, secs, sec = text.splitlines(keepends=True), {}, None
+    for n, line in enumerate(lines):
+        s = line.strip()
+        if s.startswith("[") and s.endswith("]"):
+            sec = s[1:-1].lower()
+            secs.setdefault(sec, {"at": n, "keys": {}})
+        elif "=" in s and sec and not s.startswith(";"):
+            secs[sec]["keys"][s.split("=", 1)[0].strip().lower()] = line.rstrip("\r\n")
+    for target, sources in MIRROR.items():
+        add = [line + "\r\n" for source, keys in sources.items() for k, line in secs[source]["keys"].items()
+               if re.fullmatch(keys, k) and k not in secs[target]["keys"]]
+        lines[secs[target]["at"]] += "".join(add)
+    return "".join(lines)
+
+
 def utf16(text):
     return b"\xff\xfe" + text.encode("utf-16le")
 
@@ -95,7 +125,8 @@ def main():
     for name, data in lbf.read(STOCK):
         f = name.lower()[:-4]
         mine = per_file.pop(f, None)
-        entries.append((name, utf16(patch(lbf.decode(data), mine, pt, missing, True)) if mine else data))
+        new = patch(lbf.decode(data), mine, pt, missing, True) if mine else None
+        entries.append((name, utf16(mirror(new) if f == "gui" else new) if mine else data))
     for name, data in lbf.read(os.path.join(game.PC, "Localizeddeu.lbf")):
         f = name.lower()[:-4]
         mine = per_file.pop(f, None)
